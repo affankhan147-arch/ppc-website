@@ -157,6 +157,18 @@ const nextConfig = {
       { source: '/blog/top-rated-plumbing-companies-in-dallas-tx', destination: '/blog', permanent: true },
       { source: '/blog/top-rated-plumbing-companies-in-houston-tx', destination: '/blog', permanent: true },
       { source: '/blog/top-rated-plumbing-companies-in-austin-tx', destination: '/blog', permanent: true },
+      // GSC indexing fix batch 2 (2026-12-01): the full GSC drill-downs (re-checked
+      // 1 Dec 2026, Pages data last update 27 Nov) list 8 more dead blog posts, different
+      // from the top-rated set in batch 1. Each goes to its closest live page, or to
+      // /blog where there is no single equivalent.
+      { source: '/blog/dallas-storms-and-sewer-backups-what-to-check-after-heavy-rain', destination: '/blog', permanent: true },
+      { source: '/blog/commercial-drain-backup-what-business-owners-should-do-first', destination: '/services/commercial-emergency-plumbing', permanent: true },
+      { source: '/blog/emergency-drain-cleaning-cost-in-dallas-what-affects-the-price', destination: '/guides/dfw-emergency-plumbing-costs', permanent: true },
+      { source: '/blog/how-to-know-if-a-clogged-drain-is-actually-a-sewer-line-problem', destination: '/guides/dfw-sewer-root-intrusion', permanent: true },
+      { source: '/blog/emergency-plumbing-in-arlington-tx-common-night-and-weekend-problems', destination: '/cities/arlington', permanent: true },
+      { source: '/blog/roto-rooter-vs-local-emergency-plumber-in-dallas-which-should-you-call', destination: '/cities/dallas', permanent: true },
+      { source: '/blog/dallas-hard-water-and-drain-problems-what-homeowners-should-know', destination: '/blog', permanent: true },
+      { source: '/blog/emergency-plumber-near-me-open-now-what-to-do-before-help-arrives', destination: '/blog', permanent: true },
     ];
   },
 };
