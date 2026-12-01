@@ -45,6 +45,17 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Cloudflare/OpenNext fix (2026-12-02): the ':path*' wildcard does not
+      // substitute on the bare root path — www.plumbinghands.com/ redirected to
+      // the literal https://plumbinghands.com/:path* (404). An exact '/' rule
+      // first sends the www homepage to the apex homepage; all other paths
+      // still fall through to the wildcard rule below.
+      {
+        source: '/',
+        has: [{ type: 'host', value: 'www.plumbinghands.com' }],
+        destination: 'https://plumbinghands.com/',
+        permanent: true,
+      },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.plumbinghands.com' }],
