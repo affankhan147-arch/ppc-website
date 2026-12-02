@@ -94,8 +94,10 @@ export function articleSchema(
   opts: { image?: string; citations?: string[] } = {}
 ) {
   const url = joinUrl(siteConfig.baseUrl, path);
-  // PH-S-F03: author/publisher are @id references to the Organization, not
-  // re-declared bare Organization nodes.
+  // PH-S-F03: publisher is an @id reference to the Organization, not a
+  // re-declared bare Organization node. Author is the named editor Sunny
+  // (a Person) — the name the site owner gave 2026-12-03; do not invent a
+  // different name here.
   const orgRef = { "@id": organizationId };
   const published = contentPublished[path];
   return {
@@ -107,7 +109,7 @@ export function articleSchema(
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     ...(published ? { datePublished: published, dateModified: published } : {}),
     ...(opts.image ? { image: opts.image.startsWith("http") ? opts.image : joinUrl(siteConfig.baseUrl, opts.image) } : {}),
-    author: orgRef,
+    author: { "@type": "Person", name: "Sunny" },
     publisher: orgRef,
     ...(opts.citations && opts.citations.length ? { citation: opts.citations } : {}),
     inLanguage: "en-US"
@@ -130,24 +132,22 @@ export function Byline({ path }: { path: string }) {
   const label = publishedLabel(path);
   return (
     <p className="mt-3 text-sm text-muted">
-      By the {siteConfig.brandName} editorial team{label ? <> · Published {label}</> : null}
+      By Sunny{label ? <> · Published {label}</> : null}
     </p>
   );
 }
 
 // M-5 (Batch C-ML, 2026-12-02): visible author box for blog/guide pages.
-// No person is invented: the byline is the Plumbing Hands editorial team --
-// the org byline already used by <Byline /> and the Article author -- with
-// the published date where the template supports one and a note on how the
-// content is sourced. A real named editor is still needed from the user (see
-// STATUS-ML.md); do not invent a name here.
+// The named editor is Sunny — the name the site owner gave 2026-12-03 —
+// matching the <Byline /> and the Article author. Do not invent a different
+// name here.
 export function AuthorBox({ path }: { path: string }) {
   const label = publishedLabel(path);
   return (
     <section className="content-section" aria-label="About this guide">
       <h2 className="text-2xl font-bold text-ink">About this guide</h2>
       <p className="mt-3 leading-7 text-ink-2">
-        Written by the {siteConfig.brandName} editorial team{label ? <> · Published {label}</> : null}. Our guides are
+        Written by Sunny{label ? <> · Published {label}</> : null}. Our guides are
         written from Dallas-Fort Worth sources -- city water and permit records, Texas licensing data and National
         Weather Service freeze data -- and every guide links the official sources it used at the bottom of the page.
       </p>
