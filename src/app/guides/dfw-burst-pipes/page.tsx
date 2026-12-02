@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -40,6 +40,7 @@ export default function BurstPipesGuidePage() {
             <span className="text-call">Why They Happen, What They Cost, and What To Do First</span>
           </h1>
           <Byline path="/guides/dfw-burst-pipes" />
+          <AuthorBox path="/guides/dfw-burst-pipes" />
 
           <p className="lead mt-6">Burst pipes in DFW are more common than the region&apos;s mild winters suggest. Below: why pipes split, what Winter Storm Uri showed about the real risk, what a Texas homeowners policy usually covers, the first ten minutes after a pipe bursts, and how to prevent the next one.</p>
 

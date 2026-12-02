@@ -11,7 +11,7 @@ import { blogEnhancements } from "@/data/pageEnhancements";
 import { services } from "@/data/services";
 import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { Byline, JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { AuthorBox, Byline, JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
 type Props = {
   params: Promise<{ postSlug: string }>;
@@ -133,6 +133,8 @@ export default async function BlogPostPage({ params }: Props) {
         intro="These official and manufacturer sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical home policy covers, or read more on the specific problem before you approve work."
         links={getTopicSources(`${post.title} ${post.category}`, post.relatedServiceSlug)}
       />
+      {/* M-5 (Batch C-ML): author box -- org byline, no person invented. */}
+      <AuthorBox path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

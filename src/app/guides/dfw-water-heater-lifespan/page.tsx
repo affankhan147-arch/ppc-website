@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -40,6 +40,7 @@ export default function WaterHeaterLifespanGuidePage() {
             <span className="text-call">How Long They Really Last, and How to Extend It</span>
           </h1>
           <Byline path="/guides/dfw-water-heater-lifespan" />
+          <AuthorBox path="/guides/dfw-water-heater-lifespan" />
 
           <p className="lead mt-6">Water heater lifespan in DFW is shaped heavily by hard water. This guide covers how long water heaters actually last, why DFW&apos;s water shortens that, the maintenance that helps, and the signs it is time to replace rather than repair.</p>
 

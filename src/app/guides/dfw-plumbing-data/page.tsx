@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -39,6 +39,7 @@ export default function DfwPlumbingDataPage() {
             <span className="text-call">Water Hardness, Freeze Risk, and Demand Trends</span>
           </h1>
           <Byline path="/guides/dfw-plumbing-data" />
+          <AuthorBox path="/guides/dfw-plumbing-data" />
 
           <p className="lead mt-6">This DFW plumbing data report brings together three local numbers behind many emergency plumbing calls: water hardness by city, how often North Texas actually freezes, and how population growth is adding pressure to aging pipes.</p>
 

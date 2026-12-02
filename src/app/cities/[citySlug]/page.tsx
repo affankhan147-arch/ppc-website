@@ -100,7 +100,9 @@ export default async function CityPage({ params }: Props) {
       answer: `Yes. This page helps route urgent plumbing and drain requests in ${city.name} to available plumbing professionals serving the area where coverage is available.`
     },
     {
-      question: `Is there a 24-hour plumber near me in ${city.name}?`,
+      // L-11 (Batch C-ML, 2026-12-02): "near-me" phrasing removed from on-page
+      // copy, matching the standing keyword-mapping exclusion.
+      question: `Is there a 24-hour plumber in ${city.name}?`,
       answer: `Requests for ${city.name} are routed to available providers around the clock, but confirm actual arrival timing directly -- 24-hour coverage means the request can be submitted any time, not that a technician is guaranteed to be on-site instantly.`
     },
     {
@@ -180,6 +182,16 @@ export default async function CityPage({ params }: Props) {
                   <p className="mt-2">
                     <Link className="font-bold text-accent underline" href={item.link.href}>
                       {item.link.label}
+                    </Link>
+                  </p>
+                ) : null}
+                {/* Batch C (L-4): render the dated source link when an answer
+                    carries one, so cited prices are verifiable on the page. */}
+                {item.source ? (
+                  <p className="mt-1 text-sm">
+                    <span className="text-ink-2">Source: </span>
+                    <Link className="font-bold text-accent underline" href={item.source.href}>
+                      {item.source.label}
                     </Link>
                   </p>
                 ) : null}

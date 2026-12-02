@@ -299,10 +299,14 @@ export const seoOverrides: Record<string, SeoOverride> = {
   },
 
   // Re-based 2026-11-27 (PR #35 merged): new sewer line repair article. "sewer line repair" 90,500/mo, KD 12%.
+  // M-18 (Batch C-ML, 2026-12-02): re-angled to method/selection intent so it
+  // stops competing with the quote post and the cost guide for cost queries.
+  // Cost intent belongs to /cost-guides/sewer-line-clog-cost-guide (canonical
+  // cost page) and the quote-comparison post below.
   "/blog/sewer-line-repair-dallas-fort-worth": {
-    title: "Sewer Line Repair in DFW: Signs, Methods & Costs",
+    title: "Sewer Line Repair in DFW: Methods, Signs & How to Choose",
     description:
-      "Sewer line repair in Dallas-Fort Worth: the warning signs, what a camera inspection finds, trenchless vs. digging, and how to read a quote. Connect with a local licensed plumber: 1 844-397-8298."
+      "Sewer line repair in Dallas-Fort Worth: warning signs, what a camera inspection finds, trenchless vs. digging, and how to choose. Call 1 844-397-8298."
   },
 
   // New 2026-11-27 — "plumber for toilet leak" 22,200/mo, KD 10%. No dedicated page existed for the head term; new blog post.
@@ -362,4 +366,14 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Commercial water heater repair in Dallas-Fort Worth: restaurants, offices, apartments, and gyms — the common failures, what downtime costs, and how to get a local licensed plumber fast. Call 1 844-397-8298."
   },
+
+  // L-11 (Batch C-ML, 2026-12-02): the post was retitled in blogPosts.ts
+  // (title no longer carries the "near-me" phrasing) and the slug is pinned
+  // there, so the URL is unchanged and no redirect is needed. This override
+  // now carries only the hand-written meta description.
+  "/blog/emergency-plumber-near-me-open-now-before-help-arrives": {
+    title: "Emergency Plumber Open Now: Before Help Arrives",
+    description:
+      "Water spreading or a fixture backing up in Dallas-Fort Worth? First steps before emergency plumbing help arrives, and what to have ready when you call."
+  }
 };

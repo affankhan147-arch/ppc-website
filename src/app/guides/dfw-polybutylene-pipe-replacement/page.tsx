@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 
@@ -38,6 +38,7 @@ export default function PolybutylenePipeGuidePage() {
             <span className="text-call">Identification, Insurance, and Replacement</span>
           </h1>
           <Byline path="/guides/dfw-polybutylene-pipe-replacement" />
+          <AuthorBox path="/guides/dfw-polybutylene-pipe-replacement" />
 
           <p className="lead mt-6">Polybutylene pipe replacement comes up often in older DFW homes. This guide explains what polybutylene pipe is, how to identify it, how insurers tend to treat it, and the replacement options and costs worth comparing.</p>
 

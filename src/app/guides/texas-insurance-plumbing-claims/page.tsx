@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -39,6 +39,7 @@ export default function InsuranceGuidePage() {
             <span className="text-call">What’s Actually Covered in a Plumbing Leak?</span>
           </h1>
           <Byline path="/guides/texas-insurance-plumbing-claims" />
+          <AuthorBox path="/guides/texas-insurance-plumbing-claims" />
 
           <p className="lead mt-6">Texas insurance claims for plumbing leaks usually turn on one question: was the damage sudden and accidental, or gradual? This guide explains that rule, what a homeowners policy usually covers, and the common exclusions and myths.</p>
 
