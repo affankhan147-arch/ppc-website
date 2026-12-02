@@ -165,7 +165,7 @@ export const eulessExpansionCityServiceEnhancements: Record<string, PageEnhancem
   "euless/same-day-plumber-connection": {
     decisionTitle: "Same-Day Plumber Connection for Euless Homeowners",
     decisionIntro:
-      "Because Euless mixes established galvanized-era neighborhoods, 1980s-era multi-family properties, and newer PEX-plumbed development, a same-day plumber visit often starts by identifying which category your property falls into so the right diagnostic approach is ready.",
+      "Because Euless mixes established galvanized-era neighborhoods, 1980s-era multi-family properties, and newer PEX-plumbed development, a same-day plumber visit often starts by identifying which category your property falls into so the right diagnostic approach is ready. Euless sits in the HEB area between Dallas and Fort Worth, and its mix runs from established galvanized-era neighborhoods like Bear Creek to 1980s-era multi-family properties and newer PEX-plumbed development, so the first question is usually which category the property falls into.",
     decisionItems: [
       "Mention whether your property is an established neighborhood home, a multi-family unit, or a newer development",
       "Multi-family residents should mention if neighbors report similar issues",
@@ -178,12 +178,35 @@ export const eulessExpansionCityServiceEnhancements: Record<string, PageEnhancem
       "Shared-line considerations for multi-family properties",
       "Whether a re-pipe consultation may be worthwhile alongside the immediate repair",
       "Severity level to prioritize same-day dispatch appropriately",
+      "Whether the issue is shared with neighbouring units in a multi-family property",
+      "Water heater age and type, since mineral scale from the area's moderate water hardness shortens heater life",
     ],
     safetyTitle: "While You Wait",
     safetyItems: [
       "Shut off water to the affected fixture if safe to do so",
       "Keep documentation and photos ready for any insurance claim",
       "Avoid using the affected fixture until the plumber arrives",
+      "If water is spreading, shut off the main valve or the nearest fixture valve -- do not wait for the plumber to do it",
+      "Move electronics and valuables out of the water's path only when it is safe to walk through the area",
+    ],
+    preventionTitle: "Prevention Notes",
+    preventionItems: [
+      "Find your main shutoff valve now, while nothing is leaking, and test it once a year so it turns when you need it",
+      "In a multi-family unit, keep the property manager's emergency number with the plumber's number",
+      "Note the water heater's age and type -- tank or tankless -- since that is the first question on most heater calls",
+      "If your home still has galvanized supply lines, ask whether a re-pipe consultation is worth having alongside the immediate repair",
+    ],
+    extraFaqs: [
+      {
+        question: "Can I get a plumber the same day in Euless?",
+        answer:
+          "Yes -- calls from Euless are routed to available providers the same day, including for leaks, backups, and water heater failures. Have your address, the fixture involved, and whether you have shut the water off ready when you call. If you live in a multi-family property, say whether neighbours have the same issue: a shared line changes the visit.",
+      },
+    ],
+    extraLinks: [
+      { label: "24-hour emergency plumber in Euless", href: "/cities/euless/24-hour-emergency-plumber" },
+      { label: "Water heater emergency in Euless", href: "/cities/euless/water-heater-emergency" },
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
     ],
   },
   "euless/sink-and-shower-drain-backup": {
