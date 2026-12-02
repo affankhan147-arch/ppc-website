@@ -93,7 +93,7 @@ export default async function CityPage({ params }: Props) {
     .map((serviceSlug) => services.find((service) => service.slug === serviceSlug))
     .filter((service): service is (typeof services)[number] => Boolean(service));
   const nearbyCities = getNearbyCities(city.slug, 4);
-  const faqs = [
+  const localFaqs = [
     ...(enhancement?.extraFaqs || []),
     {
       question: `Can I request emergency plumbing help in ${city.name}?`,
@@ -106,10 +106,13 @@ export default async function CityPage({ params }: Props) {
     {
       question: `How should I use the ${city.name} service-area page?`,
       answer: "Use it to request help for a local plumbing issue. Service availability depends on provider coverage in your area."
-    },
-    ...emergencyFaqs,
-    ...universalFaqs
-  ].slice(0, 8);
+    }
+  ];
+  // H-4: once a city page has >= 4 local FAQs, drop the generic safety Q&As
+  // (they stay on /faq) and render local-only; otherwise keep the current
+  // assembly so untouched city pages still show 8 FAQs. (This template has
+  // 3 local template questions, so >= 4 local means >= 1 extraFaq.)
+  const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
 
   return (
     <main className="page-shell">

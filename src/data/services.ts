@@ -133,7 +133,7 @@ export const services: Service[] = [
     seoTitle: "Emergency Hot Water Heater Repair in DFW: Leaks, No Hot Water",
     seoDescription:
       "Hot water heater leaking or no hot water in DFW? Shut off the water and power or gas, then call {phone} for emergency tank or tankless repair.",
-    cityHeading: "Emergency Water Heater Repair in {city}, TX",
+    cityHeading: "Emergency Water Heater in {city}, TX",
     urgency: "Medium",
     symptoms: ["tank leaking", "no hot water", "rusty water", "popping sounds", "water near heater"],
     steps: ["Turn off water to the heater.", "Turn off power or gas if safe.", "Avoid standing water near electrical parts.", "Call for water heater help."],
@@ -181,6 +181,7 @@ export const services: Service[] = [
     name: "same-day plumber connection",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A same-day plumber connection routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
+    cityHeading: "Same-Day Plumber in {city}, TX",
     urgency: "Medium",
     symptoms: ["urgent leak", "no usable fixture", "slow drain worsening", "water heater issue", "fixture failure"],
     steps: ["Identify the affected fixture.", "Describe the urgency clearly.", "Share your city and service need.", "Request a provider connection."],
