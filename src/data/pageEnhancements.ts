@@ -5,6 +5,7 @@ import { mckinneyExpansionCityServiceEnhancements } from "./cityServiceEnhanceme
 import { houstonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsHoustonExpansion";
 import { austinExpansionCityServiceEnhancements } from "./cityServiceEnhancementsAustinExpansion";
 import { sanAntonioExpansionCityServiceEnhancements } from "./cityServiceEnhancementsSanAntonioExpansion";
+import { sanMarcosExpansionCityServiceEnhancements, sanMarcosCityPageEnhancement } from "./cityServiceEnhancementsSanMarcosExpansion";
 import { dentonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsDentonExpansion";
 import { lewisvilleExpansionCityServiceEnhancements } from "./cityServiceEnhancementsLewisvilleExpansion";
 import { carrolltonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsCarrolltonExpansion";
@@ -1114,6 +1115,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
   ...houstonExpansionCityServiceEnhancements,
   ...austinExpansionCityServiceEnhancements,
   ...sanAntonioExpansionCityServiceEnhancements,
+  ...sanMarcosExpansionCityServiceEnhancements,
   ...dentonExpansionCityServiceEnhancements,
   ...lewisvilleExpansionCityServiceEnhancements,
   ...carrolltonExpansionCityServiceEnhancements,
@@ -3748,6 +3750,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "Burst pipe help in Plano", href: "/cities/plano/burst-pipe-emergency" }
     ]
   },
+  "san-marcos": sanMarcosCityPageEnhancement,
 
 };
 

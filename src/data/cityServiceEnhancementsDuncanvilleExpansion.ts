@@ -168,7 +168,7 @@ export const duncanvilleExpansionCityServiceEnhancements: Record<string, PageEnh
   "duncanville/same-day-plumber-connection": {
     decisionTitle: "Same-Day Plumber Connection for Duncanville Homeowners",
     decisionIntro:
-      "Because Duncanville's housing stock is predominantly 1970s-80s construction with original supply lines now 40-50 years old, a same-day plumber visit often starts by identifying your home's construction era and whether pinhole leak risk is a factor.",
+      "Because Duncanville's housing stock is predominantly 1970s-80s construction with original supply lines now 40-50 years old, a same-day plumber visit often starts by identifying your home's construction era and whether pinhole leak risk is a factor. Most Duncanville homes were built in the 1970s and 80s, so original supply lines are now 40 to 50 years old, and the area's hard water -- 12 to 15 grains per gallon -- leaves mineral scale inside those lines, narrowing them until a slow drip or a sudden failure forces the call.",
     decisionItems: [
       "Mention your home's approximate construction era when requesting service",
       "Note whether you've noticed discoloration or pressure changes",
@@ -181,12 +181,35 @@ export const duncanvilleExpansionCityServiceEnhancements: Record<string, PageEnh
       "Pinhole leak risk on 40-50-year-old supply lines",
       "Whether the issue is a slow drip or sudden failure",
       "Severity level to prioritize same-day dispatch appropriately",
+      "Discoloration or pressure changes you have noticed, which point to scale or corrosion in aging lines",
+      "Water heater age and type, since hard water shortens heater life",
     ],
     safetyTitle: "While You Wait",
     safetyItems: [
       "Shut off water to the affected fixture if safe to do so",
       "Keep documentation and photos ready for any insurance claim",
       "Avoid using the affected fixture until the plumber arrives",
+      "If water is spreading, shut off the main valve or the nearest fixture valve -- do not wait for the plumber to do it",
+      "Move electronics and valuables out of the water's path only when it is safe to walk through the area",
+    ],
+    preventionTitle: "Prevention Notes",
+    preventionItems: [
+      "Find your main shutoff valve now, while nothing is leaking, and test it once a year so it turns when you need it",
+      "Flush sediment from a tank water heater regularly -- Duncanville's hard water builds scale faster than soft water",
+      "Watch for pinhole leaks on 40- to 50-year-old supply lines: a small damp spot is the early warning",
+      "Keep prior repair paperwork together so a same-day visit does not stall on missing history",
+    ],
+    extraFaqs: [
+      {
+        question: "Can I get a plumber the same day in Duncanville?",
+        answer:
+          "Yes -- calls from Duncanville are routed to available providers the same day, including for leaks, backups, and water heater failures. Have your address, the fixture involved, and whether you have shut the water off ready when you call. Mention your home's approximate construction era: most Duncanville homes are 1970s-80s builds with original lines now 40 to 50 years old.",
+      },
+    ],
+    extraLinks: [
+      { label: "24-hour emergency plumber in Duncanville", href: "/cities/duncanville/24-hour-emergency-plumber" },
+      { label: "Water heater emergency in Duncanville", href: "/cities/duncanville/water-heater-emergency" },
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
     ],
   },
   "duncanville/sink-and-shower-drain-backup": {
