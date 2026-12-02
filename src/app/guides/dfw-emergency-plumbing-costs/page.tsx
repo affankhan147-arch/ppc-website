@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -45,6 +45,7 @@ export default function CostGuidePage() {
             <span className="text-call">What Homeowners Can Actually Expect to Pay</span>
           </h1>
           <Byline path="/guides/dfw-emergency-plumbing-costs" />
+          <AuthorBox path="/guides/dfw-emergency-plumbing-costs" />
 
           <div className="mb-8 rounded-card border border-rule bg-paper-2 p-5 text-ink-2">
             <p className="text-sm font-bold text-accent">Short answer</p>

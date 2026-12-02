@@ -5,7 +5,7 @@ import { cities } from "@/data/cities";
 import { siteConfig } from "@/data/site";
 import { sources } from "@/data/externalSources";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "About Plumbing Hands",
@@ -34,6 +34,11 @@ const aboutFaqs = [
       "An independent local plumbing provider. Ask for the business name and Texas license number at the start of the call, and check the license with the Texas State Board of Plumbing Examiners before you approve work."
   },
   {
+    question: "How are providers vetted before they take calls?",
+    answer:
+      "Every provider partner needs a current Texas plumbing license that homeowners can find on the TSBPE license search, plus the insurance their business normally carries. We check the license and confirm the provider's service area and hours before any calls are routed."
+  },
+  {
     question: "How do I contact Plumbing Hands?",
     answer:
       "Call 1 844-397-8298 and share your city, problem and urgency. There is no form on this site — the phone line is the only way to request help."
@@ -48,7 +53,10 @@ export default function AboutPage() {
       <JsonLd
         data={[
           webPageSchema("/about", "About Plumbing Hands", "About Plumbing Hands and how the referral service works."),
-          breadcrumbSchema([{ name: "About", path: "/about" }])
+          breadcrumbSchema([{ name: "About", path: "/about" }]),
+          // Batch C-ML (priority update): FAQPage schema so the About FAQ is
+          // eligible for FAQ rich results, like the other FAQ blocks on the site.
+          faqSchema(aboutFaqs)
         ]}
       />
       <section className="content-section">
@@ -141,6 +149,31 @@ export default function AboutPage() {
           check it before you approve work. Get the price in writing before work starts, ask for proof of insurance, and
           keep the written quote with the invoice. If a provider will not give you a license number or a written price,
           call another one.
+        </p>
+      </section>
+
+      {/* M-16 (Batch C-ML, 2026-12-02): the partner-vetting criteria published on
+          /partner-with-us, surfaced here for homeowners. Every sentence below is
+          copied from that page -- nothing added, nothing invented. */}
+      <section className="content-section">
+        <h2 className="text-2xl font-bold text-ink">How providers are checked before they take your call</h2>
+        <p className="mt-3 leading-7 text-ink-2">
+          Every provider partner needs a current Texas plumbing license that homeowners can find on the TSBPE license
+          search, plus the insurance their business normally carries. Before any calls are routed to a provider, we
+          check the license on the TSBPE license search and confirm the provider&apos;s service area and hours.
+        </p>
+        <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-ink-2">
+          <li>Real business information, and the business name, Texas license number, cities covered and services handled up front.</li>
+          <li>Owner-approved service areas -- requests are only routed inside the limits the provider sets.</li>
+          <li>Verified credential claims only.</li>
+          <li>Clear availability rules, and capacity for urgent work.</li>
+        </ul>
+        <p className="mt-3 leading-7 text-ink-2">
+          The full partner requirements are on the{" "}
+          <Link href="/partner-with-us" className={link}>
+            provider partner page
+          </Link>
+          .
         </p>
       </section>
 

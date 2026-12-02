@@ -32,6 +32,22 @@ export function CookieConsent({ gaId }: { gaId: string }) {
   function choose(value: "accepted" | "declined") {
     window.localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, value);
     setConsent(value);
+    // M-17: push the choice to Google Consent Mode v2. Accept grants the
+    // advertising + analytics signals; Decline leaves the default-denied
+    // signals from <ConsentModeDefaults /> in place (no update call).
+    // This is a consent SIGNAL, not a CMP: it does not produce a TCF
+    // string. EEA/UK/CH consent is owned by Funding Choices once live.
+    if (value === "accepted" && typeof window !== "undefined") {
+      const w = window as unknown as {
+        gtag?: (...args: unknown[]) => void;
+      };
+      w.gtag?.("consent", "update", {
+        ad_storage: "granted",
+        ad_user_data: "granted",
+        ad_personalization: "granted",
+        analytics_storage: "granted",
+      });
+    }
   }
 
   return (

@@ -7,6 +7,10 @@ export type CitySearchAnswer = {
   question: string;
   answer: string;
   link?: { label: string; href: string };
+  // External price-source citation (Batch C, PH-C-F9). Rendered under the
+  // answer on the city overview page. Only set where the source page was
+  // verified by direct fetch; see status.md for the trenchless mismatch.
+  source?: { label: string; href: string };
 };
 
 export type CitySearchAnswerSet = {
@@ -210,7 +214,8 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         question: "Slab leak repair in Carrollton: what are the signs, and what does it cost?",
         answer:
           "Watch for a warm patch on a tile or concrete floor, the sound of running water when every tap is off, a water meter that keeps turning, or a bill that jumps for no reason. A lot of Carrollton was built in the 1970s and early 80s on slab foundations, so many supply lines under those floors are now 40+ years old. Expect to pay about $150-$400 for leak detection first; the repair itself usually runs $630-$4,400 (HomeAdvisor 2026 data) depending on whether the pipe is rerouted or relined.",
-        link: { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" }
+        link: { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
+        source: { label: "Angi: slab leak repair cost (updated Sep 22, 2026)", href: "https://www.angi.com/articles/how-much-does-foundation-slab-leak-repair-cost.htm" }
       }
     ]
   },
@@ -236,25 +241,29 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         question: "Water heater repair in Dallas, TX: fix it or replace it?",
         answer:
           "Fix it if the tank itself is dry. A thermostat runs about $150-$200 installed, a heating element $200-$300, and a gas control valve around $350 (Angi 2026 data). Replace it if water is coming from the tank body, because a corroded tank can't be patched. Tankless water heater repair in Dallas is usually a descaling, igniter or sensor fix; Dallas water tests hard to very hard (7-11 grains per gallon), so scale is the most common cause of a tankless unit that cuts out mid-shower.",
-        link: { label: "Emergency water heater repair in Dallas", href: "/cities/dallas/water-heater-emergency" }
+        link: { label: "Emergency water heater repair in Dallas", href: "/cities/dallas/water-heater-emergency" },
+        source: { label: "Angi: water heater repair cost (updated Aug 24, 2026)", href: "https://www.angi.com/articles/how-much-does-it-cost-repair-water-heater.htm" }
       },
       {
         question: "How does slab leak detection work in Dallas, and what does it cost?",
         answer:
           "A technician listens through the slab with acoustic gear, uses thermal imaging to find the warm line, or pushes tracer gas through the pipe, so nobody breaks concrete on a guess. Detection typically costs $150-$400. Dallas clay soil shifts the slab every wet-dry cycle, which is why slab leaks are so common here. Once the leak is found, most repairs fall between $630 and $4,400 (HomeAdvisor 2026 data).",
-        link: { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" }
+        link: { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
+        source: { label: "Angi: slab leak repair cost (updated Sep 22, 2026)", href: "https://www.angi.com/articles/how-much-does-foundation-slab-leak-repair-cost.htm" }
       },
       {
         question: "Sewer line repair in Dallas, TX: is no-dig (trenchless) repair an option?",
         answer:
-          "Often, yes. Trenchless lining (CIPP) runs about $135-$150 per foot and pipe bursting about $150-$190 per foot, against $50-$250 per foot for digging a trench across the yard (Angi 2026 data). Lining won't work if the pipe has fully collapsed or sags, so a camera inspection ($175-$350) comes first. Old cast iron in Lakewood or Oak Cliff homes is a common candidate for lining.",
-        link: { label: "Sewer line repair help in Dallas", href: "/cities/dallas/main-sewer-line-clog" }
+          "Often, yes. Trenchless lining (CIPP) runs about $135-$150 per foot and pipe bursting about $150-$190 per foot, against $50-$250 per foot for digging a trench across the yard (Angi 2026 data). Lining won't work if the pipe has fully collapsed or sags, so a camera inspection ($175-$350) comes first. Note: Angi's current page lists wider ranges for lining, pipe bursting and camera inspection than the figures above -- confirm the current range with the provider before relying on it. Old cast iron in Lakewood or Oak Cliff homes is a common candidate for lining.",
+        link: { label: "Sewer line repair help in Dallas", href: "/cities/dallas/main-sewer-line-clog" },
+        source: { label: "Angi: sewer line repair cost (updated Jul 9, 2026) -- note wider ranges on the source page", href: "https://www.angi.com/articles/sewer-line-repair-replacement-cost.htm" }
       },
       {
         question: "How much does drain cleaning cost in Dallas, TX?",
         answer:
-          "A simple single-fixture clog cleared with a snake usually costs $100-$300. Clearing the main sewer line runs about $200-$500, and hydro jetting $350-$1,500 or more. Nights, weekends and holidays can push any of those 1.5 to 3 times higher. If every drain in the house is slow, ask for a main-line price up front so the quote doesn't jump once they start.",
-        link: { label: "Emergency drain cleaning in Dallas", href: "/cities/dallas/emergency-drain-cleaning" }
+          "A simple single-fixture clog cleared with a snake usually costs $100-$300. Clearing the main sewer line runs about $200-$500, and hydro jetting $350-$1,500 or more. Nights, weekends and holidays can push any of those 1.5 to 3 times higher. If every drain in the house is slow, ask for a main-line price up front so the quote doesn't jump once they start. Note: Angi's current page puts typical professional drain cleaning at $147-$352 (average about $246) and a simple main-line cleaning at $200-$300, and its hydro jetting page puts a standard visit at $350-$600 -- confirm the current range with the provider before relying on it.",
+        link: { label: "Emergency drain cleaning in Dallas", href: "/cities/dallas/emergency-drain-cleaning" },
+        source: { label: "Angi: drain cleaning cost (updated Oct 30, 2026) -- note wider ranges on the source page", href: "https://www.angi.com/articles/how-much-does-drain-cleaning-cost.htm" }
       }
     ]
   },

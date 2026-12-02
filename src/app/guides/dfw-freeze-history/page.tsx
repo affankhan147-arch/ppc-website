@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -40,6 +40,7 @@ export default function DfwFreezeHistoryPage() {
             <span className="text-call">The Real National Weather Service Numbers</span>
           </h1>
           <Byline path="/guides/dfw-freeze-history" />
+          <AuthorBox path="/guides/dfw-freeze-history" />
 
           <p className="lead mt-6">DFW&apos;s freeze history is longer than its mild-winter reputation suggests. This guide uses National Weather Service records to show how often the metro actually freezes, when the freeze season starts and ends, and why that matters for exposed pipes.</p>
 

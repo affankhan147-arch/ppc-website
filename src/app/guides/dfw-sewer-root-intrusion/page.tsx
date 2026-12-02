@@ -1,6 +1,6 @@
 ﻿import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -38,6 +38,7 @@ export default function SewerRootGuidePage() {
             Sewer Line Maintenance &amp; Root Intrusion in DFW
           </h1>
           <Byline path="/guides/dfw-sewer-root-intrusion" />
+          <AuthorBox path="/guides/dfw-sewer-root-intrusion" />
 
           <p className="lead mt-6">Sewer root intrusion is a common cause of slow drains and backups in DFW neighborhoods with mature trees. This guide covers why it happens here, how it is diagnosed, the repair and prevention options, and how insurance usually treats it.</p>
 

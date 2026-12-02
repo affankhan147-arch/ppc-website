@@ -135,6 +135,26 @@ export function Byline({ path }: { path: string }) {
   );
 }
 
+// M-5 (Batch C-ML, 2026-12-02): visible author box for blog/guide pages.
+// No person is invented: the byline is the Plumbing Hands editorial team --
+// the org byline already used by <Byline /> and the Article author -- with
+// the published date where the template supports one and a note on how the
+// content is sourced. A real named editor is still needed from the user (see
+// STATUS-ML.md); do not invent a name here.
+export function AuthorBox({ path }: { path: string }) {
+  const label = publishedLabel(path);
+  return (
+    <section className="content-section" aria-label="About this guide">
+      <h2 className="text-2xl font-bold text-ink">About this guide</h2>
+      <p className="mt-3 leading-7 text-ink-2">
+        Written by the {siteConfig.brandName} editorial team{label ? <> · Published {label}</> : null}. Our guides are
+        written from Dallas-Fort Worth sources -- city water and permit records, Texas licensing data and National
+        Weather Service freeze data -- and every guide links the official sources it used at the bottom of the page.
+      </p>
+    </section>
+  );
+}
+
 export function serviceSchema(
   name: string,
   path: string,

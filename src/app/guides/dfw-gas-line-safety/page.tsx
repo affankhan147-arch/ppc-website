@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 
@@ -38,6 +38,7 @@ export default function GasLineGuidePage() {
             <span className="text-call">What Homeowners Need to Know</span>
           </h1>
           <Byline path="/guides/dfw-gas-line-safety" />
+          <AuthorBox path="/guides/dfw-gas-line-safety" />
 
           <p className="lead mt-6">Gas line safety in DFW starts with knowing whether your line can carry the load you plan to add. This guide covers gas line capacity, safety steps for homeowners, Texas licensing and permit rules, and what to ask before adding a gas appliance.</p>
 

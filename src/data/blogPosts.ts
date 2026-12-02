@@ -7,7 +7,10 @@ export type BlogPost = {
 };
 
 const titles = [
-  "Emergency Plumber Near Me Open Now: Before Help Arrives",
+  // L-11 (Batch C-ML, 2026-12-02): retitled -- the "near-me" phrasing is gone
+  // from the title. The URL is kept by the slugOverrides entry below, so no
+  // redirect is needed.
+  "Emergency Plumber Open Now: Before Help Arrives",
   "Toilet Overflowing at Night in Dallas: Fast Steps",
   "Main Sewer Line Clogged in Dallas: Warning Signs",
   "Emergency Drain Cleaning Cost in Dallas: Price Factors",
@@ -90,7 +93,12 @@ const slugOverrides: Record<string, string> = {
   "Drain Backup in a Restaurant: What Owners Should Do First":
     "drain-backup-in-a-restaurant-what-owners-should-do-first",
   "Water Heater Popping Noises in Dallas: What It Means":
-    "water-heater-making-popping-noise-dallas"
+    "water-heater-making-popping-noise-dallas",
+  // L-11 (Batch C-ML, 2026-12-02): the post was retitled to drop the
+  // "near-me" phrasing, but the slug is pinned to the original URL so the
+  // page does not move and no redirect is needed.
+  "Emergency Plumber Open Now: Before Help Arrives":
+    "emergency-plumber-near-me-open-now-before-help-arrives"
 };
 
 const relatedServiceOverrides: Record<string, string> = {
@@ -115,7 +123,7 @@ const directAnswerOverrides: Record<string, string> = {
     "A ceiling stain below a Dallas bathroom can come from a toilet seal, shower or tub drain, sink connection, waterproofing failure, or hidden supply pipe; timing fixture use can help narrow the source.",
   "Water Heater Popping Noises in Dallas: What It Means":
     "Popping or rumbling during a Dallas water heater's heating cycle often points to sediment, while leaking, gas odor, scorching, or wet electrical components need more urgent attention.",
-  "Emergency Plumber Near Me Open Now: Before Help Arrives":
+  "Emergency Plumber Open Now: Before Help Arrives":
     "If a plumbing issue cannot wait, shut off water where safe, avoid using affected fixtures, document visible damage, and request an emergency provider connection with your city and problem type.",
   "Toilet Overflowing at Night in Dallas: Fast Steps":
     "For an overnight toilet overflow, close the toilet supply valve, stop flushing, keep people away from contaminated water, and request urgent help if water keeps rising or other fixtures back up.",
@@ -794,8 +802,8 @@ blogPosts.push(hvacOrPlumbingPost);
 
 export const sewerLineRepairDallasFortWorthPost: BlogPost = {
   slug: "sewer-line-repair-dallas-fort-worth",
-  title: "Sewer Line Repair in Dallas-Fort Worth: Signs, Methods, and What It Really Costs",
-  directAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing up into a tub or shower usually means the main line, not one drain. The fix is a spot repair, trenchless lining, pipe bursting, or open-trench replacement -- get the price in writing first and check the plumber's Texas license.",
+  title: "Sewer Line Repair in Dallas-Fort Worth: Signs, Methods & How to Choose a Plumber",
+  directAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing up into a tub or shower usually means the main line, not one drain. The fix is a spot repair, trenchless lining, pipe bursting, or open-trench replacement -- which one fits depends on what the camera finds, so check the plumber's Texas license and ask which method the footage supports.",
   category: "Drain and sewer guidance",
   relatedServiceSlug: "main-sewer-line-clog"
 };

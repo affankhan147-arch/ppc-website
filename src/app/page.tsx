@@ -74,7 +74,9 @@ const cityEmergencyLinks = [
 
 export const metadata = buildMetadata({
   title: "Emergency Plumber in Dallas-Fort Worth: 24/7 Help",
-  description: truncateForMeta("Emergency plumbing help across Dallas-Fort Worth: burst pipes, sewer backups, drain cleaning and water heater leaks, day or night."),
+  // Batch C-ML (priority update, 2026-12-02): snippet rewritten to earn the
+  // click -- phone number and no-form promise up front, same honest claims.
+  description: truncateForMeta("Call 1 844-397-8298 — emergency plumber in Dallas-Fort Worth for burst pipes, sewer backups, drain cleaning and water heater leaks. No form to fill in."),
   path: "/"
 });
 
@@ -160,11 +162,11 @@ export default function HomePage() {
             <Link href="/services" className="inline-flex items-center gap-2 font-black text-accent">Browse all 24/7 emergency plumbing services</Link>
           </div>
           <div className="mt-7 grid gap-4 md:grid-cols-2">
-            {/* PH-G-S5: show all 14 services, not the first 6. services.ts has
-                14 live service pages and the site claims 14 — the old
+            {/* PH-G-S5: show all services, not the first 6. services.ts has
+                live service pages and the site claims them — the old
                 featuredServices slice(0, 6) showed only 6 cards, so the claim
                 and the grid disagreed. There is no documented "featured"
-                criterion, so all 14 are carded. */}
+                criterion, so all are carded. */}
             {services.map((service) => {
               const image = serviceImages[service.slug] ?? "/images/hero/hero-emergency-plumber-repair.jpg";
               return (
@@ -353,6 +355,20 @@ export default function HomePage() {
           intro="Two minutes with these official sources can save money and stress: check the plumber's Texas license, know what your home policy usually covers, and know who to call when the break is on the city side of the meter."
           links={[sources.tsbpeLookup, sources.tdiBurstPipes, sources.dallasWater, sources.fortWorthWater]}
         />
+
+        {/* M-16 (Batch C-ML, 2026-12-02): the partner-vetting criteria published
+            on /partner-with-us, surfaced here for homeowners. Every sentence
+            below is copied from that page -- nothing added, nothing invented. */}
+        <section className="content-section">
+          <h2 className="display-title text-4xl font-bold text-ink">Checked Before Any Provider Takes Your Call.</h2>
+          <p className="mt-4 text-lg leading-8 text-ink-2">Every provider we route calls to must hold a current Texas plumbing license, verified on the TSBPE license search, and carry the insurance their business normally carries. We check the license and confirm service areas and hours before any calls are routed.</p>
+          <div className="mt-7 grid gap-4 md:grid-cols-3">
+            {["Texas license checked on the TSBPE search", "Insurance confirmed before routing", "Service area and hours confirmed"].map((item) => (
+              <div key={item} className="premium-card flex items-center gap-4 p-6"><CheckCircle2 className="h-8 w-8 flex-none text-accent" aria-hidden="true" /><h3 className="text-xl font-black text-ink">{item}</h3></div>
+            ))}
+          </div>
+          <p className="mt-6 text-lg leading-8 text-ink-2">Partners must also give real business details, owner-approved service areas, verified credential claims, clear availability rules, and capacity for urgent work. <Link href="/about" className="font-bold text-accent underline">How vetting works</Link></p>
+        </section>
 
         <FAQBlock faqs={faqs} title="Emergency plumber questions DFW homeowners ask" />
         <InternalLinks />

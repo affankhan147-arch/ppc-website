@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -40,6 +40,7 @@ export default function DfwHousingAgeByCityPage() {
             <span className="text-call">What It Means for Your Pipes</span>
           </h1>
           <Byline path="/guides/dfw-housing-age-by-city" />
+          <AuthorBox path="/guides/dfw-housing-age-by-city" />
 
           <p className="lead mt-6">Housing age by city is one of the best clues to what pipes sit behind DFW walls. This guide lists the median construction year for seven DFW cities, explains why a home&apos;s age predicts its pipe material, and what to do with that if you own or are buying a home.</p>
 

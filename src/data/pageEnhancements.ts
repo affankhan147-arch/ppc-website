@@ -55,6 +55,9 @@ import { sinkShowerBatch3CityServiceEnhancements } from "./cityServiceEnhancemen
 import { commercialBatch3CityServiceEnhancements } from "./cityServiceEnhancementsCommercialBatch3";
 import { sameDayBatch3ACityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3A";
 import { sameDayBatch3BCityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3B";
+import { serviceEnhancementsBatchCML } from "./serviceEnhancementsBatchCML";
+import { blogEnhancementsBatchC } from "./blogEnhancementsBatchC";
+import { blogComboLinksBatchCML } from "./blogEnhancementsBatchCML";
 
 export type EnhancementLink = {
   label: string;
@@ -285,7 +288,8 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
       { label: "Burst Pipe in Dallas: What to Shut Off First", href: "/blog/burst-pipe-in-dallas-what-to-shut-off-first" },
       { label: "Plumber for Water Hammer in DFW: Banging Pipes", href: "/blog/plumber-for-water-hammer-dallas-fort-worth" }
     ]
-  }
+  },
+  ...serviceEnhancementsBatchCML,
 };
 
 export const problemEnhancements: Record<string, PageEnhancement> = {
@@ -8178,8 +8182,21 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       { label: "Water heater repair-or-replace calculator", href: "/tools/water-heater-repair-or-replace-calculator" },
       { label: "DFW water hardness by city: what it does to your water heater", href: "/blog/dfw-water-hardness-by-city-what-it-does-to-your-water-heater" }
     ]
-  }
+  },
+  ...blogEnhancementsBatchC,
 };
+
+// Batch C-ML (M-14): blog -> city-combo links. PREPENDED so they survive the
+// 8-link cap in <InternalLinks /> ([...extra, ...internalLinkGroups].slice(0, 8)).
+for (const [slug, patch] of Object.entries(blogComboLinksBatchCML)) {
+  const existing = blogEnhancements[slug];
+  if (!existing) continue;
+  const seen = new Set((existing.extraLinks ?? []).map((l) => l.href));
+  existing.extraLinks = [
+    ...patch.extraLinks.filter((l) => !seen.has(l.href)),
+    ...(existing.extraLinks ?? [])
+  ];
+}
 
 export const serviceFaqEnhancements: Record<string, FAQ[]> = {
   "water-heater-emergency": [

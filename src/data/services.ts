@@ -31,10 +31,11 @@ export const services: Service[] = [
     // Task208: "DFW" instead of "Dallas-Fort Worth" - after Task197 this metro-wide page started
     // outranking the Dallas city hub for "emergency plumber dallas" (13.7 vs 37.8). City intent
     // belongs to /cities/dallas; this page keeps the generic 24-hour intent.
-    // Keyword overhaul (2026-11-15): GSC 3 months to 2026-11-11 - "emergency plumber near me" 3,937 impressions at
+    // Keyword overhaul (2026-11-15): GSC 3 months to 2026-11-11 - the
+    // local-intent "emergency plumber" query: 3,937 impressions at
     // position 7.5 with 0 clicks, and the title never said "emergency plumber". Still "DFW", not Dallas (Task208).
     seoTitle: "24 Hour Emergency Plumber in DFW: Nights & Weekends",
-    // Oct 2026 GSC: 3,933 impressions for "emergency plumber near me" at position ~7, 0 clicks.
+    // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
     seoDescription:
       "Emergency plumber needed in Dallas-Fort Worth? Call {phone} for a 24-hour plumber: leaks, burst pipes, sewer backups, nights and weekends.",
@@ -75,6 +76,8 @@ export const services: Service[] = [
     categorySlug: "sewer-help",
     shortAnswer: "A sewer line plumber handles main-line clogs -- several fixtures slow at once, toilet-and-tub backup, outdoor cleanout overflow, or sewer odor. Stop using water, avoid flushing toilets, and request urgent sewer line help.",
     seoTitle: "Main Sewer Line Clog & Sewer Line Repair in DFW",
+    seoDescription:
+      "Several fixtures backing up at once? Call {phone} -- a main sewer line clog needs a camera check, not another plunger. Nights and weekends included.",
     cityHeading: "Sewer Line Clog & Sewer Repair in {city}, TX",
     urgency: "High",
     symptoms: ["toilet and tub backup", "floor drain overflow", "sewage smell", "multiple fixtures affected", "cleanout overflow"],
@@ -226,7 +229,14 @@ export const services: Service[] = [
     slug: "toilet-backup",
     name: "toilet backup",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A toilet backing up -- water or waste coming back up into the bowl instead of flushing away -- usually points to a clog in the toilet trap, a blocked branch line, or a main sewer restriction. Stop flushing, avoid using other fixtures, and request urgent help if water keeps rising or other drains back up too.",
+    shortAnswer: "A toilet backing up -- water or waste coming back up into the bowl instead of flushing away -- is usually a clog in the toilet trap, a blocked branch line, or a main sewer restriction. The pattern tells you which: one toilet alone points to the fixture, several fixtures together points to the main line. Stop flushing, avoid using other fixtures, and request help if water keeps rising or other drains back up too.",
+    // M-18 (Batch C-ML, 2026-12-02): differentiated from toilet-overflow-emergency
+    // (active overflow, call-now intent) -- this page is the diagnostic angle:
+    // why it keeps backing up, and whether the cause is the fixture or the main line.
+    seoTitle: "Toilet Backing Up in DFW: Causes & When It's the Main Line",
+    seoH1: "Toilet Backing Up? Causes, Checks & When It's the Main Line",
+    seoDescription:
+      "Toilet backing up? Work out whether it is the toilet trap, a branch line or the main sewer -- and what to check before you call a plumber.",
     urgency: "High",
     symptoms: ["toilet backs up after flushing", "water rises in bowl", "sewage odor", "tub or shower backs up too", "gurgling fixtures"],
     steps: ["Stop flushing the toilet.", "Turn off the toilet supply valve if water keeps rising.", "Do not use other fixtures until the cause is known.", "Call for toilet backup help."],
@@ -241,7 +251,14 @@ export const services: Service[] = [
     slug: "water-heater-not-heating",
     name: "water heater not heating",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A water heater that is not heating usually comes down to a failed heating element, a tripped thermostat, a pilot light that will not stay lit, a gas supply problem, or heavy sediment. Check the power or gas supply and the pilot light if safe, then request water heater help.",
+    shortAnswer: "A water heater that is not heating usually comes down to a failed heating element, a tripped thermostat, a pilot light that will not stay lit, a gas supply problem, or heavy sediment. Run the safe first checks -- breaker, gas supply, pilot light -- then describe what you found when you request water heater help, so the provider arrives knowing what to look for.",
+    // M-18 (Batch C-ML, 2026-12-02): differentiated from water-heater-emergency
+    // (leak / no-hot-water emergency, call-now intent) -- this page is the
+    // troubleshooting angle: diagnose the cause first, then decide repair vs replace.
+    seoTitle: "Water Heater Not Heating in DFW: Causes & First Checks",
+    seoH1: "Water Heater Not Heating? Causes & First Checks",
+    seoDescription:
+      "Water heater not heating? The usual causes -- failed element, thermostat, pilot light or sediment -- and the safe first checks before you call.",
     urgency: "Medium",
     symptoms: ["no hot water", "lukewarm water only", "pilot light will not stay lit", "popping sounds", "water near heater"],
     steps: ["Check whether the breaker is tripped or the gas supply is on.", "Do not relight gas if you smell gas.", "Avoid standing water near electrical parts.", "Call for water heater help."],
@@ -256,7 +273,14 @@ export const services: Service[] = [
     slug: "burst-pipe-what-to-do",
     name: "burst pipe what to do",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "When a pipe bursts, shut off the main water valve first, keep people away from wet electrical areas, open a low faucet to drain pressure, and get an emergency plumber out for pipe repair as soon as possible.",
+    shortAnswer: "When a pipe bursts, the first ten minutes matter more than the repair itself: shut off the main water valve first, keep people away from wet electrical areas, open a low faucet to drain pressure, and get an emergency plumber out for pipe repair as soon as possible.",
+    // M-18 (Batch C-ML, 2026-12-02): differentiated from burst-pipe-emergency
+    // (the emergency service page, call-now intent) -- this page is the
+    // first-steps guide: what to do in the first ten minutes before help arrives.
+    seoTitle: "Burst Pipe: What to Do First in DFW (Shutoff Steps)",
+    seoH1: "Burst Pipe: What to Do First Before the Plumber Arrives",
+    seoDescription:
+      "A pipe burst? Shut off the main water valve first, open a low faucet to drain pressure, keep clear of wet electrics -- then call for a burst pipe plumber.",
     urgency: "High",
     symptoms: ["water spraying", "ceiling leak", "wall swelling", "sudden pressure loss", "water meter spinning"],
     steps: ["Shut off the main water valve.", "Turn off electricity near standing water if safe.", "Open a low faucet to drain pressure.", "Call for urgent pipe help."],
@@ -266,6 +290,91 @@ export const services: Service[] = [
     costDiscussion: "Burst pipe repair cost depends on where the pipe broke, how hard it is to reach, the pipe material, and whether walls, ceilings, or a slab have to be opened. Costs vary and must be confirmed directly with the matched provider -- water mitigation is usually billed separately from the plumbing repair itself.",
     costFactors: ["pipe location", "wall or slab access", "material type", "water damage", "after-hours timing"],
     faqSeed: ["What do I do first when a pipe bursts?", "Where is my main shutoff valve?", "Is a burst pipe an emergency?"]
+  },
+  // M-13 (Batch C-ML, 2026-12-02): dedicated service hubs for the four topics
+  // the audit found living only as guides/blog posts while competitors rank
+  // service pages (cluster.md F-CL-B). Keyword values from the task brief:
+  // sewer line repair 90,500/mo KD 12%; slab leak detection 6,600/mo KD 14%;
+  // hydro jetting services 6,600/mo KD 14%; gas leak plumber 3,600/mo KD 8%.
+  // Each hub is a transactional service page (booking intent), distinct from
+  // its guide/blog sibling (informational intent) -- see serviceEnhancementsBatchCML.ts.
+  // No city combos exist for these slugs (the 10x34 grid is unchanged); the
+  // hubs link to their guide, tool, cost guide, blog articles and city overviews.
+  {
+    slug: "slab-leak-repair",
+    name: "slab leak repair",
+    categorySlug: "emergency-plumbing",
+    shortAnswer: "A slab leak -- a water line leaking under your concrete foundation -- is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle and 1960s-80s copper lines buried under it develop pinhole leaks. Run the free meter test first, then request slab leak detection: a provider pinpoints the leak with acoustic listening, thermal imaging or tracer gas before any concrete is opened.",
+    seoTitle: "Slab Leak Repair in DFW: Detection, Costs & Repair",
+    seoH1: "Slab Leak Repair in Dallas-Fort Worth",
+    seoDescription:
+      "Slab leak? Check the water meter first, then call {phone} -- detection, reroute or lining options, and what to ask before any concrete is opened.",
+    urgency: "High",
+    symptoms: ["warm patch on tile or concrete floor", "water meter spinning with every tap off", "sound of running water late at night", "damp carpet, warped flooring or loose tiles", "water bill jumping for no reason"],
+    steps: ["Turn off every tap, the washing machine, the dishwasher and any automatic irrigation.", "Read the water meter, including the small leak indicator dial.", "Wait 15 to 30 minutes and read the meter again -- if it moved, water is escaping.", "Note warm patches, sounds and damp spots, then call for slab leak detection."],
+    callPrep: ["Whether the meter moved during the test.", "Whether the warm patch is on a hot or cold line.", "Flooring type over the suspected leak.", "Home age and pipe material, if known."],
+    commonCauses: ["expansive clay soil shifting the slab", "ageing copper supply lines under the slab", "hard-water corrosion and scale inside copper pipe", "poor pipe bedding under the foundation", "slab settlement over decades"],
+    mistakesToAvoid: ["Do not let anyone jackhammer concrete on a single test.", "Do not ignore a meter that keeps turning.", "Do not pay in full up front.", "Do not skip the two-method confirmation before the floor is opened."],
+    costDiscussion: "Slab leak repair cost depends on detection, access and method -- rerouting through the attic and walls, lining from inside, or a spot repair through the floor. Detection is billed separately from the repair; confirm both prices, and what flooring restoration is included, before work starts.",
+    costFactors: ["detection method", "repair method -- reroute, lining or spot repair", "floor access and restoration", "line depth", "after-hours timing"],
+    faqSeed: ["How do I know if I have a slab leak?", "Can a slab leak be fixed without breaking the floor?", "How much does slab leak detection cost?", "Will homeowners insurance cover a slab leak?", "What causes slab leaks in DFW?"]
+  },
+  {
+    slug: "gas-leak-detection",
+    name: "gas leak detection",
+    categorySlug: "emergency-plumbing",
+    shortAnswer: "If you smell gas, leave the house immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance -- do not touch switches, phones or appliances inside. A plumber comes after the emergency response, not before: once the site is confirmed safe, a licensed plumber finds the leak with a gas detector survey, a meter test, leak detection fluid and a pressure test.",
+    seoTitle: "Gas Leak Detection in DFW: What to Do First",
+    seoH1: "Gas Leak Detection in Dallas-Fort Worth",
+    seoDescription:
+      "Smell gas? Leave now, then call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. Detection comes after the site is confirmed safe.",
+    urgency: "High",
+    symptoms: ["rotten-egg smell near an appliance or line", "hissing sound near gas piping", "dead vegetation above a buried gas line", "gas bill climbing with no change in use", "feeling unwell near a gas appliance"],
+    steps: ["Leave the area immediately -- people and pets, no stopping for belongings.", "Do not touch light switches, phones, appliances or the garage door opener.", "From a safe distance, call 911 and Atmos Energy at 1-866-322-8667.", "Do not go back inside until emergency responders or Atmos Energy confirm it is safe.", "Call a plumber only after the site is confirmed safe."],
+    callPrep: ["Where the smell is strongest.", "Which appliances use gas.", "Whether the gas meter is accessible.", "Whether anyone feels unwell."],
+    commonCauses: ["loose appliance connectors", "ageing black iron pipe in pre-1980s homes", "buried lines damaged by digging", "failed regulator or fittings", "freeze damage to exposed lines"],
+    mistakesToAvoid: ["Do not search for the leak yourself.", "Do not turn appliances on or off.", "Do not use a phone inside the house.", "Do not shut off your gas during a severe-weather evacuation -- Atmos Energy guidance says a shut-off system cannot be safely restored without an inspection.", "Do not call a plumber before 911 and Atmos Energy."],
+    costDiscussion: "Gas leak detection cost depends on the size of the system, how many appliances are connected, and whether a pressure test is needed. Detection and repair are separate charges -- ask for both prices before work starts, and never approve a repair before the site is confirmed safe.",
+    costFactors: ["system size", "appliance count", "pressure test need", "access", "after-hours timing"],
+    faqSeed: ["What should I do if I smell gas in my house?", "How does a plumber find a gas leak?", "What does gas leak detection cost?", "Who do I call if a gas line is damaged by digging?", "Can I turn my gas back on myself?"]
+  },
+  {
+    slug: "hydro-jetting",
+    name: "hydro jetting",
+    categorySlug: "drain-cleaning",
+    shortAnswer: "Hydro jetting uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line. It is the right call when the same drain keeps clogging after snaking, or several fixtures slow at once. A camera inspection comes first: jetting a collapsed or badly bellied line makes it worse, not better.",
+    seoTitle: "Hydro Jetting Services in DFW: Costs & When to Jet",
+    seoH1: "Hydro Jetting Services in Dallas-Fort Worth",
+    seoDescription:
+      "Same drain clogging again? Call {phone} -- hydro jetting scours grease, scale and roots off the pipe wall where a snake only punches through.",
+    urgency: "Medium",
+    symptoms: ["same drain clogging within weeks of being snaked", "several drains slow at the same time", "water backing up into the lowest fixture", "recurring grease or root blockages", "slow drains that keep returning"],
+    steps: ["Stop running water into the affected line.", "Note which fixtures are affected and how often it has been snaked.", "Ask for a camera inspection before any jetting.", "Ask to see the camera footage before and after.", "Get the price in writing, with camera, root cutting and access broken out."],
+    callPrep: ["How often the line has been snaked.", "Pipe material and age, if known.", "Whether a cleanout is accessible.", "Whether roots were found before."],
+    commonCauses: ["grease buildup -- the most common kitchen drain cause in DFW", "live oak roots growing into sewer line joints", "hard-water mineral scale inside drain pipe", "sludge and sediment collecting in a bellied section", "a main line that has only ever been snaked, never cleaned"],
+    mistakesToAvoid: ["Do not jet a line that has never had a camera inspection.", "Do not jet a collapsed or badly bellied line.", "Do not rent a hydro jetter and do it yourself -- the pressure can cut skin and a hose in a damaged line can break the pipe.", "Do not pay in full up front.", "Do not accept jetting as a fix for a broken pipe."],
+    costDiscussion: "Hydro jetting cost depends on line length, access, root severity and whether a camera inspection is included. Published national ranges put a standard residential visit at roughly $350 to $600 -- heavy roots, long main lines, commercial grease lines and jobs with no cleanout cost more. Confirm the camera, root cutting and access are broken out in the quote.",
+    costFactors: ["line length", "root severity", "cleanout access", "camera inspection included", "commercial vs residential"],
+    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?"]
+  },
+  {
+    slug: "sewer-line-repair",
+    name: "sewer line repair",
+    categorySlug: "sewer-help",
+    shortAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain. The fix is a spot repair, trenchless lining, pipe bursting, or open-trench replacement -- which one fits depends on what the camera finds, so check the plumber's Texas license and ask which method the footage supports.",
+    seoTitle: "Sewer Line Repair in DFW: Trenchless vs Dig",
+    seoH1: "Sewer Line Repair in Dallas-Fort Worth",
+    seoDescription:
+      "Sewer line repair starts with a camera inspection. Call {phone} -- spot repair, trenchless lining, pipe bursting or open trench, compared line by line.",
+    urgency: "High",
+    symptoms: ["several drains slow at once", "toilets gurgling", "sewage backing up into the lowest fixture", "wet or suspiciously green patch in the yard", "sewage smell near the cleanout"],
+    steps: ["Stop using sinks, tubs and toilets.", "Keep people away from contaminated water.", "Get a camera inspection before agreeing to any repair.", "Get several written quotes and compare them line by line.", "Check the plumber's Texas license before you approve work."],
+    callPrep: ["Which fixtures are affected.", "Whether the outdoor cleanout is overflowing.", "How long the symptoms have been happening.", "Whether a camera inspection was already done."],
+    commonCauses: ["root intrusion from live oaks and pecans", "collapsed or bellied pipe in shifting clay soil", "grease and sludge buildup", "ageing cast iron or clay pipe", "heavy rain inflow overwhelming a damaged line"],
+    mistakesToAvoid: ["Do not agree to a full replacement without a camera in the ground.", "Do not accept a single-number quote with no breakdown.", "Do not pay in full up front.", "Do not ignore restoration and permits in the quote.", "Do not assume the city owns the lateral -- in DFW the homeowner generally owns it to the city main."],
+    costDiscussion: "Sewer line repair cost depends on method, length and depth: a typical DFW residential lateral is 40 to 60 feet from the house to the city main. Published Texas ranges put full replacement at $3,800 to $13,500 at $60 to $180 per foot, with a camera inspection at roughly $150 to $400. Compare quotes line by line -- inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check.",
+    costFactors: ["repair method -- spot, lining, bursting or trench", "line length and depth", "access and cleanout", "restoration of yard, driveway or patio", "permits"],
+    faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?"]
   }
 
 ];

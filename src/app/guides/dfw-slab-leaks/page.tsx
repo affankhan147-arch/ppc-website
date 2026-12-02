@@ -1,6 +1,6 @@
 ﻿import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { FAQBlock, InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -74,6 +74,7 @@ export default function SlabLeaksGuidePage() {
             <span className="text-call">What Homeowners Need to Know</span>
           </h1>
           <Byline path="/guides/dfw-slab-leaks" />
+          <AuthorBox path="/guides/dfw-slab-leaks" />
 
           <p className="lead mt-6">Slab leaks are a well-known DFW homeowner problem. This guide explains why they happen here, how they are detected, how insurance treats them, and what you can do if you suspect one under your foundation.</p>
 
