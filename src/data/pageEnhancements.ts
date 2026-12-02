@@ -38,6 +38,23 @@ import { dfwAdditionalCityServiceEnhancements3 } from "./cityServiceEnhancements
 import { dfwAdditionalCityServiceEnhancements2 } from "./cityServiceEnhancementsDFWAdditional2";
 import { dfwAdditionalCityServiceEnhancements } from "./cityServiceEnhancementsDFWAdditional";
 import { texasCityServiceEnhancements } from "./cityServiceEnhancementsTexas";
+import { houstonH1H7CityServiceEnhancements } from "./cityServiceEnhancementsHoustonH1H7";
+import { austinSanAntonioH1H7CityServiceEnhancements } from "./cityServiceEnhancementsAustinSanAntonioH1H7";
+import { dfwSameDayH1H7CityServiceEnhancements } from "./cityServiceEnhancementsDFWSameDayH1H7";
+import { waterHeaterBatch2CityServiceEnhancements } from "./cityServiceEnhancementsWaterHeaterBatch2";
+import { toiletOverflowBatch2CityServiceEnhancements } from "./cityServiceEnhancementsToiletOverflowBatch2";
+import { sewerBackupBatch2CityServiceEnhancements } from "./cityServiceEnhancementsSewerBackupBatch2";
+import { mainSewerBatch2CityServiceEnhancements } from "./cityServiceEnhancementsMainSewerBatch2";
+import { sameDayBatch2CityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch2";
+import { sinkShowerBatch2CityServiceEnhancements } from "./cityServiceEnhancementsSinkShowerBatch2";
+import { waterHeaterBatch3CityServiceEnhancements } from "./cityServiceEnhancementsWaterHeaterBatch3";
+import { toiletOverflowBatch3CityServiceEnhancements } from "./cityServiceEnhancementsToiletOverflowBatch3";
+import { mainSewerBatch3CityServiceEnhancements } from "./cityServiceEnhancementsMainSewerBatch3";
+import { sewerBackupBatch3CityServiceEnhancements } from "./cityServiceEnhancementsSewerBackupBatch3";
+import { sinkShowerBatch3CityServiceEnhancements } from "./cityServiceEnhancementsSinkShowerBatch3";
+import { commercialBatch3CityServiceEnhancements } from "./cityServiceEnhancementsCommercialBatch3";
+import { sameDayBatch3ACityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3A";
+import { sameDayBatch3BCityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3B";
 
 export type EnhancementLink = {
   label: string;
@@ -76,7 +93,7 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
     decisionItems: [
       "Choose urgent help when water is active, spreading, or near electrical fixtures.",
       "Use a same-day request when the issue is contained but likely to worsen before the next business day.",
-      "Use the form when the problem is stable enough to describe clearly and you need provider availability confirmed.",
+      "Call when the problem is stable enough to describe clearly and you need provider availability confirmed.",
       "Ask the matched provider to explain diagnostic fees, arrival expectations, and repair approval steps before work begins."
     ],
     providerTitle: "What a provider may need to check",
@@ -1126,6 +1143,23 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
   ...dfwAdditionalCityServiceEnhancements2,
   ...dfwAdditionalCityServiceEnhancements,
   ...texasCityServiceEnhancements,
+  ...houstonH1H7CityServiceEnhancements,
+  ...austinSanAntonioH1H7CityServiceEnhancements,
+  ...dfwSameDayH1H7CityServiceEnhancements,
+  ...waterHeaterBatch2CityServiceEnhancements,
+  ...toiletOverflowBatch2CityServiceEnhancements,
+  ...sewerBackupBatch2CityServiceEnhancements,
+  ...mainSewerBatch2CityServiceEnhancements,
+  ...sameDayBatch2CityServiceEnhancements,
+  ...sinkShowerBatch2CityServiceEnhancements,
+  ...waterHeaterBatch3CityServiceEnhancements,
+  ...toiletOverflowBatch3CityServiceEnhancements,
+  ...mainSewerBatch3CityServiceEnhancements,
+  ...sewerBackupBatch3CityServiceEnhancements,
+  ...sinkShowerBatch3CityServiceEnhancements,
+  ...commercialBatch3CityServiceEnhancements,
+  ...sameDayBatch3ACityServiceEnhancements,
+  ...sameDayBatch3BCityServiceEnhancements,
   "dallas/emergency-drain-cleaning": {
     decisionTitle: "Dallas drain backup decision guide",
     decisionIntro:

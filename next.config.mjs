@@ -27,7 +27,8 @@ const nextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   images: {
-    formats: ['image/avif', 'image/webp'],
+    // AVIF disabled because the w=1920 AVIF optimiser-cache entry is poisoned (WebP body served under image/avif Content-Type, edge purge cannot clear the optimiser incremental cache); WebP is verified correct at every width.
+    formats: ['image/webp'],
     // PH-I-SRC: cap the default next/image src width. Next.js defaults go up
     // to 3840w, so the src fallback on every image tag was w=3840. The widest
     // source on the site is 1600px and the widest layout is a full-width hero,

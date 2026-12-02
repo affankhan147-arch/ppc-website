@@ -67,7 +67,7 @@ export default async function CityServicePage({ params }: Props) {
   const enhancement = cityServiceEnhancements[`${city.slug}/${service.slug}`];
   const relatedProblems = problems.filter((problem) => problem.relatedServiceSlug === service.slug).slice(0, 2);
   const relatedCostGuide = costGuides.find((guide) => guide.relatedServiceSlug === service.slug);
-  const faqs = [
+  const localFaqs = [
     ...(enhancement?.extraFaqs || []),
     {
       question: `When should I call for ${displayName} in ${city.name}?`,
@@ -76,10 +76,12 @@ export default async function CityServicePage({ params }: Props) {
     {
       question: `How should I use this ${city.name} service-area page?`,
       answer: "Use it to describe the service need and request a provider connection. Service availability depends on provider coverage in your area."
-    },
-    ...emergencyFaqs,
-    ...universalFaqs
-  ].slice(0, 8);
+    }
+  ];
+  // H-4: once a combo has >= 4 local FAQs, drop the generic safety Q&As
+  // (they stay on /faq) and render local-only; otherwise keep the current
+  // assembly so untouched combos still show 8 FAQs.
+  const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
 
   const nearbyCities = cities
     .filter((c) => c.marketSlug === city.marketSlug && c.slug !== city.slug && isPriorityCityService(c.slug, service.slug))
