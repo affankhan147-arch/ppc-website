@@ -12,7 +12,7 @@ import { CallButton } from "@/components/CallButton";
 const PATH = "/tools/repipe-cost-calculator";
 const TITLE = "Whole-House Repipe Cost Calculator: PEX vs. Copper";
 const DESCRIPTION =
-  "Free calculator: enter your home's square footage and pick PEX or copper to see a real modeled cost range for a full whole-house repipe, sourced from 2026 HomeAdvisor and Angi data.";
+  "Free calculator: enter your home's square footage and pick PEX or copper to see a real modeled cost range for a full whole-house repipe.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -30,6 +30,16 @@ const faqs = [
     question: "Is PEX or copper better for a whole-house repipe?",
     answer:
       "PEX is what most DFW plumbers install for a repipe today - it's flexible, freeze-resistant, and runs roughly 3x-4x cheaper per linear foot in materials than copper. Copper is more traditional and has a longer track record, but the material-cost gap is the main reason most homeowners replacing failed polybutylene or galvanized pipe choose PEX instead."
+  },
+  {
+    question: "What are the signs my DFW home needs a repipe?",
+    answer:
+      "Repeated leaks in different places, rusty or discolored water, low water pressure at every fixture, and visible polybutylene or galvanized pipe are the usual signs. DFW homes built in the 1978-1995 window often still run polybutylene supply pipe, and older neighborhoods still run galvanized steel — both fail with age, and when the failures keep coming, the fix is usually a full repipe rather than another patch. Our polybutylene pipe guide covers how to identify PB pipe and the insurance implications."
+  },
+  {
+    question: "Should I repipe with PEX or copper if my home has polybutylene pipe?",
+    answer:
+      "Most DFW homeowners replacing failed polybutylene choose PEX: it is flexible, freeze-resistant, and runs roughly 3x-4x cheaper per linear foot in materials than copper, which matters on a whole-house job. Copper has the longer track record and is the more traditional choice, but the material-cost gap is the main reason PEX is what most local plumbers install for a repipe today. Either way, enter your home's square footage above to see the modeled range for each material."
   }
 ];
 
@@ -115,6 +125,7 @@ export default function RepipeCostCalculatorPage() {
                 (2026 data - national cost range and per-linear-foot figures by pipe material)
               </li>
             </ul>
+            <p className="mt-3 text-sm text-muted">Last reviewed: December 3, 2026</p>
             <p className="mt-3 text-xs text-muted">
               The copper-vs-PEX multiplier above is a modeled estimate derived transparently from these sources&apos;
               per-linear-foot figures and labor-share data, not a directly published total-cost figure - see the

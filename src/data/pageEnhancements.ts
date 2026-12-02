@@ -1377,6 +1377,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       {
         question: "Why do Arlington homes see more copper pinhole leaks?",
         answer: "Much of Arlington was built during the 1970s-90s slab-construction boom, so original copper supply lines are now 40-50 years old, a typical age range for pinhole leaks to begin appearing."
+      },
+      {
+        question: "Can I get an Arlington plumber after hours, or should I wait until morning?",
+        answer: "Calls from Arlington are routed to available providers around the clock, Sunday nights and holidays included. The dispatch fee is higher after hours, so ask for it before anyone drives out. If the leak is stopped at the shutoff and nothing is spreading, a morning appointment usually costs less for the same repair."
       }
     ],
     extraLinks: [
@@ -1979,6 +1983,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       {
         question: "Does Dallas clay soil actually affect home plumbing?",
         answer: "Expansive clay soil common across the Dallas area shifts with seasonal moisture changes, which can put stress on underground and slab-level supply lines over time, particularly in older homes. This is a real regional factor worth mentioning when describing a plumbing issue."
+      },
+      {
+        question: "Can I get a plumber in Dallas after hours or on a weekend?",
+        answer: "Yes. Providers covering Dallas take after-hours and weekend work. Before you agree to a visit, ask three things: the after-hours fee, how soon someone can get there, and whether they can stop the water tonight even if the full repair waits until morning."
       }
     ],
     extraLinks: [
@@ -3306,7 +3314,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   arlington: {
     decisionTitle: "Arlington water emergency: city line or plumber?",
     decisionIntro:
-      "In Arlington, the first call depends on what you need. Arlington Water Utilities runs a 24-Hour Emergency Service line, 817-459-5900, for help turning off your water or a suspected water main break after hours or on weekends. A leak inside the house or in your own pipes is a job for a licensed plumber.",
+      "In Arlington, the first call depends on what you need. Arlington Water Utilities runs a 24-Hour Emergency Service line, 817-459-5900, for help turning off your water or a suspected water main break after hours or on weekends. A leak inside the house or in your own pipes is a job for a licensed plumber. Much of Arlington went up in the 1970s-90s slab-construction boom -- the median home was built in 1986 -- so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start.",
     decisionItems: [
       "Cannot turn your water off, or think a water main has broken? After hours or on weekends, call Arlington Water Utilities' 24-Hour Emergency Service line at 817-459-5900.",
       "During business hours, Arlington Water Utilities answers at 817-275-5931, 8 a.m. to 5 p.m. Monday through Friday.",
@@ -3343,11 +3351,17 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "How do I check for a hidden water leak in Arlington?",
         answer:
           "Turn off the water inside and outside the home, write down the meter reading, wait 15 minutes and read it again. Arlington Water Utilities says any water use on the meter during the test may mean a large leak or several small ones. If it moved, call a plumber."
+      },
+      {
+        question: "My Arlington home was built in the 1980s. What plumbing should I watch for?",
+        answer:
+          "Original copper supply lines from the 1970s-90s slab-construction boom are now 40 to 50 years old, the age when pinhole leaks start: a hiss inside a wall, a damp patch on drywall, or a water bill that creeps up. Homes built between 1978 and 1995 may also have gray polybutylene pipe, which tends to fail at its fittings. Mention the build decade when you call, and check the meter the way Arlington Water Utilities describes: turn off all water, read the meter, wait 15 minutes and read it again."
       }
     ],
     extraLinks: [
       { label: "24-hour emergency plumber in Arlington", href: "/cities/arlington/24-hour-emergency-plumber" },
       { label: "Burst pipe help in Arlington", href: "/cities/arlington/burst-pipe-emergency" },
+      { label: "Emergency drain cleaning in Arlington", href: "/cities/arlington/emergency-drain-cleaning" },
       { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
@@ -3454,43 +3468,51 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   },
 
   dallas: {
-    decisionTitle: "Dallas emergency leak and drain triage",
+    decisionTitle: "Dallas emergency plumbing: clay soil, slab homes and old pipes",
     decisionIntro:
-      "Dallas requests are clearer when the first message explains whether the issue is active water, wastewater, an essential fixture outage, or a cost/planning question.",
+      "Dallas sits on Blackland Prairie clay that swells when it is wet and shrinks when it is dry, and most homes here are built slab-on-grade. Older neighborhoods like Lakewood, the M Streets and Oak Cliff still have original cast iron or galvanized lines, so the first useful detail in any request is the home's age and neighborhood -- those two facts explain most Dallas plumbing emergencies.",
     decisionItems: [
+      "Say whether the home is in an older central Dallas neighborhood like Lakewood, the M Streets or Oak Cliff, or in newer construction, since original piping material differs.",
       "For active leaks, share whether a fixture valve or main shutoff has stopped the water.",
       "For drain backups, share whether one fixture or several fixtures are reacting.",
-      "For apartments, restaurants, or shared buildings, mention tenant, customer, or business impact.",
-      "Use nearby cross streets or neighborhood context for service-area matching without treating this as a local office claim."
+      "Mention foundation cracks or doors and windows sticking, since clay-soil movement can stress underground supply lines.",
+      "For apartments, restaurants, or shared buildings, mention tenant, customer, or business impact."
     ],
-    providerTitle: "Useful Dallas request details",
+    providerTitle: "What a Dallas provider may check",
     providerItems: [
-      "Affected fixture, room, or business area.",
-      "Whether water is clean, dirty, hot, or cold.",
-      "Whether a cleanout, shutoff valve, or water heater is accessible.",
-      "Whether the problem is new, recurring, or tied to heavy use or recent storms."
+      "Original cast iron or galvanized supply line condition in older central Dallas homes.",
+      "Slab leak indicators if the home has slab foundation construction, common across most of Dallas: a warm spot on the floor, the sound of running water with everything off, or a meter that keeps moving.",
+      "Water pressure and pipe material differences between older and newer construction eras.",
+      "Scale inside tank water heaters: Dallas water tests hard to very hard, 7 to 11 grains per gallon, so mention the heater's age on a no-hot-water call.",
+      "Whether a cleanout, shutoff valve, or water heater is accessible."
     ],
     safetyTitle: "When Dallas requests should be treated as urgent",
     safetyItems: [
-      "Water is active or spreading.",
+      "Water is active or spreading, or pooling near the foundation, which can worsen existing clay-soil movement.",
       "Wastewater appears indoors or near a cleanout.",
-      "A shutoff valve will not close.",
-      "A business, apartment, or only bathroom cannot operate safely."
+      "A warm spot on flooring that could indicate a hot water slab leak.",
+      "A shutoff valve will not close, or water reaches outlets, the electrical panel or light fixtures."
     ],
-    preventionTitle: "Follow-up notes to keep after service",
+    preventionTitle: "Dallas-specific prevention notes",
     preventionItems: [
-      "Which shutoff worked and which valve needs attention.",
-      "Whether a drain clearing found a likely cause.",
-      "What follow-up maintenance or inspection was recommended."
+      "Homes over 40 years old in central Dallas neighborhoods often still have original galvanized or cast iron supply lines worth discussing proactively.",
+      "Seasonal clay-soil movement means foundation and plumbing issues are worth monitoring together, not just separately.",
+      "Note the home's approximate age and foundation type when requesting service so the right expertise is dispatched."
     ],
     extraFaqs: [
       {
         question: "What should I include in a Dallas emergency plumbing request?",
         answer:
           "Include the affected fixture, nearby cross streets, whether water or wastewater is active, and whether a shutoff valve, cleanout, or business area is involved."
+      },
+      {
+        question: "Which Dallas neighborhoods have the oldest plumbing?",
+        answer:
+          "Lakewood, the M Streets and Oak Cliff still have many homes with original cast iron or galvanized lines, and most Dallas homes are built slab-on-grade over Blackland Prairie clay that shifts with every wet-dry cycle. If the home is over 40 years old, say so when you call -- the pipe material and the foundation type decide what the provider checks first."
       }
     ],
     extraLinks: [
+      { label: "24-hour emergency plumber in Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
       { label: "Water shutoff valve will not close", href: "/problems/water-shutoff-valve-will-not-close" },
       { label: "Emergency leak repair cost", href: "/cost-guides/emergency-leak-repair-cost-dfw" },
       { label: "Emergency drain cleaning in Dallas", href: "/cities/dallas/emergency-drain-cleaning" }
@@ -3703,7 +3725,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   plano: {
     decisionTitle: "Plano plumbing emergency: East Plano or West Plano?",
     decisionIntro:
-      "Plano's plumbing splits by side of the city. East and Central Plano's original 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years, while West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Plano's median home was built in 1993, right inside the 1978-1995 polybutylene pipe era, so the age of the house is the first thing a provider wants to know.",
+      "Plano's plumbing splits by side of the city. East and Central Plano's original 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years, while West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Plano's median home was built in 1993, right inside the 1978-1995 polybutylene pipe era, so the age of the house is the first thing a provider wants to know. In older East and Central Plano, mature trees near Downtown Plano also push roots into older sewer laterals, and North Texas clay soil shrinks and swells with the weather and can shift older sewer pipe.",
     decisionItems: [
       "Say whether your home is in East or Central Plano's older construction or West Plano's newer PEX-manifold construction.",
       "For an older home, note whether the failure is a sudden rupture or a worsening pinhole leak.",
@@ -3742,6 +3764,11 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "Is a burst pipe in Plano more likely in an older or newer home?",
         answer:
           "Older East and Central Plano homes with 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years. West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Either way, shut the main valve first, open the lowest faucet to drain the lines, and photograph the damage before moving anything."
+      },
+      {
+        question: "Why does the same Plano drain keep backing up?",
+        answer:
+          "In older East and Central Plano, mature trees push roots into older sewer laterals, and North Texas clay soil shifts pipe as it shrinks and swells with the weather. A drain that clogs again weeks after clearing usually has a cause clearing alone does not fix, and that is when a camera inspection earns its keep. Mention whether the home is in an older tree-lined section or newer West Plano when you call, since the likely cause changes with the neighborhood."
       }
     ],
     extraLinks: [
@@ -8229,6 +8256,26 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
         "Check the simple causes first: for an electric heater, look for a tripped breaker; for a gas heater, check whether the pilot is out and the gas supply is on; for a tankless unit, check the power and any error code on the display. Also check whether water is leaking from the unit — if it is, shut off the water and power or gas if safe and treat it as urgent. Do not relight a gas burner if you smell gas. Note whether the problem affects every tap or just one — every tap points to the heater, one tap points to the fixture — along with the unit type and approximate age, then request help with those details so the provider can triage it properly."
     },
     {
+      question: "Is emergency hot water heater repair available at night in DFW?",
+      answer:
+        "Yes — emergency water heater repair is available around the clock across Dallas-Fort Worth, including nights, weekends, and holidays, for both tank and tankless units. Night calls are for problems that cannot wait until morning: an actively leaking tank, especially one in an attic over living space, no hot water with vulnerable people in the home, or water near electrical parts or a gas smell. When you request help at night, say whether water is still leaking, whether the unit is tank or tankless, and roughly how old it is, so the provider can triage it as an overnight emergency rather than a same-day slot. After-hours visits can carry a higher dispatch or diagnostic fee — ask the matched provider what the visit includes before authorizing work."
+    },
+    {
+      question: "Do you offer water heater repair near me in Dallas-Fort Worth?",
+      answer:
+        "Yes — water heater repair is available across Dallas-Fort Worth, including Dallas, Fort Worth, Plano, Arlington, Irving, Garland, Frisco, and McKinney, for tank and tankless units. When you request help, share your city, whether the unit is tank or tankless, roughly how old it is, and what it is doing — leaking, no hot water, strange noises — so the matched provider can triage it properly. Tankless water heater repair is handled the same way: note any error code on the display and whether the problem affects every tap or just one."
+    },
+    {
+      question: "Is hot water heater repair near me available for tankless units in DFW?",
+      answer:
+        "Yes. Tankless water heater repair is available across Dallas-Fort Worth, and the same request covers both tank and tankless units. For a tankless unit, note the error code on the display if there is one, whether hot water is out at every tap or just one, and whether the unit has been flushed or descaled — DFW's hard water leaves scale inside tankless units, and scale buildup from a missed flush is worth mentioning. A provider decides on site whether the fault is a part, such as an igniter, sensor, or valve, or something that points to replacement, and should confirm the price before work begins."
+    },
+    {
+      question: "How much does emergency water heater repair cost?",
+      answer:
+        "It depends on repair versus replacement, tank size, access, parts, and code requirements — the same factors our water heater emergency cost guide walks through. The questions worth asking before work begins are whether the tank can be repaired or needs replacing, whether it is tank or tankless, and what the provider charges for the visit itself. Confirm the options and the price in writing before approving work."
+    },
+    {
       question: "What should I do if my water heater is leaking in DFW?",
       answer:
         "Shut off the water at the heater's cold-water shutoff valve if you can reach it safely, or at the main if you cannot, then turn off power at the breaker for an electric heater or set a gas heater's control to off if it is safe to reach. Note where the water is coming from — the relief valve, a connection, or the tank body — and the tank's age and whether it is tank or tankless, since that is what the provider asks first. A tank that leaks from the body itself, or a heater that is leaking and making popping sounds, is urgent: keep clear of standing water near outlets and request help right away."
@@ -8237,11 +8284,6 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
       question: "My water heater is making a popping noise — is that an emergency in DFW?",
       answer:
         "Popping on its own is usually sediment boiling under scale — North Texas water is hard and leaves scale inside water heaters — rather than an emergency. It becomes urgent if the popping comes with leaking, pooling water, or no hot water at all. Note the tank's age, whether the noise started suddenly, and whether the water runs rusty or smells, and ask the provider whether the tank needs a sediment flush. Do not relight gas if you smell gas."
-    },
-    {
-      question: "How much does emergency water heater repair cost?",
-      answer:
-        "It depends on repair versus replacement, tank size, access, parts, and code requirements — the same factors our water heater emergency cost guide walks through. The questions worth asking before work begins are whether the tank can be repaired or needs replacing, whether it is tank or tankless, and what the provider charges for the visit itself. Confirm the options and the price in writing before approving work."
     },
     {
       question: "Is a water heater that stopped heating an emergency?",
@@ -8317,17 +8359,17 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
     {
       question: "Can I wait until morning?",
       answer:
-        "It depends on whether the water is still moving. If the leak is stopped — valve closed, no water spreading — no sewage is involved, you have a working toilet, and there is no water near electrics, waiting until morning is often reasonable: put towels down, keep the area dry, and do not use the affected fixture. If water is still spreading, sewage is present, a ceiling is sagging, or you have no working toilet, do not wait. Overnight, water keeps moving through drywall and under slab flooring, so a problem that looks small at midnight can be a much bigger repair by morning."
+        "It depends on whether the water is still moving. If the leak is stopped — valve closed, no water spreading — no sewage is involved, you have a working toilet, and there is no water near electrics, waiting until morning is often reasonable: put towels down, keep the area dry, and do not use the affected fixture. If water is still spreading, sewage is present, a ceiling is sagging, or you have no working toilet, do not wait. Overnight, water keeps moving through drywall and under slab flooring, so a problem that looks small at midnight can be a much bigger repair by morning. If you do need help overnight, after-hours 24/7 requests are routed the same way as daytime ones — say the water is still moving so it gets triaged as urgent rather than a routine same-day slot."
     },
     {
       question: "What counts as a 24-hour plumbing emergency?",
       answer:
-        "The same test as any plumbing emergency, plus timing: it cannot safely wait for business hours. Active leaks, burst pipes, sewage backups, toilets that will not stop overflowing, loss of all water to the house, water near an electrical panel, or a water heater leaking in an attic over living space all qualify. A 24-hour request covers nights, weekends, and holidays. A slow drain or a dripping tap is a same-day job, not a 2 a.m. call — but if you are unsure, describe the symptoms and let the matched provider triage it rather than guessing wrong in either direction."
+        "The same test as any plumbing emergency, plus timing: it cannot safely wait for business hours. Active leaks, burst pipes, sewage backups, toilets that will not stop overflowing, loss of all water to the house, water near an electrical panel, or a water heater leaking in an attic over living space all qualify. A 24-hour request covers nights, weekends, and holidays — the after-hours, 24/7 side of the service. A slow drain or a dripping tap is a same-day job, not a 2 a.m. call — but if you are unsure, describe the symptoms and let the matched provider triage it rather than guessing wrong in either direction."
     },
     {
       question: "Do 24-hour plumbers charge more at night?",
       answer:
-        "After-hours work often costs more than a weekday daytime visit — night, weekend, and holiday calls can carry a higher dispatch or diagnostic fee, and parts availability can change the scope — but there is no fixed rate, and no number quoted here is a price for your home. What matters is asking the matched provider before work starts: what the visit includes, whether there is an after-hours fee, and what diagnosis costs. Get that answer before authorizing work, and do not accept a guaranteed total before the problem has actually been diagnosed."
+        "After-hours work — the 24/7 calls that come in at night, on weekends, or on holidays — often costs more than a weekday daytime visit, and night, weekend, and holiday calls can carry a higher dispatch or diagnostic fee, and parts availability can change the scope — but there is no fixed rate, and no number quoted here is a price for your home. What matters is asking the matched provider before work starts: what the visit includes, whether there is an after-hours fee, and what diagnosis costs. Get that answer before authorizing work, and do not accept a guaranteed total before the problem has actually been diagnosed."
     }
   ],
   "burst-pipe-emergency": [
@@ -8424,6 +8466,11 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
       question: "Is emergency drain service available nights and weekends in DFW?",
       answer:
         "Yes — emergency drain requests are routed nights, weekends, and holidays across Dallas-Fort Worth, including Dallas, Fort Worth, Plano, Arlington, Irving, Garland, Frisco, and McKinney. Availability depends on the matched provider's schedule and current demand, so arrival times cannot be promised — freeze mornings and holiday weekends are the busiest. If wastewater is actively backing up, say so in the request; that gets triaged as urgent rather than a routine same-day slot."
+    },
+    {
+      question: "When does a clogged drain need emergency drain cleaning in DFW?",
+      answer:
+        "When wastewater is backing up into a tub, shower, or floor drain, more than one fixture is affected at once, sewage odor comes with slow drains, or the outdoor cleanout is overflowing. Stop running water, do not pour chemical cleaner into standing water, and describe which fixtures react together and whether the cleanout is overflowing — that tells the provider whether the blockage is in a fixture branch or the main line. In Mansfield's older downtown homes, roots in original cast-iron lines are the usual repeat cause, while newer communities more often see construction debris; either way, a drain that clogs again weeks after clearing usually needs a camera inspection, not another clearing."
     }
   ],
   "sewer-backup-help": [

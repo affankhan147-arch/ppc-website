@@ -31,6 +31,13 @@
 // pool; Plano/Dallas/Richardson/Fort Worth/Burst pipe/McKinney keep their relative order below
 // them. Five more entries appended: slab calculator, Mansfield drain, water-heater service,
 // Houston 24h, license-verification post.
+// 2026-11-25 Sprint 2 reorder (Semrush 25 Nov): "water heater repair near me"
+// is 135,000/mo at KD 14% and "emergency hot water heater repair" is 3,600/mo
+// at KD 10%, so the water-heater service moves into the top 8; "burst pipe
+// repair" is KD 23% (dropped -- Sprint 1 already shipped its FAQs), so the
+// burst-pipe service drops to the water-heater service's old slot. The sewer
+// calculator stays #2: "sewer line repair" is 90,500/mo at KD 12%. Austin
+// 24h stays #1: it is the vehicle for "24 hour plumber" (22,200/mo, KD 13%).
 export const internalLinkGroups = [
   { label: "24-hour emergency plumber in Austin", href: "/cities/austin/24-hour-emergency-plumber" },
   { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
@@ -38,7 +45,7 @@ export const internalLinkGroups = [
   { label: "Emergency plumber in Dallas", href: "/cities/dallas" },
   { label: "Emergency plumber in Richardson", href: "/cities/richardson" },
   { label: "Emergency plumber in Fort Worth", href: "/cities/fort-worth" },
-  { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
+  { label: "Emergency hot water heater repair", href: "/services/water-heater-emergency" },
   { label: "Emergency plumber in McKinney", href: "/cities/mckinney" },
   { label: "Emergency plumber in Carrollton", href: "/cities/carrollton" },
   { label: "Emergency plumber in Garland", href: "/cities/garland" },
@@ -63,7 +70,7 @@ export const internalLinkGroups = [
   { label: "Request provider connection", href: "/contact" },
   { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
   { label: "Emergency drain cleaning in Mansfield", href: "/cities/mansfield/emergency-drain-cleaning" },
-  { label: "Emergency hot water heater repair", href: "/services/water-heater-emergency" },
+  { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
   { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
   { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
 ];
