@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import { WidgetHero } from "@/components/WidgetPageExtras";
@@ -51,6 +51,7 @@ export default function LeakCostCalculatorPage() {
       <JsonLd
         data={[
           webPageSchema(PATH, TITLE, DESCRIPTION),
+          webApplicationSchema(PATH, TITLE, DESCRIPTION),
           faqSchema(faqs),
           breadcrumbSchema([
             { name: "Home", path: "/" },

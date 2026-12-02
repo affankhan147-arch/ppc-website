@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import { CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { cities, isPriorityCityService, priorityCityServiceCombos } from "@/data/cities";
+import { cityServicePagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { costGuides } from "@/data/costGuides";
 import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -88,8 +89,8 @@ export default async function CityServicePage({ params }: Props) {
     <main className="page-shell">
       <JsonLd
         data={[
-          webPageSchema(path, `${displayName} in ${city.name}`, service.shortAnswer),
-          serviceSchema(`${displayName} in ${city.name}`, path, service.shortAnswer, city.name),
+          webPageSchema(path, `${displayName} in ${city.name}`, service.shortAnswer, { dateModified: cityServicePagesReviewed }),
+          serviceSchema(`${displayName} in ${city.name}`, path, service.shortAnswer, city.name, titleCase(service.name)),
           breadcrumbSchema([
             { name: city.name, path: `/cities/${city.slug}` },
             { name: displayName, path }
@@ -101,6 +102,8 @@ export default async function CityServicePage({ params }: Props) {
       <div className="mt-6">
         <article>
           <h1 className="display-title font-bold">{pageHeading}</h1>
+          {/* PH-C-F7: visible review date for this template-driven page. */}
+          <p className="mt-3 text-sm text-muted">Last reviewed {reviewLabel(cityServicePagesReviewed)}</p>
           {is24Hour ? (
             <p className="lead mt-4 text-ink-2">
               Need a 24 hour plumber in {city.name} after regular business hours? This page is for the late-night, overnight, weekend, and

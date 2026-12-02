@@ -147,7 +147,7 @@ export default function ServicesHubPage() {
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[
-          { label: "All DFW service areas", href: "/cities" },
+          { label: "All Texas service areas", href: "/cities" },
           { label: "DFW Emergency Plumbing Cost Guide", href: "/guides/dfw-emergency-plumbing-costs" },
           { label: "Water Heater Lifespan & Maintenance in DFW", href: "/guides/dfw-water-heater-lifespan" },
           { label: "Burst Pipes in DFW: Causes, Costs, First Steps", href: "/guides/dfw-burst-pipes" },

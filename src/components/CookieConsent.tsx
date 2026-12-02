@@ -45,13 +45,15 @@ export function CookieConsent({ gaId }: { gaId: string }) {
         >
           <div className="mx-auto flex max-w-5xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
             <p className="text-sm leading-6 text-muted">
-              This site uses cookies for basic analytics to understand how visitors use it. See our{" "}
+              This site uses cookies for basic analytics and for advertising (Google AdSense) to understand how visitors
+              use it and to show ads. See our{" "}
               <a href="/privacy" className="underline hover:text-accent">
                 Privacy Policy
               </a>{" "}
-              for details.{" "}
+              for details, including how to opt out of personalised advertising.{" "}
               <span className="hidden sm:inline">
-                You can accept or decline analytics cookies, and change your choice anytime from the footer.
+                You can accept or decline analytics cookies, and change your choice anytime from the footer. Declining
+                analytics does not stop advertising cookies — opt out of those through Google Ads Settings.
               </span>
             </p>
             <div className="flex shrink-0 gap-2">

@@ -9,9 +9,9 @@ import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { blogEnhancements } from "@/data/pageEnhancements";
 import { services } from "@/data/services";
-import { getArticleImage } from "@/lib/articleImages";
+import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { Byline, JsonLd, articleSchema, breadcrumbSchema, faqSchema, howToSchema, webPageSchema } from "@/lib/schema";
+import { Byline, JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
 type Props = {
   params: Promise<{ postSlug: string }>;
@@ -65,10 +65,10 @@ export default async function BlogPostPage({ params }: Props) {
           webPageSchema(path, post.title, post.directAnswer),
           articleSchema(path, post.title, post.directAnswer, { image: heroImage }),
           breadcrumbSchema([{ name: "Guides", path: "/blog" }, { name: post.title, path }]),
-          faqSchema(faqs),
-          ...(enhancement
-            ? [howToSchema(enhancement.checklistTitle, enhancement.checklistIntro, enhancement.checklistItems)]
-            : [])
+          faqSchema(faqs)
+          // PH-S-F06 / PH-C-F8: the deprecated HowTo block is dropped. The
+          // checklist stays visible on the page (InfoListSection below); only
+          // the HowTo schema is removed.
         ]}
       />
       <Breadcrumbs items={[{ label: "Guides", href: "/blog" }, { label: post.title, href: path }]} />
@@ -82,11 +82,12 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
             src={heroImage}
-            alt={post.title}
+            alt={getPhotoAlt(heroImage) || post.title}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"
             priority
+            fetchPriority="high"
           />
         </div>
       </article>

@@ -1,7 +1,7 @@
 ﻿import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
-import { InternalLinks } from "@/components/PageSections";
+import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, articleSchema } from "@/lib/schema";
+import { FAQBlock, InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -12,6 +12,40 @@ export const metadata = buildMetadata({
   ),
   path: "/guides/dfw-slab-leaks"
 });
+
+// PH-C-CL5: FAQ grounded in this guide's own text (Sections 1-4) — no new claims.
+const slabLeakFaqs = [
+  {
+    question: "Why are slab leaks so common in Dallas-Fort Worth?",
+    answer:
+      "Dallas-Fort Worth sits on Blackland Prairie clay, which expands when wet and shrinks when dry — a cycle that repeats with every rain and drought and stresses the plumbing lines under slab foundations. A 1974 Dallas County survey found 8,470 residential foundation failures in a single year, 98% of them in expansive soils."
+  },
+  {
+    question: "What are the signs of a slab leak?",
+    answer:
+      "The most common early signs are unexplained water-bill increases, warm spots on floors, foundation cracks, and the sound of running water when all fixtures are off. Two or more appearing together deserves attention — thousands of gallons can be lost under a foundation before a leak is noticed."
+  },
+  {
+    question: "How is a slab leak found without tearing up the floor?",
+    answer:
+      "Plumbers locate slab leaks with a water-meter self-test, acoustic listening, thermal imaging, pressure testing, video pipe inspection, and — in some cases — tracer gas. Ask any provider you call which methods they use and whether an initial inspection fee can be credited toward future work."
+  },
+  {
+    question: "How much does slab leak repair cost?",
+    answer:
+      "Cost depends heavily on the method: trenchless pipe relining versus rerouting the line entirely. Our slab leak repair cost calculator models both using real 2026 published cost data."
+  },
+  {
+    question: "Does homeowners insurance cover a slab leak?",
+    answer:
+      "It depends on whether the leak was sudden and accidental or gradual. Resulting property damage from a sudden pipe failure is generally covered, subject to limits and deductible — but repair or replacement of the pipe itself is almost never covered, and gradual leaks are typically excluded."
+  },
+  {
+    question: "What should I do first if I suspect a slab leak?",
+    answer:
+      "Get a professional leak-detection diagnosis before filing a claim — a documented, dated report from a licensed plumber is the strongest evidence you can give an adjuster. Photograph and date everything as you find it, before any cleanup or repair work begins."
+  }
+];
 
 export default function SlabLeaksGuidePage() {
   return (
@@ -27,7 +61,8 @@ export default function SlabLeaksGuidePage() {
             { name: "Home", path: "/" },
             { name: "Guides", path: "/guides" },
             { name: "Slab Leaks in DFW", path: "/guides/dfw-slab-leaks" }
-          ])
+          ]),
+          faqSchema(slabLeakFaqs)
         ]}
       />
       <JsonLd data={articleSchema("/guides/dfw-slab-leaks", "Slab Leaks in DFW – What Homeowners Need to Know", "A research-backed guide explaining why slab leaks are uniquely common in Dallas-Fort Worth, how they're diagnosed, and what homeowners can do.")} />
@@ -153,6 +188,8 @@ export default function SlabLeaksGuidePage() {
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing emergency?</strong> Call PlumbingHands – DFW’s trusted emergency plumber, available 24/7.</p>
           </div>
+
+          <FAQBlock faqs={slabLeakFaqs} />
 
           <div className="mt-10">
             <InternalLinks

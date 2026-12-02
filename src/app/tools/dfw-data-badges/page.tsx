@@ -1,5 +1,5 @@
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { EmbedHowTo } from "@/components/WidgetPageExtras";
@@ -27,6 +27,11 @@ export default function DfwDataBadgesPage() {
       <JsonLd
         data={[
           webPageSchema(
+            "/tools/dfw-data-badges",
+            "Free DFW Plumbing Data Badges",
+            "Free, embeddable badges for DFW winter freeze risk, population growth, and water heater lifespan - sourced from real, cited data."
+          ),
+          webApplicationSchema(
             "/tools/dfw-data-badges",
             "Free DFW Plumbing Data Badges",
             "Free, embeddable badges for DFW winter freeze risk, population growth, and water heater lifespan - sourced from real, cited data."

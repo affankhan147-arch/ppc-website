@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import WaterServiceLineCostCalculator from "@/components/WaterServiceLineCostCalculator";
@@ -41,6 +41,7 @@ export default function WaterServiceLineCostCalculatorPage() {
       <JsonLd
         data={[
           webPageSchema(PATH, TITLE, DESCRIPTION),
+          webApplicationSchema(PATH, TITLE, DESCRIPTION),
           faqSchema(faqs),
           breadcrumbSchema([
             { name: "Home", path: "/" },

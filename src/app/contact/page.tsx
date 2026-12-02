@@ -8,7 +8,7 @@ import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "Request urgent plumbing help",
-  description: truncateForMeta("Contact Plumbing Hands for a Dallas-Fort Worth emergency plumbing or drain service request. Share your city, problem, and urgency to get connected fast."),
+  description: truncateForMeta("Call Plumbing Hands for Dallas-Fort Worth emergency plumbing or drain help. Share your city, problem, and urgency on the phone to get connected fast."),
   path: "/contact"
 });
 
@@ -22,8 +22,8 @@ const contactFaqs = [
     answer: "Your call is routed to an independent plumbing provider that serves your area. Ask for the business name and Texas license number at the start of the call."
   },
   {
-    question: "Should I call or use a form?",
-    answer: "Call if water is actively leaking, sewage is backing up, or a fixture you need has stopped working. A form is fine for problems that can wait a few hours."
+    question: "Should I call, or is there another way to reach you?",
+    answer: "Call — the phone line is the only way to request help; there is no form on this site. Call right away if water is actively leaking, sewage is backing up, or a fixture you need has stopped working. For a problem that can wait, you can still call and a provider can schedule a regular visit."
   },
   {
     question: "Can someone come out at night or on a weekend?",
@@ -35,11 +35,11 @@ const contactFaqs = [
   },
   {
     question: "What if I only need a quote and it is not an emergency?",
-    answer: "That is fine. Call or send a request with a short description and your city. A provider can schedule a regular visit, and you can use our cost guides and calculators first to see which factors will drive the price."
+    answer: "That is fine. Call with a short description and your city. A provider can schedule a regular visit, and you can use our cost guides and calculators first to see which factors will drive the price."
   },
   {
-    question: "Can I ask about my privacy or a past request here?",
-    answer: "Yes. Use this page to ask what information we hold about a call or request, or to ask for it to be deleted. The privacy policy explains what is collected."
+    question: "Can I ask about my privacy or a past call here?",
+    answer: "Yes. Call the number on this page to ask what information we hold about a call, or to ask for it to be deleted. The privacy policy explains what is collected."
   }
 ];
 
@@ -50,21 +50,21 @@ export default function ContactPage() {
     <main className="page-shell">
       <JsonLd
         data={[
-          webPageSchema("/contact", "Request urgent plumbing help", "Contact and service request page."),
+          webPageSchema("/contact", "Request urgent plumbing help", "Contact page — call for emergency plumbing help."),
           breadcrumbSchema([{ name: "Contact", path: "/contact" }])
         ]}
       />
       <section className="content-section">
         <h1 className="display-title font-bold text-ink">Request urgent plumbing help</h1>
         <p className="lead mt-4 text-ink-2">
-          Share your city, service need, urgency, and phone number. {siteConfig.serviceStatement}
+          Call and share your city, service need, and urgency. {siteConfig.serviceStatement}
         </p>
         <div className="mt-6">
           <CallButton location="contact-top" pagePath="/contact" pageType="contact" service="Emergency plumbing" city="Dallas-Fort Worth" />
         </div>
         <div className="mt-6">
           <DirectAnswer>
-            For active water, wastewater, or essential fixture problems, call if safe. Forms are useful when you can briefly describe the issue and your location.
+            For active water, wastewater, or essential fixture problems, call if safe. Have your city and a short description of the issue ready when you call.
           </DirectAnswer>
         </div>
       </section>

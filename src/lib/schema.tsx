@@ -9,22 +9,50 @@ type JsonLdProps = {
 };
 
 export function JsonLd({ data }: JsonLdProps) {
+  // PH-S-F11: pages pass an array of schema blocks; emit them as a single
+  // {"@context": ..., "@graph": [...]} document and strip the per-item
+  // "@context" keys. A single object keeps its own "@context" as before.
+  const payload = Array.isArray(data)
+    ? {
+        "@context": "https://schema.org",
+        "@graph": data.map((item) => {
+          const { "@context": _ignored, ...rest } = item;
+          return rest;
+        })
+      }
+    : data;
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(payload).replace(/</g, "\\u003c") }}
     />
   );
 }
+
+// The stable @id every other schema block references for the site itself.
+export const organizationId = `${siteConfig.baseUrl}/#organization`;
+export const webSiteId = `${siteConfig.baseUrl}/#website`;
 
 export function organizationSchema() {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    // PH-S-F03: stable @id so WebPage/Article/Service can reference it.
+    "@id": organizationId,
     name: siteConfig.legalName,
     url: siteConfig.baseUrl,
     description: siteConfig.serviceStatement,
-    areaServed: cities.map((city) => ({ "@type": "City", name: city.name })),
+    // PH-G-L5: each served city is a linked City node, not a bare name.
+    areaServed: cities.map((city) => ({
+      "@type": "City",
+      "@id": joinUrl(siteConfig.baseUrl, `/cities/${city.slug}`),
+      name: city.name
+    })),
+    // PH-S-F03: sameAs is deliberately omitted — the site has no real social
+    // or directory profiles yet. Add sameAs only when a real profile exists.
+    // PH-S-F02: no logo yet — public/logo.png is 404 on master and there is
+    // no other raster logo asset in public/. Do not invent one; logo is
+    // BLOCKED until a real logo file exists.
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -40,18 +68,19 @@ export function organizationSchema() {
   return schema;
 }
 
-export function webPageSchema(path: string, name: string, description: string) {
+export function webPageSchema(path: string, name: string, description: string, opts: { dateModified?: string } = {}) {
+  const url = joinUrl(siteConfig.baseUrl, path);
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    // PH-S-F03: stable @id per page; isPartOf is an @id reference, not a
+    // re-declared WebSite node.
+    "@id": url,
     name,
     description,
-    url: joinUrl(siteConfig.baseUrl, path),
-    isPartOf: {
-      "@type": "WebSite",
-      name: siteConfig.brandName,
-      url: siteConfig.baseUrl
-    }
+    url,
+    isPartOf: { "@id": webSiteId },
+    ...(opts.dateModified ? { dateModified: opts.dateModified } : {})
   };
 }
 
@@ -65,7 +94,9 @@ export function articleSchema(
   opts: { image?: string; citations?: string[] } = {}
 ) {
   const url = joinUrl(siteConfig.baseUrl, path);
-  const org = { "@type": "Organization", name: siteConfig.legalName, url: siteConfig.baseUrl };
+  // PH-S-F03: author/publisher are @id references to the Organization, not
+  // re-declared bare Organization nodes.
+  const orgRef = { "@id": organizationId };
   const published = contentPublished[path];
   return {
     "@context": "https://schema.org",
@@ -76,8 +107,8 @@ export function articleSchema(
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     ...(published ? { datePublished: published, dateModified: published } : {}),
     ...(opts.image ? { image: opts.image.startsWith("http") ? opts.image : joinUrl(siteConfig.baseUrl, opts.image) } : {}),
-    author: org,
-    publisher: org,
+    author: orgRef,
+    publisher: orgRef,
     ...(opts.citations && opts.citations.length ? { citation: opts.citations } : {}),
     inLanguage: "en-US"
   };
@@ -104,19 +135,30 @@ export function Byline({ path }: { path: string }) {
   );
 }
 
-export function serviceSchema(name: string, path: string, description: string, areaServed: string = siteConfig.marketName) {
+export function serviceSchema(
+  name: string,
+  path: string,
+  description: string,
+  areaServed: string = siteConfig.marketName,
+  serviceType?: string
+) {
+  const url = joinUrl(siteConfig.baseUrl, path);
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    // PH-S-F03 / PH-S-F10: stable @id; serviceType names the service kind.
+    "@id": url,
     name,
     description,
     areaServed,
-    provider: {
-      "@type": "Organization",
-      name: siteConfig.legalName,
-      url: siteConfig.baseUrl
-    },
-    url: joinUrl(siteConfig.baseUrl, path)
+    // PH-S-F01: NO provider. The matched provider varies per call and is
+    // un-named, so naming Plumbing Hands as the provider contradicted the
+    // referral model (the audit's central schema finding). Do not re-add a
+    // provider here — that reintroduces the contradiction. (PH-S-F10's
+    // "@id-linked provider" suggestion is rejected for this reason; the
+    // serviceType param above is the part of F10 that is implemented.)
+    ...(serviceType ? { serviceType } : {}),
+    url
   };
 }
 
@@ -135,20 +177,6 @@ export function faqSchema(faqs: FAQ[]) {
   };
 }
 
-export function howToSchema(name: string, description: string, steps: string[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name,
-    description,
-    step: steps.map((step, index) => ({
-      "@type": "HowToStep",
-      position: index + 1,
-      text: step
-    }))
-  };
-}
-
 export function breadcrumbSchema(items: { name: string; path: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -159,5 +187,30 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
       name: item.name,
       item: joinUrl(siteConfig.baseUrl, item.path)
     }))
+  };
+}
+
+// PH-S-F07: free tools (calculators, widgets, checklists) get a WebApplication
+// block so search can recognise them as tools, not articles. No price is
+// charged for any of them (offers price 0, USD).
+// PH-S-F06 / PH-C-F8: howToSchema was removed in this batch — the deprecated
+// HowTo block is dropped from the blog template; no other page used it.
+export function webApplicationSchema(path: string, name: string, description: string) {
+  const url = joinUrl(siteConfig.baseUrl, path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": url,
+    name,
+    description,
+    url,
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    offers: {
+      "@type": "Offer",
+      price: 0,
+      priceCurrency: "USD"
+    }
   };
 }

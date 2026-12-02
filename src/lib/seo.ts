@@ -22,6 +22,11 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
   const title = override?.title ?? rawTitle;
   const description = override?.description ? truncateForMeta(override.description) : rawDescription;
   const canonical = joinUrl(siteConfig.baseUrl, path);
+  // PH-T-M1 / PH-I-I3: every page shares the site hero as its social image
+  // (1200x630 is the recommended og size; the hero file is 1600x1200, so the
+  // width/height below state its real dimensions). No new asset: this is the
+  // homepage hero photo already served on every visit.
+  const ogImage = joinUrl(siteConfig.baseUrl, "/images/hero/hero-emergency-plumber-repair.jpg");
   const useAbsolute =
     absoluteTitle || title.includes(siteConfig.brandName) || title.length + BRAND_SUFFIX.length > MAX_DISPLAY_TITLE;
   const fullTitle = useAbsolute ? title : `${title}${BRAND_SUFFIX}`;
@@ -37,12 +42,21 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
       description,
       url: canonical,
       siteName: siteConfig.brandName,
-      type: "website"
+      type: "website",
+      images: [
+        {
+          url: ogImage,
+          width: 1600,
+          height: 1200,
+          alt: "Plumber in a red shirt tightening a white plastic drain trap under a sink"
+        }
+      ]
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
-      description
+      description,
+      images: [ogImage]
     }
   };
 }

@@ -3,7 +3,7 @@ import { FAQBlock, InternalLinks, OfficialSources } from "@/components/PageSecti
 import { sources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, faqSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "Emergency plumbing and drain cleaning FAQ",
@@ -19,7 +19,7 @@ export default function FAQPage() {
       <JsonLd
         data={[
           webPageSchema("/faq", "Emergency plumbing FAQ", "Urgent plumbing answers for Dallas-Fort Worth users."),
-          breadcrumbSchema([{ name: "FAQ", path: "/faq" }]),
+          // PH-S-F09: no single-item breadcrumb (the FAQ page is itself the hub).
           faqSchema(faqs)
         ]}
       />

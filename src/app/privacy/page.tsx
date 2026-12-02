@@ -6,7 +6,7 @@ import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "Privacy policy",
-  description: truncateForMeta("Privacy policy for the Dallas-Fort Worth emergency plumbing service request website, covering what information is collected and how it is used."),
+  description: truncateForMeta("Privacy policy for the Dallas-Fort Worth emergency plumbing website, covering what information is collected and how it is used."),
   path: "/privacy"
 });
 
@@ -18,7 +18,7 @@ export default function PrivacyPage() {
     <main className="page-shell max-w-4xl">
       <JsonLd
         data={[
-          webPageSchema("/privacy", "Privacy policy", "How this website handles submitted service request information."),
+          webPageSchema("/privacy", "Privacy policy", "How this website handles information from your calls."),
           breadcrumbSchema([{ name: "Privacy", path: "/privacy" }])
         ]}
       />
@@ -35,11 +35,11 @@ export default function PrivacyPage() {
         <h2 className={h2}>Information we collect</h2>
         <ul className="list-disc space-y-2 pl-5">
           <li>
-            <strong className="text-ink">Service request details you type in:</strong> name, phone number, city or ZIP code,
-            the service you need, how urgent it is, and any message you add.
+            <strong className="text-ink">Details you share when you call:</strong> name, phone number, city or ZIP code,
+            the service you need, and how urgent it is.
           </li>
           <li>
-            <strong className="text-ink">Page details sent with a request:</strong> the page you were on, the page that sent
+            <strong className="text-ink">Page details sent with a call:</strong> the page you were on, the page that sent
             you here, and campaign (UTM) tags, so we know which pages help people find service.
           </li>
           <li>
@@ -51,27 +51,27 @@ export default function PrivacyPage() {
             <strong className="text-ink">Analytics data:</strong> only if you accept analytics cookies (see below).
           </li>
         </ul>
-        <p>Do not submit sensitive account credentials, payment details, medical information, or private documents through the form.</p>
+        <p>Do not share sensitive account credentials, payment details, medical information, or private documents when you call.</p>
 
         <h2 className={h2}>How we use information</h2>
         <ul className="list-disc space-y-2 pl-5">
-          <li>To connect your call or request with an independent plumbing provider that serves your area.</li>
-          <li>To confirm that calls and requests were delivered, and to settle referral fees with providers and call partners.</li>
+          <li>To connect your call with an independent plumbing provider that serves your area.</li>
+          <li>To confirm that calls were delivered, and to settle referral fees with providers and call partners.</li>
           <li>To learn which pages, guides and calculators are useful so we can improve them.</li>
-          <li>To block spam, fraud and abuse of the request form and phone line.</li>
+          <li>To block spam, fraud and abuse of the phone line.</li>
         </ul>
 
         <h2 className={h2}>Who receives your information</h2>
         <p>
-          The provider or call partner that handles your request receives the details needed to contact you and discuss the job.
+          The provider or call partner that handles your call receives the details needed to contact you and discuss the job.
           Companies that host this website, route calls and run analytics process data for us. We may also share information when
           the law requires it. Once a provider has your details, its own privacy practices apply to how it uses them.
         </p>
 
         <h2 className={h2}>How long we keep information</h2>
         <p>
-          Request and call records are kept only as long as they are needed to route requests, confirm delivery, settle
-          referral fees, answer questions about a past request and meet legal or tax obligations. After that they are deleted
+          Call records are kept only as long as they are needed to route calls, confirm delivery, settle
+          referral fees, answer questions about a past call and meet legal or tax obligations. After that they are deleted
           or stripped of details that identify you. Analytics data is kept under Google Analytics retention settings.
         </p>
 
@@ -83,15 +83,33 @@ export default function PrivacyPage() {
         </p>
 
         <h2 className={h2}>Cookies and analytics</h2>
-        <p>When you first visit this site, a banner asks whether you want to allow analytics cookies. If you choose &ldquo;Accept,&rdquo; we load Google Analytics to understand how visitors use the site (pages viewed, general location, device type) so we can improve it. If you choose &ldquo;Decline,&rdquo; Google Analytics is not loaded and no analytics cookies are set.</p>
+        <p>When you first visit this site, a banner asks whether you want to allow analytics cookies. If you choose &ldquo;Accept,&rdquo; we load Google Analytics to understand how visitors use the site (pages viewed, general location, device type) so we can improve it. If you choose &ldquo;Decline,&rdquo; Google Analytics is not loaded and no analytics cookies are set. Advertising cookies are covered in the section below.</p>
         <p>You can change your choice at any time using the &ldquo;Cookie preferences&rdquo; link in the footer of any page, which re-opens the banner.</p>
+
+        <h2 className={h2}>Advertising cookies</h2>
+        <p>
+          Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website
+          or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based
+          on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by
+          visiting{" "}
+          <a href="https://www.google.com/settings/ads" className={link} target="_blank" rel="noopener noreferrer">
+            Google Ads Settings
+          </a>
+          .
+        </p>
+        <p>
+          This site shows ads from Google AdSense. The AdSense script loads on our pages (except error pages), so advertising
+          cookies may be set even if you decline analytics cookies — the two are separate. The cookie banner mentions
+          advertising cookies for this reason; declining analytics only stops Google Analytics.
+        </p>
 
         <h2 className={h2}>Your choices</h2>
         <ul className="list-disc space-y-2 pl-5">
           <li>Decline analytics cookies, or change your choice later from the footer link.</li>
           <li>Install the Google Analytics opt-out add-on listed below to stop analytics on every site you visit.</li>
+          <li>Opt out of personalised advertising through Google Ads Settings (linked above).</li>
           <li>
-            Ask what information we hold about your call or request, or ask us to delete it, through the{" "}
+            Ask what information we hold about your call, or ask us to delete it, through the{" "}
             <Link href="/contact" className={link}>contact page</Link>.
           </li>
           <li>

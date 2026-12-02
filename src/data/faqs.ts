@@ -25,8 +25,8 @@ export const universalFaqs: FAQ[] = [
     answer: "Use city pages to describe where plumbing help is needed. Provider availability, credentials, timing, pricing, and scope should be confirmed directly before work begins."
   },
   {
-    question: "Can I call instead of using the form?",
-    answer: "When phone support is available, use the call option. If it is not shown, submit the request form with your city, issue, and urgency."
+    question: "Is there a form, or do I have to call?",
+    answer: "There is no form on this site — the phone line is the only way to request help. Call and share your city, issue, and urgency."
   },
   {
     question: "Can this site guarantee exact plumbing prices?",

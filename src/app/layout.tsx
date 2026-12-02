@@ -5,6 +5,7 @@ import { CookieConsent } from "@/components/CookieConsent";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { StickyCallBar } from "@/components/StickyCallBar";
+import { AdSenseScript } from "@/components/AdSenseScript";
 import { JsonLd, organizationSchema } from "@/lib/schema";
 import { siteConfig } from "@/data/site";
 
@@ -30,11 +31,12 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="en">
       <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9781688149019681"
-          crossOrigin="anonymous"
-        />
+        {/* PH-T-L4: the AdSense script is no longer hardcoded here. It is
+            loaded at runtime by <AdSenseScript />, which skips injection on
+            error pages (the 404 page carries a #not-found-page marker), so
+            ads never render on 404s. This also keeps adsbygoogle.js out of
+            the server-rendered <head> on every page. */}
+        <AdSenseScript />
       </head>
       <body>
         <JsonLd data={organizationSchema()} />
