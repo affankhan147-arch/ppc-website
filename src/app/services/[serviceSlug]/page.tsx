@@ -18,6 +18,39 @@ import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 
+// Batch A (27 Nov 2026, PH-C-F7-A): per-service "last reviewed" date -- the
+// service entry's last significant content change from the git-history walks
+// (services.ts + serviceEnhancements + serviceFaqEnhancements; full history
+// to 2026-08-26). Sprint 2 prose edits fold in as 2026-12-03 (ship date).
+// Same dates feed the sitemap <lastmod> for /services/*.
+const SERVICE_LAST_REVIEWED: Record<string, string> = {
+  "24-hour-emergency-plumber": "2026-12-03",
+  "burst-pipe-emergency": "2026-11-25",
+  "burst-pipe-what-to-do": "2026-11-25",
+  "commercial-emergency-plumbing": "2026-11-25",
+  "emergency-drain-cleaning": "2026-12-03",
+  "emergency-plumbing-under-200": "2026-11-25",
+  "gas-leak-detection": "2026-12-03",
+  "hydro-jetting": "2026-12-03",
+  "main-sewer-line-clog": "2026-11-25",
+  "same-day-plumber-connection": "2026-11-25",
+  "sewer-backup-help": "2026-11-25",
+  "sewer-line-repair": "2026-12-03",
+  "sink-and-shower-drain-backup": "2026-11-25",
+  "slab-leak-repair": "2026-12-03",
+  "toilet-backup": "2026-11-25",
+  "toilet-overflow-emergency": "2026-11-25",
+  "water-heater-emergency": "2026-12-03",
+  "water-heater-not-heating": "2026-11-25"
+};
+
+const REVIEW_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function formatReviewDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${REVIEW_MONTHS[m - 1]} ${d}, ${y}`;
+}
+
 type Props = {
   params: Promise<{ serviceSlug: string }>;
 };
@@ -55,6 +88,7 @@ export default async function ServicePage({ params }: Props) {
   const displayName = titleCase(service.name);
   const pageHeading = service.seoH1 ?? `${displayName} in Dallas-Fort Worth`;
   const path = `/services/${service.slug}`;
+  const lastReviewed = SERVICE_LAST_REVIEWED[service.slug];
   const enhancement = serviceEnhancements[service.slug];
   const svcFaqEnh = serviceFaqEnhancements[service.slug] || [];
   // faqSeed questions with a real answer in serviceFaqEnhancements must not
@@ -81,7 +115,7 @@ export default async function ServicePage({ params }: Props) {
   // plumber dallas". Exact-anchor links tell Google which page owns each city's emergency intent.
   const cityHubLinks =
     service.slug === "24-hour-emergency-plumber"
-      ? ["dallas", "fort-worth", "plano", "arlington"]
+      ? ["dallas", "fort-worth", "plano", "arlington", "austin"]
           .map((slug) => cities.find((item) => item.slug === slug))
           .filter((city): city is (typeof cities)[number] => Boolean(city))
           .map((city) => ({ label: `Emergency plumber in ${city.name}, TX`, href: `/cities/${city.slug}` }))
@@ -99,7 +133,7 @@ export default async function ServicePage({ params }: Props) {
     <main className="page-shell">
       <JsonLd
         data={[
-          webPageSchema(path, `${displayName} in Dallas-Fort Worth`, service.shortAnswer),
+          { ...webPageSchema(path, `${displayName} in Dallas-Fort Worth`, service.shortAnswer), ...(lastReviewed ? { dateModified: lastReviewed } : {}) },
           serviceSchema(displayName, path, service.shortAnswer),
           breadcrumbSchema([
             { name: "Services", path: "/services" },
@@ -115,6 +149,9 @@ export default async function ServicePage({ params }: Props) {
           <p className="lead mt-4 text-ink-2">
             Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider.
           </p>
+          {lastReviewed ? (
+            <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
+          ) : null}
           <div className="mt-6">
             <CallButton location={`service-${service.slug}-top`} pagePath={path} pageType="service" service={displayName} />
           </div>
@@ -184,8 +221,11 @@ export default async function ServicePage({ params }: Props) {
         extra={[
           ...cityHubLinks,
           ...(enhancement?.extraLinks || []),
-          ...relatedBlogPosts.map((post) => ({ label: post.title, href: `/blog/${post.slug}` })),
+          // Sprint 2: the related cost guide renders ahead of blog posts -- with
+          // the 8-link cap it was previously cut on services whose enhancement
+          // links + blog posts already filled all 8 slots (burst-pipe cost guide).
           ...(relatedCostGuide ? [{ label: relatedCostGuide.title, href: `/cost-guides/${relatedCostGuide.slug}` }] : []),
+          ...relatedBlogPosts.map((post) => ({ label: post.title, href: `/blog/${post.slug}` })),
           ...relatedProblems.slice(0, 2).map((problem) => ({ label: problem.title, href: `/problems/${problem.slug}` })),
           ...priorityCityLinks.slice(0, 2)
         ]}

@@ -12,7 +12,7 @@ import { CallButton } from "@/components/CallButton";
 const PATH = "/tools/toilet-installation-cost-calculator";
 const TITLE = "Toilet Installation & Replacement Cost Calculator for DFW";
 const DESCRIPTION =
-  "Free calculator: pick your toilet type and whether you're replacing an existing one or installing where none existed, to see a real 2026 cost range from two independently checked cost guides.";
+  "Free calculator: pick your toilet type and whether it is a swap or a new install, to see a real 2026 cost range from two independently checked cost guides.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -40,6 +40,16 @@ const faqs = [
     question: "Is this my exact cost?",
     answer:
       "No. These are planning estimates from two independently fetched cost guides, and they disagree with each other by a real margin, which is normal for a market this size. Your home's specific flange condition, floor material, and whether the shutoff valve also needs replacing can only be confirmed by a licensed plumber's on-site look."
+  },
+  {
+    question: "How much does it cost to replace a toilet in DFW?",
+    answer:
+      "A straight swap onto plumbing that is already there is typically a few hundred dollars, while installing where no toilet existed before — a new half-bath, for example — is rough-in plumbing work that Fixr prices at $1,000-$3,500. The fixture type moves the number too: a wall-mounted or smart toilet costs more to install than a standard two-piece. Use the calculator above for the range that matches your toilet type and scope, and confirm the flange condition and shutoff valve on site, since either can add to the job."
+  },
+  {
+    question: "When should I repair my toilet instead of replacing it?",
+    answer:
+      "Repair it when the problem is a part, not the fixture: a running toilet is almost always a worn flapper or fill valve, and a slow leak at the base is often a wax ring. Replace it when the porcelain is cracked, the toilet is decades old and keeps needing parts, or it will not stop overflowing despite the shutoff valve working. If you are unsure, the leak cost calculator shows what a running toilet is actually adding to your water bill before you decide."
   }
 ];
 
@@ -125,6 +135,7 @@ export default function ToiletInstallCostCalculatorPage() {
                 cost)
               </li>
             </ul>
+            <p className="mt-3 text-sm text-muted">Last reviewed: December 3, 2026</p>
           </section>
 
           <section className="content-section">

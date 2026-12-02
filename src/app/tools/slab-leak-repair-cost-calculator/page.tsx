@@ -37,6 +37,11 @@ const faqs = [
       "Yes, in almost every case. Professional slab leak detection (acoustic listening, thermal imaging, or tracer gas) typically runs $150-$400 and is what confirms the leak's exact location and whether the pipe's condition allows trenchless relining or requires a reroute instead. Skipping this step risks paying for the wrong repair."
   },
   {
+    question: "How does slab leak detection work in DFW?",
+    answer:
+      "A professional finds the leak before any concrete is touched, using acoustic listening equipment, thermal imaging, or tracer gas to pinpoint the leak's location under the slab — the method depends on the pipe material and how the symptoms present. Detection typically runs $150-$400 and is what confirms both the exact location and whether the pipe's condition allows trenchless relining or requires a reroute instead. In DFW, where expansive clay soil stresses the water lines under slab foundations, detection matters more than elsewhere: guessing at the location risks paying for the wrong repair or breaking concrete in the wrong place."
+  },
+  {
     question: "Why are slab leaks so common in DFW specifically?",
     answer:
       "Dallas-Fort Worth sits on expansive clay soil that shifts with every wet-dry cycle, stressing the water lines embedded under concrete slab foundations. Our DFW slab leaks guide covers the local soil science and detection methods in more detail."
@@ -140,6 +145,7 @@ export default function SlabLeakRepairCostCalculatorPage() {
                 (2026 data - independent cross-check of the overall $630-$4,400 range)
               </li>
             </ul>
+            <p className="mt-3 text-sm text-muted">Last reviewed: December 3, 2026</p>
           </section>
 
           <section className="content-section">
