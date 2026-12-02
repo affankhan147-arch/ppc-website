@@ -44,7 +44,7 @@ export function Footer() {
             <p className="font-bold">Cities</p>
             <div className="mt-3 grid gap-2 text-sm text-muted">
               <Link href="/cities" className="hover:text-accent">
-                All DFW locations
+                All Texas locations
               </Link>
               {cities.slice(0, 6).map((city) => (
                 <Link key={city.slug} href={`/cities/${city.slug}`} className="hover:text-accent">

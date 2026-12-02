@@ -271,7 +271,34 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Free calculator: pick your line size for a 2026 cost range to replace a failed water pressure regulator (PRV), plus the signs it failed open or closed."
   },
 
-  // New 2026-11-27 — "sewer line repair" 90,500/mo, KD 12%. No dedicated page existed for the head term; new blog post.
+  // PH-C-F2-top (Batch B, 2026-11-27): hand-written titles + metas for the four
+  // biggest city overviews, grounded in the site's own city data
+  // (pageEnhancements / citySearchAnswers). The template title was the same
+  // "24 Hour Emergency Plumber in {city}, TX" on all 34 city pages; these four
+  // now lead with the city-specific value proposition instead. All titles
+  // <= 60 chars, all descriptions <= 158 chars (verified by character count).
+  "/cities/dallas": {
+    title: "Emergency Plumber in Dallas, TX: 24/7 Help",
+    description:
+      "Dallas sits on Blackland Prairie clay and most homes are slab-on-grade. Call 1 844-397-8298 for 24/7 emergency plumbing — say the home's age and neighborhood."
+  },
+  "/cities/fort-worth": {
+    title: "Emergency Plumber in Fort Worth, TX: 24/7 Help",
+    description:
+      "Fort Worth mixes pier-and-beam homes in Fairmount and Ryan Place with newer slab builds toward Alliance. Call 1 844-397-8298 for 24/7 help."
+  },
+  "/cities/plano": {
+    title: "Emergency Plumber in Plano, TX: 24/7 Help",
+    description:
+      "East and Central Plano's 1970s–80s copper lines fail past 40–50 years; West Plano's PEX systems fail at fittings. Call 1 844-397-8298 any time."
+  },
+  "/cities/arlington": {
+    title: "Emergency Plumber in Arlington, TX: 24/7 Help",
+    description:
+      "Arlington went up in the 1970s–90s slab boom — the median home was built in 1986 — so original copper lines are now 40–50 years old. Call 1 844-397-8298."
+  },
+
+  // Re-based 2026-11-27 (PR #35 merged): new sewer line repair article. "sewer line repair" 90,500/mo, KD 12%.
   "/blog/sewer-line-repair-dallas-fort-worth": {
     title: "Sewer Line Repair in DFW: Signs, Methods & Costs",
     description:

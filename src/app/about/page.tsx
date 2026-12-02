@@ -36,7 +36,7 @@ const aboutFaqs = [
   {
     question: "How do I contact Plumbing Hands?",
     answer:
-      "Call 1 844-397-8298, or use the contact page to send a service request with your city, problem and urgency."
+      "Call 1 844-397-8298 and share your city, problem and urgency. There is no form on this site — the phone line is the only way to request help."
   }
 ];
 

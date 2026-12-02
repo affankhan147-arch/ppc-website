@@ -16,12 +16,12 @@ import { cities } from "@/data/cities";
 import { costGuides } from "@/data/costGuides";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { problems } from "@/data/problems";
-import { featuredServices, services } from "@/data/services";
+import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getGridImage } from "@/lib/articleImages";
+import { getGridImage, getPhotoAlt } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, faqSchema, webPageSchema } from "@/lib/schema";
 
 const serviceImages: Record<string, string> = {
   "24-hour-emergency-plumber": "/images/services/service-24hr-emergency-plumber.jpg",
@@ -90,19 +90,21 @@ export default function HomePage() {
   return (
     <main>
       <JsonLd data={[
-        webPageSchema("/", "24/7 Emergency Plumber in Dallas-Fort Worth", "Call for 24/7 emergency plumber and emergency plumbing service across Dallas-Fort Worth for drain, sewer, pipe, toilet, leak, and water-heater problems."),
-        breadcrumbSchema([{ name: "Home", path: "/" }]),
+        // PH-S-F01: referral wording — Plumbing Hands connects the caller with
+        // a local provider; it is not itself the plumber doing the work.
+        webPageSchema("/", "24/7 Emergency Plumber in Dallas-Fort Worth", "Call Plumbing Hands to request emergency plumbing help across Dallas-Fort Worth — we connect you with a local provider for drain, sewer, pipe, toilet, leak, and water-heater problems, day or night."),
+        // PH-S-F09: no single-item home breadcrumb.
         faqSchema(faqs)
       ]} />
 
       <section className="hero-field flex min-h-[620px] items-center text-ink lg:min-h-[min(calc(100svh-110px),800px)]">
         <div className="hero-photo">
-          <Image src="/images/hero/hero-emergency-plumber-repair.jpg" alt="Licensed emergency plumber actively repairing a pipe at a DFW home" fill sizes="100vw" className="object-cover object-center" priority />
+          <Image src="/images/hero/hero-emergency-plumber-repair.jpg" alt="Plumber in a red shirt tightening a white plastic drain trap under a sink" fill sizes="100vw" className="object-cover object-center" priority fetchPriority="high" />
         </div>
         <div className="page-shell relative py-8 pb-24 lg:py-16 lg:pb-24">
           <article className="max-w-3xl">
             <h1 className="display-title font-bold">
-              DFW&apos;s Fastest Emergency Plumber – 24/7
+              Emergency Plumber in Dallas-Fort Worth: 24/7 Help
             </h1>
             <p className="lead mt-6">
               Need an emergency plumber in Dallas-Fort Worth? Call Plumbing Hands for active leaks and drain backups, plus sewer, toilet, burst-pipe, and water-heater problems.
@@ -114,7 +116,7 @@ export default function HomePage() {
               </Link>
             </div>
             <p className="mt-8 border-t border-rule pt-5 text-sm font-bold text-ink sm:pt-6">
-              <span className="whitespace-nowrap">24/7 emergency phone line,</span> <span className="whitespace-nowrap">{cities.length} DFW service areas,</span> <span className="whitespace-nowrap">{services.length} urgent plumbing services</span>
+              <span className="whitespace-nowrap">24/7 emergency phone line,</span> <span className="whitespace-nowrap">{cities.length} Texas service areas,</span> <span className="whitespace-nowrap">{services.length} urgent plumbing services</span>
             </p>
           </article>
         </div>
@@ -139,7 +141,7 @@ export default function HomePage() {
 
         <section className="content-section overflow-hidden p-0">
           <div className="grid lg:grid-cols-[.88fr_1.12fr]">
-            <div className="media-cover diagnostic-photo" role="img" aria-label="Fully visible plumbing service vehicle ready for an urgent service call" />
+            <div className="media-cover diagnostic-photo" role="img" aria-label="Plumber carrying a tool bag from a white service van parked outside a brick home" />
             <div className="p-7 sm:p-10 lg:p-12">
               <h2 className="display-title text-4xl font-bold leading-tight text-ink">The Right Details Help Service Start Faster.</h2>
               <p className="mt-5 text-lg leading-8 text-ink-2">A clear description helps identify whether the problem involves one fixture, a wider drain or sewer line, a supply pipe, or a water heater.</p>
@@ -158,12 +160,19 @@ export default function HomePage() {
             <Link href="/services" className="inline-flex items-center gap-2 font-black text-accent">Browse all 24/7 emergency plumbing services</Link>
           </div>
           <div className="mt-7 grid gap-4 md:grid-cols-2">
-            {featuredServices.map((service) => (
+            {/* PH-G-S5: show all 14 services, not the first 6. services.ts has
+                14 live service pages and the site claims 14 — the old
+                featuredServices slice(0, 6) showed only 6 cards, so the claim
+                and the grid disagreed. There is no documented "featured"
+                criterion, so all 14 are carded. */}
+            {services.map((service) => {
+              const image = serviceImages[service.slug] ?? "/images/hero/hero-emergency-plumber-repair.jpg";
+              return (
               <Link key={service.slug} href={`/services/${service.slug}`} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src={serviceImages[service.slug] ?? "/images/hero/hero-emergency-plumber-repair.jpg"}
-                    alt={`${titleCase(service.name)} - professional plumber on the job`}
+                    src={image}
+                    alt={getPhotoAlt(image)}
                     fill
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover"
@@ -175,7 +184,8 @@ export default function HomePage() {
                   <span className="mt-4 inline-flex items-center gap-2 text-sm font-black text-call">Explore this service</span>
                 </div>
               </Link>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -214,7 +224,7 @@ export default function HomePage() {
         <section className="content-section">
           <div className="mx-auto max-w-5xl text-center">
             <h2 className="display-title text-4xl font-bold leading-tight text-ink sm:text-5xl">Tell Us What Happened. Get Your Plumbing Service Moving.</h2>
-            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-ink-2">Share the problem, your DFW location, and the urgency by phone so the right plumbing service can be identified without a long form.</p>
+            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-ink-2">Share the problem, your DFW location, and the urgency by phone so the right plumbing service can be identified — there is no form to fill in.</p>
           </div>
           <ol className="mx-auto mt-9 max-w-5xl divide-y divide-rule border-y border-rule">
             {["Describe the affected fixture and urgency", "Share the DFW city or ZIP", "Discuss the right service and next step"].map((step, index) => (
@@ -245,7 +255,7 @@ export default function HomePage() {
                 <div className="photo-frame relative h-24 w-36 flex-none overflow-hidden sm:h-28 sm:w-48">
                   <Image
                     src={processImages[index] ?? processImages[0]}
-                    alt={`${title} - PlumbingHands technician`}
+                    alt={getPhotoAlt(processImages[index] ?? processImages[0])}
                     fill
                     sizes="(min-width: 640px) 192px, 144px"
                     className="object-cover"
@@ -267,7 +277,7 @@ export default function HomePage() {
               <h2 className="display-title text-4xl font-bold text-ink">Emergency Plumbing Service Across DFW.</h2>
               <p className="mt-4 text-lg leading-8 text-ink-2">Choose your city to find emergency plumbing service for leaks, drains, sewers, toilets, pipes, and water heaters.</p>
               <div className="mt-6 grid grid-cols-2 gap-3">
-                <div className="rounded-card border border-rule bg-paper-2 p-5"><p className="text-4xl font-black text-ink">{cities.length}</p><p className="mt-1 text-sm font-bold text-muted">DFW service areas</p></div>
+                <div className="rounded-card border border-rule bg-paper-2 p-5"><p className="text-4xl font-black text-ink">{cities.length}</p><p className="mt-1 text-sm font-bold text-muted">Texas service areas</p></div>
                 <div className="rounded-card border border-rule bg-paper-2 p-5"><p className="text-4xl font-black text-ink">{services.length}</p><p className="mt-1 text-sm font-bold text-muted">urgent plumbing services</p></div>
               </div>
               <Link href="/cities" className="mt-6 inline-flex items-center gap-2 font-black text-accent">Find service in your city</Link>
@@ -286,7 +296,7 @@ export default function HomePage() {
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={getGridImage(index)}
-                    alt={guide.title}
+                    alt={getPhotoAlt(getGridImage(index))}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"
@@ -309,7 +319,7 @@ export default function HomePage() {
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={getGridImage(index)}
-                    alt={problem.title}
+                    alt={getPhotoAlt(getGridImage(index))}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"

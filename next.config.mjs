@@ -20,14 +20,21 @@ const securityHeaders = [
   {
     key: 'Permissions-Policy',
     value: 'camera=(), microphone=(), geolocation=()'
-  }
+  },
 ];
 
 const nextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   images: {
-    formats: ['image/avif', 'image/webp']
+    formats: ['image/avif', 'image/webp'],
+    // PH-I-SRC: cap the default next/image src width. Next.js defaults go up
+    // to 3840w, so the src fallback on every image tag was w=3840. The widest
+    // source on the site is 1600px and the widest layout is a full-width hero,
+    // so 1920w is the largest useful variant; smaller fixed-width images cap
+    // at 256w.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+    imageSizes: [16, 32, 48, 64, 96, 128, 256]
   },
   async headers() {
     return [

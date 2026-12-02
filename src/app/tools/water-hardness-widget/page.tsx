@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { EmbedHowTo, WidgetHero } from "@/components/WidgetPageExtras";
@@ -30,6 +30,11 @@ export default function WaterHardnessWidgetPage() {
       <JsonLd
         data={[
           webPageSchema(
+            "/tools/water-hardness-widget",
+            "Free DFW Water Hardness Widget",
+            "A free, embeddable water hardness badge for DFW-area cities, sourced from real municipal water utility data."
+          ),
+          webApplicationSchema(
             "/tools/water-hardness-widget",
             "Free DFW Water Hardness Widget",
             "A free, embeddable water hardness badge for DFW-area cities, sourced from real municipal water utility data."

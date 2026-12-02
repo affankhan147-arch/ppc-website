@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { EmbedHowTo } from "@/components/WidgetPageExtras";
@@ -25,6 +25,11 @@ export default function FreezeWatchWidgetPage() {
       <JsonLd
         data={[
           webPageSchema(
+            "/tools/freeze-watch-widget",
+            "Free DFW Freeze Watch Widget",
+            "A free, live-updating freeze-risk badge for Dallas-Fort Worth, sourced directly from the National Weather Service forecast."
+          ),
+          webApplicationSchema(
             "/tools/freeze-watch-widget",
             "Free DFW Freeze Watch Widget",
             "A free, live-updating freeze-risk badge for Dallas-Fort Worth, sourced directly from the National Weather Service forecast."

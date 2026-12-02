@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { EmbedHowTo, WidgetHero } from "@/components/WidgetPageExtras";
@@ -44,6 +44,11 @@ export default function ProblemChecklistsPage() {
       <JsonLd
         data={[
           webPageSchema(
+            "/tools/problem-checklists",
+            "Free DFW Plumbing Problem Checklist Badges",
+            "Free, embeddable badges highlighting the warning signs for common DFW plumbing emergencies - burst pipes, sewer backups, water heater leaks, and more."
+          ),
+          webApplicationSchema(
             "/tools/problem-checklists",
             "Free DFW Plumbing Problem Checklist Badges",
             "Free, embeddable badges highlighting the warning signs for common DFW plumbing emergencies - burst pipes, sewer backups, water heater leaks, and more."

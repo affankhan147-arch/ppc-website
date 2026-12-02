@@ -114,7 +114,7 @@ export default function PartnersPage() {
           </div>
           <div>
             <h3 className="font-bold text-ink">How do I get started?</h3>
-            <p className="mt-1 leading-7">Call the number on this page or use the contact form, tell us what your business does and which DFW cities you serve, and we will set up the referral path and your partner mention together.</p>
+            <p className="mt-1 leading-7">Call the number on this page or use the contact page, tell us what your business does and which DFW cities you serve, and we will set up the referral path and your partner mention together.</p>
           </div>
         </div>
       </section>
@@ -127,13 +127,13 @@ export default function PartnersPage() {
 
       <section className="content-section">
         <h3 className="font-bold text-ink">Ready to Partner?</h3>
-        <p className="mt-2 leading-7 text-ink-2">Call us today or fill out the contact form below to get started.</p>
+        <p className="mt-2 leading-7 text-ink-2">Call us today or see the contact page to get started.</p>
         <div className="mt-5 flex flex-col gap-4 sm:flex-row">
           <a href="tel:18443978298" className="inline-flex h-12 items-center justify-center rounded-pill bg-call px-6 font-bold text-call-ink">
             Call Now
           </a>
           <Link href="/contact" className="inline-flex h-12 items-center justify-center rounded-pill border border-rule px-6 font-bold text-ink hover:border-accent">
-            Contact Form
+            Contact Us
           </Link>
         </div>
       </section>

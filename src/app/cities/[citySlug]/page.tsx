@@ -5,13 +5,14 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import { DirectAnswer, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
+import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { cityPageEnhancements } from "@/data/pageEnhancements";
 import { citySearchAnswers } from "@/data/citySearchAnswers";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getArticleImage } from "@/lib/articleImages";
+import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
@@ -42,6 +43,25 @@ function buildCityDescription(city: (typeof cities)[number]) {
   const fitting = candidates.filter((c) => c.length <= 158).sort((a, b) => b.length - a.length)[0];
   if (fitting) return fitting;
   return candidates[candidates.length - 1].slice(0, 155).trimEnd() + "...";
+}
+
+// PH-C-F2-top: the value proposition varies per city instead of one templated
+// sentence. The top four cities get a hand-written line grounded in the site's
+// own city data (pageEnhancements / citySearchAnswers); every other city
+// falls back to a sentence built from its areaHint. No invented claims.
+const cityValueProps: Record<string, string> = {
+  dallas:
+    "Dallas sits on Blackland Prairie clay that swells when wet and shrinks when dry, and most homes are built slab-on-grade — so say the home's age and neighborhood (Lakewood, the M Streets, Oak Cliff) when you call; those two facts explain most Dallas plumbing emergencies.",
+  "fort-worth":
+    "Fort Worth mixes historic pier-and-beam homes in Fairmount and Ryan Place with newer slab construction toward Alliance, so say whether the home is pier-and-beam or slab — that decides what equipment the provider brings.",
+  plano:
+    "Plano splits by side of the city: East and Central Plano's 1970s–80s copper and galvanized lines fail as they age past 40–50 years, while West Plano's newer PEX-manifold systems fail at valves or fittings — and homes built 1978–1995 may have gray polybutylene pipe.",
+  arlington:
+    "Much of Arlington went up in the 1970s–90s slab-construction boom — the median home was built in 1986 — so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start."
+};
+
+function cityValueProp(city: (typeof cities)[number]): string {
+  return cityValueProps[city.slug] ?? `In ${city.name}, that covers ${city.areaHint}.`;
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -95,8 +115,8 @@ export default async function CityPage({ params }: Props) {
     <main className="page-shell">
       <JsonLd
         data={[
-          webPageSchema(path, pageHeading, `Provider connection page for urgent plumbing in ${city.name}.`),
-          serviceSchema(`Emergency Plumbing in ${city.name}, TX`, path, `Request an emergency plumber connection serving ${city.name}, TX.`, city.name),
+          webPageSchema(path, pageHeading, `Provider connection page for urgent plumbing in ${city.name}.`, { dateModified: cityPagesReviewed }),
+          serviceSchema(`Emergency Plumbing in ${city.name}, TX`, path, `Request an emergency plumber connection serving ${city.name}, TX.`, city.name, "Emergency Plumbing"),
           breadcrumbSchema([{ name: "Cities", path: "/cities" }, { name: city.name, path }]),
           faqSchema(faqs)
         ]}
@@ -105,9 +125,12 @@ export default async function CityPage({ params }: Props) {
       <div className="mt-6">
         <article>
           <h1 className="display-title font-bold">{pageHeading}</h1>
+          {/* PH-C-F7: visible review date for this template-driven page. */}
+          <p className="mt-3 text-sm text-muted">Last reviewed {reviewLabel(cityPagesReviewed)}</p>
           <p className="lead mt-4 text-ink-2">
             Need an emergency plumber in {city.name}, TX? This page routes emergency plumbing calls: active leaks, pipe breaks, drain and
-            sewer backups, overflowing toilets, and water heater failures, in {city.name} and nearby {city.countyHint} areas to available providers.
+            sewer backups, overflowing toilets, and water heater failures, in {city.name} and nearby {city.countyHint} areas to available providers.{" "}
+            {cityValueProp(city)}
             {has24HourPage ? (
               <>
                 {" "}Calling late at night or on a weekend? See the{" "}
@@ -125,11 +148,12 @@ export default async function CityPage({ params }: Props) {
         <div className="photo-frame mt-6 h-64 w-full sm:h-80">
           <Image
             src={getArticleImage(undefined, cities.findIndex((item) => item.slug === city.slug))}
-            alt={`Emergency plumbing service in ${city.name}, TX`}
+            alt={getPhotoAlt(getArticleImage(undefined, cities.findIndex((item) => item.slug === city.slug)))}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"
             priority
+            fetchPriority="high"
           />
         </div>
       </div>

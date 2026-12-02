@@ -26,16 +26,16 @@ export default function TermsPage() {
         <h1 className="display-title font-bold text-ink">Terms of use</h1>
         <p className="lead mt-4 text-ink-2">
           These terms apply when you use the Plumbing Hands website, its guides and calculators, its embeddable widgets, or the
-          phone number and request forms shown on it. By using the site you agree to them.
+          phone number shown on it. By using the site you agree to them.
         </p>
       </section>
       <div className="content-section space-y-4 leading-7 text-ink-2">
-        <p>This website provides information and service request options. It does not guarantee availability, pricing, arrival time, results, licensing, insurance, or emergency response.</p>
+        <p>This website provides information and a phone line for requesting service. It does not guarantee availability, pricing, arrival time, results, licensing, insurance, or emergency response.</p>
 
         <h2 className={h2}>What this website is</h2>
         <p>
-          Plumbing Hands publishes plumbing information for Dallas-Fort Worth homeowners and offers a phone line and request forms
-          that connect callers with independent plumbing providers. Plumbing Hands does not do plumbing work, does not employ the
+          Plumbing Hands publishes plumbing information for Dallas-Fort Worth homeowners and offers a phone line
+          that connects callers with independent plumbing providers. Plumbing Hands does not do plumbing work, does not employ the
           plumbers who respond, and does not set their prices. Our{" "}
           <Link href="/disclosure" className={link}>provider connection disclosure</Link> explains how calls are routed and how the
           site is paid.
