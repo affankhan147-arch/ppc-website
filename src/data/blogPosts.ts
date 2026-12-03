@@ -900,3 +900,13 @@ export const commercialWaterHeaterRepairDallasFortWorthPost: BlogPost = {
 };
 
 blogPosts.push(commercialWaterHeaterRepairDallasFortWorthPost);
+
+export const emergencyWaterHeaterRepairDallasFortWorthPost: BlogPost = {
+  slug: "emergency-water-heater-repair-dallas-fort-worth",
+  title: "Emergency Water Heater Repair in Dallas-Fort Worth: What Breaks, What It Costs, and When to Call Now",
+  directAnswer: "Most water heater repairs in Dallas-Fort Worth come down to a failed heating element or thermostat, a dead thermocouple or pilot assembly, a worn anode rod, sediment from very hard water, or a leaking relief valve or connection. If the tank itself is leaking, it cannot be repaired -- it needs replacing. If you smell gas, leave the house and call 911 and Atmos Energy at 1-866-322-8667 from outside.",
+  category: "Emergency steps",
+  relatedServiceSlug: "water-heater-emergency"
+};
+
+blogPosts.push(emergencyWaterHeaterRepairDallasFortWorthPost);

@@ -367,6 +367,13 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Commercial water heater repair in Dallas-Fort Worth: restaurants, offices, apartments, and gyms — the common failures, what downtime costs, and how to get a local licensed plumber fast. Call 1 844-397-8298."
   },
 
+  // New 2026-12-03 -- "emergency water heater repair" 6,600/mo, KD 3%. No dedicated page existed for the head term; new blog post.
+  "/blog/emergency-water-heater-repair-dallas-fort-worth": {
+    title: "Emergency Water Heater Repair in Dallas-Fort Worth",
+    description:
+      "Emergency water heater repair in Dallas-Fort Worth: no hot water, leaks, gas smells — what to check, what it costs, how to get help fast. Call 1 844-397-8298."
+  },
+
   // L-11 (Batch C-ML, 2026-12-02): the post was retitled in blogPosts.ts
   // (title no longer carries the "near-me" phrasing) and the slug is pinned
   // there, so the URL is unchanged and no redirect is needed. This override
