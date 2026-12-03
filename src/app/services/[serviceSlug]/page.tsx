@@ -38,7 +38,9 @@ const SERVICE_LAST_REVIEWED: Record<string, string> = {
   "sewer-line-repair": "2026-12-03",
   "sink-and-shower-drain-backup": "2026-11-25",
   "slab-leak-repair": "2026-12-03",
+  "tankless-water-heater-repair": "2026-12-03",
   "toilet-backup": "2026-11-25",
+  "toilet-leak-repair": "2026-12-03",
   "toilet-overflow-emergency": "2026-11-25",
   "water-heater-emergency": "2026-12-03",
   "water-heater-not-heating": "2026-11-25"

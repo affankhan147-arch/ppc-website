@@ -218,7 +218,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
   },
   "/services/24-hour-emergency-plumber": {
-    title: "24 Hour Plumber in DFW: Nights & Weekends"
+    title: "24 Hour Plumber in DFW: Nights & Weekends",
+    description:
+      "24 hour plumber in Dallas-Fort Worth -- call 1 844-397-8298 for leaks, burst pipes, sewer backups, nights and weekends."
   },
   "/services/commercial-emergency-plumbing": {
     title: "Commercial Plumbing Companies in DFW: 24/7 Help"
@@ -278,7 +280,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // now lead with the city-specific value proposition instead. All titles
   // <= 60 chars, all descriptions <= 158 chars (verified by character count).
   "/cities/dallas": {
-    title: "Emergency Plumber in Dallas, TX: 24/7 Help",
+    title: "Dallas TX Emergency Plumber: 24/7 Help",
     description:
       "Dallas sits on Blackland Prairie clay and most homes are slab-on-grade. Call 1 844-397-8298 for 24/7 emergency plumbing — say the home's age and neighborhood."
   },

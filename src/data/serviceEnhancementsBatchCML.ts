@@ -298,5 +298,157 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       { label: "Who is responsible for a sewer line in Fort Worth", href: "/blog/who-is-responsible-for-sewer-line-fort-worth" },
       { label: "Emergency plumber in Dallas", href: "/cities/dallas" }
     ]
+  },
+
+"tankless-water-heater-repair": {
+  decisionTitle: "How to decide what a tankless repair needs",
+  decisionIntro:
+    "A tankless unit fails differently from a tank heater, and in Dallas-Fort Worth it fails for a specific reason more than any other: the water. Work through these in order before anyone quotes a replacement.",
+  decisionItems: [
+    "Start with the error code. Write it down exactly as it appears on the display -- Rinnai '11' means no ignition, Navien 'E003' points to the flame rod, Rheem 'LC' means scale -- and tell the plumber when you call. The code narrows the fault before anyone drives out, and it is the difference between a part carried on the van and a second visit.",
+    "Ask how old the unit is and when it was last descaled. In Dallas-Fort Worth, a tankless unit that has never been flushed and is more than two years old is very often simply scaled up: the heat exchanger is coated in mineral scale from hard water, and a descaling flush is the repair. If nobody in the house remembers a flush, start there.",
+    "Work out whether the problem is the unit or the demand on it. One shower going cold when the dishwasher starts, or lukewarm water only when two taps run together, usually means the unit is undersized for the household -- or that scale has narrowed the heat exchanger so it cannot keep up. A unit that is fine with one tap open and fails with two is telling you something different from a unit that never heats at all.",
+    "Use the 50 percent rule before agreeing to a big repair. If the repair costs more than half of a new installed unit, replace it -- especially if the unit is fifteen years or older or this is the second major repair in two years. A heat exchanger repair is the one that most often tips the balance.",
+    "Separate a leak at a connection from a leak in the heat exchanger. Water dripping from a valve, fitting or condensate line is usually repairable. Water leaking from the heat exchanger itself is serious, and on an older unit it usually ends the repair conversation. Know which one you have before you agree to anything."
+  ],
+  providerTitle: "What a provider may need to check",
+  providerItems: [
+    "The make and model from the label on the unit, and the error code on the display.",
+    "Whether the unit is gas or electric, and whether the gas valve is on or the breaker is tripped.",
+    "When the unit was installed and when it was last flushed or descaled -- and whether the house has a water softener.",
+    "Whether the problem hits every tap or just one, and whether it gets worse when a second fixture runs.",
+    "Where the unit sits -- garage wall, attic, outside -- and whether the venting and condensate drain are visible and clear."
+  ],
+  safetyTitle: "When DIY should stop",
+  safetyItems: [
+    "Stop if you smell gas. Leave the house, then call 911 and Atmos Energy at 1-866-322-8667 from outside. Do not keep trying to ignite a unit that smells of gas.",
+    "Stop if water is leaking onto electrical parts, the panel, or an outlet -- turn off power to the area only if you can do it safely from dry ground.",
+    "Do not open the gas valve compartment or adjust gas pressure yourself. Gas-side work belongs to a licensed professional.",
+    "Stop if the unit is making a new loud noise, the vent pipe is loose or disconnected, or exhaust smells are coming back into the house -- venting faults can bring combustion gases indoors.",
+    "Do not keep resetting a unit that locks out again and again. A repeated lockout is the unit protecting itself, and clearing the code without fixing the cause just repeats the failure."
+  ],
+  preventionTitle: "Preparation that can reduce future urgency",
+  preventionItems: [
+    "Descale once a year. DFW water is very hard -- 10 to 17 grains per gallon -- and scale is the most common cause of tankless failure here. Annual descaling is what gets a tankless unit to twenty years; a neglected one in hard water can fail in ten.",
+    "Know where the shutoffs are before a freeze: the cold-water inlet valve, the gas valve, and the breaker. The average first freeze in Dallas-Fort Worth comes around November 22, and a tankless unit's built-in freeze protection only works while it has power.",
+    "Keep the inlet filter clean and the area around an outdoor unit clear of leaves and debris, so airflow and venting stay unobstructed.",
+    "If the house has no water softener, ask the provider whether one makes sense for the unit -- softened water slows scale buildup, and scale is the whole DFW story with tankless heaters."
+  ],
+  extraFaqs: [
+    {
+      question: "How much does tankless water heater repair cost in Dallas-Fort Worth?",
+      answer:
+        "Published national ranges put most tankless repairs at $150 to $600, averaging around $325: a descaling flush at $150 to $300 and a flow sensor replacement at $200 to $400. A heat exchanger repair runs $600 to $1,200, and a full replacement $1,800 to $4,500 or more. Those are national ranges from published guides, not DFW quotes -- confirm the price with the matched provider before work starts, and ask whether diagnosis is included."
+    },
+    {
+      question: "Why does my tankless water heater go cold in the middle of a shower?",
+      answer:
+        "Usually the flow sensor is slow to respond, the unit is undersized for the demand, or scale has narrowed the heat exchanger. If it happens when a second fixture opens -- a tap, the dishwasher, the washing machine -- the unit may be undersized for the household. Sizing a tankless unit comes down to two numbers: how much hot water it can deliver at once, and how much it can heat that water by."
+    },
+    {
+      question: "How often should a tankless water heater be descaled in DFW?",
+      answer:
+        "Once a year. DFW water is very hard at 10 to 17 grains per gallon, and scale is the most common cause of tankless failure here. Annual descaling is what gets a tankless unit to twenty years."
+    },
+    {
+      question: "Can a tankless water heater freeze in Texas?",
+      answer:
+        "Yes -- and it has, most famously in February 2021. The heat exchanger holds very little water in thin walls, and when the power goes out the built-in freeze protection stops working, so the exchanger can crack. Keep power to the unit during a freeze if you can, know where the shutoff is, and if a long outage is coming, ask about draining the unit: the safe procedure is to shut off the cold water and gas, disconnect power, and open the hot and cold drain valves."
+    },
+    {
+      question: "Should I repair or replace my tankless water heater?",
+      answer:
+        "Repair it if the heat exchanger is intact and the fix is a part under $600 -- a sensor, an igniter, a flush. Replace it if the repair costs more than half of a new installed unit, if the unit is fifteen years or older, or if this is the second major repair in two years. The water-heater repair-or-replace calculator gives a starting estimate for the full job."
+    }
+  ],
+  extraLinks: [
+    { label: "Tankless water heater repair in DFW: what breaks, what it costs, and when to replace", href: "/blog/tankless-water-heater-repair-dallas-fort-worth" },
+    { label: "Emergency water heater repair in DFW", href: "/services/water-heater-emergency" },
+    { label: "Tankless water heater flush & descale in DFW hard water", href: "/blog/tankless-water-heater-flush-descale-dallas-hard-water" },
+    { label: "Tankless water heater in a DFW freeze: what to do when the power goes out", href: "/blog/tankless-water-heater-freeze-power-outage-dfw" },
+    { label: "Water heater repair or replace calculator", href: "/tools/water-heater-repair-or-replace-calculator" },
+    { label: "Emergency water heater in Dallas, TX", href: "/cities/dallas/water-heater-emergency" },
+    { label: "Emergency water heater in Fort Worth, TX", href: "/cities/fort-worth/water-heater-emergency" },
+    { label: "Emergency water heater in Plano, TX", href: "/cities/plano/water-heater-emergency" }
+  ]
+},
+
+  "toilet-leak-repair": {
+    decisionTitle: "How to decide what a toilet leak needs",
+    decisionIntro:
+      "A toilet leak is a where-is-the-water-going question, not an is-it-broken question. Work through these in order before anyone arrives -- the location of the water is the diagnosis, and it decides whether this is a ten-minute part swap or a floor repair.",
+    decisionItems: [
+      "Start with the dry test from our toilet-leak guide: dry everything around the toilet, flush once, and watch where water appears first. Water at the base after a flush points to the wax ring or flange. Water down the back points to the tank-to-bowl gasket. A drip at the wall valve means the supply line or shut-off valve. Water inside the bowl with no flush means a silent tank-to-bowl leak.",
+      "If the toilet refills on its own, do the dye test before you call: a few drops of food colouring in the tank, no flush for 10 to 15 minutes. Colour in the bowl means water is leaking past the flapper -- the most common silent leak in DFW, where very hard water and chlorine wear the rubber down.",
+      "A toilet that rocks when you push it gently has already broken its wax-ring seal. The wax ring is a one-time-use seal -- once compressed it does not spring back -- so every flush after that pushes water and waste into the subfloor. Stop using that toilet.",
+      "A stain on the ceiling below a bathroom, or a floor that feels soft or spongy near the base, means water is already through the floor. That is the line between a repair visit and an urgent one: call now, take a photo before you clean up, and do not keep flushing.",
+      "A cracked tank or bowl is not a repair. Porcelain under pressure can fail suddenly, so stop using the toilet and plan on replacing it. Do not patch it, and do not caulk around it."
+    ],
+    providerTitle: "What a provider may need to check",
+    providerItems: [
+      "Where the water appears, and whether it shows after a flush, after sitting unused, or all the time.",
+      "Whether the toilet refills on its own, and the result of the dye test if you ran one.",
+      "Whether the toilet rocks, and whether the floor around the base feels soft or the tiles have loosened.",
+      "The age of the toilet and whether it is the original fixture -- many DFW homes built in the 1970s, 80s and 90s still run their original toilets, and the older ones use 3.5 to 7 gallons per flush, so a leak on one of those wastes far more water than on a modern 1.28-gallon model.",
+      "Whether the flange under the toilet is corroded. Expansive clay soil under much of the Metroplex shifts the slab a little with every wet-dry cycle, and that movement rocks toilets and works flanges loose over the years.",
+      "Whether the supply line is the original braided line. It sits under constant pressure, and a line that has been weeping at the connection for weeks can split without warning and flood a bathroom floor in minutes."
+    ],
+    safetyTitle: "When DIY should stop",
+    safetyItems: [
+      "Stop if water is coming from the base or through the ceiling below -- every flush pushes more water into the floor, and the damage grows while you troubleshoot.",
+      "Stop if the toilet rocks or the floor feels soft. The subfloor may already be weakened, and standing on it or wrenching the toilet can make it worse.",
+      "Stop if you find a crack in the tank or the bowl. Do not try to seal it, and do not keep using the toilet.",
+      "Stop if the shut-off valve will not turn or starts leaking when you touch it. Shut off the main supply instead and leave the valve alone -- a seized valve in a 30-year-old bathroom breaks easily.",
+      "Stop if there is a sewage smell with the leak. That points past the toilet to the drain or the wax-ring seal failing the wrong way, and the water is not clean."
+    ],
+    preventionTitle: "Preparation that can reduce future urgency",
+    preventionItems: [
+      "Once a year, do the dye test on every toilet in the house. A silent flapper leak has no drip and no sound -- the water bill is usually the first sign, and by then it has been running for weeks.",
+      "Look at the water bill the way you look at the meter: a bill that climbs for no reason in a house where nothing changed is the earliest leak signal there is. A running toilet can waste about 200 gallons a day, according to EPA WaterSense -- enough to show up fast on a Dallas or Fort Worth water bill.",
+      "Know where the toilet shut-off valve is before you need it, and turn it once in a while so it does not seize. If it is stiff or corroded, have it replaced on a calm day, not during a leak.",
+      "If a toilet rocks even slightly, do not shim it and forget it. A rocking toilet breaks its wax-ring seal a little more with every use -- get it reset before the floor underneath is damaged.",
+      "When a toilet is replaced, keep the old one's age and flush volume in mind: a pre-1994 toilet uses 3.5 to 7 gallons per flush, and a WaterSense model uses 1.28 gallons or less, so the replacement pays for itself in water saved even before the next leak."
+    ],
+    extraFaqs: [
+      {
+        question: "How much water can a leaking toilet waste?",
+        answer:
+          "A running toilet can waste about 200 gallons of water a day, according to EPA WaterSense -- and a silent flapper leak runs day and night with no drip and no sound, so the water bill is usually the first sign. Toilets are also the largest single indoor water user in the average American home, at around 27 percent of indoor use, so a leak here moves the bill faster than a leak almost anywhere else. That is why a toilet that refills on its own is worth a call even when nothing looks wet."
+      },
+      {
+        question: "Can I still use a toilet that leaks at the base?",
+        answer:
+          "No. Water at the base after a flush means the wax-ring seal between the toilet and the floor has failed, and every flush pushes more water -- and waste -- under the floor where you cannot see it. Stop using that toilet, shut off its supply valve, and call a plumber. Our wax-ring guide explains the signs in detail, but the short version is: water returning after a flush, a rocking toilet, or a sewage smell means the seal is gone."
+      },
+      {
+        question: "How do I know if the leak is the flapper or something worse?",
+        answer:
+          "Run the dye test: food colouring in the tank, no flush for 10 to 15 minutes. Colour in the bowl means the flapper is leaking tank water into the bowl -- the most common cause, and a straightforward repair. If the dye test is clear but water still appears, the leak is somewhere else: the supply line, the shut-off valve, the tank-to-bowl gasket, the wax ring, or a crack. Our toilet-leak guide walks through all five locations so you can tell the plumber exactly where the water shows."
+      },
+      {
+        question: "Is a toilet leak an emergency, or can it wait until morning?",
+        answer:
+          "It depends on where the water is going. Water from the base, a soft floor, water through the ceiling below, or a supply line that is actively spraying cannot wait -- shut off the toilet valve (or the main supply if the valve will not turn) and call now. A silent flapper leak or a slow drip at the valve can usually wait until morning, but do not leave it for the week: a running toilet wastes about 200 gallons a day, and a weeping supply line can split without warning."
+      },
+      {
+        question: "Will the plumber need to replace the whole toilet?",
+        answer:
+          "Usually not. Most toilet leaks are a single failed part -- a flapper, a fill valve, a supply line, a tank-to-bowl gasket, or a wax ring -- and the repair is that part plus a reset of the toilet. Replacement is the answer when the tank or bowl is cracked, when the porcelain is damaged, or when the toilet is an original 1970s-90s fixture using 3.5 to 7 gallons per flush and the owner would rather put the repair money toward a modern 1.28-gallon model. The provider should name the failed part before quoting anything."
+      },
+      {
+        question: "What should I do before the plumber arrives?",
+        answer:
+          "Shut off the toilet supply valve by turning it clockwise, flush once to empty the tank and bowl, and soak up any standing water. Take a photo of where the water appears before you clean up -- it helps the provider and it helps your records if there is floor damage. Clear a path to the toilet and to the main water shut-off, and note the toilet's age and whether it is the original fixture. If the valve will not turn, shut off the main supply instead and say so when you call."
+      }
+    ],
+    extraLinks: [
+      { label: "Plumber for Toilet Leak in Dallas-Fort Worth: Where It Is Leaking, What It Means, and When It Cannot Wait", href: "/blog/plumber-for-toilet-leak-dallas-fort-worth" },
+      { label: "Toilet Leaking at Base: Wax Ring Failure Signs", href: "/blog/toilet-leaking-at-base-wax-ring-failure-signs-dallas" },
+      { label: "Toilet Running Constantly and Won't Stop Running", href: "/blog/toilet-running-constantly-dallas-wont-stop-running" },
+      { label: "Toilet Overflow Emergency in Dallas-Fort Worth", href: "/services/toilet-overflow-emergency" },
+      { label: "Emergency Plumber in Dallas, TX", href: "/cities/dallas" },
+      { label: "Emergency Plumber in Fort Worth, TX", href: "/cities/fort-worth" },
+      { label: "Emergency Plumber in Arlington, TX", href: "/cities/arlington" }
+    ]
   }
 };
