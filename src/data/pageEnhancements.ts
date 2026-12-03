@@ -8213,6 +8213,57 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       { label: "DFW water hardness by city: what it does to your water heater", href: "/blog/dfw-water-hardness-by-city-what-it-does-to-your-water-heater" }
     ]
   },
+  "emergency-water-heater-repair-dallas-fort-worth": {
+    checklistTitle: "What to check before you agree to an emergency water heater repair",
+    checklistIntro:
+      "Five minutes of checks can save you a visit -- and a repair you do not need. Work through these in order.",
+    checklistItems: [
+      "Check the breaker on an electric heater -- if it has tripped, reset it once. If it trips again immediately, stop and call a plumber; something is shorting.",
+      "On a gas heater, make sure the gas valve to the unit is open and other gas appliances are working -- if nothing gas in the house works, the problem is the supply, not the heater.",
+      "Check the thermostat setting -- it should be around 120°F. A thermostat knocked down to a low setting is a real cause of lukewarm water.",
+      "Look through the pilot sight glass on a gas heater. No flame and no gas smell means the pilot is out; follow the relighting instructions on the unit's label exactly once. If you smell gas at any point, stop and leave.",
+      "Water from a fitting, drain valve, or relief valve discharge line can often be repaired -- water coming from the tank body itself cannot, and a corroded tank will not improve.",
+      "Ask whether the plumber is licensed by the Texas State Board of Plumbing Examiners, what the price is before work starts, and what warranty comes with the repair -- and verify the license yourself."
+    ],
+    proofTitle: "Why DFW water heaters fail faster than most",
+    proofItems: [
+      "Dallas-Fort Worth water is very hard at 10 to 17 grains per gallon in cities including Frisco, McKinney, Rockwall, and Forney -- hard water leaves mineral scale inside a tank and inside a tankless heat exchanger.",
+      "A water heater in DFW that has never been flushed is living on borrowed time -- an annual flush is the single highest-value maintenance step here, and it is the one most people skip.",
+      "The anode rod matters more here than in soft-water cities: it corrodes so the tank does not, and on DFW water it can be gone in a few years. If your tank is over six years old and no one has checked the anode, ask about it.",
+      "A conventional tank typically runs eight to twelve years in DFW, shifted by water quality and maintenance; a tankless unit lasts twenty years or more with regular descaling, and can fail in ten if it is never descaled on DFW water.",
+      "Published national ranges put most tank water heater repairs in the low hundreds of dollars, with the part and the access driving the number; tankless repairs run higher because the parts cost more. Those are national figures, not DFW prices -- an after-hours call costs more than a daytime one.",
+      "If you smell gas, leave the house and call 911 and Atmos Energy at 1-866-322-8667 from outside -- do not keep trying to relight a pilot that keeps going out, and do not use the phone inside."
+    ],
+    extraFaqs: [
+      {
+        question: "What should I check before I call a plumber for a water heater repair?",
+        answer:
+          "The breaker on an electric heater, the gas valve on a gas heater, the thermostat setting (around 120°F), the pilot window, and the relief valve discharge. Those five checks take five minutes and explain a surprising number of 'broken' heaters."
+      },
+      {
+        question: "How do I know if my water heater needs replacing instead of a repair?",
+        answer:
+          "Use the 50 percent rule: if the repair costs more than half of a new installed unit, replace it. Replace it outright if the tank is leaking, the unit is fifteen years or older, parts are discontinued, or you are facing a second major repair inside two years."
+      },
+      {
+        question: "Why does my water heater run out of hot water so fast?",
+        answer:
+          "Usually sediment or a failed heating element. Sediment takes up tank capacity, and if one of the two elements has failed only the top half of the tank is heating. Both are common on DFW's very hard water."
+      },
+      {
+        question: "What does a water heater repair visit look like?",
+        answer:
+          "The plumber confirms the symptom, checks the energy supply and the thermostat, tests the parts that fail most often, and then quotes the repair before doing it. You should get the price before any work starts, in writing, with the part and the labour separated if you ask."
+      }
+    ],
+    extraLinks: [
+      { label: "Water heater emergency service", href: "/services/water-heater-emergency" },
+      { label: "Water heater not heating: what to check", href: "/services/water-heater-not-heating" },
+      { label: "Water heater repair-or-replace calculator", href: "/tools/water-heater-repair-or-replace-calculator" },
+      { label: "Water heater age lookup", href: "/tools/water-heater-age-lookup" },
+      { label: "DFW water hardness by city: what it does to your water heater", href: "/blog/dfw-water-hardness-by-city-what-it-does-to-your-water-heater" }
+    ]
+  },
   ...blogEnhancementsBatchC,
 };
 

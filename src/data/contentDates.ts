@@ -42,6 +42,7 @@ export const contentPublished: Record<string, string> = {
   "/blog/emergency-plumbing-in-arlington-tx-night-and-weekend-issues": "2026-08-05",
   "/blog/emergency-plumbing-mckinney-tx-what-homeowners-should-know": "2026-08-05",
   "/blog/emergency-sewer-help-in-garland-signs-and-next-steps": "2026-07-11",
+  "/blog/emergency-water-heater-repair-dallas-fort-worth": "2026-12-03",
   "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze": "2026-08-05",
   "/blog/garbage-disposal-humming-not-turning-what-it-means": "2026-07-25",
   "/blog/garbage-disposal-jammed-reset-button-dallas-fort-worth": "2026-11-21",
