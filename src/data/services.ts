@@ -375,8 +375,59 @@ export const services: Service[] = [
     costDiscussion: "Sewer line repair cost depends on method, length and depth: a typical DFW residential lateral is 40 to 60 feet from the house to the city main. Published Texas ranges put full replacement at $3,800 to $13,500 at $60 to $180 per foot, with a camera inspection at roughly $150 to $400. Compare quotes line by line -- inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check.",
     costFactors: ["repair method -- spot, lining, bursting or trench", "line length and depth", "access and cleanout", "restoration of yard, driveway or patio", "permits"],
     faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?"]
-  }
+  },
 
+  // Week 1 (2026-12-03): tankless-only transactional hub. No city combos exist
+  // for this slug yet (the 10x34 grid is unchanged).
+{
+  slug: "tankless-water-heater-repair",
+  name: "tankless water heater repair",
+  categorySlug: "emergency-plumbing",
+  shortAnswer: "A tankless water heater that gives you lukewarm water, an error code, or no hot water at all in Dallas-Fort Worth usually has one of a short list of problems -- scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault. Most of them are repairable, and the first step is working out which one you have before anyone quotes a replacement.",
+  // Week 1 (2026-12-03): tankless-only transactional hub, commercial intent.
+  // "tankless water heater repair" 18,100/mo, KD 12%. Differentiated from
+  // water-heater-emergency (leak / no-hot-water emergency, call-now intent)
+  // and water-heater-not-heating (troubleshooting angle) -- this page is the
+  // repair-vs-replace decision for tankless units, with the DFW scale story.
+  // Informational sibling: /blog/tankless-water-heater-repair-dallas-fort-worth.
+  seoTitle: "Tankless Water Heater Repair in DFW",
+  seoH1: "Tankless Water Heater Repair in Dallas-Fort Worth",
+  seoDescription:
+    "Tankless water heater repair in Dallas-Fort Worth: error codes, scale buildup, no hot water or lukewarm showers -- what to check and when to call a plumber.",
+  cityHeading: "Tankless Water Heater Repair in {city}, TX",
+  urgency: "Medium",
+  symptoms: ["no hot water", "lukewarm water", "error code on display", "hot then cold water", "water leaking from unit"],
+  steps: ["Write down the error code exactly as shown on the display.", "Check the breaker is on and the gas valve is open.", "Check the shutoff valves to the unit are fully open.", "Call for tankless water heater help and share the code."],
+  callPrep: ["Make and model from the unit label.", "Error code on the display.", "Gas or electric, and unit age.", "When the unit was last flushed or descaled.", "Whether every tap is affected or just one."],
+  commonCauses: ["scale buildup in the heat exchanger", "failed flow sensor", "failed igniter or flame sensor", "error-code lockout", "venting trouble"],
+  mistakesToAvoid: ["Do not keep resetting a unit that locks out repeatedly.", "Do not ignore an error code and hope it clears.", "Do not relight gas if you smell gas.", "Do not assume a scaled-up unit needs replacing."],
+  costDiscussion: "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger -- and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included.",
+  costFactors: ["repair versus replacement", "heat exchanger condition", "parts needed", "unit age", "access and venting"],
+  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?"]
+},
+
+  // Week 1 (2026-12-03): plumber-for-toilet-leak service page. No city combos
+  // exist for this slug yet (the 10x34 grid is unchanged).
+{
+  slug: "toilet-leak-repair",
+  name: "plumber for toilet leak",
+  categorySlug: "emergency-plumbing",
+  shortAnswer: "A plumber for a toilet leak in Dallas-Fort Worth finds where the water is going -- a worn flapper leaking tank water into the bowl, a weeping supply line or shut-off valve, a failed tank-to-bowl gasket, a broken wax-ring seal at the base, or a cracked tank or bowl -- then stops it before it ruins the floor or runs up the water bill. Shut off the toilet supply valve, soak up standing water, and call if water is coming from the base, the floor feels soft, or water is showing through the ceiling below.",
+  seoTitle: "Plumber for Toilet Leak in DFW",
+  seoDescription:
+    "Toilet leaking in Dallas-Fort Worth? A plumber for toilet leak repair finds the source -- flapper, supply line, wax ring or crack -- and stops the waste fast.",
+  seoH1: "Plumber for Toilet Leak in Dallas-Fort Worth",
+  cityHeading: "Plumber for Toilet Leak in {city}, TX",
+  urgency: "Medium",
+  symptoms: ["toilet refills on its own", "water pooling at the base", "damp floor or soft spot near the toilet", "water stain on the ceiling below a bathroom", "water bill climbing for no reason", "hissing or faint running-water sound"],
+  steps: ["Turn the toilet supply valve clockwise to shut the water off.", "Flush once to empty the tank and bowl.", "Soak up standing water and get air moving across the floor.", "Take a photo of where the water appears before you clean up.", "Stop using that toilet if water comes from the base or the floor feels soft.", "Call for toilet leak repair and describe where the water shows."],
+  callPrep: ["Where the water appears -- base, back, supply valve, or inside the bowl.", "Whether the toilet refills on its own without being flushed.", "Whether the toilet rocks when you push it gently.", "Toilet age and whether it is the original fixture.", "Whether the ceiling below the bathroom shows a stain.", "Whether other fixtures are leaking too, or only this toilet."],
+  commonCauses: ["worn flapper leaking tank water into the bowl", "failed fill valve that never fully shuts off", "braided supply line or shut-off valve weeping at the connection", "wax ring seal broken by a rocking toilet", "corroded flange giving the bolts nothing to hold", "cracked tank or bowl", "hard-water scale and chlorine wearing rubber seals"],
+  mistakesToAvoid: ["Do not keep using a toilet that leaks at the base -- every flush pushes more water under the floor.", "Do not caulk around the base to hide the water -- it traps it under the floor instead.", "Do not ignore a toilet that refills on its own -- that is a silent leak running day and night.", "Do not patch a cracked tank or bowl -- porcelain under pressure can fail suddenly.", "Do not overtighten the supply valve or tank bolts -- cracked porcelain and stripped threads follow."],
+  costDiscussion: "Toilet leak repair cost depends on which part failed and how much water has already reached the floor. A flapper, fill valve, supply line or wax ring is usually a contained repair; a corroded flange, a cracked fixture, or subfloor damage changes the scope and the price. Ask the provider to name the failed part and to separate the repair price from any flooring or drywall work before authorising anything.",
+  costFactors: ["which part failed -- flapper, fill valve, supply line, gasket, wax ring, flange or fixture", "whether the toilet needs resetting or replacing", "floor or ceiling damage already done by the leak", "toilet age and parts availability", "access -- upstairs bathroom versus ground floor", "after-hours timing"],
+  faqSeed: ["How much water can a leaking toilet waste?", "Can I still use a toilet that leaks at the base?"]
+}
 ];
 
 export const featuredServices = services.slice(0, 6);

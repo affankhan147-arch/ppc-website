@@ -105,6 +105,11 @@ const nextConfig = {
         destination: '/services/24-hour-emergency-plumber',
         permanent: true,
       },
+      {
+        source: '/services/emergency-plumbing',
+        destination: '/services/24-hour-emergency-plumber',
+        permanent: true,
+      },
       // Task208 (2026-10-08): consolidate the three "emergency plumber cost" pages that were
       // splitting the same GSC queries into the one with the real DFW price table.
       {

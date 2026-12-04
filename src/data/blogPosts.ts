@@ -815,7 +815,7 @@ export const plumberForToiletLeakDallasFortWorthPost: BlogPost = {
   title: "Plumber for Toilet Leak in Dallas-Fort Worth: Where It Is Leaking, What It Means, and When It Cannot Wait",
   directAnswer: "A toilet leaks from one of five places: the tank into the bowl, the supply line or shut-off valve, the gasket between the tank and the bowl, the wax ring seal at the base, or a crack in the porcelain. Dry everything, flush once, and watch where water appears -- water from the base, a soft floor, or water through the ceiling below means stop using that toilet and call a plumber.",
   category: "Drain and sewer guidance",
-  relatedServiceSlug: "toilet-overflow-emergency"
+  relatedServiceSlug: "toilet-leak-repair"
 };
 
 blogPosts.push(plumberForToiletLeakDallasFortWorthPost);
@@ -835,7 +835,7 @@ export const tanklessWaterHeaterRepairDallasFortWorthPost: BlogPost = {
   title: "Tankless Water Heater Repair in Dallas-Fort Worth: What Breaks, What It Costs, and When to Replace",
   directAnswer: "Most tankless water heater repairs in Dallas-Fort Worth come down to scale buildup in the heat exchanger, a failed flow sensor, a failed igniter or flame sensor, an error-code lockout, or venting trouble. Scale is the DFW story: the water here is very hard, and a tankless unit that has never been descaled will usually tell you about it with lukewarm water and an error code -- descale once a year.",
   category: "Emergency steps",
-  relatedServiceSlug: "water-heater-emergency"
+  relatedServiceSlug: "tankless-water-heater-repair"
 };
 
 blogPosts.push(tanklessWaterHeaterRepairDallasFortWorthPost);
