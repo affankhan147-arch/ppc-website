@@ -7,7 +7,7 @@ import { titleCase } from "@/lib/format";
 import { TrackedLink } from "@/components/TrackedLink";
 import { CookiePreferencesLink } from "@/components/CookieConsent";
 
-export function Footer() {
+export function Footer({ isEEARegion = false }: { isEEARegion?: boolean }) {
   return (
     <footer className="border-t border-rule bg-paper text-ink">
       <div className="mx-auto max-w-7xl px-4 py-14">
@@ -68,7 +68,7 @@ export function Footer() {
               <TrackedLink href="/partners" className="hover:text-accent" eventName="referral_partner_route_click" ctaLocation="footer-referral-partner-link" pageType="footer">
                 Become a referral partner
               </TrackedLink>
-              <CookiePreferencesLink className="text-left hover:text-accent" />
+              <CookiePreferencesLink className="text-left hover:text-accent" isEEARegion={isEEARegion} />
             </div>
           </div>
         </div>
