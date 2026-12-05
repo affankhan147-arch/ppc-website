@@ -56,6 +56,7 @@ import { sinkShowerBatch3CityServiceEnhancements } from "./cityServiceEnhancemen
 import { commercialBatch3CityServiceEnhancements } from "./cityServiceEnhancementsCommercialBatch3";
 import { sameDayBatch3ACityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3A";
 import { sameDayBatch3BCityServiceEnhancements } from "./cityServiceEnhancementsSameDayBatch3B";
+import { fix3Dec5CityServiceEnhancements } from "./cityServiceEnhancementsFix3Dec5";
 import { serviceEnhancementsBatchCML } from "./serviceEnhancementsBatchCML";
 import { blogEnhancementsBatchC } from "./blogEnhancementsBatchC";
 import { blogComboLinksBatchCML } from "./blogEnhancementsBatchCML";
@@ -1166,6 +1167,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
   ...commercialBatch3CityServiceEnhancements,
   ...sameDayBatch3ACityServiceEnhancements,
   ...sameDayBatch3BCityServiceEnhancements,
+  ...fix3Dec5CityServiceEnhancements,
   "dallas/emergency-drain-cleaning": {
     decisionTitle: "Dallas drain backup decision guide",
     decisionIntro:
@@ -1430,9 +1432,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       { label: "Drain cleaning cost in DFW", href: "/cost-guides/drain-cleaning-cost-dfw" }
     ]
   },
-"plano/24-hour-emergency-plumber": {
-    decisionTitle: "Plano emergency plumbing decision guide",
-    decisionIntro: "West Plano's 1990s-2000s growth brought tankless water heaters and PEX manifold systems, while East and Central Plano's older 1970s-80s homes still commonly run traditional copper and galvanized lines.",
+  "plano/24-hour-emergency-plumber": {
+    decisionTitle: "24 hour plumber in Plano: East Plano or West Plano?",
+    decisionIntro:
+      "A call for a 24 hour plumber in Plano at 2 a.m. is answered faster when the provider knows which side of the city the home sits on, because Plano's plumbing splits by side. East and Central Plano's original 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years, while West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Plano's median home was built in 1993, right inside the 1978-1995 polybutylene pipe era, so the age of the house is the first thing a provider wants to know: homes from that era may have gray polybutylene supply pipe, which tends to fail at fittings. In older East and Central Plano, mature trees near Downtown Plano also push roots into older sewer laterals, and North Texas clay soil shrinks and swells with the weather and can shift older sewer pipe. Plano water tests in the 9-13 grains-per-gallon Hard to Very Hard range, so scale adds wear to both generations. At night the practical questions are the same as by day, only more urgent: whether water is still moving, whether the main shutoff closes, and whether the failure is a sudden rupture or a worsening pinhole leak.",
     decisionItems: [
       "Mention whether your home is in West Plano's newer construction or East/Central Plano's older neighborhoods, since plumbing systems differ significantly.",
       "Describe your water heater type (tankless vs. tank) if that's related to the emergency.",
@@ -1443,7 +1446,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     providerItems: [
       "Tankless water heater or PEX manifold condition in newer West Plano homes.",
       "Traditional copper or galvanized line condition in older East/Central Plano homes.",
-      "Whether the home's plumbing system matches its construction era.",
+      "Whether the home's plumbing system matches its construction era, including possible polybutylene pipe in 1978-1995 homes.",
       "Water pressure, which affects both older and newer systems differently."
     ],
     safetyTitle: "When to treat it as urgent in Plano",
@@ -1460,7 +1463,21 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       "Know which plumbing generation your home has when requesting service for faster diagnosis."
     ],
     extraFaqs: [
-      { question: "Does Plano's plumbing differ between older and newer neighborhoods?", answer: "Yes. West Plano's 1990s-2000s growth commonly includes tankless water heaters and PEX manifold systems, while East and Central Plano's older 1970s-80s homes more often have traditional copper and galvanized lines." }
+      {
+        question: "Does Plano's plumbing differ between older and newer neighborhoods?",
+        answer:
+          "Yes. West Plano's 1990s-2000s growth commonly includes tankless water heaters and PEX manifold systems, while East and Central Plano's older 1970s-80s homes more often have traditional copper and galvanized lines."
+      },
+      {
+        question: "My Plano home was built in the early 1990s. Does that matter on a 2 a.m. call?",
+        answer:
+          "It can. Plano's median home was built in 1993, inside the 1978-1995 polybutylene pipe era, so a home from that period may have gray polybutylene supply pipe, which tends to fail at fittings. Mentioning the build year helps the provider check for it first."
+      },
+      {
+        question: "What should I tell the provider on a late-night Plano call?",
+        answer:
+          "Whether the home is in West Plano's newer construction or East or Central Plano's older neighborhoods, whether the failure is a sudden rupture or a worsening pinhole leak, and whether water is still moving. Those facts decide how fast the provider can act and what to check first."
+      }
     ],
     extraLinks: [
       { label: "Plano service area", href: "/cities/plano" },
@@ -1604,9 +1621,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
     ]
   },
-  "irving/24-hour-emergency-plumber": {
-    decisionTitle: "Irving emergency plumbing decision guide",
-    decisionIntro: "Irving spans older neighborhoods near the original Las Colinas development with aging copper supply lines, alongside newer high-density multi-family and townhome construction closer to DFW Airport with more complex shared-line coordination.",
+    "irving/24-hour-emergency-plumber": {
+    decisionTitle: "24 hour plumber in Irving: older home or shared-line building?",
+    decisionIntro:
+      "A call for a 24 hour plumber in Irving at 2 a.m. is answered faster when the provider knows which Irving the property belongs to, because the city holds two very different plumbing layouts side by side. Older neighborhoods near the original Las Colinas development run aging copper supply lines in single-family homes with independent waste lines, so a late-night leak there is a single-home problem and the cause is more often corrosion or a freeze-split pipe. Newer high-density multi-family and townhome construction closer to DFW Airport runs more complex shared-line systems, so the same symptom there can affect a neighboring unit and may need HOA or property management coordination before work starts. Irving's central position between Dallas and Fort Worth near DFW Airport generally supports good after-hours coverage, but shared-line properties may need extra lead time to coordinate access. The practical questions at night are the same as by day, only more urgent: whether water is still moving, whether the main shutoff closes, and whether other units may be affected.",
     decisionItems: [
       "Mention if your property is in an older Las Colinas-area home or a newer multi-family/townhome property.",
       "For multi-family or townhome properties, note whether other units may be affected, since shared lines add coordination complexity.",
@@ -1615,7 +1633,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     ],
     providerTitle: "What an Irving provider may check",
     providerItems: [
-      "Aging copper condition in older Las Colinas-area homes.",
+      "Aging copper condition in older Las Colinas-area homes, and whether discolored water preceded the failure.",
       "Shared-line configuration in newer multi-family and townhome construction.",
       "Whether HOA or property management coordination is needed before work begins.",
       "Access considerations unique to airport-corridor high-density development."
@@ -1634,7 +1652,21 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       "Keep property management contact details ready for shared-line emergencies."
     ],
     extraFaqs: [
-      { question: "Does Irving's plumbing situation differ between older and newer properties?", answer: "Yes. Older homes near the original Las Colinas development often have aging copper supply lines, while newer multi-family and townhome construction closer to DFW Airport involves more shared-line and HOA-coordination complexity." }
+      {
+        question: "Does Irving's plumbing situation differ between older and newer properties?",
+        answer:
+          "Yes. Older homes near the original Las Colinas development often have aging copper supply lines, while newer multi-family and townhome construction closer to DFW Airport involves more shared-line and HOA-coordination complexity."
+      },
+      {
+        question: "Can a 24 hour plumber in Irving help at 2 a.m. in a shared-line building?",
+        answer:
+          "Yes, but access can take longer: in a newer multi-family or townhome building near the DFW Airport corridor, shared lines may need HOA or property management authorization before work starts on common areas. Shut off water at the fixture or main valve first, then call, and mention the building type so the provider can plan access."
+      },
+      {
+        question: "What should I tell the provider on a late-night Irving call?",
+        answer:
+          "Whether the property is an older Las Colinas-area home or a newer multi-family or townhome unit, whether other units may be affected, whether the shutoff is accessible, and whether water is still moving. Those four facts decide how fast the provider can act."
+      }
     ],
     extraLinks: [
       { label: "Irving service area", href: "/cities/irving" },
@@ -1832,9 +1864,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       { label: "Drain cleaning cost in DFW", href: "/cost-guides/drain-cleaning-cost-dfw" }
     ]
   },
-  "mckinney/24-hour-emergency-plumber": {
-    decisionTitle: "McKinney emergency plumbing decision guide",
-    decisionIntro: "McKinney combines a historic downtown core with older homes and rapid 2000s-2020s suburban growth similar to Frisco, so pipe age and material vary significantly by neighborhood.",
+    "mckinney/24-hour-emergency-plumber": {
+    decisionTitle: "24 hour plumber in McKinney: downtown or new subdivision?",
+    decisionIntro:
+      "A call for a 24 hour plumber in McKinney at 2 a.m. is answered faster when the provider knows which McKinney the home belongs to, because the city's plumbing splits between its historic downtown and its rapidly developed outer subdivisions. Older downtown homes run original supply lines and sewer laterals that face more root-intrusion risk from mature trees than the newer PVC lines common in the outer subdivisions, while the 2000s-2020s growth areas run PEX, where a fitting failure or new-construction settling is the likelier cause. McKinney water tests in the 10-14 grains-per-gallon Very Hard range, so mineral scale builds inside tank water heaters faster here than in much of DFW, which matters when a late-night call turns out to be a water heater failure rather than a burst pipe. At night the practical questions are the same as by day, only more urgent: whether water is still moving, whether the main shutoff closes, and whether the problem followed a freeze, a storm, or a slow decline. Newer subdivision homes may still be under builder warranty, so keeping warranty details available helps if the problem turns out to be a construction or fitting issue.",
     decisionItems: [
       "Mention whether your home is in historic downtown McKinney or a newer suburban subdivision, since plumbing age differs significantly.",
       "For older downtown homes, note if original supply lines are still in service.",
@@ -1843,10 +1876,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     ],
     providerTitle: "What a McKinney provider may check",
     providerItems: [
-      "Original supply line age and material in historic downtown homes.",
+      "Original supply line age and material in historic downtown homes, and root intrusion from mature trees near older laterals.",
       "PEX and modern fitting condition in newer suburban construction.",
       "Whether the property's age matches typical issues for that construction era.",
-      "Access considerations that differ between historic and newer neighborhoods."
+      "Water heater age and scale buildup, since McKinney's very hard water shortens tank life."
     ],
     safetyTitle: "When to treat it as urgent in McKinney",
     safetyItems: [
@@ -1862,7 +1895,21 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
       "Know whether your home is in the historic core or newer growth area when requesting service."
     ],
     extraFaqs: [
-      { question: "Does McKinney's mix of old and new construction affect emergency plumbing service?", answer: "Yes. McKinney combines a historic downtown core with older homes and rapid modern suburban growth, so pipe age and material can vary significantly depending on which part of the city your property is in." }
+      {
+        question: "Does McKinney's mix of old and new construction affect emergency plumbing service?",
+        answer:
+          "Yes. McKinney combines a historic downtown core with older homes and rapid modern suburban growth, so pipe age and material can vary significantly depending on which part of the city your property is in."
+      },
+      {
+        question: "Why does my McKinney water heater keep failing?",
+        answer:
+          "McKinney water tests in the 10-14 grains-per-gallon Very Hard range, so mineral scale builds inside tank water heaters faster here than in much of DFW. Mentioning the water heater's age when you call helps the provider tell a scale failure apart from a burst pipe or a fitting failure."
+      },
+      {
+        question: "What should I tell the provider on a late-night McKinney call?",
+        answer:
+          "Whether the home is in historic downtown McKinney or a newer outer subdivision, whether water is still moving, whether the main shutoff closes, and whether the problem followed a freeze or came on gradually. Those facts decide how fast the provider can act and what to check first."
+      }
     ],
     extraLinks: [
       { label: "McKinney service area", href: "/cities/mckinney" },
