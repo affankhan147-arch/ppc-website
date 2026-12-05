@@ -83,7 +83,7 @@ export default function PrivacyPage() {
         </p>
 
         <h2 className={h2}>Cookies and analytics</h2>
-        <p>When you first visit this site, a banner asks whether you want to allow analytics cookies. If you choose &ldquo;Accept,&rdquo; we load Google Analytics to understand how visitors use the site (pages viewed, general location, device type) so we can improve it. If you choose &ldquo;Decline,&rdquo; Google Analytics is not loaded and no analytics cookies are set. Advertising cookies are covered in the section below.</p>
+        <p>When you first visit this site (outside Europe, the UK and Switzerland), a banner asks whether you want to allow analytics cookies. Visitors in Europe, the UK and Switzerland see Google&apos;s consent message instead — see &lsquo;Advertising cookies&rsquo; below. If you choose &ldquo;Accept,&rdquo; we load Google Analytics to understand how visitors use the site (pages viewed, general location, device type) so we can improve it. If you choose &ldquo;Decline,&rdquo; Google Analytics is not loaded and no analytics cookies are set. Advertising cookies are covered in the section below.</p>
         <p>You can change your choice at any time using the &ldquo;Cookie preferences&rdquo; link in the footer of any page, which re-opens the banner.</p>
 
         <h2 className={h2}>Advertising cookies</h2>
@@ -101,6 +101,15 @@ export default function PrivacyPage() {
           This site shows ads from Google AdSense. The AdSense script loads on our pages (except error pages), so advertising
           cookies may be set even if you decline analytics cookies — the two are separate. The cookie banner mentions
           advertising cookies for this reason; declining analytics only stops Google Analytics.
+        </p>
+        <p>
+          <strong className="text-ink">Consent for visitors in Europe, the UK and Switzerland.</strong> If you visit this
+          site from the European Economic Area, the United Kingdom or Switzerland, you will see a consent message from Google
+          (Funding Choices) asking whether you consent to personalised advertising. That message is Google&apos;s certified
+          consent tool: your choice there controls whether Google and its advertising partners may use cookies for personalised
+          ads. You can change that choice at any time using the &ldquo;Cookie preferences&rdquo; link in the footer, which
+          re-opens Google&apos;s consent message. Visitors elsewhere see our own cookie banner instead, as described in
+          &ldquo;Cookies and analytics&rdquo; above.
         </p>
 
         <h2 className={h2}>Your choices</h2>

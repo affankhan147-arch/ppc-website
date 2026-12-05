@@ -14,7 +14,7 @@ function readStoredConsent(): Consent {
   return stored === "accepted" || stored === "declined" ? stored : null;
 }
 
-export function CookieConsent({ gaId }: { gaId: string }) {
+export function CookieConsent({ gaId, isEEARegion = false }: { gaId: string; isEEARegion?: boolean }) {
   const [consent, setConsent] = useState<Consent>(null);
   const [ready, setReady] = useState(false);
 
@@ -28,6 +28,13 @@ export function CookieConsent({ gaId }: { gaId: string }) {
     window.addEventListener(COOKIE_CONSENT_EVENT, handleReset);
     return () => window.removeEventListener(COOKIE_CONSENT_EVENT, handleReset);
   }, []);
+
+  // Fix 4 (W1): visitors in the EEA / UK / Switzerland see Google's Funding
+  // Choices message instead. The custom banner renders nothing for them —
+  // no banner, no GA gating. Funding Choices + Consent Mode own the decision.
+  // Non-EEA visitors (or a missing/unparseable region) get the banner as
+  // today (fail-open).
+  if (isEEARegion) return null;
 
   function choose(value: "accepted" | "declined") {
     window.localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, value);
@@ -96,12 +103,30 @@ export function CookieConsent({ gaId }: { gaId: string }) {
   );
 }
 
-export function CookiePreferencesLink({ className }: { className?: string }) {
+export function CookiePreferencesLink({
+  className,
+  isEEARegion = false,
+}: {
+  className?: string;
+  isEEARegion?: boolean;
+}) {
   return (
     <button
       type="button"
       onClick={() => {
         if (typeof window === "undefined") return;
+        // Fix 4 (W2): EEA/UK/CH visitors re-open Google's Funding Choices
+        // message instead of the custom banner. Falls back to the current
+        // behaviour if googlefc is absent. Non-EEA behaviour unchanged.
+        if (isEEARegion) {
+          const w = window as unknown as {
+            googlefc?: { showRevocationMessage?: () => void };
+          };
+          if (typeof w.googlefc?.showRevocationMessage === "function") {
+            w.googlefc.showRevocationMessage();
+            return;
+          }
+        }
         window.localStorage.removeItem(COOKIE_CONSENT_STORAGE_KEY);
         window.dispatchEvent(new Event(COOKIE_CONSENT_EVENT));
       }}
