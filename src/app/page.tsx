@@ -73,10 +73,12 @@ const cityEmergencyLinks = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Emergency Plumber in Dallas-Fort Worth: 24/7 Help",
-  // Batch C-ML (priority update, 2026-12-02): snippet rewritten to earn the
-  // click -- phone number and no-form promise up front, same honest claims.
-  description: truncateForMeta("Call 1 844-397-8298 — emergency plumber in Dallas-Fort Worth for burst pipes, sewer backups, drain cleaning and water heater leaks. No form to fill in."),
+  // Batch #1 (7 Dec 2026): homepage de-optimised for the head terms -- the
+  // 24-hour service page owns "24 hour plumber" / "emergency plumber".
+  // Homepage keeps brand + broad DFW positioning; it passes equity to the
+  // service page through the services grid instead of competing with it.
+  title: "Plumbing Hands: Plumbing Help Across Dallas-Fort Worth",
+  description: truncateForMeta("Call 1 844-397-8298 — Plumbing Hands connects Dallas-Fort Worth homeowners with local plumbers for leaks, burst pipes, sewer backups and drain cleaning."),
   path: "/"
 });
 
@@ -94,7 +96,7 @@ export default function HomePage() {
       <JsonLd data={[
         // PH-S-F01: referral wording — Plumbing Hands connects the caller with
         // a local provider; it is not itself the plumber doing the work.
-        webPageSchema("/", "24/7 Emergency Plumber in Dallas-Fort Worth", "Call Plumbing Hands to request emergency plumbing help across Dallas-Fort Worth — we connect you with a local provider for drain, sewer, pipe, toilet, leak, and water-heater problems, day or night."),
+        webPageSchema("/", "Plumbing Help Across Dallas-Fort Worth", "Call Plumbing Hands to request plumbing help across Dallas-Fort Worth — we connect you with a local provider for drain, sewer, pipe, toilet, leak, and water-heater problems, day or night."),
         // PH-S-F09: no single-item home breadcrumb.
         faqSchema(faqs)
       ]} />
@@ -106,10 +108,10 @@ export default function HomePage() {
         <div className="page-shell relative py-8 pb-24 lg:py-16 lg:pb-24">
           <article className="max-w-3xl">
             <h1 className="display-title font-bold">
-              Emergency Plumber in Dallas-Fort Worth: 24/7 Help
+              Plumbing Help Across Dallas-Fort Worth
             </h1>
             <p className="lead mt-6">
-              Need an emergency plumber in Dallas-Fort Worth? Call Plumbing Hands for active leaks and drain backups, plus sewer, toilet, burst-pipe, and water-heater problems.
+              Need a plumber in Dallas-Fort Worth? Call Plumbing Hands for active leaks and drain backups, plus sewer, toilet, burst-pipe, and water-heater problems.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <CallButton location="home-hero" label={`Call ${siteConfig.phoneDisplay}`} pagePath="/" pageType="homepage" service="Emergency plumbing" city={siteConfig.marketName} />
@@ -170,7 +172,7 @@ export default function HomePage() {
             {services.map((service) => {
               const image = serviceImages[service.slug] ?? "/images/hero/hero-emergency-plumber-repair.jpg";
               return (
-              <Link key={service.slug} href={`/services/${service.slug}`} className="premium-card overflow-hidden">
+              <article key={service.slug} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={image}
@@ -181,11 +183,13 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="p-5">
-                  <h3 className="text-xl font-black leading-tight text-ink">{titleCase(service.name)}</h3>
+                  <h3 className="text-xl font-black leading-tight text-ink">
+                    <Link href={`/services/${service.slug}`}>{titleCase(service.name)}</Link>
+                  </h3>
                   <p className="mt-2 line-clamp-3 leading-7 text-ink-2">{service.shortAnswer}</p>
-                  <span className="mt-4 inline-flex items-center gap-2 text-sm font-black text-call">Explore this service</span>
+                  <Link href={`/services/${service.slug}`} className="mt-4 inline-flex items-center gap-2 text-sm font-black text-call">Explore this service</Link>
                 </div>
-              </Link>
+              </article>
               );
             })}
           </div>

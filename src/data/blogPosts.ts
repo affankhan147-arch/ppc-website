@@ -873,7 +873,10 @@ blogPosts.push(stormDrainCleaningDallasFortWorthPost);
 
 export const gasLeakDetectionDallasFortWorthPost: BlogPost = {
   slug: "gas-leak-detection-dallas-fort-worth",
-  title: "Gas Leak Detection in Dallas-Fort Worth: What to Do First, and How a Leak Is Found",
+  // Batch #1 (2026-12-07, D-11): retitled to informational intent -- the old
+  // title shared the service page's exact title. The seoOverrides meta title
+  // was retitled the same way. Service page owns "gas leak detection".
+  title: "Gas Leak in Dallas-Fort Worth: Signs, Safety Steps & Who to Call",
   directAnswer: "If you smell gas, leave the house immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance -- do not touch switches, phones, or appliances inside. A gas leak is natural gas escaping from piping, joints, or appliance connections; the signs are a rotten egg smell, a hissing sound, dead vegetation above a buried line, or a gas bill that climbs with no change in use. Detection happens after the site is confirmed safe.",
   category: "Emergency steps",
   relatedServiceSlug: "24-hour-emergency-plumber"
@@ -903,7 +906,11 @@ blogPosts.push(commercialWaterHeaterRepairDallasFortWorthPost);
 
 export const emergencyWaterHeaterRepairDallasFortWorthPost: BlogPost = {
   slug: "emergency-water-heater-repair-dallas-fort-worth",
-  title: "Emergency Water Heater Repair in Dallas-Fort Worth: What Breaks, What It Costs, and When to Call Now",
+  // Batch #1 (2026-12-07, D-01): de-optimised -- the old title/H1 matched the
+  // money phrase "emergency water heater repair" exactly and outranked the
+  // service page. Informational intent now; the exact phrase is out of the
+  // title and H1. The seoOverrides meta title was retitled the same way.
+  title: "Water Heater Repair in Dallas-Fort Worth: What Breaks, What It Costs, and When to Call",
   directAnswer: "Most water heater repairs in Dallas-Fort Worth come down to a failed heating element or thermostat, a dead thermocouple or pilot assembly, a worn anode rod, sediment from very hard water, or a leaking relief valve or connection. If the tank itself is leaking, it cannot be repaired -- it needs replacing. If you smell gas, leave the house and call 911 and Atmos Energy at 1-866-322-8667 from outside.",
   category: "Emergency steps",
   relatedServiceSlug: "water-heater-emergency"

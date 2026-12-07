@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
@@ -47,7 +48,7 @@ export default function WaterHardnessWidgetPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Water Hardness Widget
@@ -137,6 +138,11 @@ export default function WaterHardnessWidgetPage() {
           </section>
 
           <EmbedHowTo name="water hardness widget" />
+          <ToolServiceCta
+            links={[
+              { label: "Water heater emergency", href: "/services/water-heater-emergency" }
+            ]}
+          />
 
           <OfficialSources
             title="Official resources to use with the water hardness widget"
@@ -154,7 +160,7 @@ export default function WaterHardnessWidgetPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

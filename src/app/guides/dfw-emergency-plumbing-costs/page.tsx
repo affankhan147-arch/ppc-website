@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
@@ -173,6 +174,13 @@ export default function CostGuidePage() {
                 </tbody>
               </table>
             </div>
+            <p className="text-ink-2 mt-4">
+              A hidden leak also adds to the monthly water and sewer bill before it is found — our{" "}
+              <Link href="/tools/dfw-leak-cost-calculator" className="text-accent underline">
+                DFW water leak cost calculator
+              </Link>{" "}
+              estimates what a drip, running toilet, or hidden leak adds to the bill using each city&apos;s published rates.
+            </p>
           </section>
 
           <section className="content-section">

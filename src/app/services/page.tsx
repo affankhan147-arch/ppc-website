@@ -14,8 +14,11 @@ import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema
 
 export const metadata = buildMetadata({
   title: "24/7 Emergency Plumbing Services in Dallas-Fort Worth",
+  // Batch #1 (7 Dec 2026): snippet rewritten against the actual GSC queries
+  // ("emergency plumbing services" 851 @ 10.8, "emergency plumbing" 3,064 @
+  // 11.3) -- phone first, then the service list. Page was 28-day @ 7.3, 0 clicks.
   description: truncateForMeta(
-    "Browse 24/7 emergency plumbing services across Dallas-Fort Worth: burst pipes, drain cleaning, sewer lines, water heaters, and toilet emergencies."
+    "Call 1 844-397-8298 for 24/7 emergency plumbing services in Dallas-Fort Worth: burst pipes, drain cleaning, sewer lines, water heaters, toilet emergencies."
   ),
   path: "/services"
 });
@@ -121,17 +124,18 @@ export default function ServicesHubPage() {
             </h2>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {categoryServices.map((service) => (
-                <Link
-                  key={service.slug}
-                  href={`/services/${service.slug}`}
-                  className="premium-card min-w-0 p-5"
-                >
-                  <h3 className="font-bold text-ink">{titleCase(service.name)}</h3>
+                <article key={service.slug} className="premium-card min-w-0 p-5">
+                  <h3 className="font-bold text-ink">
+                    <Link href={`/services/${service.slug}`}>{titleCase(service.name)}</Link>
+                  </h3>
                   <p className="mt-2 text-sm font-semibold leading-6 text-ink-2">{service.shortAnswer}</p>
-                  <span className="mt-4 inline-flex items-center gap-2 text-base font-bold text-accent">
+                  <Link
+                    href={`/services/${service.slug}`}
+                    className="mt-4 inline-flex items-center gap-2 text-base font-bold text-accent"
+                  >
                     View details
-                  </span>
-                </Link>
+                  </Link>
+                </article>
               ))}
             </div>
           </section>

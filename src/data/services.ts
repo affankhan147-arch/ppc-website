@@ -20,6 +20,8 @@ export type Service = {
   /** Title + H1 for /cities/[city]/[slug]. "{city}" is replaced with the city name. */
   cityHeading?: string;
   seoDescription?: string;
+  /** Opening lead paragraph for /services/[slug], aligned to the page target query (title = H1 = opening). Falls back to the generic lead. */
+  seoIntro?: string;
 };
 
 export const services: Service[] = [
@@ -38,8 +40,9 @@ export const services: Service[] = [
     // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
     seoDescription:
-      "Emergency plumber needed in Dallas-Fort Worth? Call {phone} for a 24-hour plumber: leaks, burst pipes, sewer backups, nights and weekends.",
-    seoH1: "24 Hour Plumber Across DFW",
+      "24 hour plumber in Dallas-Fort Worth -- call {phone} for leaks, burst pipes, sewer backups, nights, weekends and holidays. No form to fill in.",
+    seoH1: "24 Hour Plumber in Dallas-Fort Worth: Nights & Weekends",
+    seoIntro: "A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",
     symptoms: ["active leak", "water near electrical fixtures", "overflowing toilet", "no usable bathroom", "after-hours plumbing failure"],
@@ -57,8 +60,10 @@ export const services: Service[] = [
     categorySlug: "drain-cleaning",
     shortAnswer: "Emergency drain cleaning in Dallas-Fort Worth is for water backing up into a sink, tub, toilet, or floor drain, sewage coming up anywhere, or a drain that has stopped completely in a home with one usable bathroom. A single slow drain can usually wait for a same-day slot; sewage, pooling water, or every fixture affected at once cannot.",
     seoTitle: "Emergency Drain Cleaning in DFW: 24/7 Drain Service",
+    seoH1: "Emergency Drain Cleaning in Dallas-Fort Worth: 24/7 Drain Service",
+    seoIntro: "Emergency drain cleaning in Dallas-Fort Worth is for water backing up into a sink, tub, toilet, or floor drain, sewage coming up anywhere, or a drain that has stopped completely in a home with one usable bathroom.",
     seoDescription:
-      "Emergency drain cleaning in Dallas-Fort Worth: what counts as an emergency, what to do first, and hydro jetting vs. snaking. Call {phone} for a local licensed plumber, fast.",
+      "Emergency drain cleaning in Dallas-Fort Worth: water backing up, sewage, or a drain stopped completely. Call {phone} -- nights and weekends included.",
     cityHeading: "Drain Cleaning in {city}, TX: 24/7 Emergency Service",
     urgency: "High",
     symptoms: ["multiple slow drains", "standing water", "sewage odor", "gurgling fixtures", "overflowing cleanout", "water pooling on the floor", "backup getting worse while you watch"],
@@ -76,6 +81,8 @@ export const services: Service[] = [
     categorySlug: "sewer-help",
     shortAnswer: "A sewer line plumber handles main-line clogs -- several fixtures slow at once, toilet-and-tub backup, outdoor cleanout overflow, or sewer odor. Stop using water, avoid flushing toilets, and request urgent sewer line help.",
     seoTitle: "Main Sewer Line Clog & Sewer Line Repair in DFW",
+    seoH1: "Sewer Line Plumber in Dallas-Fort Worth: Clogs & Backups",
+    seoIntro: "A sewer line plumber in Dallas-Fort Worth handles main-line clogs -- several fixtures slow at once, toilet-and-tub backup, outdoor cleanout overflow, or sewer odor. Stop using water, avoid flushing toilets, and request urgent sewer line help.",
     seoDescription:
       "Several fixtures backing up at once? Call {phone} -- a main sewer line clog needs a camera check, not another plunger. Nights and weekends included.",
     cityHeading: "Sewer Line Clog & Sewer Repair in {city}, TX",
@@ -94,6 +101,11 @@ export const services: Service[] = [
     name: "toilet overflow emergency",
     categorySlug: "emergency-plumbing",
     shortAnswer: "For an overflowing toilet, turn the toilet supply valve clockwise, avoid repeated flushing, and call if water keeps rising or other drains are backing up.",
+    seoTitle: "Toilet Overflow Emergency in DFW",
+    seoH1: "Toilet Overflow Emergency in Dallas-Fort Worth",
+    seoDescription:
+      "Toilet overflowing in Dallas-Fort Worth? Turn the supply valve clockwise, do not flush again -- call {phone} if water keeps rising or other drains back up.",
+    seoIntro: "A toilet overflow emergency in Dallas-Fort Worth means water rising in the bowl or onto the floor -- turn the toilet supply valve clockwise, avoid repeated flushing, and call if water keeps rising or other drains are backing up.",
     urgency: "High",
     symptoms: ["bowl keeps filling", "water on floor", "toilet backs into tub", "repeated overflow", "sewage odor"],
     steps: ["Turn off the toilet supply valve.", "Lift the tank float if needed.", "Do not flush again.", "Call if backup continues."],
@@ -115,7 +127,8 @@ export const services: Service[] = [
     seoTitle: "Burst Pipe Repair in DFW: 24/7 Burst Pipe Plumber",
     seoDescription:
       "Burst or frozen pipe in Dallas-Fort Worth? Shut off the main water valve, then call {phone} for 24/7 burst pipe and emergency pipe repair.",
-    seoH1: "Burst Pipe Repair & 24/7 Emergency Pipe Repair in Dallas-Fort Worth",
+    seoH1: "Burst Pipe Repair in Dallas-Fort Worth: 24/7 Emergency Plumber",
+    seoIntro: "Burst pipe repair in Dallas-Fort Worth starts with the main water valve: shut it off first if safe, keep people away from wet electrical areas, and request an emergency burst-pipe connection as soon as possible.",
     cityHeading: "Burst Pipe Repair in {city}, TX: Emergency Plumber",
     urgency: "High",
     symptoms: ["water spraying", "ceiling leak", "wall swelling", "sudden pressure loss", "water meter spinning"],
@@ -134,8 +147,10 @@ export const services: Service[] = [
     shortAnswer: "A plumber for hot water heater repair in DFW handles a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
     // Task245 (2026-11-14): Semrush "emergency hot water heater repair" 3.6K/mo, KD 6; PH ranked ~16.
     seoTitle: "Emergency Hot Water Heater Repair in DFW: Leaks, No Hot Water",
+    seoH1: "Emergency Hot Water Heater Repair in Dallas-Fort Worth",
+    seoIntro: "Emergency hot water heater repair in Dallas-Fort Worth covers a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
     seoDescription:
-      "Hot water heater leaking or no hot water in DFW? Shut off the water and power or gas, then call {phone} for emergency tank or tankless repair.",
+      "Emergency hot water heater repair in Dallas-Fort Worth: leaking tank, no hot water, or an unsafe unit. Call {phone} -- shut off water and power or gas first if safe.",
     cityHeading: "Emergency Water Heater in {city}, TX",
     urgency: "Medium",
     symptoms: ["tank leaking", "no hot water", "rusty water", "popping sounds", "water near heater"],
@@ -153,6 +168,10 @@ export const services: Service[] = [
     categorySlug: "sewer-help",
     shortAnswer: "A sewer backup can expose people to contaminated water and often points to a blocked or broken sewer line. Stop using plumbing fixtures, keep the area clear, and request urgent sewer repair guidance.",
     seoTitle: "Sewer Backup Help in DFW: Backed-Up Toilets & Drains",
+    seoH1: "Sewer Backup Help in Dallas-Fort Worth: Backed-Up Toilets & Drains",
+    seoDescription:
+      "Sewer backup in Dallas-Fort Worth? Stop using fixtures, keep clear of contaminated water -- call {phone} for urgent sewer repair guidance.",
+    seoIntro: "Sewer backup help in Dallas-Fort Worth is for sewage backing into tubs, toilets, or floor drains -- stop using plumbing fixtures, keep the area clear of contaminated water, and request urgent sewer repair guidance.",
     cityHeading: "Sewer Backup & Sewer Repair Help in {city}, TX",
     urgency: "High",
     symptoms: ["sewage in tub", "floor drain backup", "strong odor", "slow drains throughout home", "gurgling toilets"],
@@ -169,6 +188,10 @@ export const services: Service[] = [
     name: "commercial emergency plumbing",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A commercial plumber in DFW helps businesses when plumbing stops operations -- drain backups, restrooms out of service, water-heater failure, and leaks that stop work. A commercial plumbing contractor covers the fixtures and equipment a business depends on, and businesses should call quickly when plumbing affects customers or risks property damage, since downtime and code compliance matter.",
+    seoH1: "Commercial Plumbing Companies in Dallas-Fort Worth: 24/7 Help",
+    seoDescription:
+      "Commercial plumbing emergency in Dallas-Fort Worth: drain backups, restrooms out of service, water-heater failure. Call {phone} -- downtime and code compliance matter.",
+    seoIntro: "Commercial plumbing companies in Dallas-Fort Worth help businesses when plumbing stops operations -- drain backups, restrooms out of service, water-heater failure, and leaks that stop work. Call quickly when plumbing affects customers or risks property damage.",
     urgency: "High",
     symptoms: ["restroom shutdown", "kitchen drain backup", "water on floor", "tenant complaints", "business interruption"],
     steps: ["Stop affected equipment.", "Block off unsafe areas.", "Document impacted fixtures.", "Request commercial plumbing help."],
@@ -184,6 +207,11 @@ export const services: Service[] = [
     name: "same-day plumber connection",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A same-day plumber connection routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
+    seoTitle: "Same-Day Plumber Connection in DFW",
+    seoH1: "Same-Day Plumber Connection in Dallas-Fort Worth",
+    seoDescription:
+      "Same-day plumber in Dallas-Fort Worth: urgent non-life-safety plumbing routed to available local providers. Call {phone} -- describe the issue and your city.",
+    seoIntro: "A same-day plumber connection in Dallas-Fort Worth routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
     cityHeading: "Same-Day Plumber in {city}, TX",
     urgency: "Medium",
     symptoms: ["urgent leak", "no usable fixture", "slow drain worsening", "water heater issue", "fixture failure"],
@@ -200,6 +228,11 @@ export const services: Service[] = [
     name: "sink and shower drain backup",
     categorySlug: "drain-cleaning",
     shortAnswer: "When a sink and shower back up together, the problem may be deeper than one fixture. Stop water use and request drain guidance.",
+    seoTitle: "Sink and Shower Drain Backup in DFW",
+    seoH1: "Sink and Shower Drain Backup in Dallas-Fort Worth",
+    seoDescription:
+      "Sink and shower backing up together in Dallas-Fort Worth? The problem may be deeper than one fixture. Call {phone} for drain guidance.",
+    seoIntro: "Sink and shower drain backup in Dallas-Fort Worth means a sink and shower backing up together -- the problem may be deeper than one fixture. Stop water use and request drain guidance.",
     urgency: "Medium",
     symptoms: ["sink backs into tub", "shower fills when sink runs", "bathroom odor", "slow shared drain", "recurring clog"],
     steps: ["Stop running water.", "Check if other fixtures are affected.", "Avoid chemicals after backup.", "Call for drain help."],
@@ -215,6 +248,11 @@ export const services: Service[] = [
     name: "emergency plumbing under 200",
     categorySlug: "emergency-plumbing",
     shortAnswer: "Some emergency plumbing visits can stay under $200 -- a simple diagnosis, a minor clearing, or shutting off water and making a leak safe -- but whether a visit stays under $200 depends on the diagnosis, parts, timing, and access, so confirm the price with the matched provider before work starts.",
+    seoTitle: "Emergency Plumbing Under $200 in DFW",
+    seoH1: "Emergency Plumbing Under $200 in Dallas-Fort Worth",
+    seoDescription:
+      "Emergency plumbing under $200 in Dallas-Fort Worth? A simple diagnosis, minor clearing or making a leak safe can stay under $200 -- call {phone} and confirm the price first.",
+    seoIntro: "Emergency plumbing under $200 in Dallas-Fort Worth is possible for a simple diagnosis, a minor clearing, or shutting off water and making a leak safe -- whether a visit stays under $200 depends on the diagnosis, parts, timing, and access, so confirm the price with the matched provider before work starts.",
     urgency: "Medium",
     symptoms: ["urgent leak", "no hot water", "slow drain worsening", "fixture failure", "water heater issue"],
     steps: ["Shut off the nearest valve if safe.", "Describe the problem and your budget clearly.", "Ask what the visit includes.", "Request a provider connection."],
@@ -234,7 +272,8 @@ export const services: Service[] = [
     // (active overflow, call-now intent) -- this page is the diagnostic angle:
     // why it keeps backing up, and whether the cause is the fixture or the main line.
     seoTitle: "Toilet Backing Up in DFW: Causes & When It's the Main Line",
-    seoH1: "Toilet Backing Up? Causes, Checks & When It's the Main Line",
+    seoH1: "Toilet Backing Up in Dallas-Fort Worth: Causes & When It's the Main Line",
+    seoIntro: "Toilet backing up in Dallas-Fort Worth usually means a clog in the toilet trap, a blocked branch line, or a main sewer restriction -- one toilet alone points to the fixture, several fixtures together points to the main line. Stop flushing, avoid using other fixtures, and request help if water keeps rising.",
     seoDescription:
       "Toilet backing up? Work out whether it is the toilet trap, a branch line or the main sewer -- and what to check before you call a plumber.",
     urgency: "High",
@@ -256,7 +295,8 @@ export const services: Service[] = [
     // (leak / no-hot-water emergency, call-now intent) -- this page is the
     // troubleshooting angle: diagnose the cause first, then decide repair vs replace.
     seoTitle: "Water Heater Not Heating in DFW: Causes & First Checks",
-    seoH1: "Water Heater Not Heating? Causes & First Checks",
+    seoH1: "Water Heater Not Heating in Dallas-Fort Worth: Causes & First Checks",
+    seoIntro: "Water heater not heating in Dallas-Fort Worth usually comes down to a failed heating element, a tripped thermostat, a pilot light that will not stay lit, a gas supply problem, or heavy sediment. Run the safe first checks -- breaker, gas supply, pilot light -- then describe what you found.",
     seoDescription:
       "Water heater not heating? The usual causes -- failed element, thermostat, pilot light or sediment -- and the safe first checks before you call.",
     urgency: "Medium",
@@ -278,7 +318,8 @@ export const services: Service[] = [
     // (the emergency service page, call-now intent) -- this page is the
     // first-steps guide: what to do in the first ten minutes before help arrives.
     seoTitle: "Burst Pipe: What to Do First in DFW (Shutoff Steps)",
-    seoH1: "Burst Pipe: What to Do First Before the Plumber Arrives",
+    seoH1: "Burst Pipe: What to Do First in Dallas-Fort Worth (Shutoff Steps)",
+    seoIntro: "Burst pipe: what to do first in Dallas-Fort Worth -- shut off the main water valve first, keep people away from wet electrical areas, open a low faucet to drain pressure, and get an emergency plumber out for pipe repair as soon as possible.",
     seoDescription:
       "A pipe burst? Shut off the main water valve first, open a low faucet to drain pressure, keep clear of wet electrics -- then call for a burst pipe plumber.",
     urgency: "High",
@@ -306,7 +347,8 @@ export const services: Service[] = [
     categorySlug: "emergency-plumbing",
     shortAnswer: "A slab leak -- a water line leaking under your concrete foundation -- is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle and 1960s-80s copper lines buried under it develop pinhole leaks. Run the free meter test first, then request slab leak detection: a provider pinpoints the leak with acoustic listening, thermal imaging or tracer gas before any concrete is opened.",
     seoTitle: "Slab Leak Repair in DFW: Detection, Costs & Repair",
-    seoH1: "Slab Leak Repair in Dallas-Fort Worth",
+    seoH1: "Slab Leak Repair in Dallas-Fort Worth: Detection, Costs & Repair",
+    seoIntro: "Slab leak repair in Dallas-Fort Worth starts with the free meter test: a water line leaking under your concrete foundation is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle.",
     seoDescription:
       "Slab leak? Check the water meter first, then call {phone} -- detection, reroute or lining options, and what to ask before any concrete is opened.",
     urgency: "High",
@@ -325,7 +367,8 @@ export const services: Service[] = [
     categorySlug: "emergency-plumbing",
     shortAnswer: "If you smell gas, leave the house immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance -- do not touch switches, phones or appliances inside. A plumber comes after the emergency response, not before: once the site is confirmed safe, a licensed plumber finds the leak with a gas detector survey, a meter test, leak detection fluid and a pressure test.",
     seoTitle: "Gas Leak Detection in DFW: What to Do First",
-    seoH1: "Gas Leak Detection in Dallas-Fort Worth",
+    seoH1: "Gas Leak Detection in Dallas-Fort Worth: What to Do First",
+    seoIntro: "Gas leak detection in Dallas-Fort Worth starts with leaving the house: if you smell gas, leave immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. A plumber comes after the emergency response, not before.",
     seoDescription:
       "Smell gas? Leave now, then call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. Detection comes after the site is confirmed safe.",
     urgency: "High",
@@ -344,7 +387,8 @@ export const services: Service[] = [
     categorySlug: "drain-cleaning",
     shortAnswer: "Hydro jetting uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line. It is the right call when the same drain keeps clogging after snaking, or several fixtures slow at once. A camera inspection comes first: jetting a collapsed or badly bellied line makes it worse, not better.",
     seoTitle: "Hydro Jetting Services in DFW: Costs & When to Jet",
-    seoH1: "Hydro Jetting Services in Dallas-Fort Worth",
+    seoH1: "Hydro Jetting Services in Dallas-Fort Worth: Costs & When to Jet",
+    seoIntro: "Hydro jetting services in Dallas-Fort Worth use high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line.",
     seoDescription:
       "Same drain clogging again? Call {phone} -- hydro jetting scours grease, scale and roots off the pipe wall where a snake only punches through.",
     urgency: "Medium",
@@ -363,7 +407,8 @@ export const services: Service[] = [
     categorySlug: "sewer-help",
     shortAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain. The fix is a spot repair, trenchless lining, pipe bursting, or open-trench replacement -- which one fits depends on what the camera finds, so check the plumber's Texas license and ask which method the footage supports.",
     seoTitle: "Sewer Line Repair in DFW: Trenchless vs Dig",
-    seoH1: "Sewer Line Repair in Dallas-Fort Worth",
+    seoH1: "Sewer Line Repair in Dallas-Fort Worth: Trenchless vs Dig",
+    seoIntro: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain.",
     seoDescription:
       "Sewer line repair starts with a camera inspection. Call {phone} -- spot repair, trenchless lining, pipe bursting or open trench, compared line by line.",
     urgency: "High",
@@ -392,6 +437,7 @@ export const services: Service[] = [
   // Informational sibling: /blog/tankless-water-heater-repair-dallas-fort-worth.
   seoTitle: "Tankless Water Heater Repair in DFW",
   seoH1: "Tankless Water Heater Repair in Dallas-Fort Worth",
+  seoIntro: "Tankless water heater repair in Dallas-Fort Worth is for a unit giving lukewarm water, an error code, or no hot water at all -- usually scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault.",
   seoDescription:
     "Tankless water heater repair in Dallas-Fort Worth: error codes, scale buildup, no hot water or lukewarm showers -- what to check and when to call a plumber.",
   cityHeading: "Tankless Water Heater Repair in {city}, TX",
@@ -417,6 +463,7 @@ export const services: Service[] = [
   seoDescription:
     "Toilet leaking in Dallas-Fort Worth? A plumber for toilet leak repair finds the source -- flapper, supply line, wax ring or crack -- and stops the waste fast.",
   seoH1: "Plumber for Toilet Leak in Dallas-Fort Worth",
+  seoIntro: "A plumber for a toilet leak in Dallas-Fort Worth finds where the water is going -- a worn flapper leaking tank water into the bowl, a weeping supply line or shut-off valve, a failed tank-to-bowl gasket, a broken wax-ring seal at the base, or a cracked tank or bowl.",
   cityHeading: "Plumber for Toilet Leak in {city}, TX",
   urgency: "Medium",
   symptoms: ["toilet refills on its own", "water pooling at the base", "damp floor or soft spot near the toilet", "water stain on the ceiling below a bathroom", "water bill climbing for no reason", "hissing or faint running-water sound"],

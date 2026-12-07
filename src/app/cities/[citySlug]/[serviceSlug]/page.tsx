@@ -83,9 +83,18 @@ export default async function CityServicePage({ params }: Props) {
   // assembly so untouched combos still show 8 FAQs.
   const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
 
+  // D-13 (Week 1): nearby cities are the 8 closest by list order within the
+  // same market, not the first 8 in the list. The old first-8 selection put
+  // the same big cities on every combo page, so ~200 small-city combos got
+  // only 1-2 inbound links; nearest-neighbour selection spreads the links
+  // across the long tail.
+  const currentCityIndex = cities.findIndex((c) => c.slug === city.slug);
   const nearbyCities = cities
     .filter((c) => c.marketSlug === city.marketSlug && c.slug !== city.slug && isPriorityCityService(c.slug, service.slug))
-    .slice(0, 8);
+    .map((c) => ({ city: c, distance: Math.abs(cities.findIndex((item) => item.slug === c.slug) - currentCityIndex) }))
+    .sort((a, b) => a.distance - b.distance || a.city.name.localeCompare(b.city.name))
+    .slice(0, 8)
+    .map(({ city: c }) => c);
 
   return (
     <main className="page-shell">

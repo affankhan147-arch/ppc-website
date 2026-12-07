@@ -18,32 +18,31 @@ import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 
-// Batch A (27 Nov 2026, PH-C-F7-A): per-service "last reviewed" date -- the
-// service entry's last significant content change from the git-history walks
-// (services.ts + serviceEnhancements + serviceFaqEnhancements; full history
-// to 2026-08-26). Sprint 2 prose edits fold in as 2026-12-03 (ship date).
-// Same dates feed the sitemap <lastmod> for /services/*.
+// Batch #1 (7 Dec 2026): every service page's visible content changed
+// (H1 + opening aligned to its target query, snippets rewritten), so every
+// entry's last significant content change is 2026-12-07. Same dates feed the
+// sitemap <lastmod> for /services/*.
 const SERVICE_LAST_REVIEWED: Record<string, string> = {
-  "24-hour-emergency-plumber": "2026-12-03",
-  "burst-pipe-emergency": "2026-11-25",
-  "burst-pipe-what-to-do": "2026-11-25",
-  "commercial-emergency-plumbing": "2026-11-25",
-  "emergency-drain-cleaning": "2026-12-03",
-  "emergency-plumbing-under-200": "2026-11-25",
-  "gas-leak-detection": "2026-12-03",
-  "hydro-jetting": "2026-12-03",
-  "main-sewer-line-clog": "2026-11-25",
-  "same-day-plumber-connection": "2026-11-25",
-  "sewer-backup-help": "2026-11-25",
-  "sewer-line-repair": "2026-12-03",
-  "sink-and-shower-drain-backup": "2026-11-25",
-  "slab-leak-repair": "2026-12-03",
-  "tankless-water-heater-repair": "2026-12-03",
-  "toilet-backup": "2026-11-25",
-  "toilet-leak-repair": "2026-12-03",
-  "toilet-overflow-emergency": "2026-11-25",
-  "water-heater-emergency": "2026-12-03",
-  "water-heater-not-heating": "2026-11-25"
+  "24-hour-emergency-plumber": "2026-12-07",
+  "burst-pipe-emergency": "2026-12-07",
+  "burst-pipe-what-to-do": "2026-12-07",
+  "commercial-emergency-plumbing": "2026-12-07",
+  "emergency-drain-cleaning": "2026-12-07",
+  "emergency-plumbing-under-200": "2026-12-07",
+  "gas-leak-detection": "2026-12-07",
+  "hydro-jetting": "2026-12-07",
+  "main-sewer-line-clog": "2026-12-07",
+  "same-day-plumber-connection": "2026-12-07",
+  "sewer-backup-help": "2026-12-07",
+  "sewer-line-repair": "2026-12-07",
+  "sink-and-shower-drain-backup": "2026-12-07",
+  "slab-leak-repair": "2026-12-07",
+  "tankless-water-heater-repair": "2026-12-07",
+  "toilet-backup": "2026-12-07",
+  "toilet-leak-repair": "2026-12-07",
+  "toilet-overflow-emergency": "2026-12-07",
+  "water-heater-emergency": "2026-12-07",
+  "water-heater-not-heating": "2026-12-07"
 };
 
 const REVIEW_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -122,9 +121,12 @@ export default async function ServicePage({ params }: Props) {
           .filter((city): city is (typeof cities)[number] => Boolean(city))
           .map((city) => ({ label: `Emergency plumber in ${city.name}, TX`, href: `/cities/${city.slug}` }))
       : [];
+  // D-13 (Week 1): every city combo for this service is listed in the
+  // "by city" section below, so each combo gains an inbound link from its
+  // service page (previously only the first 4 were linked at all, and only
+  // 2 of those survived the related-links cap).
   const priorityCityLinks = priorityCityServiceCombos
     .filter((combo) => combo.serviceSlug === service.slug)
-    .slice(0, 4)
     .map((combo) => {
       const city = cities.find((item) => item.slug === combo.citySlug);
       return city ? { label: `${displayName} in ${city.name}`, href: `/cities/${city.slug}/${service.slug}` } : null;
@@ -149,7 +151,7 @@ export default async function ServicePage({ params }: Props) {
         <article>
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
           <p className="lead mt-4 text-ink-2">
-            Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider.
+            {service.seoIntro ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."}
           </p>
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
@@ -218,6 +220,20 @@ export default async function ServicePage({ params }: Props) {
         intro={`Before you approve ${displayName.toLowerCase()} work anywhere in Dallas-Fort Worth, these official sources help you confirm the plumber holds a current Texas license and understand what a typical home policy covers. Keep the license number and any written estimate with your records.`}
         links={getServiceSources(service.slug)}
       />
+      {priorityCityLinks.length ? (
+        <section className="content-section">
+          <h2 className="text-2xl font-bold text-ink">{displayName} by city</h2>
+          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            {priorityCityLinks.map((link) => (
+              <li key={link.href}>
+                <Link className="font-bold text-accent underline" href={link.href}>
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

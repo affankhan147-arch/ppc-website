@@ -7,6 +7,20 @@ import { titleCase } from "@/lib/format";
 import { TrackedLink } from "@/components/TrackedLink";
 import { CookiePreferencesLink } from "@/components/CookieConsent";
 
+// A1 (Week 1): the 9 second-tier services get footer links like the 6 nav
+// services, so each gains ~565 sitewide inbound links instead of ~1.
+const footerSecondTierSlugs = [
+  "sewer-line-repair",
+  "slab-leak-repair",
+  "hydro-jetting",
+  "tankless-water-heater-repair",
+  "toilet-leak-repair",
+  "gas-leak-detection",
+  "burst-pipe-what-to-do",
+  "toilet-backup",
+  "water-heater-not-heating"
+];
+
 export function Footer({ isEEARegion = false }: { isEEARegion?: boolean }) {
   return (
     <footer className="border-t border-rule bg-paper text-ink">
@@ -38,6 +52,15 @@ export function Footer({ isEEARegion = false }: { isEEARegion?: boolean }) {
                   {titleCase(service.name)}
                 </Link>
               ))}
+              {footerSecondTierSlugs.map((slug) => {
+                const service = services.find((item) => item.slug === slug);
+                if (!service) return null;
+                return (
+                  <Link key={service.slug} href={`/services/${service.slug}`} className="hover:text-accent">
+                    {titleCase(service.name)}
+                  </Link>
+                );
+              })}
             </div>
           </div>
           <div>

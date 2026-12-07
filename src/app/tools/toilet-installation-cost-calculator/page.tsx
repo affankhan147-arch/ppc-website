@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
@@ -70,7 +71,7 @@ export default function ToiletInstallCostCalculatorPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">{TITLE}</h1>
           <p className="lead mt-4 mb-6">
@@ -95,6 +96,11 @@ export default function ToiletInstallCostCalculatorPage() {
           </div>
 
           <ToiletInstallCostCalculator />
+          <ToolServiceCta
+            links={[
+              { label: "Toilet leak repair", href: "/services/toilet-leak-repair" }
+            ]}
+          />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">A running toilet usually isn&apos;t a sign you need a new one</h2>
@@ -175,7 +181,7 @@ export default function ToiletInstallCostCalculatorPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

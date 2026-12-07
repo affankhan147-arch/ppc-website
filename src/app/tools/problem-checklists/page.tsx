@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
@@ -61,7 +62,7 @@ export default function ProblemChecklistsPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Plumbing Problem Checklist Badges
@@ -133,6 +134,11 @@ export default function ProblemChecklistsPage() {
           </section>
 
           <EmbedHowTo name="problem checklist badges" />
+          <ToolServiceCta
+            links={[
+              { label: "Emergency plumbing services", href: "/services" }
+            ]}
+          />
 
           <OfficialSources
             title="Official resources behind the problem checklists"
@@ -151,7 +157,7 @@ export default function ProblemChecklistsPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

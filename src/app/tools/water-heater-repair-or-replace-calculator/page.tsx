@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
@@ -61,7 +62,7 @@ export default function WaterHeaterReplaceCalculatorPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">{TITLE}</h1>
           <p className="lead mt-4 mb-6">
@@ -78,6 +79,11 @@ export default function WaterHeaterReplaceCalculatorPage() {
           <WidgetHero alt={`${TITLE} - tank water heater being inspected in a DFW home`} serviceSlug="water-heater-emergency" />
 
           <WaterHeaterReplaceCalculator />
+          <ToolServiceCta
+            links={[
+              { label: "Water heater emergency", href: "/services/water-heater-emergency" }
+            ]}
+          />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">How the recommendation is calculated</h2>
@@ -171,7 +177,7 @@ export default function WaterHeaterReplaceCalculatorPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }
