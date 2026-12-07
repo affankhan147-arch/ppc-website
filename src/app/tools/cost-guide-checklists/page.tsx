@@ -1,4 +1,5 @@
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
@@ -44,7 +45,7 @@ export default function CostGuideChecklistsPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Cost Guide Checklist Badges
@@ -113,6 +114,11 @@ export default function CostGuideChecklistsPage() {
           </section>
 
           <EmbedHowTo name="cost checklist badges" />
+          <ToolServiceCta
+            links={[
+              { label: "Emergency plumbing services", href: "/services" }
+            ]}
+          />
 
           <OfficialSources
             title="Official resources behind the cost guide checklists"
@@ -131,7 +137,7 @@ export default function CostGuideChecklistsPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

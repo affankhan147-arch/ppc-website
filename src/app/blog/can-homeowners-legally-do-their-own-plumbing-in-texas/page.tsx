@@ -75,11 +75,11 @@ export default function DiyPlumbingLegalityPage() {
       <JsonLd
         data={[
           webPageSchema(path, title, description),
-          articleSchema(path, title, description),
           breadcrumbSchema([{ name: "Guides", path: "/blog" }, { name: title, path }]),
           faqSchema(faqs)
         ]}
       />
+      <JsonLd data={articleSchema(path, title, description)} />
       <Breadcrumbs items={[{ label: "Guides", href: "/blog" }, { label: title, href: path }]} />
       <article className="mt-6 max-w-4xl">
         <h1 className="display-title mt-3 text-4xl font-bold leading-tight text-ink">{title}</h1>
@@ -267,7 +267,7 @@ export default function DiyPlumbingLegalityPage() {
       <InternalLinks
         extra={[
           { label: "How to Verify a Texas Plumber's License", href: "/blog/how-to-verify-a-texas-plumbers-license" },
-          { label: "DFW Emergency Water Shutoff Guide", href: "/assets/dfw-water-shutoff-guide.html" },
+          { label: "DFW Emergency Water Shutoff Guide", href: "/assets/dfw-water-shutoff-guide" },
           { label: "24-Hour Emergency Plumber", href: "/services/24-hour-emergency-plumber" },
           { label: "Emergency Plumber Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
           { label: "Emergency Plumber Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" },

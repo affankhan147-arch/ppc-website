@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
@@ -10,10 +11,13 @@ import { siteConfig } from "@/data/site";
 import { CallButton } from "@/components/CallButton";
 
 const PATH = "/tools/sewer-line-repair-cost-calculator";
-const TITLE = "Sewer Line Repair Cost Calculator: Trenchless vs. Traditional Dig";
-// Keyword overhaul (2026-11-15): "sewer line repair quote" 365 impressions at position 3.8 with 0 clicks (GSC 3 months).
+// Batch #1 (2026-12-07, B10/F2): "sewer line repair quote" 429 impressions at
+// position 4.4 with 0 clicks for three months. The searcher wants a quote;
+// the old title said "Cost Calculator". Title, H1 and description rewritten
+// for the quote phrasing. The seoOverrides title was rewritten the same way.
+const TITLE = "Sewer Line Repair Quote in DFW: Free Calculator";
 const DESCRIPTION =
-  "Get a free sewer line repair quote estimate: enter the line length and compare 2026 costs for trenchless lining, pipe bursting and traditional digging.";
+  "Get a sewer line repair quote in Dallas-Fort Worth: enter your line length for a free 2026 cost range — trenchless lining, pipe bursting or traditional dig. Call 1 844-397-8298.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -101,13 +105,14 @@ export default function SewerRepairCostCalculatorPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">{TITLE}</h1>
           <p className="lead mt-4 mb-6">
             A quoted sewer repair can range from a few thousand dollars to well over ten thousand,
             mostly depending on length and method. Enter your line&apos;s length and pick a repair
-            method to see a real cost range, built from Angi&apos;s published 2026 national data.
+            method to see a real cost range, built from Angi&apos;s published 2026 national data --
+            then compare quotes line by line before approving work.
           </p>
 
           <div className="mb-6">
@@ -126,6 +131,12 @@ export default function SewerRepairCostCalculatorPage() {
           </div>
 
           <SewerRepairCostCalculator />
+          <ToolServiceCta
+            links={[
+              { label: "Sewer line repair", href: "/services/sewer-line-repair" },
+              { label: "Main sewer line clog", href: "/services/main-sewer-line-clog" }
+            ]}
+          />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">Why DFW homeowners hit this decision often</h2>
@@ -223,7 +234,7 @@ export default function SewerRepairCostCalculatorPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

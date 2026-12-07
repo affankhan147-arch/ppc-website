@@ -23,7 +23,7 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5">
         <Link className="flex min-w-0 items-center gap-3" href="/" aria-label="PlumbingHands home">
           <span className="grid h-11 w-11 place-items-center overflow-hidden rounded-xl bg-paper-3">
-            <Image src="/images/brand/plumbing-hands-mark.svg" width={44} height={44} alt="" />
+            <Image src="/images/brand/plumbing-hands-mark.svg" width={44} height={44} alt="Plumbing Hands" />
           </span>
           <span className="min-w-0">
             <span className="block truncate text-base font-black tracking-tight text-ink">{siteConfig.brandName}</span>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
@@ -42,7 +43,7 @@ export default function FreezeWatchWidgetPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Freeze Watch Widget
@@ -125,6 +126,11 @@ export default function FreezeWatchWidgetPage() {
           </section>
 
           <EmbedHowTo name="freeze watch widget" />
+          <ToolServiceCta
+            links={[
+              { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" }
+            ]}
+          />
 
           <OfficialSources
             title="Official freeze resources behind the DFW Freeze Watch widget"
@@ -144,7 +150,7 @@ export default function FreezeWatchWidgetPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

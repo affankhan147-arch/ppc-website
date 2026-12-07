@@ -63,7 +63,6 @@ export default async function BlogPostPage({ params }: Props) {
       <JsonLd
         data={[
           webPageSchema(path, post.title, post.directAnswer),
-          articleSchema(path, post.title, post.directAnswer, { image: heroImage }),
           breadcrumbSchema([{ name: "Guides", path: "/blog" }, { name: post.title, path }]),
           faqSchema(faqs)
           // PH-S-F06 / PH-C-F8: the deprecated HowTo block is dropped. The
@@ -71,11 +70,22 @@ export default async function BlogPostPage({ params }: Props) {
           // the HowTo schema is removed.
         ]}
       />
+      <JsonLd data={articleSchema(path, post.title, post.directAnswer, { image: heroImage })} />
       <Breadcrumbs items={[{ label: "Guides", href: "/blog" }, { label: post.title, href: path }]} />
       <article className="mt-6 max-w-4xl">
         <h1 className="display-title mt-3 text-4xl font-bold leading-tight text-ink">{post.title}</h1>
         <Byline path={path} />
         <p className="lead mt-6 text-ink-2">{post.directAnswer}</p>
+        {/* Batch #1 (2026-12-07, D-01): this post is the de-optimised loser for
+            "emergency water heater repair" -- the service page is the winner.
+            High contextual link to the winner, money keyword as anchor. */}
+        {post.slug === "emergency-water-heater-repair-dallas-fort-worth" ? (
+          <p className="mt-4 leading-7 text-ink-2">
+            Looking for a plumber? For{" "}
+            <Link className="font-bold text-accent underline" href="/services/water-heater-emergency">emergency water heater repair</Link>{" "}
+            in Dallas-Fort Worth, request help from a local provider.
+          </p>
+        ) : null}
         <div className="mt-6">
           <CallButton location={`blog-${post.slug}-top`} />
         </div>

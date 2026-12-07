@@ -38,8 +38,12 @@
 // burst-pipe service drops to the water-heater service's old slot. The sewer
 // calculator stays #2: "sewer line repair" is 90,500/mo at KD 12%. Austin
 // 24h stays #1: it is the vehicle for "24 hour plumber" (22,200/mo, KD 13%).
+// 2026-12-07 (Week 1, D-04): the Austin 24h combo is OUT of the pool -- it was
+// the #1 entry, absorbing a sitewide link from 345 pages while sitting at
+// position 29.1 with 1 click. The DFW 24-hour service page takes its place
+// at #1, so the head query's link equity flows to the service page.
 export const internalLinkGroups = [
-  { label: "24-hour emergency plumber in Austin", href: "/cities/austin/24-hour-emergency-plumber" },
+  { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" },
   { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
   { label: "Emergency plumber in Plano", href: "/cities/plano" },
   { label: "Emergency plumber in Dallas", href: "/cities/dallas" },
@@ -57,7 +61,6 @@ export const internalLinkGroups = [
   { label: "24-hour emergency plumber in Plano", href: "/cities/plano/24-hour-emergency-plumber" },
   { label: "24-hour emergency plumber in McKinney", href: "/cities/mckinney/24-hour-emergency-plumber" },
   { label: "Emergency plumber in Irving", href: "/cities/irving" },
-  { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" },
   { label: "Emergency drain cleaning", href: "/services/emergency-drain-cleaning" },
   { label: "Main sewer line clog", href: "/services/main-sewer-line-clog" },
   { label: "Emergency plumbing cost guide", href: "/guides/dfw-emergency-plumbing-costs" },

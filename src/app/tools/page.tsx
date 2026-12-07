@@ -116,7 +116,7 @@ export default function ToolsIndexPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Plumbing Tools & Embeddable Widgets
@@ -161,7 +161,7 @@ export default function ToolsIndexPage() {
 
           <InternalLinks />
         </div>
-      </div>
+      </main>
     </>
   );
 }

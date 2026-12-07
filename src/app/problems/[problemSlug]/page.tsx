@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
@@ -81,6 +82,16 @@ export default async function ProblemPage({ params }: Props) {
           />
         </div>
         <p className="lead mt-6 text-ink-2">{problem.directAnswer}</p>
+        {/* Batch #1 (2026-12-07, C-2): this page is the de-optimised loser for
+            "burst pipe repair" -- the service page is the winner. High
+            contextual link to the winner, money keyword as anchor. */}
+        {problem.slug === "burst-pipe-first-steps" ? (
+          <p className="mt-4 leading-7 text-ink-2">
+            Need{" "}
+            <Link className="font-bold text-accent underline" href="/services/burst-pipe-emergency">burst pipe repair</Link>{" "}
+            in Dallas-Fort Worth? Shut off the main water valve first if safe, then request emergency burst pipe help.
+          </p>
+        ) : null}
         <div className="mt-6">
           <CallButton location={`problem-${problem.slug}-top`} />
         </div>

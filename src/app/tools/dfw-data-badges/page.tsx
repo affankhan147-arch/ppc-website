@@ -1,4 +1,5 @@
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { JsonLd, breadcrumbSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
@@ -44,7 +45,7 @@ export default function DfwDataBadgesPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">
             Free DFW Plumbing Data Badges
@@ -117,6 +118,11 @@ export default function DfwDataBadgesPage() {
           })}
 
           <EmbedHowTo name="DFW data badges" />
+          <ToolServiceCta
+            links={[
+              { label: "Emergency plumbing services", href: "/services" }
+            ]}
+          />
 
           <OfficialSources
             title="Official sources behind the DFW data badges"
@@ -137,7 +143,7 @@ export default function DfwDataBadgesPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

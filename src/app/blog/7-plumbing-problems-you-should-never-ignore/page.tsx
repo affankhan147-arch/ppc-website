@@ -33,7 +33,6 @@ export default function PlumbingProblemsArticlePage() {
       <JsonLd
         data={[
           webPageSchema(path, title, description),
-          articleSchema(path, title, description),
           breadcrumbSchema([
             { name: "Guides", path: "/blog" },
             { name: title, path }
@@ -41,6 +40,7 @@ export default function PlumbingProblemsArticlePage() {
         ]}
       />
 
+      <JsonLd data={articleSchema(path, title, description)} />
       <Breadcrumbs
         items={[
           { label: "Guides", href: "/blog" },

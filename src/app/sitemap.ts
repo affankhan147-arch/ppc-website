@@ -23,7 +23,7 @@ import { contentPublished } from "@/data/contentDates";
 //     prose lives in page.tsx files (last-commit 2026-11-25, Hallmark
 //     redesign; chrome changed, prose did not -- see status.md).
 //  4. No lastmod if a path matches none of the above. Never fires for the
-//     current 548-page inventory (Batch A coverage check).
+//     current 565-page inventory (Batch A coverage check).
 // PH-T-L2 (Batch B): changeFrequency/priority removed -- Google ignores both.
 // PH-T-M2 (Batch B): homepage canonical is the no-slash form, so the
 // sitemap loc must match it exactly.

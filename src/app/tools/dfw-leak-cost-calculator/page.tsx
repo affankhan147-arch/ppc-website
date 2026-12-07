@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
@@ -61,7 +62,7 @@ export default function LeakCostCalculatorPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">{TITLE}</h1>
           <p className="lead mt-4 mb-6">
@@ -77,6 +78,11 @@ export default function LeakCostCalculatorPage() {
           <WidgetHero alt={`${TITLE} - plumber checking under a sink for a hidden water leak`} serviceSlug="sink-and-shower-drain-backup" />
 
           <LeakCostCalculator />
+          <ToolServiceCta
+            links={[
+              { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" }
+            ]}
+          />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">The winter-average trap most people miss</h2>
@@ -172,7 +178,7 @@ export default function LeakCostCalculatorPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

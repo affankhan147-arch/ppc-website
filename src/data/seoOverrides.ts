@@ -50,8 +50,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "If flushing the toilet pushes water up into the tub, the shared drain or the main sewer line is partly blocked. The usual causes and when it's an emergency."
   },
   // 101 impr / 0% / pos 8.9
+  // Batch #1 (2026-12-07): title aligned to the H1 ("Toilet Overflow
+  // Emergency in Dallas-Fort Worth") -- the old question-form title did not
+  // match the H1. Description kept: first steps + phone.
   "/services/toilet-overflow-emergency": {
-    title: "Toilet Overflow Emergency? 24/7 Plumber in Dallas-Fort Worth",
+    title: "Toilet Overflow Emergency in DFW",
     description: `Turn the valve behind the toilet clockwise and stop flushing. Then call ${phone} for a 24/7 plumber in Dallas-Fort Worth, nights and weekends included.`
   },
   // Keyword overhaul (2026-11-15), problem pages ranking 22-48 whose titles did not match how people search
@@ -201,9 +204,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Every toilet backing up at once usually means a main sewer line problem, not a clog. Stop flushing, check the outdoor cleanout, and get a plumber out tonight."
   },
-  // SEO-AUDIT 2026-11-06: title was 65 chars.
+  // Batch #1 (2026-12-07, B10/F2): "sewer line repair quote" 429 impr @ 4.4,
+  // 0 clicks for three months. The searcher wants a quote; the old title said
+  // "Cost Calculator". Title rewritten for the quote phrasing; the page TITLE
+  // const (H1) and description were rewritten the same way.
   "/tools/sewer-line-repair-cost-calculator": {
-    title: "Sewer Line Repair Cost Calculator: Trenchless vs. Dig"
+    title: "Sewer Line Repair Quote in DFW: Free Calculator"
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -350,11 +356,14 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Storm drain cleaning in Dallas-Fort Worth: yard drains, catch basins, and area drains — what clogs them, how they are cleaned, and when to book before the next big storm. Call 1 844-397-8298."
   },
-  // New 2026-11-27 -- "gas leak plumber" 3,600/mo, KD 8%. No dedicated page existed for the head term; new blog post.
+  // Batch #1 (2026-12-07, D-11): the blog shared the service page's exact
+  // title. Retitled to informational intent -- signs, safety steps, who to
+  // call -- so the service page owns "gas leak detection" and the blog
+  // answers the question. The blogPosts.ts title (H1) was retitled the same way.
   "/blog/gas-leak-detection-dallas-fort-worth": {
-    title: "Gas Leak Detection in DFW: What to Do First",
+    title: "Gas Leak in DFW: Signs, Safety Steps & Who to Call",
     description:
-      "Gas leak detection in Dallas-Fort Worth: the signs of a gas leak, what to do first, and how a licensed plumber finds it — plus when to call 911 and Atmos Energy. Call 1 844-397-8298."
+      "Smell gas in Dallas-Fort Worth? The signs of a gas leak, the safety steps to take first, and who to call — 911 and Atmos Energy first."
   },
   // New 2026-11-27 -- "sewer line repair quote" GSC pos 3.9, 389 impr, 0 clicks. No dedicated page existed for the query; new blog post (complements the cost calculator).
   "/blog/sewer-line-repair-quote-dallas-fort-worth": {
@@ -369,11 +378,17 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Commercial water heater repair in Dallas-Fort Worth: restaurants, offices, apartments, and gyms — the common failures, what downtime costs, and how to get a local licensed plumber fast. Call 1 844-397-8298."
   },
 
-  // New 2026-12-03 -- "emergency water heater repair" 6,600/mo, KD 3%. No dedicated page existed for the head term; new blog post.
+  // Batch #1 (2026-12-07, D-01): this Dec 3 blog post outranked the
+  // water-heater service page because it matched "emergency water heater
+  // repair" in title AND H1 while the service page's H1 missed the phrase.
+  // De-optimised to informational intent -- what breaks, what it costs --
+  // with the exact money phrase out of the title and H1, and a call-out at
+  // the top of the post linking to the service page. The blogPosts.ts title
+  // (H1) was retitled the same way. The service page is the winner.
   "/blog/emergency-water-heater-repair-dallas-fort-worth": {
-    title: "Emergency Water Heater Repair in Dallas-Fort Worth",
+    title: "Water Heater Repair in DFW: What Breaks, What It Costs",
     description:
-      "Emergency water heater repair in Dallas-Fort Worth: no hot water, leaks, gas smells — what to check, what it costs, how to get help fast. Call 1 844-397-8298."
+      "Water heater repair in Dallas-Fort Worth: what breaks, what it costs, and when to call — no hot water, leaks, and gas smells explained. Call 1 844-397-8298."
   },
 
   // L-11 (Batch C-ML, 2026-12-02): the post was retitled in blogPosts.ts
@@ -384,5 +399,32 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Emergency Plumber Open Now: Before Help Arrives",
     description:
       "Water spreading or a fixture backing up in Dallas-Fort Worth? First steps before emergency plumbing help arrives, and what to have ready when you call."
+  },
+
+  // Batch #1 (2026-12-07, D-05): page-1/edge snippet fixes for the 3-month
+  // GSC pages at positions 1-20 with 0 clicks. Titles stay as the templates
+  // set them (Task197's hub titles are deliberate); only the descriptions
+  // are rewritten, phone-first and query-led, except Mansfield, whose title
+  // did not lead with the query "emergency drain cleaning".
+  "/cities/mansfield/emergency-drain-cleaning": {
+    title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
+    description:
+      "Emergency drain cleaning in Mansfield, TX: water backing up into sinks, tubs or floor drains. Call 1 844-397-8298 for 24/7 drain help."
+  },
+  "/cities/carrollton": {
+    description:
+      "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+  },
+  "/cities/richardson": {
+    description:
+      "Emergency plumber in Richardson, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+  },
+  "/cities/frisco": {
+    description:
+      "Emergency plumber in Frisco, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+  },
+  "/cities/garland": {
+    description:
+      "Emergency plumber in Garland, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
   }
 };

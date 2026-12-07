@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
@@ -80,7 +81,7 @@ export default function SlabLeakRepairCostCalculatorPage() {
         ]}
       />
 
-      <div className="page-shell">
+      <main className="page-shell">
         <div className="max-w-4xl mx-auto">
           <h1 className="display-title font-bold">{TITLE}</h1>
           <p className="lead mt-4 mb-6">
@@ -105,6 +106,11 @@ export default function SlabLeakRepairCostCalculatorPage() {
           </div>
 
           <SlabLeakRepairCostCalculator />
+          <ToolServiceCta
+            links={[
+              { label: "Slab leak repair", href: "/services/slab-leak-repair" }
+            ]}
+          />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">Why DFW homeowners hit this decision often</h2>
@@ -178,6 +184,7 @@ export default function SlabLeakRepairCostCalculatorPage() {
             <InternalLinks
               extra={[
                 { label: "Slab leaks in DFW - what homeowners need to know", href: "/guides/dfw-slab-leaks" },
+                { label: "DFW water leak cost calculator", href: "/tools/dfw-leak-cost-calculator" },
                 { label: "Texas insurance & plumbing claims", href: "/guides/texas-insurance-plumbing-claims" },
                 { label: "Free DFW plumbing tools", href: "/tools" },
                 { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" }
@@ -185,7 +192,7 @@ export default function SlabLeakRepairCostCalculatorPage() {
             />
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }
