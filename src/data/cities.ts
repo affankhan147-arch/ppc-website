@@ -419,7 +419,11 @@ export const priorityCityServiceCombos = [
   { citySlug: "houston", serviceSlug: "sink-and-shower-drain-backup" },
   { citySlug: "austin", serviceSlug: "sink-and-shower-drain-backup" },
   { citySlug: "san-antonio", serviceSlug: "sink-and-shower-drain-backup" },
-  { citySlug: "san-marcos", serviceSlug: "sink-and-shower-drain-backup" }
+  { citySlug: "san-marcos", serviceSlug: "sink-and-shower-drain-backup" },
+  { citySlug: "dallas", serviceSlug: "tankless-water-heater-repair" },
+  { citySlug: "fort-worth", serviceSlug: "tankless-water-heater-repair" },
+  { citySlug: "arlington", serviceSlug: "tankless-water-heater-repair" },
+  { citySlug: "plano", serviceSlug: "tankless-water-heater-repair" }
 ];
 
 export function isPriorityCityService(citySlug: string, serviceSlug: string) {

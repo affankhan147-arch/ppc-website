@@ -10,7 +10,8 @@ export const serviceHeroImages: Record<string, string> = {
   "sewer-backup-help": "/images/photography/sewer-inspection.webp",
   "commercial-emergency-plumbing": "/images/photography/provider-crew.webp",
   "same-day-plumber-connection": "/images/photography/service-van.webp",
-  "sink-and-shower-drain-backup": "/images/photography/plumbing-diagnostic.jpg"
+  "sink-and-shower-drain-backup": "/images/photography/plumbing-diagnostic.jpg",
+  "water-leak-repair": "/images/photography/plumbing-diagnostic.jpg"
 };
 
 const fallbackPhotos = [

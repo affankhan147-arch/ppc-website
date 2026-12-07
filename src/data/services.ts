@@ -474,6 +474,33 @@ export const services: Service[] = [
   costDiscussion: "Toilet leak repair cost depends on which part failed and how much water has already reached the floor. A flapper, fill valve, supply line or wax ring is usually a contained repair; a corroded flange, a cracked fixture, or subfloor damage changes the scope and the price. Ask the provider to name the failed part and to separate the repair price from any flooring or drywall work before authorising anything.",
   costFactors: ["which part failed -- flapper, fill valve, supply line, gasket, wax ring, flange or fixture", "whether the toilet needs resetting or replacing", "floor or ceiling damage already done by the leak", "toilet age and parts availability", "access -- upstairs bathroom versus ground floor", "after-hours timing"],
   faqSeed: ["How much water can a leaking toilet waste?", "Can I still use a toilet that leaks at the base?"]
+},
+  // Batch #2 (2026-12-07): plumber-for-water-leaks service page. Keyword
+  // "plumber for water leaks" 8,100/mo, KD 10% (Semrush 27 Nov) -- no
+  // dedicated page existed. General leak triage: visible leaks at fixtures
+  // and supply lines plus hidden leaks (wall, ceiling, meter). Differentiated
+  // from slab-leak-repair (under-slab only), toilet-leak-repair (toilet only),
+  // gas-leak-detection (gas, not water) and water-heater-emergency (heater only).
+{
+  slug: "water-leak-repair",
+  name: "plumber for water leaks",
+  categorySlug: "emergency-plumbing",
+  shortAnswer: "A plumber for water leaks in Dallas-Fort Worth finds where the water is coming from -- a weeping supply line or shut-off valve, a loose connection under a sink, a cracked fixture, a pinhole in a copper line behind a wall, or a hidden leak that only shows as a damp ceiling or a water bill that keeps climbing -- then stops it before it soaks the floor, the drywall, or the slab below. Shut off the closest valve, or the main valve if you cannot find the source, soak up standing water, and call if water is still moving, the ceiling is sagging, or the meter keeps spinning with every tap off.",
+  seoTitle: "Plumber for Water Leaks in DFW",
+  seoH1: "Plumber for Water Leaks in Dallas-Fort Worth",
+  seoIntro: "A plumber for water leaks in Dallas-Fort Worth finds where the water is coming from -- a weeping supply line, a loose connection under a sink, a cracked fixture, a pinhole behind a wall, or a hidden leak that only shows as a damp ceiling or a climbing water bill -- then stops it before it soaks the floor, the drywall, or the slab below.",
+  seoDescription:
+    "Water leaking in Dallas-Fort Worth? A plumber for water leaks finds the source -- supply line, fixture, wall or slab -- and stops it fast. Call {phone}.",
+  cityHeading: "Plumber for Water Leaks in {city}, TX",
+  urgency: "High",
+  symptoms: ["water pooling under a sink, behind a toilet, or beside a water heater", "a damp patch, bubble, or stain on a ceiling or wall", "a floor that feels soft, warped, or warm in one spot", "a water bill that climbs month after month with no change in use", "a hissing or faint running-water sound when every tap is off", "the water meter dial still moving with every tap and appliance off"],
+  steps: ["Shut off the closest valve -- under the sink, behind the toilet, or at the water heater.", "If you cannot find the source, shut off the main water valve to the house.", "Soak up standing water and move rugs, boxes, and electronics off the wet floor.", "Take photos of where the water appears before you clean up anything.", "Do not run the dishwasher or washing machine until the leak is found.", "Call for water leak repair and say where the water shows and whether the meter is still moving."],
+  callPrep: ["Where the water appears -- under a sink, at a fixture, on a ceiling, or at the base of a wall.", "Whether the leak is steady, dripping, or only shows when a fixture runs.", "Whether the water meter dial moves with every tap off.", "Pipe material if you can see it -- copper, PEX, CPVC, or galvanized.", "House age and whether the home still has its original supply lines.", "Whether other fixtures are affected, or only one spot."],
+  commonCauses: ["worn supply lines and shut-off valves weeping at the connection", "loose or corroded fittings under sinks and behind toilets", "hard-water scale and chlorine wearing rubber seals and washers", "pinhole leaks in copper lines, often where water sits or the pipe rubs", "polybutylene supply pipe in homes built from 1978 to 1995", "galvanized steel pipe in older DFW neighborhoods, corroding from the inside", "freeze damage -- a pipe that cracked in a cold snap and only started leaking once it thawed"],
+  mistakesToAvoid: ["Do not ignore a small drip under a sink -- a slow leak soaks cabinets and subfloor for weeks before it shows.", "Do not caulk or tape over a leaking joint to hide it -- the water finds another path, usually inside the wall.", "Do not keep running water through a fixture that leaks at its base -- every use pushes more water under the floor.", "Do not open a sagging ceiling yourself -- a waterlogged ceiling can come down, and the water above it may be near wiring.", "Do not wait for a damp patch to dry out on its own -- if the source is still leaking, the patch comes back bigger."],
+  costDiscussion: "Water leak repair cost depends on where the leak is and what has to be opened to reach it. A visible supply line or valve is usually a contained repair; a leak behind a wall, under a slab, or inside a ceiling changes the scope, because access, drying, and putting the wall or floor back are separate from the plumbing fix. Ask the provider to name the failed part, to say what access work is included, and to separate the repair price from any drying, drywall, or flooring work before authorising anything.",
+  costFactors: ["leak location -- visible fixture, wall cavity, ceiling, or under the slab", "whether a wall, ceiling, or floor has to be opened to reach it", "pipe material and whether a section needs replacing", "water damage already done -- drying, drywall, and flooring are usually separate", "house age and whether original supply lines are involved", "after-hours timing"],
+  faqSeed: ["How do I find a hidden water leak in my house?", "Should I shut off the main water valve for a leak?", "Is a small water leak an emergency?", "Who fixes a leak between the water meter and the house?", "What does a plumber do for a water leak?"]
 }
 ];
 

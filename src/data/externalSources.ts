@@ -130,7 +130,8 @@ const serviceSourceKeys: Record<string, SourceKey[]> = {
   "sewer-backup-help": ["tdiWaterDamage", "tsbpeLookup"],
   "commercial-emergency-plumbing": ["tsbpeLookup", "epaLeaks"],
   "same-day-plumber-connection": ["tsbpeLookup", "epaLeaks"],
-  "sink-and-shower-drain-backup": ["tsbpeLookup", "epaLeaks"]
+  "sink-and-shower-drain-backup": ["tsbpeLookup", "epaLeaks"],
+  "water-leak-repair": ["tsbpeLookup", "epaLeaks", "tdiWaterDamage"]
 };
 
 const topicRules: { pattern: RegExp; keys: SourceKey[] }[] = [

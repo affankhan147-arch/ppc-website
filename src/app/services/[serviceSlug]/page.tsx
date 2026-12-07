@@ -42,7 +42,8 @@ const SERVICE_LAST_REVIEWED: Record<string, string> = {
   "toilet-leak-repair": "2026-12-07",
   "toilet-overflow-emergency": "2026-12-07",
   "water-heater-emergency": "2026-12-07",
-  "water-heater-not-heating": "2026-12-07"
+  "water-heater-not-heating": "2026-12-07",
+  "water-leak-repair": "2026-12-07"
 };
 
 const REVIEW_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
