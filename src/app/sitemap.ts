@@ -49,6 +49,7 @@ const SERVICE_LAST_CHANGE: Record<string, string> = {
   "toilet-overflow-emergency": "2026-11-25",
   "water-heater-emergency": "2026-12-03",
   "water-heater-not-heating": "2026-11-25",
+  "water-leak-repair": "2026-12-07"
 };
 
 const CITY_LAST_CHANGE: Record<string, string> = {
@@ -107,6 +108,7 @@ const COMBO_LAST_CHANGE: Record<string, string> = {
   "arlington/same-day-plumber-connection": "2026-11-15",
   "arlington/sewer-backup-help": "2026-11-16",
   "arlington/sink-and-shower-drain-backup": "2026-11-21",
+  "arlington/tankless-water-heater-repair": "2026-12-07",
   "arlington/toilet-overflow-emergency": "2026-11-15",
   "arlington/water-heater-emergency": "2026-11-21",
   "austin/24-hour-emergency-plumber": "2026-11-25",
@@ -157,6 +159,7 @@ const COMBO_LAST_CHANGE: Record<string, string> = {
   "dallas/same-day-plumber-connection": "2026-11-22",
   "dallas/sewer-backup-help": "2026-11-22",
   "dallas/sink-and-shower-drain-backup": "2026-11-22",
+  "dallas/tankless-water-heater-repair": "2026-12-07",
   "dallas/toilet-overflow-emergency": "2026-11-22",
   "dallas/water-heater-emergency": "2026-11-22",
   "denton/24-hour-emergency-plumber": "2026-11-21",
@@ -217,6 +220,7 @@ const COMBO_LAST_CHANGE: Record<string, string> = {
   "fort-worth/same-day-plumber-connection": "2026-11-22",
   "fort-worth/sewer-backup-help": "2026-11-22",
   "fort-worth/sink-and-shower-drain-backup": "2026-11-22",
+  "fort-worth/tankless-water-heater-repair": "2026-12-07",
   "fort-worth/toilet-overflow-emergency": "2026-11-22",
   "fort-worth/water-heater-emergency": "2026-11-22",
   "frisco/24-hour-emergency-plumber": "2026-11-21",
@@ -347,6 +351,7 @@ const COMBO_LAST_CHANGE: Record<string, string> = {
   "plano/same-day-plumber-connection": "2026-11-22",
   "plano/sewer-backup-help": "2026-11-22",
   "plano/sink-and-shower-drain-backup": "2026-11-22",
+  "plano/tankless-water-heater-repair": "2026-12-07",
   "plano/toilet-overflow-emergency": "2026-11-22",
   "plano/water-heater-emergency": "2026-11-22",
   "richardson/24-hour-emergency-plumber": "2026-11-21",

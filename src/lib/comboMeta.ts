@@ -25,7 +25,9 @@ const HOOKS: Record<string, (c: string, p: string) => string> = {
   "same-day-plumber-connection": (c, p) =>
     `Need a plumber today in ${c}, TX? Call ${p} to be connected with an available local plumber, and what to have ready when you call.`,
   "sink-and-shower-drain-backup": (c, p) =>
-    `Sink or shower backing up in ${c}, TX? What it means when more than one drain is slow, and a local plumber at ${p}.`
+    `Sink or shower backing up in ${c}, TX? What it means when more than one drain is slow, and a local plumber at ${p}.`,
+  "tankless-water-heater-repair": (c, p) =>
+    `Tankless water heater repair in ${c}, TX: error code, lukewarm water or no hot water? Call ${p} for tankless repair before you replace the unit.`
 };
 
 export function comboDescription(serviceSlug: string, cityName: string, fallback: string): string {
