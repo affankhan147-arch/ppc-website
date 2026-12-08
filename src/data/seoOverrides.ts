@@ -209,7 +209,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // "Cost Calculator". Title rewritten for the quote phrasing; the page TITLE
   // const (H1) and description were rewritten the same way.
   "/tools/sewer-line-repair-cost-calculator": {
-    title: "Sewer Line Repair Quote in DFW: Free Calculator"
+    title: "Sewer Line Repair Cost Calculator: Free Quote"
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -224,9 +224,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
   },
   "/services/24-hour-emergency-plumber": {
-    title: "24 Hour Plumber in DFW: Nights & Weekends",
+    title: "Emergency Plumber in DFW: 24 Hour Help",
     description:
-      "24 hour plumber in Dallas-Fort Worth -- call 1 844-397-8298 for leaks, burst pipes, sewer backups, nights and weekends."
+      "Emergency plumber in Dallas-Fort Worth -- call 1 844-397-8298 for a 24-hour plumber: leaks, burst pipes, sewer backups, nights and weekends."
   },
   "/services/commercial-emergency-plumbing": {
     title: "Commercial Plumbing Companies in DFW: 24/7 Help"
@@ -246,7 +246,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Plumber for Running Toilet in DFW: When to Call"
   },
   "/services/water-heater-emergency": {
-    title: "Emergency Hot Water Heater Repair in DFW"
+    title: "Emergency Water Heater Repair in DFW"
   },
 
   // Title-length fix (2026-11-22 audit) -- 4 new titles, all <= 60 chars.

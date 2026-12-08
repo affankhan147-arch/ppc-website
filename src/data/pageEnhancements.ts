@@ -8547,6 +8547,11 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
       question: "Can rain cause sewer backup?",
       answer:
         "Yes, in the sense that heavy rain exposes a line that is already compromised. A healthy sewer lateral handles a storm, but cracked joints in older clay or cast-iron pipes let groundwater in, a bellied section already holds water, and a partial blockage leaves no spare capacity — so a backup that only happens during or right after heavy rain points to infiltration or a line that was already restricted, rather than a simple clog. Note the timing when you request help, because only when it rains is a useful detail for the provider. If the street itself is flooding, the problem may be on the city side, and the provider can advise after inspection."
+    },
+    {
+      question: "How much does it cost to fix a sewer backup in DFW?",
+      answer:
+        "There is no single price, because clearing, diagnosis, and cleanup are separate charges. Sewer backup costs may include clearing the line, diagnosing the cause, and cleanup. A backup that only needs clearing costs less than one that needs a line repair, and the difference is decided by what a camera inspection finds — roots, a cracked or bellied section, or a simple blockage. Confirm the scope and the price with the matched provider before work starts."
     }
   ],
   "commercial-emergency-plumbing": [
@@ -8669,6 +8674,18 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
       question: "Is a burst pipe an emergency?",
       answer:
         "Yes — if a pipe has burst, water is escaping under pressure and the damage clock is running: drywall, insulation, and flooring soak fast, and in a two-story DFW home a burst in the attic can bring a ceiling down. The only wait case is a pipe you suspect is frozen but has not burst and is not leaking — keep the area warm, open the affected tap slightly, and watch it closely, but still request same-day help, because the break often shows up as the pipe thaws. If water is visible, or the meter is spinning with every tap off, do not wait."
+    },
+    {
+      question: "How do I fix a burst pipe?",
+      answer:
+        "Shut off the main water valve first — that is the single step that limits the damage. Then keep people away from wet electrical areas, open a low faucet to drain pressure from the line, and get an emergency plumber out for the repair. Do not patch over active pressure, and do not wait if ceilings or walls are swelling — water mitigation is usually billed separately from the plumbing repair itself, so confirm the scope and price with the matched provider before work starts."
+    }
+  ],
+  "tankless-water-heater-repair": [
+    {
+      question: "How much does it cost to repair a tankless water heater?",
+      answer:
+        "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger — and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included."
     }
   ]
 };
