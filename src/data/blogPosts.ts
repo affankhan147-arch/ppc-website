@@ -562,7 +562,10 @@ blogPosts.push(sewerCameraInspectionPost);
 
 export const toiletRunningConstantlyPost: BlogPost = {
   slug: "toilet-running-constantly-dallas-wont-stop-running",
-  title: "Toilet Running Constantly? Fix the Flapper & Fill Valve",
+  // Batch #4 (2026-12-07, A-PH-5): title + H1 now lead with "plumber for
+  // running toilet" (6,600/mo, KD 2%). Identical to the seoOverrides title
+  // (Round 2 R1, 2026-11-21), so title, H1 and override align.
+  title: "Plumber for Running Toilet in DFW: When to Call",
   directAnswer: "A plumber for running toilet in DFW is worth calling when the running does not stop after a basic flapper check -- a running toilet usually means the flapper or fill valve is not sealing and the water keeps flowing; call when the toilet runs after every flush, when the fill valve will not shut off, or when the water bill jumps.",
   category: "Emergency steps",
   relatedServiceSlug: "toilet-overflow-emergency"

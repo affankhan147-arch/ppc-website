@@ -16,8 +16,11 @@ const PATH = "/tools/sewer-line-repair-cost-calculator";
 // the old title said "Cost Calculator". Title, H1 and description rewritten
 // for the quote phrasing. The seoOverrides title was rewritten the same way.
 const TITLE = "Sewer Line Repair Cost Calculator: Free Quote";
+// Batch #4 (2026-12-07, A-PH-1): meta description now leads with the exact
+// query phrase "sewer line repair quote" + free calculator + DFW. The title
+// (S18/S19, keyword batch) and FAQs are untouched here.
 const DESCRIPTION =
-  "Get a sewer line repair quote in Dallas-Fort Worth: enter your line length for a free 2026 cost range — trenchless lining, pipe bursting or traditional dig. Call 1 844-397-8298.";
+  "Sewer line repair quote in Dallas-Fort Worth: enter your line length for a free 2026 cost range — trenchless lining, pipe bursting or traditional dig.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -175,6 +178,13 @@ export default function SewerRepairCostCalculatorPage() {
                 sewer root intrusion guide
               </Link>{" "}
               covers the local root-intrusion pattern and how it is diagnosed.
+            </p>
+            <p className="text-ink-2">
+              If the line qualifies for a no-dig repair, our{" "}
+              <Link href="/cost-guides/sewer-line-repair-trenchless-cost" className="text-accent underline">
+                trenchless sewer line repair cost guide
+              </Link>{" "}
+              breaks down lining and bursting prices per foot, and when trenchless is not an option.
             </p>
           </section>
 
