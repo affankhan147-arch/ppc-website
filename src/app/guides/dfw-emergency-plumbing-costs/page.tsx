@@ -209,6 +209,18 @@ export default function CostGuidePage() {
             </ul>
           </section>
 
+          <section className="content-section">
+            <h2 className="text-2xl font-bold text-ink mb-3">Section 5: Frequently Asked Questions</h2>
+            <h3 className="text-lg font-bold text-ink mb-2">How much does an emergency plumber cost per hour in DFW?</h3>
+            <p className="text-ink-2 mb-4">
+              Standard labor runs roughly $75-$175 an hour in Dallas-Fort Worth, and after-hours work on nights, weekends and holidays runs 1.5x to 3x that. On top of labor there is usually a call-out (dispatch or diagnostic) fee of about $50-$250, which is often credited toward the repair if you hire the provider.
+            </p>
+            <h3 className="text-lg font-bold text-ink mb-2">How much does emergency plumbing cost in total?</h3>
+            <p className="text-ink-2 mb-4">
+              It depends on the job. A simple drain clog often lands around $100-$300; a burst pipe section can run $125 to $2,500+ depending on access; a water heater repair runs $150-$700. Ask for an itemized quote -- dispatch, diagnostic, labor and parts as separate line items -- before you approve any work.
+            </p>
+          </section>
+
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing emergency?</strong> Call PlumbingHands and we&apos;ll connect you with an available local plumbing provider, day or night. Confirm pricing and licensing directly with the provider before work starts.</p>
           </div>

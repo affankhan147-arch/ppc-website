@@ -13,7 +13,7 @@ import { CallButton } from "@/components/CallButton";
 const PATH = "/tools/repipe-cost-calculator";
 const TITLE = "Whole-House Repipe Cost Calculator: PEX vs. Copper";
 const DESCRIPTION =
-  "Free calculator: enter your home's square footage and pick PEX or copper to see a real modeled cost range for a full whole-house repipe.";
+  "Free calculator: enter your home's square footage and pick PEX or copper to see a real modeled cost range for a full whole-house repiping (repipe) project.";
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -41,6 +41,11 @@ const faqs = [
     question: "Should I repipe with PEX or copper if my home has polybutylene pipe?",
     answer:
       "Most DFW homeowners replacing failed polybutylene choose PEX: it is flexible, freeze-resistant, and runs roughly 3x-4x cheaper per linear foot in materials than copper, which matters on a whole-house job. Copper has the longer track record and is the more traditional choice, but the material-cost gap is the main reason PEX is what most local plumbers install for a repipe today. Either way, enter your home's square footage above to see the modeled range for each material."
+  },
+  {
+    question: "What is home repiping, and when does a house need it?",
+    answer:
+      "Home repiping means replacing the old water supply pipes through the whole house -- usually because of repeated leaks in different places, rusty or discolored water, low water pressure at every fixture, or visible polybutylene or galvanized pipe. DFW homes built in the 1978-1995 window often still run polybutylene supply pipe, and older neighborhoods still run galvanized steel -- both fail with age, and when the failures keep coming, the fix is usually a full repipe rather than another patch."
   }
 ];
 

@@ -15,7 +15,7 @@ const PATH = "/tools/sewer-line-repair-cost-calculator";
 // position 4.4 with 0 clicks for three months. The searcher wants a quote;
 // the old title said "Cost Calculator". Title, H1 and description rewritten
 // for the quote phrasing. The seoOverrides title was rewritten the same way.
-const TITLE = "Sewer Line Repair Quote in DFW: Free Calculator";
+const TITLE = "Sewer Line Repair Cost Calculator: Free Quote";
 const DESCRIPTION =
   "Get a sewer line repair quote in Dallas-Fort Worth: enter your line length for a free 2026 cost range — trenchless lining, pipe bursting or traditional dig. Call 1 844-397-8298.";
 

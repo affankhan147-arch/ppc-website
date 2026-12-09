@@ -36,12 +36,12 @@ export const services: Service[] = [
     // Keyword overhaul (2026-11-15): GSC 3 months to 2026-11-11 - the
     // local-intent "emergency plumber" query: 3,937 impressions at
     // position 7.5 with 0 clicks, and the title never said "emergency plumber". Still "DFW", not Dallas (Task208).
-    seoTitle: "24 Hour Emergency Plumber in DFW: Nights & Weekends",
+    seoTitle: "Emergency Plumber in DFW: 24 Hour Help",
     // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
     seoDescription:
       "24 hour plumber in Dallas-Fort Worth -- call {phone} for leaks, burst pipes, sewer backups, nights, weekends and holidays. No form to fill in.",
-    seoH1: "24 Hour Plumber in Dallas-Fort Worth: Nights & Weekends",
+    seoH1: "Emergency Plumber in DFW: 24 Hour Help",
     seoIntro: "A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",
@@ -52,7 +52,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not keep running water to test the problem.", "Do not stand in water near electrical fixtures.", "Do not accept guaranteed pricing before diagnosis.", "Do not delay if damage is spreading."],
     costDiscussion: "Emergency plumbing cost in Dallas-Fort Worth depends on timing, diagnosis, access, parts, and whether property damage is active. Confirm dispatch, diagnostic, and repair pricing directly with the matched provider before work starts.",
     costFactors: ["time of day", "severity", "access", "parts needed", "service distance"],
-    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?"]
+    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?", "What emergency plumbing services are available in DFW?"]
   },
   {
     slug: "emergency-drain-cleaning",
@@ -73,19 +73,19 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not pour chemicals into standing water.", "Do not run laundry or dishwasher during a backup.", "Do not keep plunging if another fixture rises.", "Do not ignore recurring slow drains.", "Do not walk through sewage water -- keep children and pets away from it.", "Do not keep running water to test whether the drain cleared."],
     costDiscussion: "Emergency drain cleaning cost in Dallas-Fort Worth depends on the method, the access, the time of day, and whether a camera inspection is included. An after-hours call usually costs more than a daytime one -- if the problem can safely wait until morning, it costs less booked that way. A straightforward clog cleared with a snake is usually under an hour; hydro jetting takes longer, typically one to two hours, because the line is cleaned in sections and tested. Ask the price first, get it in writing, and do not agree to a repair you have not been quoted. The drain cleaning cost guide carries the pricing detail.",
     costFactors: ["line location", "clog depth", "equipment needed", "after-hours timing", "repeat blockage history", "whether a camera inspection is included", "method -- snaking or hydro jetting"],
-    faqSeed: ["When is a clogged drain an emergency?", "Is chemical drain cleaner safe?", "What does same-day drain cleaning include?", "Is emergency drain service available nights and weekends in DFW?"]
+    faqSeed: ["When is a clogged drain an emergency?", "Is chemical drain cleaner safe?", "What does same-day drain cleaning include?", "Is emergency drain service available nights and weekends in DFW?", "Do you handle storm drain cleaning and kitchen drain cleaning in DFW?"]
   },
   {
     slug: "main-sewer-line-clog",
     name: "main sewer line clog",
     categorySlug: "sewer-help",
     shortAnswer: "A sewer line plumber handles main-line clogs -- several fixtures slow at once, toilet-and-tub backup, outdoor cleanout overflow, or sewer odor. Stop using water, avoid flushing toilets, and request urgent sewer line help.",
-    seoTitle: "Main Sewer Line Clog & Sewer Line Repair in DFW",
+    seoTitle: "Sewer Line Plumber in DFW: Clogs & Backups",
     seoH1: "Sewer Line Plumber in Dallas-Fort Worth: Clogs & Backups",
     seoIntro: "A sewer line plumber in Dallas-Fort Worth handles main-line clogs -- several fixtures slow at once, toilet-and-tub backup, outdoor cleanout overflow, or sewer odor. Stop using water, avoid flushing toilets, and request urgent sewer line help.",
     seoDescription:
       "Several fixtures backing up at once? Call {phone} -- a main sewer line clog needs a camera check, not another plunger. Nights and weekends included.",
-    cityHeading: "Sewer Line Clog & Sewer Repair in {city}, TX",
+    cityHeading: "Main Sewer Line Clog in {city}, TX",
     urgency: "High",
     symptoms: ["toilet and tub backup", "floor drain overflow", "sewage smell", "multiple fixtures affected", "cleanout overflow"],
     steps: ["Stop using sinks, tubs, and toilets.", "Keep people away from contaminated water.", "Check the outdoor cleanout -- sewage visible there means the main line is blocked; stop using water inside.", "Call for sewer backup help."],
@@ -146,12 +146,12 @@ export const services: Service[] = [
     categorySlug: "emergency-plumbing",
     shortAnswer: "A plumber for hot water heater repair in DFW handles a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
     // Task245 (2026-11-14): Semrush "emergency hot water heater repair" 3.6K/mo, KD 6; PH ranked ~16.
-    seoTitle: "Emergency Hot Water Heater Repair in DFW: Leaks, No Hot Water",
-    seoH1: "Emergency Hot Water Heater Repair in Dallas-Fort Worth",
+    seoTitle: "Emergency Water Heater Repair in DFW",
+    seoH1: "Emergency Water Heater Repair in Dallas-Fort Worth",
     seoIntro: "Emergency hot water heater repair in Dallas-Fort Worth covers a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
     seoDescription:
-      "Emergency hot water heater repair in Dallas-Fort Worth: leaking tank, no hot water, or an unsafe unit. Call {phone} -- shut off water and power or gas first if safe.",
-    cityHeading: "Emergency Water Heater in {city}, TX",
+      "Emergency water heater repair in DFW: hot water heater leaking or no hot water? Shut off the water and power or gas, then call {phone} for emergency tank or tankless repair.",
+    cityHeading: "Emergency Water Heater Repair in {city}, TX",
     urgency: "Medium",
     symptoms: ["tank leaking", "no hot water", "rusty water", "popping sounds", "water near heater"],
     steps: ["Turn off water to the heater.", "Turn off power or gas if safe.", "Avoid standing water near electrical parts.", "Call for water heater help."],
@@ -167,12 +167,12 @@ export const services: Service[] = [
     name: "sewer backup help",
     categorySlug: "sewer-help",
     shortAnswer: "A sewer backup can expose people to contaminated water and often points to a blocked or broken sewer line. Stop using plumbing fixtures, keep the area clear, and request urgent sewer repair guidance.",
-    seoTitle: "Sewer Backup Help in DFW: Backed-Up Toilets & Drains",
-    seoH1: "Sewer Backup Help in Dallas-Fort Worth: Backed-Up Toilets & Drains",
+    seoTitle: "Sewer Backup Plumber in DFW: Backed-Up Toilets & Drains",
+    seoH1: "Sewer Backup Plumber in Dallas-Fort Worth",
     seoDescription:
       "Sewer backup in Dallas-Fort Worth? Stop using fixtures, keep clear of contaminated water -- call {phone} for urgent sewer repair guidance.",
     seoIntro: "Sewer backup help in Dallas-Fort Worth is for sewage backing into tubs, toilets, or floor drains -- stop using plumbing fixtures, keep the area clear of contaminated water, and request urgent sewer repair guidance.",
-    cityHeading: "Sewer Backup & Sewer Repair Help in {city}, TX",
+    cityHeading: "Sewer Backup Plumber in {city}, TX",
     urgency: "High",
     symptoms: ["sewage in tub", "floor drain backup", "strong odor", "slow drains throughout home", "gurgling toilets"],
     steps: ["Stop all water use.", "Keep children and pets away.", "Avoid DIY cleanup of contaminated water.", "Call for sewer help."],
@@ -181,7 +181,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not keep using water.", "Do not let people walk through contaminated water.", "Do not pour chemicals into backed-up drains.", "Do not delay if backup spreads."],
     costDiscussion: "Sewer backup costs may include clearing the line, diagnosing the cause, and cleanup. Those services can be priced separately, so confirm scope with the provider.",
     costFactors: ["backup severity", "line blockage", "cleanup needs", "camera inspection", "access"],
-    faqSeed: ["What should I do during a sewer backup?", "Who handles sewer backup cleanup?", "Can rain cause sewer backup?"]
+    faqSeed: ["What should I do during a sewer backup?", "Who handles sewer backup cleanup?", "Can rain cause sewer backup?", "How much does it cost to fix a sewer backup in DFW?"]
   },
   {
     slug: "commercial-emergency-plumbing",
@@ -207,10 +207,10 @@ export const services: Service[] = [
     name: "same-day plumber connection",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A same-day plumber connection routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
-    seoTitle: "Same-Day Plumber Connection in DFW",
-    seoH1: "Same-Day Plumber Connection in Dallas-Fort Worth",
+    seoTitle: "Same-Day Plumber in DFW: Fast Plumbing Help",
+    seoH1: "Same-Day Plumber in Dallas-Fort Worth",
     seoDescription:
-      "Same-day plumber in Dallas-Fort Worth: urgent non-life-safety plumbing routed to available local providers. Call {phone} -- describe the issue and your city.",
+      "Need a plumber today in Dallas-Fort Worth? Request a same-day plumber connection for urgent leaks, drain problems and water heater issues.",
     seoIntro: "A same-day plumber connection in Dallas-Fort Worth routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
     cityHeading: "Same-Day Plumber in {city}, TX",
     urgency: "Medium",
@@ -228,10 +228,10 @@ export const services: Service[] = [
     name: "sink and shower drain backup",
     categorySlug: "drain-cleaning",
     shortAnswer: "When a sink and shower back up together, the problem may be deeper than one fixture. Stop water use and request drain guidance.",
-    seoTitle: "Sink and Shower Drain Backup in DFW",
-    seoH1: "Sink and Shower Drain Backup in Dallas-Fort Worth",
+    seoTitle: "Sink & Shower Drain Backup in DFW: Causes & Help",
+    seoH1: "Sink & Shower Drain Backup in Dallas-Fort Worth",
     seoDescription:
-      "Sink and shower backing up together in Dallas-Fort Worth? The problem may be deeper than one fixture. Call {phone} for drain guidance.",
+      "Sink and shower backing up together in Dallas-Fort Worth? The clog is often deeper than one fixture -- what to check and when to call for drain help.",
     seoIntro: "Sink and shower drain backup in Dallas-Fort Worth means a sink and shower backing up together -- the problem may be deeper than one fixture. Stop water use and request drain guidance.",
     urgency: "Medium",
     symptoms: ["sink backs into tub", "shower fills when sink runs", "bathroom odor", "slow shared drain", "recurring clog"],
@@ -248,10 +248,10 @@ export const services: Service[] = [
     name: "emergency plumbing under 200",
     categorySlug: "emergency-plumbing",
     shortAnswer: "Some emergency plumbing visits can stay under $200 -- a simple diagnosis, a minor clearing, or shutting off water and making a leak safe -- but whether a visit stays under $200 depends on the diagnosis, parts, timing, and access, so confirm the price with the matched provider before work starts.",
-    seoTitle: "Emergency Plumbing Under $200 in DFW",
+    seoTitle: "Emergency Plumbing Under $200 in DFW: What a Visit Can Cover",
     seoH1: "Emergency Plumbing Under $200 in Dallas-Fort Worth",
     seoDescription:
-      "Emergency plumbing under $200 in Dallas-Fort Worth? A simple diagnosis, minor clearing or making a leak safe can stay under $200 -- call {phone} and confirm the price first.",
+      "Some emergency plumbing visits in Dallas-Fort Worth can stay under $200 -- a simple diagnosis, a minor clearing, or making a leak safe. Confirm the price with your provider first.",
     seoIntro: "Emergency plumbing under $200 in Dallas-Fort Worth is possible for a simple diagnosis, a minor clearing, or shutting off water and making a leak safe -- whether a visit stays under $200 depends on the diagnosis, parts, timing, and access, so confirm the price with the matched provider before work starts.",
     urgency: "Medium",
     symptoms: ["urgent leak", "no hot water", "slow drain worsening", "fixture failure", "water heater issue"],
@@ -330,7 +330,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not leave the main water on.", "Do not touch wet switches or outlets.", "Do not patch over active pressure.", "Do not wait if ceilings or walls are swelling."],
     costDiscussion: "Burst pipe repair cost depends on where the pipe broke, how hard it is to reach, the pipe material, and whether walls, ceilings, or a slab have to be opened. Costs vary and must be confirmed directly with the matched provider -- water mitigation is usually billed separately from the plumbing repair itself.",
     costFactors: ["pipe location", "wall or slab access", "material type", "water damage", "after-hours timing"],
-    faqSeed: ["What do I do first when a pipe bursts?", "Where is my main shutoff valve?", "Is a burst pipe an emergency?"]
+    faqSeed: ["What do I do first when a pipe bursts?", "Where is my main shutoff valve?", "Is a burst pipe an emergency?", "How do I fix a burst pipe?"]
   },
   // M-13 (Batch C-ML, 2026-12-02): dedicated service hubs for the four topics
   // the audit found living only as guides/blog posts while competitors rank
@@ -347,7 +347,7 @@ export const services: Service[] = [
     categorySlug: "emergency-plumbing",
     shortAnswer: "A slab leak -- a water line leaking under your concrete foundation -- is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle and 1960s-80s copper lines buried under it develop pinhole leaks. Run the free meter test first, then request slab leak detection: a provider pinpoints the leak with acoustic listening, thermal imaging or tracer gas before any concrete is opened.",
     seoTitle: "Slab Leak Repair in DFW: Detection, Costs & Repair",
-    seoH1: "Slab Leak Repair in Dallas-Fort Worth: Detection, Costs & Repair",
+    seoH1: "Slab Leak Repair & Detection in Dallas-Fort Worth",
     seoIntro: "Slab leak repair in Dallas-Fort Worth starts with the free meter test: a water line leaking under your concrete foundation is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle.",
     seoDescription:
       "Slab leak? Check the water meter first, then call {phone} -- detection, reroute or lining options, and what to ask before any concrete is opened.",
@@ -359,15 +359,15 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not let anyone jackhammer concrete on a single test.", "Do not ignore a meter that keeps turning.", "Do not pay in full up front.", "Do not skip the two-method confirmation before the floor is opened."],
     costDiscussion: "Slab leak repair cost depends on detection, access and method -- rerouting through the attic and walls, lining from inside, or a spot repair through the floor. Detection is billed separately from the repair; confirm both prices, and what flooring restoration is included, before work starts.",
     costFactors: ["detection method", "repair method -- reroute, lining or spot repair", "floor access and restoration", "line depth", "after-hours timing"],
-    faqSeed: ["How do I know if I have a slab leak?", "Can a slab leak be fixed without breaking the floor?", "How much does slab leak detection cost?", "Will homeowners insurance cover a slab leak?", "What causes slab leaks in DFW?"]
+    faqSeed: ["How do I know if I have a slab leak?", "Can a slab leak be fixed without breaking the floor?", "How much does slab leak detection cost?", "Will homeowners insurance cover a slab leak?", "What causes slab leaks in DFW?", "How do I know if I have a plumbing leak under my slab?"]
   },
   {
     slug: "gas-leak-detection",
     name: "gas leak detection",
     categorySlug: "emergency-plumbing",
     shortAnswer: "If you smell gas, leave the house immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance -- do not touch switches, phones or appliances inside. A plumber comes after the emergency response, not before: once the site is confirmed safe, a licensed plumber finds the leak with a gas detector survey, a meter test, leak detection fluid and a pressure test.",
-    seoTitle: "Gas Leak Detection in DFW: What to Do First",
-    seoH1: "Gas Leak Detection in Dallas-Fort Worth: What to Do First",
+    seoTitle: "Gas Leak Plumber in DFW: Detection & What to Do First",
+    seoH1: "Gas Leak Plumber in Dallas-Fort Worth",
     seoIntro: "Gas leak detection in Dallas-Fort Worth starts with leaving the house: if you smell gas, leave immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. A plumber comes after the emergency response, not before.",
     seoDescription:
       "Smell gas? Leave now, then call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. Detection comes after the site is confirmed safe.",
@@ -399,7 +399,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not jet a line that has never had a camera inspection.", "Do not jet a collapsed or badly bellied line.", "Do not rent a hydro jetter and do it yourself -- the pressure can cut skin and a hose in a damaged line can break the pipe.", "Do not pay in full up front.", "Do not accept jetting as a fix for a broken pipe."],
     costDiscussion: "Hydro jetting cost depends on line length, access, root severity and whether a camera inspection is included. Published national ranges put a standard residential visit at roughly $350 to $600 -- heavy roots, long main lines, commercial grease lines and jobs with no cleanout cost more. Confirm the camera, root cutting and access are broken out in the quote.",
     costFactors: ["line length", "root severity", "cleanout access", "camera inspection included", "commercial vs residential"],
-    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?"]
+    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?", "What is hydro jet plumbing, and when is it the right service?"]
   },
   {
     slug: "sewer-line-repair",
@@ -419,7 +419,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not agree to a full replacement without a camera in the ground.", "Do not accept a single-number quote with no breakdown.", "Do not pay in full up front.", "Do not ignore restoration and permits in the quote.", "Do not assume the city owns the lateral -- in DFW the homeowner generally owns it to the city main."],
     costDiscussion: "Sewer line repair cost depends on method, length and depth: a typical DFW residential lateral is 40 to 60 feet from the house to the city main. Published Texas ranges put full replacement at $3,800 to $13,500 at $60 to $180 per foot, with a camera inspection at roughly $150 to $400. Compare quotes line by line -- inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check.",
     costFactors: ["repair method -- spot, lining, bursting or trench", "line length and depth", "access and cleanout", "restoration of yard, driveway or patio", "permits"],
-    faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?"]
+    faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?", "How much does sewer line repair cost in DFW?", "Do I need a sewer camera inspection before a sewer line repair?"]
   },
 
   // Week 1 (2026-12-03): tankless-only transactional hub. No city combos exist
@@ -449,7 +449,7 @@ export const services: Service[] = [
   mistakesToAvoid: ["Do not keep resetting a unit that locks out repeatedly.", "Do not ignore an error code and hope it clears.", "Do not relight gas if you smell gas.", "Do not assume a scaled-up unit needs replacing."],
   costDiscussion: "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger -- and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included.",
   costFactors: ["repair versus replacement", "heat exchanger condition", "parts needed", "unit age", "access and venting"],
-  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?"]
+  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?", "How much does it cost to repair a tankless water heater?"]
 },
 
   // Week 1 (2026-12-03): plumber-for-toilet-leak service page. No city combos
@@ -473,7 +473,7 @@ export const services: Service[] = [
   mistakesToAvoid: ["Do not keep using a toilet that leaks at the base -- every flush pushes more water under the floor.", "Do not caulk around the base to hide the water -- it traps it under the floor instead.", "Do not ignore a toilet that refills on its own -- that is a silent leak running day and night.", "Do not patch a cracked tank or bowl -- porcelain under pressure can fail suddenly.", "Do not overtighten the supply valve or tank bolts -- cracked porcelain and stripped threads follow."],
   costDiscussion: "Toilet leak repair cost depends on which part failed and how much water has already reached the floor. A flapper, fill valve, supply line or wax ring is usually a contained repair; a corroded flange, a cracked fixture, or subfloor damage changes the scope and the price. Ask the provider to name the failed part and to separate the repair price from any flooring or drywall work before authorising anything.",
   costFactors: ["which part failed -- flapper, fill valve, supply line, gasket, wax ring, flange or fixture", "whether the toilet needs resetting or replacing", "floor or ceiling damage already done by the leak", "toilet age and parts availability", "access -- upstairs bathroom versus ground floor", "after-hours timing"],
-  faqSeed: ["How much water can a leaking toilet waste?", "Can I still use a toilet that leaks at the base?"]
+  faqSeed: ["How much water can a leaking toilet waste?", "Can I still use a toilet that leaks at the base?", "What does a plumber do for a toilet repair?"]
 },
   // Batch #2 (2026-12-07): plumber-for-water-leaks service page. Keyword
   // "plumber for water leaks" 8,100/mo, KD 10% (Semrush 27 Nov) -- no
