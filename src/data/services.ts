@@ -501,7 +501,34 @@ export const services: Service[] = [
   costDiscussion: "Water leak repair cost depends on where the leak is and what has to be opened to reach it. A visible supply line or valve is usually a contained repair; a leak behind a wall, under a slab, or inside a ceiling changes the scope, because access, drying, and putting the wall or floor back are separate from the plumbing fix. Ask the provider to name the failed part, to say what access work is included, and to separate the repair price from any drying, drywall, or flooring work before authorising anything.",
   costFactors: ["leak location -- visible fixture, wall cavity, ceiling, or under the slab", "whether a wall, ceiling, or floor has to be opened to reach it", "pipe material and whether a section needs replacing", "water damage already done -- drying, drywall, and flooring are usually separate", "house age and whether original supply lines are involved", "after-hours timing"],
   faqSeed: ["How do I find a hidden water leak in my house?", "Should I shut off the main water valve for a leak?", "Is a small water leak an emergency?", "Who fixes a leak between the water meter and the house?", "What does a plumber do for a water leak?"]
-}
+  },
+  // B3-PH-6 (2026-12-07): new service page for "home repiping" (2,900/mo,
+  // KD 14%), "repiping services" (2,900/mo, KD 13%) and "whole house
+  // repiping" (1,900/mo, KD 12%) -- Semrush 27 Nov. No city combos exist
+  // for this slug (the 10x34 grid is unchanged), matching the water-leak
+  // Batch #2 pattern. Cost figures reuse the published ranges already on
+  // the site (repipeCosts.ts / repipe calculator / polybutylene guide).
+  {
+    slug: "whole-house-repiping",
+    name: "whole house repiping",
+    categorySlug: "emergency-plumbing",
+    shortAnswer: "Whole-house repiping in Dallas-Fort Worth replaces the home's aging supply pipes -- usually with PEX or copper -- when the original lines keep failing. DFW homes built in the 1978-1995 window often still run polybutylene supply pipe, and older neighborhoods still run galvanized steel; both fail with age, and when leaks keep coming in different places, the fix is usually a full repipe rather than another patch. A repipe is a planned job, not a midnight emergency, but an active leak from a failed line still needs the water shut off first.",
+    seoTitle: "Whole-House Repiping in DFW: Home Repipe Services",
+    seoH1: "Whole-House Repiping in Dallas-Fort Worth",
+    seoIntro: "Whole-house repiping in Dallas-Fort Worth replaces aging supply pipes -- usually with PEX or copper -- when the original lines keep failing in different places. DFW homes built in the 1978-1995 window often still run polybutylene pipe, and older neighborhoods still run galvanized steel; both fail with age, and a repipe solves the pattern instead of patching one leak at a time.",
+    seoDescription:
+      "Pipes keep leaking in different places? Call {phone} -- whole-house repiping in DFW replaces failing polybutylene or galvanized lines with PEX or copper.",
+    cityHeading: "Whole-House Repiping in {city}, TX",
+    urgency: "Medium",
+    symptoms: ["repeated leaks in different places, weeks or months apart", "rusty or discolored water from taps, especially after the water sits", "low water pressure at every fixture, not just one", "visible polybutylene (flexible gray pipe) or galvanized steel pipe", "pinhole leaks in copper lines, more than once in a year", "a water bill that climbs with no change in use"],
+    steps: ["Note where each leak appeared and when -- the pattern matters more than any single leak.", "Look for flexible gray pipe at the water heater or under sinks (polybutylene) or gray steel pipe (galvanized).", "Shut off water to any actively leaking section, or the main valve if you cannot find the source.", "Ask the plumber to price a partial or whole-house repipe alongside the repair, so you can compare.", "Get several written quotes and compare them line by line -- pipe material, fixture count, access, restoration, permits.", "Check the plumber's Texas license before you approve work."],
+    callPrep: ["Home age and approximate square footage.", "Pipe material if you can see it -- polybutylene, galvanized, copper, or PEX.", "How many leaks the home has had, and where.", "Number of bathrooms and fixtures.", "Whether the home is slab, pier-and-beam, or has crawlspace or attic access.", "Whether walls or ceilings will need opening -- and who puts them back."],
+    commonCauses: ["polybutylene supply pipe in homes built from 1978 to 1995, failing at fittings", "galvanized steel pipe in older DFW neighborhoods, corroding from the inside", "copper pinhole leaks in 40- to 50-year-old lines, driven by age and hard water", "hard-water mineral scale narrowing older lines and stressing joints", "freeze damage -- a pipe that cracked in a cold snap and only started leaking once it thawed", "fittings and valves at the end of their service life in 1970s-90s homes"],
+    mistakesToAvoid: ["Do not keep patching after two or three leaks in a year -- each patch fixes one spot while the rest of the pipe keeps aging.", "Do not pay in full up front -- a repipe is a multi-day job with milestones.", "Do not accept a single-number quote with no breakdown -- pipe material, fixture count, access, and restoration should be separate lines.", "Do not skip the license check -- repiping is major work, and the plumber must hold a Texas license.", "Do not ignore drywall, paint, and flooring restoration in the quote -- opening walls is part of the job."],
+    costDiscussion: "Whole-house repipe cost depends on home size, pipe material, and access. HomeAdvisor's published 2026 data puts the average at $4.50 per square foot for new pipe, and Angi's national range runs $1,500 to $15,000 for a full repipe. In DFW, the real-world range already documented in our polybutylene pipe guide is $4,000 to $15,000 -- smaller or limited-scope jobs $4,000 to $8,000, larger homes or harder attic and crawlspace access $12,000 to $15,000. Copper runs roughly 3x-4x PEX per linear foot in materials, which works out to roughly a 60%-90% higher total project cost; most DFW homeowners replacing failed polybutylene or galvanized pipe choose PEX. Our repipe cost calculator models the range from square footage and material. Confirm the quote breaks out pipe, fixtures, access, restoration, and permits before you approve anything.",
+    costFactors: ["home size and number of bathrooms and fixtures", "pipe material -- PEX or copper", "access -- attic, crawlspace, slab, or open walls", "drywall, paint, and flooring restoration", "permits and inspections", "whether the job is a full repipe or a partial repipe"],
+    faqSeed: ["How much does it cost to repipe a house in DFW?", "Is PEX or copper better for a whole-house repipe?", "What are the signs my DFW home needs a repipe?", "How long does a whole-house repipe take?", "Will a repipe require opening walls?"]
+  }
 ];
 
 export const featuredServices = services.slice(0, 6);

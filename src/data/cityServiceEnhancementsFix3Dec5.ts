@@ -171,7 +171,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Allen", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Allen service area", href: "/cities/allen" }
     ]
@@ -277,7 +277,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Bedford", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Bedford service area", href: "/cities/bedford" }
     ]
@@ -490,7 +490,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Euless", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Euless service area", href: "/cities/euless" }
     ]
@@ -543,7 +543,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Hurst", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Hurst service area", href: "/cities/hurst" }
     ]
@@ -596,7 +596,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Wylie", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Wylie service area", href: "/cities/wylie" }
     ]
@@ -649,7 +649,7 @@ export const fix3Dec5CityServiceEnhancements: Record<string, PageEnhancement> = 
       }
     ],
     extraLinks: [
-      { label: "Burst pipe repair cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
+      { label: "Burst pipe repair cost in Mansfield", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Frozen pipes in DFW: prevention before the next freeze", href: "/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze" },
       { label: "Mansfield service area", href: "/cities/mansfield" }
     ]

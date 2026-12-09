@@ -229,7 +229,11 @@ export default function SewerRepairCostCalculatorPage() {
                 { label: "Sewer line maintenance & root intrusion in DFW", href: "/guides/dfw-sewer-root-intrusion" },
                 { label: "DFW housing age by city", href: "/guides/dfw-housing-age-by-city" },
                 { label: "Free DFW plumbing tools", href: "/tools" },
-                { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" }
+                { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" },
+                // B3-PH-5 (2026-12-07): the license blog is the site's #2
+                // click-getter (45 clicks, pos 10.2) -- link it from this
+                // converting tool so its one-push-to-page-1 gets link support.
+                { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
               ]}
             />
           </div>

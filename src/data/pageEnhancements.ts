@@ -10,23 +10,23 @@ import { dentonExpansionCityServiceEnhancements } from "./cityServiceEnhancement
 import { lewisvilleExpansionCityServiceEnhancements } from "./cityServiceEnhancementsLewisvilleExpansion";
 import { carrolltonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsCarrolltonExpansion";
 import { richardsonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsRichardsonExpansion";
-import { grandPrairieExpansionCityServiceEnhancements } from "./cityServiceEnhancementsGrandPrairieExpansion";
+import { grandPrairieExpansionCityServiceEnhancements, grandPrairieCityPageEnhancement } from "./cityServiceEnhancementsGrandPrairieExpansion";
 import { mesquiteExpansionCityServiceEnhancements } from "./cityServiceEnhancementsMesquiteExpansion";
 import { grapevineExpansionCityServiceEnhancements } from "./cityServiceEnhancementsGrapevineExpansion";
-import { eulessExpansionCityServiceEnhancements } from "./cityServiceEnhancementsEulessExpansion";
-import { bedfordExpansionCityServiceEnhancements } from "./cityServiceEnhancementsBedfordExpansion";
-import { hurstExpansionCityServiceEnhancements } from "./cityServiceEnhancementsHurstExpansion";
-import { kellerExpansionCityServiceEnhancements } from "./cityServiceEnhancementsKellerExpansion";
-import { southlakeExpansionCityServiceEnhancements } from "./cityServiceEnhancementsSouthlakeExpansion";
-import { flowerMoundExpansionCityServiceEnhancements } from "./cityServiceEnhancementsFlowerMoundExpansion";
+import { eulessExpansionCityServiceEnhancements, eulessCityPageEnhancement } from "./cityServiceEnhancementsEulessExpansion";
+import { bedfordExpansionCityServiceEnhancements, bedfordCityPageEnhancement } from "./cityServiceEnhancementsBedfordExpansion";
+import { hurstExpansionCityServiceEnhancements, hurstCityPageEnhancement } from "./cityServiceEnhancementsHurstExpansion";
+import { kellerExpansionCityServiceEnhancements, kellerCityPageEnhancement } from "./cityServiceEnhancementsKellerExpansion";
+import { southlakeExpansionCityServiceEnhancements, southlakeCityPageEnhancement } from "./cityServiceEnhancementsSouthlakeExpansion";
+import { flowerMoundExpansionCityServiceEnhancements, flowerMoundCityPageEnhancement } from "./cityServiceEnhancementsFlowerMoundExpansion";
 import { theColonyExpansionCityServiceEnhancements } from "./cityServiceEnhancementsTheColonyExpansion";
 import { allenExpansionCityServiceEnhancements } from "./cityServiceEnhancementsAllenExpansion";
 import { rockwallExpansionCityServiceEnhancements } from "./cityServiceEnhancementsRockwallExpansion";
 import { rowlettExpansionCityServiceEnhancements } from "./cityServiceEnhancementsRowlettExpansion";
 import { mansfieldExpansionCityServiceEnhancements } from "./cityServiceEnhancementsMansfieldExpansion";
-import { cedarHillExpansionCityServiceEnhancements } from "./cityServiceEnhancementsCedarHillExpansion";
-import { desotoExpansionCityServiceEnhancements } from "./cityServiceEnhancementsDeSotoExpansion";
-import { duncanvilleExpansionCityServiceEnhancements } from "./cityServiceEnhancementsDuncanvilleExpansion";
+import { cedarHillExpansionCityServiceEnhancements, cedarHillCityPageEnhancement } from "./cityServiceEnhancementsCedarHillExpansion";
+import { desotoExpansionCityServiceEnhancements, desotoCityPageEnhancement } from "./cityServiceEnhancementsDeSotoExpansion";
+import { duncanvilleExpansionCityServiceEnhancements, duncanvilleCityPageEnhancement } from "./cityServiceEnhancementsDuncanvilleExpansion";
 import { wylieExpansionCityServiceEnhancements } from "./cityServiceEnhancementsWylieExpansion";
 import { fortWorthExpansionCityServiceEnhancements } from "./cityServiceEnhancementsFortWorthExpansion";
 import { arlingtonExpansionCityServiceEnhancements } from "./cityServiceEnhancementsArlingtonExpansion";
@@ -133,7 +133,15 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
           "No. Availability and timing depend on the matched provider, location, schedule, and problem type. Confirm those details directly before authorizing work."
       }
     ],
+    // B3-PH-4 (2026-12-07): the three under-linked service pages go FIRST so
+    // they survive the 8-link related-block cap (the 24-hour page also carries
+    // 5 city-hub links ahead of this list). The older links below still render
+    // in the page's "by city" section (Houston / San Antonio combos) or are
+    // linked sitewide (costs guide, problems pages).
     extraLinks: [
+      { label: "Tankless water heater repair in DFW", href: "/services/tankless-water-heater-repair" },
+      { label: "Toilet leak repair in DFW", href: "/services/toilet-leak-repair" },
+      { label: "Sewer backup help in DFW", href: "/services/sewer-backup-help" },
       { label: "Emergency plumbing cost factors", href: "/guides/dfw-emergency-plumbing-costs" },
       { label: "Burst pipe first steps", href: "/problems/burst-pipe-first-steps" },
       { label: "Toilet overflow steps", href: "/problems/toilet-overflowing-will-not-stop" },
@@ -192,7 +200,12 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
           "Avoid repeated testing during an active backup. More water can push wastewater into other fixtures or onto floors."
       }
     ],
+    // B3-PH-4 (2026-12-07): hydro-jetting and gas-leak service pages linked
+    // from the high-impression drain-cleaning page (they sit ahead of the
+    // cost guide in this list so they survive the 8-link related-block cap).
     extraLinks: [
+      { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" },
+      { label: "Gas leak detection in DFW", href: "/services/gas-leak-detection" },
       { label: "Drain cleaning cost factors", href: "/cost-guides/drain-cleaning-cost-dfw" },
       { label: "Hydro jetting vs. drain snaking in DFW", href: "/blog/hydro-jetting-vs-drain-snaking-dfw" },
       { label: "How long should emergency drain cleaning take", href: "/blog/how-long-should-emergency-drain-cleaning-take" },
@@ -289,6 +302,45 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
       { label: "Burst pipe guide: causes, costs, and first steps", href: "/guides/dfw-burst-pipes" },
       { label: "Burst Pipe in Dallas: What to Shut Off First", href: "/blog/burst-pipe-in-dallas-what-to-shut-off-first" },
       { label: "Plumber for Water Hammer in DFW: Banging Pipes", href: "/blog/plumber-for-water-hammer-dallas-fort-worth" }
+    ]
+  },
+  // B3-PH-6 (2026-12-07): enhancement for the new whole-house-repiping
+  // service page -- links the repipe cost calculator and the polybutylene
+  // guide so the service page and the tool cross-link from day one.
+  "whole-house-repiping": {
+    decisionTitle: "How to decide whether a repipe is the right fix",
+    decisionIntro:
+      "A repipe is the right fix when the leaks are a pattern, not an incident -- the same home leaking in different places, weeks or months apart, means the pipe itself is failing.",
+    decisionItems: [
+      "Choose a whole-house repipe when the home has had two or three leaks in a year, in different places.",
+      "Ask for a partial repipe when the failures are confined to one run -- one bathroom line, one wing -- and the rest of the pipe is a different, newer material.",
+      "Keep patching when the leak is a single isolated failure and the pipe is otherwise sound.",
+      "Ask the provider to confirm the pipe material in writing before you choose -- polybutylene, galvanized, and copper fail in different ways and age differently."
+    ],
+    providerTitle: "What a provider may need to check",
+    providerItems: [
+      "The pipe material and its age -- polybutylene from 1978 to 1995, galvanized in older homes, copper in 1970s-90s builds.",
+      "How many fixtures and bathrooms the repipe has to serve, and how the home is laid out.",
+      "Access -- attic, crawlspace, slab, or open walls -- and what has to be opened to reach the runs.",
+      "Whether drywall, paint, and flooring restoration is in the quote or billed separately."
+    ],
+    safetyTitle: "When DIY should stop",
+    safetyItems: [
+      "Stop if water touches outlets, switches, panels, or plugged-in equipment.",
+      "Stop if a leak is active and you cannot find or close the main shutoff.",
+      "Stop if the ceiling sags, paint bubbles, or water spreads inside walls.",
+      "Stop if the pipe material is unknown -- polybutylene and galvanized lines fail without warning and need a licensed plumber's assessment."
+    ],
+    extraFaqs: [
+      {
+        question: "How long does a whole-house repipe take in DFW?",
+        answer:
+          "Most single-family homes take two to five days of plumbing work, plus restoration. A small home with accessible attic runs is faster; a large home on a slab with many bathrooms takes longer. Confirm the schedule and the water-shutoff windows in writing before work starts."
+      }
+    ],
+    extraLinks: [
+      { label: "Repipe cost calculator", href: "/tools/repipe-cost-calculator" },
+      { label: "Polybutylene pipe in DFW: identification, insurance, replacement", href: "/guides/dfw-polybutylene-pipe-replacement" }
     ]
   },
   ...serviceEnhancementsBatchCML,
@@ -1105,6 +1157,51 @@ export const costGuideEnhancements: Record<string, PageEnhancement> = {
       { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
       { label: "Burst pipe cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
       { label: "Dallas emergency plumbing help", href: "/cities/dallas" }
+    ]
+  },
+  // B3-PH-7 (2026-12-07): enhancement for the new hydro-jetting cost
+  // guide -- decision/provider/safety content plus links to the
+  // hydro-jetting service page and the drain-cleaning cost guide.
+  "hydro-jetting-cost-dfw": {
+    decisionTitle: "How to decide whether hydro jetting is worth the price",
+    decisionIntro:
+      "Hydro jetting costs more than a snake, so it is worth it when the clog is a pattern, not an incident -- the same drain clogging again within weeks of being snaked, or several fixtures slowing at once.",
+    decisionItems: [
+      "Choose hydro jetting when the same drain keeps clogging after snaking -- a snake only punches a hole through the blockage, while jetting scours the full pipe wall.",
+      "Choose a camera inspection first, always -- jetting a collapsed or badly bellied line makes it worse, not better.",
+      "Keep snaking when the clog is a single isolated incident and the line has no history of repeat blockages.",
+      "Ask the provider to confirm the pipe material and condition on camera before jetting -- older clay or cast iron lines need matched pressure, roughly 1,500 to 4,000 PSI."
+    ],
+    providerTitle: "Questions that improve pricing clarity",
+    providerItems: [
+      "Is a camera inspection included before and after the jetting?",
+      "Is the cleanout accessible, or will access work add to the bill?",
+      "How many passes are included in the quoted price?",
+      "Will you show me the post-jetting camera footage?",
+      "Is the quote for the whole line or per foot?"
+    ],
+    safetyTitle: "Cost decisions that should not delay safety",
+    safetyItems: [
+      "Stop running water into a line that is backing up -- wastewater exposure is a health risk, not a price question.",
+      "Do not rent a hydro jetter and do it yourself -- the pressure can cut skin, and a hose in a damaged line can break the pipe.",
+      "Do not jet a line that has never had a camera inspection.",
+      "Do not accept jetting as a fix for a broken pipe -- a camera shows whether the line needs repair, not just cleaning."
+    ],
+    extraFaqs: [
+      {
+        question: "Why does hydro jetting cost more than snaking?",
+        answer:
+          "Jetting uses high-pressure water equipment and usually includes a camera inspection before and after, while snaking is a cable that punches a hole through the blockage. Jetting cleans the full inside wall of the pipe, so the clog stays cleared longer -- which is why it is the right call for repeat blockages."
+      },
+      {
+        question: "Is the camera inspection included in the hydro jetting price?",
+        answer:
+          "Sometimes, sometimes not. Ask before you approve the work -- the camera inspection before jetting and the post-jetting check are the two items most often billed separately, and a provider who will not show you the footage is a warning sign."
+      }
+    ],
+    extraLinks: [
+      { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" },
+      { label: "Drain cleaning cost in Dallas-Fort Worth", href: "/cost-guides/drain-cleaning-cost-dfw" }
     ]
   }
 };
@@ -3463,6 +3560,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
+  bedford: bedfordCityPageEnhancement,
 
   // PH-047 anchor: the Carrollton entry goes directly below this line.
   carrollton: {
@@ -3513,6 +3611,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
+  "cedar-hill": cedarHillCityPageEnhancement,
 
   dallas: {
     decisionTitle: "Dallas emergency plumbing: clay soil, slab homes and old pipes",
@@ -3562,9 +3661,17 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "24-hour emergency plumber in Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
       { label: "Water shutoff valve will not close", href: "/problems/water-shutoff-valve-will-not-close" },
       { label: "Emergency leak repair cost", href: "/cost-guides/emergency-leak-repair-cost-dfw" },
-      { label: "Emergency drain cleaning in Dallas", href: "/cities/dallas/emergency-drain-cleaning" }
+      { label: "Emergency drain cleaning in Dallas", href: "/cities/dallas/emergency-drain-cleaning" },
+      // B3-PH-4 (2026-12-07): Dallas hub links the new tankless combo and the
+      // sewer-backup service page from the highest-impression hub.
+      { label: "Tankless water heater repair in Dallas", href: "/cities/dallas/tankless-water-heater-repair" },
+      { label: "Sewer backup help in DFW", href: "/services/sewer-backup-help" }
     ]
   },
+  desoto: desotoCityPageEnhancement,
+  duncanville: duncanvilleCityPageEnhancement,
+  euless: eulessCityPageEnhancement,
+  "flower-mound": flowerMoundCityPageEnhancement,
   "fort-worth": {
     decisionTitle: "Fort Worth emergency plumbing: old house or new build?",
     decisionIntro:
@@ -3615,6 +3722,7 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
+  "grand-prairie": grandPrairieCityPageEnhancement,
 
   houston: {
     decisionTitle: "Houston water emergency: city line or plumber?",
@@ -3666,6 +3774,8 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
+  hurst: hurstCityPageEnhancement,
+  keller: kellerCityPageEnhancement,
 
   mansfield: {
     decisionTitle: "Mansfield plumbing emergency: older home or new community?",
@@ -3821,9 +3931,14 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
     extraLinks: [
       { label: "24-hour emergency plumber in Plano", href: "/cities/plano/24-hour-emergency-plumber" },
       { label: "Emergency drain cleaning in Plano", href: "/cities/plano/emergency-drain-cleaning" },
-      { label: "Burst pipe help in Plano", href: "/cities/plano/burst-pipe-emergency" }
+      { label: "Burst pipe help in Plano", href: "/cities/plano/burst-pipe-emergency" },
+      // B3-PH-4 (2026-12-07): Plano hub links the new tankless combo and the
+      // hydro-jetting service page from the second-highest-impression hub.
+      { label: "Tankless water heater repair in Plano", href: "/cities/plano/tankless-water-heater-repair" },
+      { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" }
     ]
   },
+  southlake: southlakeCityPageEnhancement,
   "san-marcos": sanMarcosCityPageEnhancement,
 
 };
