@@ -98,6 +98,25 @@ export const costGuides: CostGuide[] = [
     questionsToAsk: ["Is a camera inspection included before and after the jetting?", "Is the cleanout accessible, or will access work add to the bill?", "How many passes are included in the quoted price?", "Will you show me the post-jetting camera footage?", "Is the quote for the whole line or per foot?"],
     relatedServiceSlug: "hydro-jetting",
     relatedProblemSlugs: ["kitchen-sink-backing-up", "bathtub-drain-backing-up", "washing-machine-drain-backing-up"]
+  },
+  {
+    // Batch #4 (2026-12-07, B-PH-4): "sewer line repair trenchless"
+    // (6,600/mo, Low, SD 7 — Ubersuggest). Every figure comes from the
+    // sewer-line calculator's own FAQs (lining $135-$150/linear ft, bursting
+    // $150-$190, traditional excavation $50-$250) — nothing invented.
+    // Keyword Planner volume check still pending (Planner blocked on the
+    // payments profile). relatedServiceSlug "sewer-line-repair" makes the
+    // service page and its city combos link this guide automatically.
+    slug: "sewer-line-repair-trenchless-cost",
+    title: "Trenchless sewer line repair cost in Dallas-Fort Worth",
+    seoTitle: "Trenchless Sewer Line Repair Cost in DFW",
+    seoDescription: "Trenchless sewer line repair cost in DFW: lining $135–$150 per linear foot, bursting $150–$190. When trenchless works — and when it does not.",
+    directAnswer: "Trenchless sewer line repair in Dallas-Fort Worth commonly costs about $135 to $190 per linear foot, depending on the method: pipe lining runs about $135-$150 per linear foot and pipe bursting about $150-$190, while traditional excavation runs $50-$250 per linear foot depending on depth, access, and yard restoration. Trenchless avoids the yard-restoration cost that digging adds — but it only works when the pipe has not fully collapsed and does not have significant bellies, which a sewer camera inspection confirms.",
+    rangeGuidance: "The method sets most of the range, but length, depth, access, and the pipe's condition matter too. A short, shallow, easily reached section can cost less by excavation than by trenchless — the saving disappears once yard restoration is added. Lining and bursting both need a camera inspection first, and a collapsed or badly bellied section rules out trenchless for that stretch. Confirm what the quote includes — inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check — before comparing prices.",
+    factors: ["method -- lining vs. bursting vs. traditional excavation", "line length", "pipe condition -- collapsed or bellied sections rule out trenchless", "depth and access", "yard restoration avoided by trenchless", "camera inspection before quoting"],
+    questionsToAsk: ["Is my line a candidate for trenchless, or does it need excavation?", "Is the quote per linear foot, and for which method?", "Does the price include the camera inspection?", "What happens if the line is collapsed or bellied once work starts?"],
+    relatedServiceSlug: "sewer-line-repair",
+    relatedProblemSlugs: ["main-sewer-line-signs", "outdoor-cleanout-overflowing", "water-backing-up-in-shower-and-toilet"]
   }
 ];
 

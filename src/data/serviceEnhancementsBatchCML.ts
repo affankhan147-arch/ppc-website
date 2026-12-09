@@ -296,7 +296,12 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       { label: "Sewer line clog cost guide", href: "/cost-guides/sewer-line-clog-cost-guide" },
       { label: "Sewer root intrusion in DFW", href: "/guides/dfw-sewer-root-intrusion" },
       { label: "Who is responsible for a sewer line in Fort Worth", href: "/blog/who-is-responsible-for-sewer-line-fort-worth" },
-      { label: "Emergency plumber in Dallas", href: "/cities/dallas" }
+      // Batch #4 (2026-12-07, B-PH-4): trenchless cost guide replaces the
+      // generic "Emergency plumber in Dallas" link — InternalLinks caps at 8
+      // and this entry already had 8, so the auto relatedCostGuide link was
+      // cut. The Dallas hub is still linked from the service page's "by city"
+      // section. Reversible: swap this line back to restore the Dallas link.
+      { label: "Trenchless sewer line repair cost in Dallas-Fort Worth", href: "/cost-guides/sewer-line-repair-trenchless-cost" }
     ]
   },
 
@@ -374,9 +379,15 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
 },
 
   "toilet-leak-repair": {
-    decisionTitle: "How to decide what a toilet leak needs",
+    // Batch #4 (2026-12-07, B-PH-3): decisionTitle now carries "plumber
+    // toilet repair" (4,400/mo, KD 6%); intro adds "plumber for leaking
+    // toilet" (1,300/mo, KD 12%). The section itself (decision/provider/
+    // safety/prevention + FAQs + blog links) already existed here — the
+    // scope's new-section entry was a duplicate (overridden by the
+    // ...serviceEnhancementsBatchCML spread) and was removed.
+    decisionTitle: "Plumber toilet repair: how to decide what a toilet leak needs",
     decisionIntro:
-      "A toilet leak is a where-is-the-water-going question, not an is-it-broken question. Work through these in order before anyone arrives -- the location of the water is the diagnosis, and it decides whether this is a ten-minute part swap or a floor repair.",
+      "A toilet leak is a where-is-the-water-going question, not an is-it-broken question. Work through these in order before anyone arrives -- the location of the water is the diagnosis, and it decides whether this is a ten-minute part swap or a floor repair. A plumber for a leaking toilet starts from the same place: where the water is showing first.",
     decisionItems: [
       "Start with the dry test from our toilet-leak guide: dry everything around the toilet, flush once, and watch where water appears first. Water at the base after a flush points to the wax ring or flange. Water down the back points to the tank-to-bowl gasket. A drip at the wall valve means the supply line or shut-off valve. Water inside the bowl with no flush means a silent tank-to-bowl leak.",
       "If the toilet refills on its own, do the dye test before you call: a few drops of food colouring in the tank, no flush for 10 to 15 minutes. Colour in the bowl means water is leaking past the flapper -- the most common silent leak in DFW, where very hard water and chlorine wear the rubber down.",

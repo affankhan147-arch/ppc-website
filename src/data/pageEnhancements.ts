@@ -1203,6 +1203,62 @@ export const costGuideEnhancements: Record<string, PageEnhancement> = {
       { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" },
       { label: "Drain cleaning cost in Dallas-Fort Worth", href: "/cost-guides/drain-cleaning-cost-dfw" }
     ]
+  },
+  // Batch #4 (2026-12-07, B-PH-4): enhancement for the new trenchless sewer
+  // line repair cost guide. Every figure comes from the sewer-line
+  // calculator's own FAQs (lining $135-$150/linear ft, bursting
+  // $150-$190, traditional excavation $50-$250) — nothing invented.
+  // Keyword Planner volume check still pending (Planner blocked on the
+  // payments profile); Ubersuggest "sewer line repair trenchless" 6,600/mo,
+  // Low, SD 7 is the volume source.
+  "sewer-line-repair-trenchless-cost": {
+    decisionTitle: "How trenchless sewer repair pricing works",
+    decisionIntro:
+      "Trenchless pricing is per linear foot, and the method sets the range: pipe lining runs about $135-$150 per linear foot and pipe bursting about $150-$190, while traditional excavation runs $50-$250 per linear foot depending on depth, access, and yard restoration.",
+    decisionItems: [
+      "Lining installs a new liner inside the existing pipe; bursting pulls a new pipe through while breaking the old one apart — neither requires digging up the whole yard.",
+      "Trenchless avoids the yard-restoration and landscaping cost that traditional excavation adds, which is often where the real savings show up.",
+      "Traditional excavation can cost less per foot for a short, shallow, easily reached section — the saving disappears once restoration is added.",
+      "Get several written quotes and compare them line by line — inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check."
+    ],
+    providerTitle: "Questions that improve trenchless pricing clarity",
+    providerItems: [
+      "Is my line a candidate for trenchless, or does it need excavation?",
+      "Is the quote per linear foot, and for which method — lining or bursting?",
+      "Does the price include the camera inspection and a final camera check?",
+      "What happens if the line is collapsed or has significant bellies once work starts?"
+    ],
+    safetyTitle: "When trenchless is not an option",
+    safetyItems: [
+      "Trenchless lining or bursting needs a pipe that has not fully collapsed.",
+      "Significant bellies — sags where the pipe has settled — rule out trenchless for that section.",
+      "A sewer camera inspection is what confirms whether your line qualifies; if it has already collapsed, traditional excavation is usually the only option.",
+      "Do not approve a trenchless price before the camera inspection confirms the method."
+    ],
+    preventionTitle: "Information to save for future sewer decisions",
+    preventionItems: [
+      "Photos of cleanout locations and any prior camera inspection findings.",
+      "Notes on whether the line has roots, bellies, or a prior lining.",
+      "Whether the line is cast iron or clay — the materials most prone to root intrusion in DFW.",
+      "Tree locations over the sewer line, since roots find cracks in older laterals."
+    ],
+    extraFaqs: [
+      {
+        question: "What does trenchless sewer line repair cost compared with digging up the yard?",
+        answer:
+          "Not always, but usually for longer runs. Trenchless pipe lining runs about $135-$150 per linear foot and pipe bursting about $150-$190, while traditional excavation runs $50-$250 per linear foot depending on depth, access, and yard restoration. Trenchless avoids the yard-restoration and landscaping cost that traditional excavation adds, which is often where the real savings show up."
+      },
+      {
+        question: "Can every sewer line be repaired trenchlessly?",
+        answer:
+          "No. Trenchless lining or bursting needs a pipe that hasn't fully collapsed and doesn't have significant bellies (sags where the pipe has settled). A sewer camera inspection is what actually confirms whether your line qualifies - if it's already collapsed, traditional excavation is usually the only option for that section."
+      }
+    ],
+    extraLinks: [
+      { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
+      { label: "Sewer line repair in DFW", href: "/services/sewer-line-repair" },
+      { label: "Sewer root intrusion in DFW", href: "/guides/dfw-sewer-root-intrusion" }
+    ]
   }
 };
 
@@ -8704,6 +8760,15 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
       question: "What commercial plumbing services do you cover?",
       answer:
         "The service model covers the full path from emergency response to scheduled work: emergency call-outs for backups, leaks, and restroom outages; same-day repair for fixtures, water heaters, and supply lines; after-hours work so trading is not interrupted; and planned maintenance for restrooms, drains, and water heaters. It covers restaurants, offices, retail, salons, multifamily buildings, and other commercial properties across Dallas-Fort Worth. The provider confirms scope, timing, and pricing for your property before work begins — no blanket price or arrival promise is made here."
+    },
+    {
+      // Batch #4 (2026-12-07, A-PH-4): "commercial plumber" (5,400/mo, KD 13%)
+      // as a FAQ question. "commercial plumbing services" (5,400/mo, KD 10%)
+      // already appears as the question above. Answer reuses the page's own
+      // copy (shortAnswer + steps) — nothing invented.
+      question: "What does a commercial plumber do on an emergency call?",
+      answer:
+        "A commercial plumber in DFW helps businesses when plumbing stops operations — drain backups, restrooms out of service, water-heater failure, and leaks that stop work. On an emergency call the first steps are to stop the affected equipment, block off unsafe areas, and document the impacted fixtures, then request commercial plumbing help. The work covers the fixtures and equipment a business depends on, and businesses should call quickly when plumbing affects customers or risks property damage, since downtime and code compliance matter."
     }
   ],
   "sink-and-shower-drain-backup": [

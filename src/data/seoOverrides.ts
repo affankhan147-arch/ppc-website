@@ -290,8 +290,10 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Dallas sits on Blackland Prairie clay and most homes are slab-on-grade. Call 1 844-397-8298 for 24/7 emergency plumbing — say the home's age and neighborhood."
   },
+  // Batch #4 (2026-12-07, A-PH-2): title now leads with the exact query
+  // "emergency plumber fort worth" (390/mo, KD 7%). Description kept.
   "/cities/fort-worth": {
-    title: "Emergency Plumber in Fort Worth, TX: 24/7 Help",
+    title: "Emergency Plumber Fort Worth: 24/7 Help",
     description:
       "Fort Worth mixes pier-and-beam homes in Fairmount and Ryan Place with newer slab builds toward Alliance. Call 1 844-397-8298 for 24/7 help."
   },
@@ -304,6 +306,21 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Emergency Plumber in Arlington, TX: 24/7 Help",
     description:
       "Arlington went up in the 1970s–90s slab boom — the median home was built in 1986 — so original copper lines are now 40–50 years old. Call 1 844-397-8298."
+  },
+  // Batch #4 (2026-12-07, A-PH-2): new hub overrides. San Antonio leads
+  // with "drain cleaning san antonio" (1,300/mo, KD 8%) and carries
+  // "emergency plumber san antonio" (880/mo, KD 9%); Houston leads with
+  // "houston tx emergency plumber" (260/mo, KD 12%), description grounded in
+  // the site's own Houston 311 fact (citySearchAnswers).
+  "/cities/san-antonio": {
+    title: "Drain Cleaning & Emergency Plumber in San Antonio",
+    description:
+      "Drain cleaning in San Antonio plus 24 hour emergency plumbing — leaks, sewer backups and clogged drains. Call 1 844-397-8298, nights and weekends."
+  },
+  "/cities/houston": {
+    title: "Houston TX Emergency Plumber: 24/7 Help",
+    description:
+      "Houston 311 takes water leak reports 24 hours a day — but leaks inside your home are a plumber's job. Call 1 844-397-8298 for 24/7 help."
   },
 
   // Re-based 2026-11-27 (PR #35 merged): new sewer line repair article. "sewer line repair" 90,500/mo, KD 12%.
@@ -406,6 +423,20 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // set them (Task197's hub titles are deliberate); only the descriptions
   // are rewritten, phone-first and query-led, except Mansfield, whose title
   // did not lead with the query "emergency drain cleaning".
+  // Batch #4 (2026-12-07, A-PH-2): description-only combo pushes. Dallas
+  // 24-hour combo front-loads "dallas tx emergency plumber" (260/mo, KD 14%);
+  // its title stays "24 Hour Plumber in Dallas, TX: Nights & Weekends"
+  // (already the "24 hour plumber dallas" page). Austin 24-hour combo is
+  // meta-only by design — the meta supports the 24-hour service page rather
+  // than competing with it (cannibalisation-sensitive combo).
+  "/cities/dallas/24-hour-emergency-plumber": {
+    description:
+      "Dallas TX emergency plumber — 24 hour service for leaks, burst pipes and sewer backups in Dallas. Call 1 844-397-8298, nights and weekends."
+  },
+  "/cities/austin/24-hour-emergency-plumber": {
+    description:
+      "Austin plumbing help at night and on weekends — leaks, burst pipes, sewer backups. Request a 24-hour plumber connection in Austin. Call 1 844-397-8298."
+  },
   "/cities/mansfield/emergency-drain-cleaning": {
     title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
     description:
