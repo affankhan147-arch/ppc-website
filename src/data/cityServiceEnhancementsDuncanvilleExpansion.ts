@@ -237,3 +237,64 @@ export const duncanvilleExpansionCityServiceEnhancements: Record<string, PageEnh
     ],
   },
 };
+
+// Duncanville city-overview enhancement (cityPageEnhancements entry, Batch #3).
+// Wiring: add as the "duncanville" entry of cityPageEnhancements in
+// src/data/pageEnhancements.ts. Facts reused from this file's combo
+// enhancements and the Duncanville citySearchAnswers entry -- no new statistics.
+export const duncanvilleCityPageEnhancement: PageEnhancement = {
+  decisionTitle: "Duncanville emergency plumbing: patch the leak or repipe?",
+  decisionIntro:
+    "Duncanville's housing stock is predominantly 1970s-80s construction on expansive clay, with many original copper or galvanized supply lines and cast iron sewer lines under mature trees. Those supply lines are now 40 to 50 years old, the age when pinhole leaks and corrosion begin appearing, and water hardness averages around 12 to 15 grains per gallon, which adds scale to the picture. One pinhole leak is usually a patch -- but two or three in a year, or brown water from galvanized pipe, is the point to ask the plumber to price a partial or whole-house repipe alongside the repair.",
+  decisionItems: [
+    "Mention the home's decade -- 1970s copper and 1980s galvanized fail differently",
+    "One pinhole leak is a patch; two or three in a year means price a repipe alongside the repair",
+    "Brown water from galvanized pipe means the line is corroding from the inside",
+    "Tree-heavy neighborhoods have original cast iron sewer lines prone to root intrusion",
+    "Clay soil movement can shift lines -- say whether the problem followed heavy rain or a dry spell",
+  ],
+  providerTitle: "What a Duncanville plumber checks first",
+  providerItems: [
+    "Pinhole-leak risk on 40-50-year-old copper or galvanized supply lines",
+    "Whether brown water signals galvanized corrosion rather than a fitting failure",
+    "Root intrusion in cast iron sewer lines under mature trees",
+    "How many leaks the home has had in the past year -- the repipe threshold",
+    "Scale buildup from 12-15 grains-per-gallon hard water in heaters and fixtures",
+  ],
+  safetyTitle: "When it can't wait until morning in Duncanville",
+  safetyItems: [
+    "Water you cannot shut off, or water reaching outlets or the electrical panel",
+    "A ceiling sagging or dripping after a leak starts",
+    "Sewage coming up into a tub, shower, or floor drain",
+    "A burst pipe after a hard freeze -- check attic, garage, and exterior-wall pipes first",
+  ],
+  preventionTitle: "Duncanville-specific prevention notes",
+  preventionItems: [
+    "If the home is 1970s-80s and still on original supply lines, budget for the repipe conversation -- the lines are at the age where failures cluster",
+    "Watch for brown water and falling pressure: both mean galvanized pipe is corroding from the inside",
+    "In tree-heavy neighborhoods, a camera inspection every couple of years catches root intrusion before it becomes a backup",
+    "Flush sediment from a tank water heater regularly -- 12-15 grains per gallon builds scale that shortens heater life",
+  ],
+  extraFaqs: [
+    {
+      question: "My Duncanville home has had two leaks this year. Patch again or repipe?",
+      answer:
+        "Price both. Duncanville's 1970s-80s copper and galvanized lines are 40 to 50 years old, and once pinhole leaks start clustering -- two or three in a year -- each patch fixes one spot while the rest of the pipe keeps aging. Ask the plumber to price a partial or whole-house repipe alongside the repair so you can compare one more patch against solving the pattern.",
+    },
+    {
+      question: "Why is my Duncanville water pressure dropping?",
+      answer:
+        "In a 1970s-80s home it is usually the pipe itself: galvanized steel rusts from the inside, narrowing the line, and hard water at 12 to 15 grains per gallon adds scale on top. If pressure drops at every fixture, the supply lines are the likely cause -- not the city main. Mention the home's decade and pipe material when you call.",
+    },
+    {
+      question: "My Duncanville drains back up every few months. Is snaking enough?",
+      answer:
+        "Probably not. Older, tree-heavy Duncanville neighborhoods have original cast iron sewer lines prone to root intrusion, and snaking cuts the roots back without removing them -- they grow back. A camera inspection shows whether roots are the cause and where; if they are, the fix is a different approach than another round of snaking.",
+    },
+  ],
+  extraLinks: [
+    { label: "24-hour emergency plumber in Duncanville", href: "/cities/duncanville/24-hour-emergency-plumber" },
+    { label: "Sewer line help in Duncanville", href: "/cities/duncanville/main-sewer-line-clog" },
+    { label: "Hydro jetting cost in DFW", href: "/cost-guides/hydro-jetting-cost-dfw" },
+  ],
+};

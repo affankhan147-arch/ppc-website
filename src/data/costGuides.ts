@@ -81,6 +81,23 @@ export const costGuides: CostGuide[] = [
     questionsToAsk: ["Is this a direct swap or a conversion from a tank?", "What GPM size is being quoted for my household?", "Does the gas line need to be upsized?", "Is a permit included, and who pulls it?", "Is removal and disposal of the old unit included?"],
     relatedServiceSlug: "water-heater-emergency",
     relatedProblemSlugs: ["no-hot-water-emergency", "water-heater-leaking-emergency"]
+  },
+  // B3-PH-7 (2026-12-07): new cost guide for "hydro jetting cost" --
+  // the 10 differentiated hubs (B3-PH-1) already link this slug, and the
+  // hydro-jetting service page auto-links it via relatedServiceSlug.
+  // Range reuses the published national range already on the hydro-jetting
+  // service page: roughly $350-$600 for a standard residential visit.
+  {
+    slug: "hydro-jetting-cost-dfw",
+    title: "Hydro jetting cost in Dallas-Fort Worth",
+    seoTitle: "Hydro Jetting Cost in DFW: What a Hydro Jetting Job Runs",
+    seoDescription: "Hydro jetting a DFW sewer line runs roughly $350-$600 for a standard residential visit. Call {phone} for hydro jetting help in Dallas-Fort Worth.",
+    directAnswer: "Hydro jetting a Dallas-Fort Worth sewer or drain line runs roughly $350 to $600 for a standard residential visit, based on the published national range for the service. The final price depends on cleanout access, line length and condition, how bad the blockage is, and whether a camera inspection is included before and after the jetting.",
+    rangeGuidance: "A straightforward hydro jetting visit on an accessible cleanout with a single blockage sits at the low end of the range. A job that needs a camera inspection first, a long or heavily scaled line, live oak roots, or a line with no accessible cleanout costs more, because the crew spends more time on setup, access, and verification. Ask the provider to say whether the quoted price includes the camera inspection and the post-jetting camera check, because those are the two items most often billed separately. Jetting is the right call when the same drain keeps clogging after snaking, or several fixtures slow at once -- a snake only punches a hole through the blockage, while jetting scours the full inside wall of the pipe.",
+    factors: ["cleanout access -- an accessible cleanout is cheaper than digging or pulling a toilet", "line length and condition", "blockage severity -- grease, scale, or tree roots", "whether a camera inspection is included before and after", "whether the line needs a second pass", "after-hours timing"],
+    questionsToAsk: ["Is a camera inspection included before and after the jetting?", "Is the cleanout accessible, or will access work add to the bill?", "How many passes are included in the quoted price?", "Will you show me the post-jetting camera footage?", "Is the quote for the whole line or per foot?"],
+    relatedServiceSlug: "hydro-jetting",
+    relatedProblemSlugs: ["kitchen-sink-backing-up", "bathtub-drain-backing-up", "washing-machine-drain-backing-up"]
   }
 ];
 

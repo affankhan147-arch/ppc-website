@@ -57,7 +57,31 @@ const cityValueProps: Record<string, string> = {
   plano:
     "Plano splits by side of the city: East and Central Plano's 1970s–80s copper and galvanized lines fail as they age past 40–50 years, while West Plano's newer PEX-manifold systems fail at valves or fittings — and homes built 1978–1995 may have gray polybutylene pipe.",
   arlington:
-    "Much of Arlington went up in the 1970s–90s slab-construction boom — the median home was built in 1986 — so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start."
+    "Much of Arlington went up in the 1970s–90s slab-construction boom — the median home was built in 1986 — so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start.",
+  // B3-PH-1 (2026-12-07): the ten small-city hubs get hand-written value
+  // props grounded in the site's own city data (citySearchAnswers /
+  // per-city expansion files), so the hub top is no longer a city-token
+  // swap of the template fallback.
+  desoto:
+    "Most DeSoto homes were built between the 1970s and 1999, so original copper supply lines are now 40 to 50 years old — the age when pinhole leaks start — and older cast iron sewer lines under mature trees are the usual source of backups. Say the home's construction era when you call; it narrows the likely cause fast.",
+  "flower-mound":
+    "Flower Mound sits on the Tarrant-Denton county border, so the water source depends on the neighborhood — but both sides run hard, 12 to 20 grains per gallon — and established, tree-covered neighborhoods like Lake Forest carry a documented root-intrusion pattern in sewer lines. Say which side of the county line the home is on and how old the trees are; both shape the likely cause.",
+  keller:
+    "Keller's water is notably hard at 15 to 25 grains per gallon, and established neighborhoods like Hidden Lakes sit on clay soil that settles slabs over time — so water heaters, drains, and slab leaks are the calls that come up most. Mention the heater's age and whether the floor feels warm in one spot; those two facts point the plumber straight at the cause.",
+  southlake:
+    "Many Southlake homes are larger custom builds with more bathrooms, longer pipe runs, and more than one water heater — so when hot water fails, the first question is which wing or floor lost it. Say which fixtures are affected and which heater serves them; on a multi-zone system that saves the plumber a full-house hunt.",
+  "grand-prairie":
+    "Parts of Grand Prairie sit in or near the Trinity River and Johnson Creek floodplains, so heavy storms push groundwater into cracked or older sewer lines — and the city's rapid growth spans several plumbing-material generations rather than one era. Say whether the backup only happens when it pours; that one fact separates a storm-driven sewer problem from an everyday clog.",
+  "cedar-hill":
+    "Cedar Hill sits on a ridge in southern Dallas County near Joe Pool Lake, so drainage patterns change from one street to the next — and expansive clay moves foundations and the pipes under them. Say whether doors or windows have started sticking along with the plumbing problem; together they point to soil movement, not just a clog.",
+  duncanville:
+    "Duncanville's houses are mostly 1970s–80s construction on expansive clay, so original copper or galvanized supply lines are now 40 to 50 years old — the age when pinhole leaks and corrosion begin. Say the home's decade when you call; a 1970s copper line and a 1980s galvanized line fail in different ways.",
+  euless:
+    "Euless sits at the geographic center of the Metroplex in the Hurst-Euless-Bedford area — older Bear Creek neighborhoods run 1960s–70s galvanized pipe while newer builds run PEX, and 1980s apartment complexes share drain lines between units. Say whether the home is a house or an apartment and which era it is; a shared-line backup in a complex is a different job from a single-house clog.",
+  hurst:
+    "Hurst has two plumbing eras side by side: 1960s–70s neighborhoods with galvanized supply lines and cast iron drains, and a 1980s–90s building boom that introduced polybutylene pipe — plus a busy commercial corridor along Pipeline Road. Say the home's decade when you call; a 1980s polybutylene line fails without warning at its fittings, while a 1960s galvanized line rusts slowly from the inside.",
+  bedford:
+    "Bedford's water measures around 107 parts per million — about 6.3 grains per gallon — softer than most of DFW, so scale is less of a story here than roots: tree-heavy neighborhoods like Mayfair Hills push roots into older cast iron sewer lines. Say whether the drains clog every few months; that pattern points to roots, not grease."
 };
 
 function cityValueProp(city: (typeof cities)[number]): string {

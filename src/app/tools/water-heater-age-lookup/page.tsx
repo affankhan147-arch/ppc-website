@@ -176,7 +176,11 @@ export default function WaterHeaterAgeLookupPage() {
                 { label: "DFW water heater lifespan guide", href: "/guides/dfw-water-heater-lifespan" },
                 { label: "Water heater making a popping noise? Here's why", href: "/blog/water-heater-making-popping-noise-dallas" },
                 { label: "Free DFW plumbing tools", href: "/tools" },
-                { label: "Water heater emergency service", href: "/services/water-heater-emergency" }
+                { label: "Water heater emergency service", href: "/services/water-heater-emergency" },
+                // B3-PH-5 (2026-12-07): the license blog is the site's #2
+                // click-getter (45 clicks, pos 10.2) -- link it from this
+                // converting tool so its one-push-to-page-1 gets link support.
+                { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
               ]}
             />
           </div>

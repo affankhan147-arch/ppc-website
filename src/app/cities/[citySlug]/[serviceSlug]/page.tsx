@@ -65,7 +65,16 @@ export default async function CityServicePage({ params }: Props) {
   const is24Hour = service.slug === "24-hour-emergency-plumber";
   const path = `/cities/${city.slug}/${service.slug}`;
   const enhancement = cityServiceEnhancements[`${city.slug}/${service.slug}`];
-  const relatedProblems = problems.filter((problem) => problem.relatedServiceSlug === service.slug).slice(0, 2);
+  // B3-PH-3 (2026-12-07): the three losing problems pages no longer receive
+  // combo links. Burst-pipe combos linked "Burst pipe first steps" and
+  // water-heater combos linked "No hot water emergency" /
+  // "Water heater leaking emergency" via relatedProblems; those links are
+  // re-pointed to the service pages below. Ceiling-leak (burst-pipe) is
+  // unrelated to this fix and stays.
+  const REMOVED_PROBLEM_SLUGS = ["burst-pipe-first-steps", "no-hot-water-emergency", "water-heater-leaking-emergency"];
+  const relatedProblems = problems
+    .filter((problem) => problem.relatedServiceSlug === service.slug && !REMOVED_PROBLEM_SLUGS.includes(problem.slug))
+    .slice(0, 2);
   const relatedCostGuide = costGuides.find((guide) => guide.relatedServiceSlug === service.slug);
   const localFaqs = [
     ...(enhancement?.extraFaqs || []),
@@ -83,14 +92,18 @@ export default async function CityServicePage({ params }: Props) {
   // assembly so untouched combos still show 8 FAQs.
   const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
 
-  // D-13 (Week 1): nearby cities are the 8 closest by list order within the
-  // same market, not the first 8 in the list. The old first-8 selection put
-  // the same big cities on every combo page, so ~200 small-city combos got
-  // only 1-2 inbound links; nearest-neighbour selection spreads the links
-  // across the long tail.
+  // D-13 (Week 1) + B3-PH-4 (2026-12-07): nearby cities are the 8 closest by
+  // list order, regardless of market. The old same-market-only filter left the
+  // Houston, Austin, San Antonio and San Marcos combos with no nearby links
+  // at all (each market has a single city, except Austin/San Marcos), so they
+  // sat at 2-3 in-main inbound links while every DFW combo had 9+. With the
+  // market filter dropped, the crawl shows every city at >= 4 nearby inbound
+  // links (Houston 7, Austin 6, San Antonio 5, San Marcos 4). The section
+  // heading says "other Texas cities" because the list is no longer
+  // geographically "nearby" for the cross-market entries.
   const currentCityIndex = cities.findIndex((c) => c.slug === city.slug);
   const nearbyCities = cities
-    .filter((c) => c.marketSlug === city.marketSlug && c.slug !== city.slug && isPriorityCityService(c.slug, service.slug))
+    .filter((c) => c.slug !== city.slug && isPriorityCityService(c.slug, service.slug))
     .map((c) => ({ city: c, distance: Math.abs(cities.findIndex((item) => item.slug === c.slug) - currentCityIndex) }))
     .sort((a, b) => a.distance - b.distance || a.city.name.localeCompare(b.city.name))
     .slice(0, 8)
@@ -155,6 +168,15 @@ export default async function CityServicePage({ params }: Props) {
       <DirectAnswer>
         In {city.name}, {service.shortAnswer.charAt(0).toLowerCase() + service.shortAnswer.slice(1)}
       </DirectAnswer>
+      {service.slug === "burst-pipe-emergency" ? (
+        <p className="mt-4 leading-7 text-ink-2">
+          <Link className="font-bold text-accent underline" href="/services/burst-pipe-emergency">
+            Burst pipe repair
+          </Link>{" "}
+          in {city.name} is available 24 hours a day: shut off the main water valve first, then request a provider
+          connection for the split section before it soaks the room.
+        </p>
+      ) : null}
       <EmergencySteps steps={service.steps} />
       <InfoListSection
         title={`${city.name} service-area guidance`}
@@ -181,13 +203,13 @@ export default async function CityServicePage({ params }: Props) {
             <li><Link className="font-bold text-accent underline" href="/blog/frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze">How to keep pipes from freezing in DFW</Link></li>
             <li><Link className="font-bold text-accent underline" href="/guides/dfw-freeze-history">How often DFW freezes (NWS data)</Link></li>
             <li><Link className="font-bold text-accent underline" href="/tools/freeze-watch-widget">Live DFW freeze watch</Link></li>
-            <li><Link className="font-bold text-accent underline" href="/cost-guides/burst-pipe-emergency-cost-guide">Burst pipe repair cost guide</Link></li>
+            <li><Link className="font-bold text-accent underline" href="/cost-guides/burst-pipe-emergency-cost-guide">Burst pipe repair cost in {city.name}</Link></li>
           </ul>
         </section>
       ) : null}
       {nearbyCities.length > 0 ? (
         <section className="content-section">
-          <h2 className="text-2xl font-bold text-ink">{displayName} in nearby cities</h2>
+          <h2 className="text-2xl font-bold text-ink">{displayName} in other Texas cities</h2>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {nearbyCities.map((c) => (
               <li key={c.slug}><Link className="font-bold text-accent underline" href={`/cities/${c.slug}/${service.slug}`}>{displayName} in {c.name}</Link></li>
@@ -207,7 +229,28 @@ export default async function CityServicePage({ params }: Props) {
           { label: `${city.name} emergency plumbing`, href: `/cities/${city.slug}` },
           { label: `${displayName} service page`, href: `/services/${service.slug}` },
           ...relatedProblems.map((problem) => ({ label: problem.title, href: `/problems/${problem.slug}` })),
-          ...(relatedCostGuide ? [{ label: relatedCostGuide.title, href: `/cost-guides/${relatedCostGuide.slug}` }] : [])
+          // B3-PH-3 (2026-12-07): the removed problems links are replaced with
+          // service-page links carrying the plain service anchor.
+          ...(service.slug === "burst-pipe-emergency"
+            ? [{ label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" }]
+            : []),
+          ...(service.slug === "water-heater-emergency"
+            ? [{ label: "Water heater emergency", href: "/services/water-heater-emergency" }]
+            : []),
+          // B3-PH-2 (2026-12-07): the burst-pipe cost-guide anchor is
+          // city-qualified on combos so the head anchor flows to the service
+          // page instead of the guide.
+          ...(relatedCostGuide
+            ? [
+                {
+                  label:
+                    service.slug === "burst-pipe-emergency"
+                      ? `Burst pipe repair cost in ${city.name}`
+                      : relatedCostGuide.title,
+                  href: `/cost-guides/${relatedCostGuide.slug}`
+                }
+              ]
+            : [])
         ]}
       />
     </main>

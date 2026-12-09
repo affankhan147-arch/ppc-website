@@ -94,7 +94,10 @@ export default function RepipeCostCalculatorPage() {
           <RepipeCostCalculator />
           <ToolServiceCta
             links={[
-              { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" }
+              { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
+              // B3-PH-6 (2026-12-07): link the new whole-house-repiping
+              // service page from the calculator from day one.
+              { label: "Whole-house repiping service", href: "/services/whole-house-repiping" }
             ]}
           />
 

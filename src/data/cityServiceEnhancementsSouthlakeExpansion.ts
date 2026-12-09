@@ -215,3 +215,64 @@ export const southlakeExpansionCityServiceEnhancements: Record<string, PageEnhan
     ],
   },
 };
+
+// Southlake city-overview enhancement (cityPageEnhancements entry, Batch #3).
+// Wiring: add as the "southlake" entry of cityPageEnhancements in
+// src/data/pageEnhancements.ts. Facts reused from this file's combo
+// enhancements and the Southlake citySearchAnswers entry -- no new statistics.
+export const southlakeCityPageEnhancement: PageEnhancement = {
+  decisionTitle: "Southlake emergency plumbing: which heater, which wing?",
+  decisionIntro:
+    "Many Southlake homes are larger custom builds with more bathrooms, longer pipe runs, and more than one water heater, on the same hard North Texas water as nearby Keller at 15 to 25 grains per gallon. Each heater usually serves one wing or floor, so the first useful detail is which areas lost hot water. Extended drain runs and multiple bathroom wings mean a backup in one wing does not always mean the main line, and the same outdoor-kitchen and appliance boom that strains gas capacity in Keller shows up here too.",
+  decisionItems: [
+    "Notice which bathrooms and fixtures lost hot water -- each heater usually serves one wing or floor",
+    "A backup in one wing is often a branch line; several fixtures together point to the main",
+    "Hard water at 15-25 grains per gallon scales heaters and narrows long runs faster",
+    "Tell the plumber how many water heaters the home has and where each one sits",
+    "Gas-fed outdoor kitchens and extra appliances can strain line capacity -- say what was added",
+  ],
+  providerTitle: "What a Southlake plumber checks first",
+  providerItems: [
+    "Which water heater serves the affected wing or floor, and its age and sediment load",
+    "Whether the backup is isolated to one wing or affects the whole house",
+    "Mineral scale in long pipe runs from hard water",
+    "Gas line capacity where outdoor kitchens or extra appliances were added",
+    "Shutoff locations -- larger homes often have more than one, and the right one saves minutes",
+  ],
+  safetyTitle: "When it can't wait until morning in Southlake",
+  safetyItems: [
+    "Water you cannot shut off, or water reaching outlets or the electrical panel",
+    "A ceiling sagging or dripping in a two-story home -- the leak may be a floor above",
+    "Sewage coming up into a tub, shower, or floor drain",
+    "The smell of gas near an appliance or outdoor kitchen line -- leave the house and call the gas utility first",
+  ],
+  preventionTitle: "Southlake-specific prevention notes",
+  preventionItems: [
+    "Map the home's shutoffs: with multiple heaters and wings, knowing which valve feeds which area saves real time in an emergency",
+    "Flush each tank heater on schedule -- hard water scales every unit, and the one that serves the master wing usually works hardest",
+    "Watch the wing that gets used least -- a slow leak there can run for weeks before anyone notices",
+    "If the home has an outdoor kitchen, know where its gas shutoff is before an emergency",
+  ],
+  extraFaqs: [
+    {
+      question: "My Southlake home has three bathrooms on two floors. Where do I start when hot water fails?",
+      answer:
+        "Work out which fixtures lost hot water -- each heater usually serves one wing or floor, so the pattern points straight at the failed unit. Check that heater's breaker or gas supply and look for water at its base, then tell the plumber which areas are affected and which heater serves them. On a multi-zone system, that saves a full-house hunt.",
+    },
+    {
+      question: "Why does one Southlake bathroom back up while the others are fine?",
+      answer:
+        "In larger custom builds with extended drain runs and multiple bathroom wings, a backup in one wing is usually a branch line, not the main. If several fixtures across wings back up together, that points to the main line instead. Say which wing and which fixtures are affected when you call -- it decides whether the fix is a branch clearing or a main-line camera inspection.",
+    },
+    {
+      question: "Do bigger Southlake homes need bigger water heaters?",
+      answer:
+        "They need the right number of them, in the right places: most larger Southlake builds run two or more heaters, each serving a wing or floor, because one unit at the far end of a long run leaves the distant bathrooms waiting. When one fails, the other wing usually still has hot water -- which is also how you tell which unit went down.",
+    },
+  ],
+  extraLinks: [
+    { label: "24-hour emergency plumber in Southlake", href: "/cities/southlake/24-hour-emergency-plumber" },
+    { label: "Water heater repair in Southlake", href: "/cities/southlake/water-heater-emergency" },
+    { label: "Hydro jetting cost in DFW", href: "/cost-guides/hydro-jetting-cost-dfw" },
+  ],
+};

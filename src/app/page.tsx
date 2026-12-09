@@ -309,7 +309,10 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-xl font-black text-ink">{guide.title}</h3>
+                  {/* B3-PH-2 (2026-12-07): the burst-pipe cost-guide card carries
+                      the DFW-qualified anchor so the head "burst pipe repair"
+                      anchor flows to the service page, not the guide. */}
+                  <h3 className="text-xl font-black text-ink">{guide.slug === "burst-pipe-emergency-cost-guide" ? "Burst pipe repair cost in DFW" : guide.title}</h3>
                   <p className="mt-3 leading-7 text-ink-2">{guide.directAnswer}</p>
                 </div>
               </Link>
