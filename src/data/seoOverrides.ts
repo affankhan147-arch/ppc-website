@@ -224,9 +224,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
   },
   "/services/24-hour-emergency-plumber": {
-    title: "Emergency Plumber in DFW: 24 Hour Help",
+    title: "24 Hour Plumber in DFW: Emergency Help",
     description:
-      "Emergency plumber in Dallas-Fort Worth -- call 1 844-397-8298 for a 24-hour plumber: leaks, burst pipes, sewer backups, nights and weekends."
+      "24 hour plumber in Dallas-Fort Worth -- call 1 844-397-8298 for leaks, burst pipes, sewer backups, nights and weekends."
   },
   "/services/commercial-emergency-plumbing": {
     title: "Commercial Plumbing Companies in DFW: 24/7 Help"
