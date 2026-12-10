@@ -36,12 +36,12 @@ export const services: Service[] = [
     // Keyword overhaul (2026-11-15): GSC 3 months to 2026-11-11 - the
     // local-intent "emergency plumber" query: 3,937 impressions at
     // position 7.5 with 0 clicks, and the title never said "emergency plumber". Still "DFW", not Dallas (Task208).
-    seoTitle: "Emergency Plumber in DFW: 24 Hour Help",
+    seoTitle: "24 Hour Plumber in DFW: Emergency Help",
     // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
     seoDescription:
       "24 hour plumber in Dallas-Fort Worth -- call {phone} for leaks, burst pipes, sewer backups, nights, weekends and holidays. No form to fill in.",
-    seoH1: "Emergency Plumber in DFW: 24 Hour Help",
+    seoH1: "24 Hour Plumber in DFW: Emergency Help",
     seoIntro: "A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",

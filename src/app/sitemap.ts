@@ -29,7 +29,7 @@ import { contentPublished } from "@/data/contentDates";
 // sitemap loc must match it exactly.
 
 const SERVICE_LAST_CHANGE: Record<string, string> = {
-  "24-hour-emergency-plumber": "2026-12-03",
+  "24-hour-emergency-plumber": "2026-12-11",
   "burst-pipe-emergency": "2026-11-25",
   "burst-pipe-what-to-do": "2026-11-25",
   "commercial-emergency-plumbing": "2026-12-07",
