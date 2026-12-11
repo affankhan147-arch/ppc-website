@@ -3,6 +3,7 @@ import { getAllInventoryPages } from "@/lib/content";
 import { siteConfig } from "@/data/site";
 import { joinUrl } from "@/lib/format";
 import { contentPublished } from "@/data/contentDates";
+import { isPrunedComboPath } from "@/data/prunedCombos";
 
 // Batch A (27 Nov 2026, PH-T-L1): <lastmod> is each page's real last
 // significant content change, derived from git history -- never the build
@@ -632,11 +633,16 @@ function lastModifiedFor(path: string): { lastModified?: string } {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return getAllInventoryPages().map((page) => ({
-    // PH-T-M2: the homepage canonical is the no-slash form
-    // (https://plumbinghands.com), so the sitemap loc must match it exactly.
-    url: page.path === "/" ? siteConfig.baseUrl : joinUrl(siteConfig.baseUrl, page.path),
-    ...lastModifiedFor(page.path)
-    // PH-T-L2: changeFrequency and priority removed — Google ignores both.
-  }));
+  return getAllInventoryPages()
+    // Prune decision 11 Dec 2026 (tracker #60): the 46 noindexed
+    // small-city commercial/same-day combos leave the sitemap.
+    // See src/data/prunedCombos.ts.
+    .filter((page) => !isPrunedComboPath(page.path))
+    .map((page) => ({
+      // PH-T-M2: the homepage canonical is the no-slash form
+      // (https://plumbinghands.com), so the sitemap loc must match it exactly.
+      url: page.path === "/" ? siteConfig.baseUrl : joinUrl(siteConfig.baseUrl, page.path),
+      ...lastModifiedFor(page.path)
+      // PH-T-L2: changeFrequency and priority removed — Google ignores both.
+    }));
 }
