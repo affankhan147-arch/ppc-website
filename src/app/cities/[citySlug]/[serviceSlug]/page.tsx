@@ -11,6 +11,7 @@ import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { cityServiceEnhancements } from "@/data/pageEnhancements";
 import { problems } from "@/data/problems";
+import { isPrunedCombo } from "@/data/prunedCombos";
 import { services } from "@/data/services";
 import { getCityServiceImage } from "@/lib/articleImages";
 import { comboDescription } from "@/lib/comboMeta";
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: Props) {
   if (!city || !service || !isPriorityCityService(city.slug, service.slug)) return {};
   const hasOwnUrgencySignal = service.slug === "24-hour-emergency-plumber" || service.slug === "same-day-plumber-connection";
   const cityHeading = service.cityHeading?.replace("{city}", city.name);
-  return buildMetadata({
+  const metadata = buildMetadata({
     title:
       cityHeading ??
       (hasOwnUrgencySignal
@@ -52,6 +53,12 @@ export async function generateMetadata({ params }: Props) {
     ),
     path: `/cities/${city.slug}/${service.slug}`
   });
+  // Prune decision 11 Dec 2026 (tracker #60): the 46 zero-impression
+  // small-city commercial/same-day combos emit noindex,follow and leave the
+  // sitemap; pages stay live. See src/data/prunedCombos.ts.
+  return isPrunedCombo(city.slug, service.slug)
+    ? { ...metadata, robots: { index: false, follow: true } }
+    : metadata;
 }
 
 export default async function CityServicePage({ params }: Props) {
