@@ -159,7 +159,11 @@ export default function PressureRegulatorCostCalculatorPage() {
                 { label: "Water Heater Expansion Tank Failure Signs", href: "/blog/water-heater-expansion-tank-failure-signs-dallas" },
                 { label: "DFW Water Leak Cost Calculator", href: "/tools/dfw-leak-cost-calculator" },
                 { label: "Free DFW plumbing tools", href: "/tools" },
-                { label: "Burst Pipe Emergency Service", href: "/services/burst-pipe-emergency" }
+                { label: "Burst Pipe Emergency Service", href: "/services/burst-pipe-emergency" },
+                // PH-A (2026-12-12): complete the license-blog links from the
+                // three converting tools (sewer calculator + age lookup already
+                // link it); this was the missing one.
+                { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
               ]}
             />
           </div>
