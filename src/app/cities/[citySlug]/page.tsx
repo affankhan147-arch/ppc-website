@@ -9,6 +9,7 @@ import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { cityPageEnhancements } from "@/data/pageEnhancements";
+import { cityHubEnhancementsDay4, cityHubValuePropsDay4 } from "@/data/cityHubEnhancementsDay4";
 import { citySearchAnswers } from "@/data/citySearchAnswers";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
@@ -85,7 +86,7 @@ const cityValueProps: Record<string, string> = {
 };
 
 function cityValueProp(city: (typeof cities)[number]): string {
-  return cityValueProps[city.slug] ?? `In ${city.name}, that covers ${city.areaHint}.`;
+  return cityValueProps[city.slug] ?? cityHubValuePropsDay4[city.slug] ?? `In ${city.name}, that covers ${city.areaHint}.`;
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -111,7 +112,7 @@ export default async function CityPage({ params }: Props) {
   const path = `/cities/${city.slug}`;
   const priorityServiceSlugs = getPriorityServiceSlugsForCity(city.slug);
   const has24HourPage = priorityServiceSlugs.includes("24-hour-emergency-plumber");
-  const enhancement = cityPageEnhancements[city.slug];
+  const enhancement = cityPageEnhancements[city.slug] ?? cityHubEnhancementsDay4[city.slug];
   const searchAnswers = citySearchAnswers[city.slug];
   const cityServiceLinks = priorityServiceSlugs
     .map((serviceSlug) => services.find((service) => service.slug === serviceSlug))
