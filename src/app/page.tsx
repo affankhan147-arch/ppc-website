@@ -143,7 +143,7 @@ export default function HomePage() {
             <Link className="font-bold text-accent underline" href="/services/emergency-drain-cleaning">blocked drains</Link>,{" "}
             <Link className="font-bold text-accent underline" href="/services/sewer-backup-help">sewer backups</Link>,{" "}
             <Link className="font-bold text-accent underline" href="/services/toilet-leak-repair">toilet leaks</Link> and{" "}
-            <Link className="font-bold text-accent underline" href="/services/water-heater-emergency">water heater problems</Link>.
+            <Link className="font-bold text-accent underline" href="/services/water-heater-emergency">plumber for water heater repair</Link>.
             We cover Dallas, Fort Worth, Arlington, Plano, Irving, Garland and Mesquite,
             plus the wider DFW area. Need help now? See{" "}
             <Link className="font-bold text-accent underline" href="/services/24-hour-emergency-plumber">24-hour emergency plumber help in Dallas-Fort Worth</Link>.

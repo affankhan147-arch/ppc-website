@@ -92,7 +92,7 @@ export type BlogEnhancement = {
 
 export const serviceEnhancements: Record<string, PageEnhancement> = {
   "24-hour-emergency-plumber": {
-    decisionTitle: "How to decide whether this is an emergency",
+    decisionTitle: "24 hour emergency plumbing in Dallas-Fort Worth",
     decisionIntro:
       "Use the emergency path when the plumbing issue can cause damage, expose people to unsafe water, or leave the property without an essential fixture.",
     decisionItems: [
@@ -122,6 +122,11 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
       "Do not ignore repeated slow drains, gurgling, or small leaks that return after temporary fixes."
     ],
     extraFaqs: [
+      {
+        question: "How fast can an emergency plumber get to my home in DFW?",
+        answer:
+          "There is no guaranteed arrival time. It depends on the matched provider, your location, the time of day, and the problem. Shut off the water first if you can do it safely, then confirm the arrival window and any after-hours fee with the provider before authorising the visit. Plumbing Hands is a referral service connecting you with a local provider, day or night."
+      },
       {
         question: "What should I do before submitting an emergency plumbing request?",
         answer:
@@ -341,6 +346,44 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
     extraLinks: [
       { label: "Repipe cost calculator", href: "/tools/repipe-cost-calculator" },
       { label: "Polybutylene pipe in DFW: identification, insurance, replacement", href: "/guides/dfw-polybutylene-pipe-replacement" }
+    ]
+  },
+  // Rankify Batch 1 (2026-12-13): primary "plumber for water heater repair",
+  // secondary "water heater repair emergency". Referral wording only.
+  "water-heater-emergency": {
+    decisionTitle: "Water heater repair emergency: what to do first",
+    decisionIntro:
+      "A water heater repair emergency is a leaking tank, no hot water at all, or a unit that looks or smells unsafe. Shut off the cold-water supply to the heater if you can reach it safely, then turn off power at the breaker for an electric unit or set a gas control to off. Keep people away from standing water near electrical parts, and do not relight gas if you smell gas.",
+    decisionItems: [
+      "Turn off water to the heater, or at the main if the heater shutoff will not close.",
+      "Turn off power or gas if safe; never stand in water to reach a panel.",
+      "Note where the water is coming from: a fitting, the relief valve, or the tank body.",
+      "Call 1-844-397-8298 and share tank or tankless, approximate age, and leak or no-heat."
+    ],
+    providerTitle: "What the matched provider may check",
+    providerItems: [
+      "Whether the leak is a repairable part or a failed tank body.",
+      "Heating element, thermostat, igniter, or gas valve condition on a no-hot-water call.",
+      "Tank age, capacity, and code requirements if replacement is on the table.",
+      "Access: garage, closet, or attic units change how the job is scoped."
+    ],
+    safetyTitle: "When DIY should stop",
+    safetyItems: [
+      "Stop if you smell gas: leave the house and call from outside.",
+      "Stop if water is near outlets, panels, or the burner assembly.",
+      "Do not assume a tank leaking from the body can be repaired.",
+      "Do not ignore rusty water, popping sounds, or an expanding leak."
+    ],
+    preventionTitle: "Preparation that helps on the call",
+    preventionItems: [
+      "Know where the heater shutoff and the main shutoff are before you need them.",
+      "Keep a photo of the heater label: type, size, and age speed up triage.",
+      "Note any error code on a tankless display exactly as shown."
+    ],
+    extraLinks: [
+      { label: "water heater repair cost in DFW", href: "/cost-guides/water-heater-emergency-cost-guide" },
+      { label: "water heater not heating", href: "/services/water-heater-not-heating" },
+      { label: "tankless water heater repair cost", href: "/services/tankless-water-heater-repair" }
     ]
   },
   ...serviceEnhancementsBatchCML,
@@ -1259,6 +1302,60 @@ export const costGuideEnhancements: Record<string, PageEnhancement> = {
       { label: "Sewer line repair in DFW", href: "/services/sewer-line-repair" },
       { label: "Sewer root intrusion in DFW", href: "/guides/dfw-sewer-root-intrusion" }
     ]
+  },
+  // Rankify Batch 1 (2026-12-13): primary "water heater repair cost";
+  // gas + 50-gallon sections live here, NOT as standalone pages. No invented
+  // price ranges: factors only, provider confirms the price.
+  "water-heater-emergency-cost-guide": {
+    decisionTitle: "Gas water heater replacement cost",
+    decisionIntro:
+      "Gas water heater replacement cost is set by more than the tank itself. The gas valve, venting, and current code requirements can each change the scope, and a like-for-like swap is a different job from one that needs gas line work. Plumbing Hands is a referral service; the matched local provider confirms the price before work starts.",
+    decisionItems: [
+      "Capacity and recovery rate: a larger or faster-recovery gas unit costs more to buy and install.",
+      "Venting: existing atmospheric venting versus a power-vent or direct-vent changeover.",
+      "Gas line sizing: whether the existing line can feed the new unit or needs work.",
+      "Code items: expansion tank, drain pan, seismic strapping, and permit requirements.",
+      "Access and disposal: attic or closet installs and old-tank removal add labour.",
+      "Questions to ask: is venting included, is the permit included, and is disposal separate?"
+    ],
+    providerTitle: "Water heater replacement cost for a 50 gallon tank",
+    providerItems: [
+      "Fuel type: a 50 gallon gas tank and a 50 gallon electric tank are priced differently.",
+      "Venting and code upgrades: expansion tank, pan, and discharge piping may be required.",
+      "Location: a garage swap is simpler than an attic or tight-closet install.",
+      "Whether the quote includes disposal of the old tank and any permit fees.",
+      "Use the water heater repair or replace calculator to sanity-check repair versus replacement before you approve a quote."
+    ],
+    safetyTitle: "Questions to ask before approving a replacement quote",
+    safetyItems: [
+      "Is the tank itself leaking, or is this a repairable part?",
+      "What size and fuel type is being priced, and does it match the old unit?",
+      "Are venting, code upgrades, permit, and disposal included or separate?",
+      "What warranty covers parts and labour, and for how long?"
+    ],
+    extraFaqs: [
+      {
+        question: "How much does water heater repair cost in DFW?",
+        answer:
+          "It depends on whether the problem is a repairable part, a leaking connection, a failed tank, or a full replacement, plus tank size, access, parts, and code requirements. A thermostat or igniter call is a very different bill from a tank leaking from the bottom. Plumbing Hands is a referral service; the matched local provider confirms the price before work starts."
+      },
+      {
+        question: "What does gas water heater replacement cost depend on?",
+        answer:
+          "Capacity, venting type, gas line sizing, code items such as an expansion tank and drain pan, permit requirements, access, and disposal of the old unit. Ask whether venting, permit, and disposal are included in the quote or billed separately, and have the provider confirm the full price before work begins."
+      },
+      {
+        question: "Is a 50 gallon water heater replacement worth it vs repair?",
+        answer:
+          "If the tank body is leaking or the unit is near the end of its life, replacement usually makes more sense than paying for a repair that will not hold. If the fault is a part on a younger tank, repair is often the cheaper path. Compare the repair quote against replacement using the water heater repair or replace calculator, and ask the provider to explain both options before you decide."
+      }
+    ],
+    extraLinks: [
+      { label: "plumber for water heater repair", href: "/services/water-heater-emergency" },
+      { label: "water heater repair or replace calculator", href: "/tools/water-heater-repair-or-replace-calculator" },
+      { label: "tankless water heater repair", href: "/services/tankless-water-heater-repair" },
+      { label: "tankless water heater installation cost", href: "/cost-guides/tankless-water-heater-installation-cost" }
+    ]
   }
 };
 
@@ -2152,7 +2249,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
   },
   "dallas/24-hour-emergency-plumber": {
     decisionTitle: "Dallas emergency plumbing decision guide",
-    decisionIntro: "Dallas sits on Blackland Prairie expansive clay soil, which shifts noticeably with seasonal moisture changes and can stress underground supply lines, especially in older neighborhoods with original cast iron or galvanized piping.",
+    decisionIntro: "Need a 24 hour emergency plumber in Dallas after regular business hours? Plumbing Hands is a free referral service connecting Dallas homeowners with a local provider, day or night. Dallas sits on Blackland Prairie expansive clay soil, which shifts noticeably with seasonal moisture changes and can stress underground supply lines, especially in older neighborhoods with original cast iron or galvanized piping.",
     decisionItems: [
       "Mention if your home is in an older central Dallas neighborhood like Lakewood, the M Streets, or Oak Cliff, since original piping material differs from newer construction.",
       "Note whether you've noticed any foundation cracks or door/window sticking recently, since clay-soil movement can be a contributing factor to underground pipe stress.",
@@ -2181,6 +2278,10 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     ],
     extraFaqs: [
       {
+        question: "Is a 24 hour emergency plumber available in Dallas tonight?",
+        answer: "Providers covering Dallas take overnight and weekend work, but there is no guaranteed arrival time -- it depends on the matched provider, your part of Dallas, and the problem. Plumbing Hands is a referral service. Confirm the arrival window and any after-hours fee with the provider before authorising the visit."
+      },
+      {
         question: "Does Dallas clay soil actually affect home plumbing?",
         answer: "Expansive clay soil common across the Dallas area shifts with seasonal moisture changes, which can put stress on underground and slab-level supply lines over time, particularly in older homes. This is a real regional factor worth mentioning when describing a plumbing issue."
       },
@@ -2191,7 +2292,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     ],
     extraLinks: [
       { label: "Dallas service area", href: "/cities/dallas" },
-      { label: "24-hour emergency plumber service", href: "/services/24-hour-emergency-plumber" },
+      { label: "24 hour emergency plumber in Dallas-Fort Worth", href: "/services/24-hour-emergency-plumber" },
       { label: "Emergency plumbing cost guide", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
@@ -2279,7 +2380,7 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
   },
   "lewisville/24-hour-emergency-plumber": {
     decisionTitle: "Lewisville emergency plumbing decision guide",
-    decisionIntro: "Lewisville's housing stock spans the 1970s through today, and homes built from the late 1970s through the mid-1990s frequently have polybutylene supply lines - gray plastic pipe now prone to age-related failure - a genuinely distinct factor from newer PEX-plumbed construction.",
+    decisionIntro: "Plumbing Hands connects Lewisville homeowners with a local emergency plumbing service in Lewisville, TX -- we are a referral service and do not do plumbing work. Lewisville's housing stock spans the 1970s through today, and homes built from the late 1970s through the mid-1990s frequently have polybutylene supply lines - gray plastic pipe now prone to age-related failure - a genuinely distinct factor from newer PEX-plumbed construction.",
     decisionItems: [
       "Mention your home's approximate build decade, since polybutylene supply lines (common late 1970s-mid 1990s) behave very differently than PEX or copper.",
       "Ask directly whether the provider can identify polybutylene pipe on the visit, since it's not always obvious without direct inspection.",
@@ -2308,13 +2409,17 @@ export const cityServiceEnhancements: Record<string, PageEnhancement> = {
     ],
     extraFaqs: [
       {
+        question: "How do I request emergency plumbing service in Lewisville, TX?",
+        answer: "Call 1-844-397-8298 and share your nearest cross streets, the fixture or pipe affected, and whether water is still running. Plumbing Hands connects you with a local provider, who confirms availability and price before work starts."
+      },
+      {
         question: "What is polybutylene pipe and why does it matter in Lewisville?",
         answer: "Polybutylene is a gray plastic supply pipe widely installed in homes built from the late 1970s through the mid-1990s. It's known for age-related failures, and Lewisville has a significant amount of housing stock from that exact era, making pipe material identification a genuinely useful first step for many service calls."
       }
     ],
     extraLinks: [
       { label: "Lewisville service area", href: "/cities/lewisville" },
-      { label: "24-hour emergency plumber service", href: "/services/24-hour-emergency-plumber" },
+      { label: "24 hour emergency plumber in Dallas-Fort Worth", href: "/services/24-hour-emergency-plumber" },
       { label: "Emergency plumbing cost guide", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
@@ -8461,6 +8566,11 @@ for (const [slug, patch] of Object.entries(blogComboLinksBatchCML)) {
 export const serviceFaqEnhancements: Record<string, FAQ[]> = {
   "water-heater-emergency": [
     {
+      question: "How do I find a plumber for water heater repair in DFW?",
+      answer:
+        "Call 1-844-397-8298. Plumbing Hands is a free referral service -- we do not do plumbing work -- connecting you with a local provider. Share whether the unit is tank or tankless, roughly how old it is, whether it is leaking or not heating, and your city. The matched provider confirms the diagnosis and the price before work starts."
+    },
+    {
       question: "Is a leaking water heater an emergency?",
       answer:
         "Yes, when water is actively leaking — and how urgent it is depends on where the heater sits and how fast the water is coming out. A slow drip from a fitting in a garage may be containable, but a tank leaking in an attic, which is common in two-story DFW homes, can soak the ceiling below in short order, and any water near electrical parts or a gas burner is a safety problem, not just a mess. Shut off the cold-water supply valve above the heater, turn off power or gas if you can do it safely, and keep people away from standing water near the unit. A tank leaking from the body itself usually will not stop on its own, so describe the leak location, whether the unit is tank or tankless, and roughly how old it is when you request help."
@@ -8491,12 +8601,12 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
         "Yes — emergency water heater repair is available around the clock across Dallas-Fort Worth, including nights, weekends, and holidays, for both tank and tankless units. Night calls are for problems that cannot wait until morning: an actively leaking tank, especially one in an attic over living space, no hot water with vulnerable people in the home, or water near electrical parts or a gas smell. When you request help at night, say whether water is still leaking, whether the unit is tank or tankless, and roughly how old it is, so the provider can triage it as an overnight emergency rather than a same-day slot. After-hours visits can carry a higher dispatch or diagnostic fee — ask the matched provider what the visit includes before authorizing work."
     },
     {
-      question: "Do you offer water heater repair near me in Dallas-Fort Worth?",
+      question: "Do you offer water heater repair in Dallas-Fort Worth?",
       answer:
         "Yes — water heater repair is available across Dallas-Fort Worth, including Dallas, Fort Worth, Plano, Arlington, Irving, Garland, Frisco, and McKinney, for tank and tankless units. When you request help, share your city, whether the unit is tank or tankless, roughly how old it is, and what it is doing — leaking, no hot water, strange noises — so the matched provider can triage it properly. Tankless water heater repair is handled the same way: note any error code on the display and whether the problem affects every tap or just one."
     },
     {
-      question: "Is hot water heater repair near me available for tankless units in DFW?",
+      question: "Is hot water heater repair available for tankless units in DFW?",
       answer:
         "Yes. Tankless water heater repair is available across Dallas-Fort Worth, and the same request covers both tank and tankless units. For a tankless unit, note the error code on the display if there is one, whether hot water is out at every tap or just one, and whether the unit has been flushed or descaled — DFW's hard water leaves scale inside tankless units, and scale buildup from a missed flush is worth mentioning. A provider decides on site whether the fault is a part, such as an igniter, sensor, or valve, or something that points to replacement, and should confirm the price before work begins."
     },
@@ -8861,13 +8971,6 @@ export const serviceFaqEnhancements: Record<string, FAQ[]> = {
         "Shut off the main water valve first — that is the single step that limits the damage. Then keep people away from wet electrical areas, open a low faucet to drain pressure from the line, and get an emergency plumber out for the repair. Do not patch over active pressure, and do not wait if ceilings or walls are swelling — water mitigation is usually billed separately from the plumbing repair itself, so confirm the scope and price with the matched provider before work starts."
     }
   ],
-  "tankless-water-heater-repair": [
-    {
-      question: "How much does it cost to repair a tankless water heater?",
-      answer:
-        "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger — and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included."
-    }
-  ]
 };
 
 export const problemFaqEnhancements: Record<string, FAQ[]> = {

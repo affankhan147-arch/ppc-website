@@ -112,9 +112,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   },
   // 41 impr / 0% / pos 7.8
   "/cost-guides/water-heater-emergency-cost-guide": {
-    title: "Water Heater Emergency Cost in DFW: Repair vs. Replace",
+    title: "Water Heater Repair Cost in DFW: Repair vs Replace",
     description:
-      "What drives the bill when a water heater fails: a repairable part, a leaking connection or a failed tank. Questions to ask before you approve the work."
+      "Water heater repair cost in DFW: what drives the bill when a heater fails -- a repairable part, a leaking connection or a failed tank. Questions to ask before you approve the work."
   },
   // 37 impr / 0% / pos 7.1
   "/blog/how-to-check-your-water-meter-for-a-hidden-leak-dallas": {
@@ -226,7 +226,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/24-hour-emergency-plumber": {
     title: "24 Hour Plumber in DFW: Emergency Help",
     description:
-      "24 hour plumber in Dallas-Fort Worth -- call 1 844-397-8298 for leaks, burst pipes, sewer backups, nights and weekends."
+      "Need an emergency plumber in Dallas-Fort Worth, day or night? Plumbing Hands connects you with a local provider for leaks, backups and burst pipes. 24 hour emergency plumbing help: 1-844-397-8298."
   },
   "/services/commercial-emergency-plumbing": {
     title: "Commercial Plumbing Companies in DFW: 24/7 Help"
@@ -246,7 +246,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Plumber for Running Toilet in DFW: When to Call"
   },
   "/services/water-heater-emergency": {
-    title: "Emergency Water Heater Repair in DFW"
+    title: "Plumber for Water Heater Repair in DFW",
+    description:
+      "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider for leaking, no-hot-water and unsafe units. Call 1-844-397-8298."
   },
 
   // Title-length fix (2026-11-22 audit) -- 4 new titles, all <= 60 chars.

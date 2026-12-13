@@ -367,6 +367,7 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
     }
   ],
   extraLinks: [
+    { label: "tankless water heater installation cost", href: "/cost-guides/tankless-water-heater-installation-cost" },
     { label: "Tankless water heater repair in DFW: what breaks, what it costs, and when to replace", href: "/blog/tankless-water-heater-repair-dallas-fort-worth" },
     { label: "Emergency water heater repair in DFW", href: "/services/water-heater-emergency" },
     { label: "Tankless water heater flush & descale in DFW hard water", href: "/blog/tankless-water-heater-flush-descale-dallas-hard-water" },

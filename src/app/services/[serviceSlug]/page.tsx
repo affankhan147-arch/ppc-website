@@ -201,7 +201,7 @@ export default async function ServicePage({ params }: Props) {
         items={service.mistakesToAvoid}
       />
       <section className="content-section">
-        <h2 className="text-2xl font-bold text-ink">Cost factors to confirm before work starts</h2>
+        <h2 className="text-2xl font-bold text-ink">{service.slug === "tankless-water-heater-repair" ? "Tankless water heater repair cost in DFW" : "Cost factors to confirm before work starts"}</h2>
         <p className="mt-3 leading-7 text-ink-2">{service.costDiscussion}</p>
       </section>
       <CostFactors factors={service.costFactors} />

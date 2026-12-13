@@ -229,7 +229,7 @@ export default function CostGuidePage() {
             <InternalLinks
               extra={[
                 { label: "Water Heater Lifespan & Maintenance in DFW", href: "/guides/dfw-water-heater-lifespan" },
-                { label: "24 hour plumber in Dallas-Fort Worth", href: "/services/24-hour-emergency-plumber" },
+                { label: "emergency plumber in Dallas-Fort Worth", href: "/services/24-hour-emergency-plumber" },
                 { label: "Burst pipe repair cost", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
                 { label: "Drain and sewer line cleaning cost", href: "/cost-guides/drain-cleaning-cost-dfw" },
                 { label: "Emergency leak repair cost", href: "/cost-guides/emergency-leak-repair-cost-dfw" }
