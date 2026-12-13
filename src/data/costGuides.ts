@@ -39,8 +39,10 @@ export const costGuides: CostGuide[] = [
   },
   {
     slug: "water-heater-emergency-cost-guide",
-    title: "Water heater emergency cost guide",
-    directAnswer: "Emergency water heater repair cost depends on whether the problem is a repairable part, a leaking connection, a failed tank, or a full replacement. A no-hot-water call that turns out to be a thermostat or igniter is a very different bill from a tank that is leaking from the bottom.",
+    title: "Water Heater Repair Cost in Dallas-Fort Worth",
+    seoTitle: "Water Heater Repair Cost in DFW: Repair vs Replace",
+    seoDescription: "Water heater repair cost in DFW: what drives the bill when a heater fails -- a repairable part, a leaking connection or a failed tank. Questions to ask before you approve the work.",
+    directAnswer: "Water heater repair cost in Dallas-Fort Worth depends on whether the problem is a repairable part, a leaking connection, a failed tank, or a full replacement. Plumbing Hands is a referral service; the matched local provider confirms the price before work starts. A no-hot-water call that turns out to be a thermostat or igniter is a very different bill from a tank that is leaking from the bottom.",
     rangeGuidance: "Age, capacity, fuel type, access, code requirements, and whether the tank is actively leaking all affect cost. Confirm repair versus replacement options before approving work.",
     factors: ["tank age", "leak source", "part availability", "replacement size", "fuel type", "code requirements"],
     questionsToAsk: ["Is the tank itself leaking?", "Can the issue be repaired safely?", "What size and type is being priced?", "Are code upgrades or disposal separate?"],

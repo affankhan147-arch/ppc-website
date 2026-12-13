@@ -51,8 +51,10 @@ export default async function CostGuidePage({ params }: Props) {
       question: "What is the quick decision?",
       answer: guide.directAnswer
     },
-    ...emergencyFaqs,
-    ...universalFaqs
+    // Rankify Batch 1 (2026-12-13): the water-heater cost guide carries its
+    // own on-topic FAQs above; generic emergency/universal FAQs are off-topic
+    // there and are skipped for that slug only.
+    ...(guide.slug === "water-heater-emergency-cost-guide" ? [] : [...emergencyFaqs, ...universalFaqs])
   ].slice(0, 8);
 
   return (

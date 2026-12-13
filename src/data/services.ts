@@ -40,9 +40,9 @@ export const services: Service[] = [
     // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
     seoDescription:
-      "24 hour plumber in Dallas-Fort Worth -- call {phone} for leaks, burst pipes, sewer backups, nights, weekends and holidays. No form to fill in.",
+      "Need an emergency plumber in Dallas-Fort Worth, day or night? Plumbing Hands connects you with a local provider for leaks, backups and burst pipes. 24 hour emergency plumbing help: {phone}.",
     seoH1: "24 Hour Plumber in DFW: Emergency Help",
-    seoIntro: "A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
+    seoIntro: "Looking for an emergency plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider, day or night. A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",
     symptoms: ["active leak", "water near electrical fixtures", "overflowing toilet", "no usable bathroom", "after-hours plumbing failure"],
@@ -144,13 +144,13 @@ export const services: Service[] = [
     slug: "water-heater-emergency",
     name: "water heater emergency",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A plumber for hot water heater repair in DFW handles a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
+    shortAnswer: "A plumber for water heater repair in DFW handles a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
     // Task245 (2026-11-14): Semrush "emergency hot water heater repair" 3.6K/mo, KD 6; PH ranked ~16.
-    seoTitle: "Emergency Water Heater Repair in DFW",
-    seoH1: "Emergency Water Heater Repair in Dallas-Fort Worth",
-    seoIntro: "Emergency hot water heater repair in Dallas-Fort Worth covers a leaking water heater, no hot water, or an unsafe unit -- shut off water and power or gas if safe, then request help for inspection or repair.",
+    seoTitle: "Plumber for Water Heater Repair in DFW",
+    seoH1: "Plumber for Water Heater Repair in Dallas-Fort Worth",
+    seoIntro: "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work. We connect you with a local provider for a leaking water heater, no hot water, or an unsafe unit. Shut off water and power or gas if safe, then call {phone}. Emergency water heater repair help is available day or night.",
     seoDescription:
-      "Emergency water heater repair in DFW: hot water heater leaking or no hot water? Shut off the water and power or gas, then call {phone} for emergency tank or tankless repair.",
+      "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider for leaking, no-hot-water and unsafe units. Call {phone}.",
     cityHeading: "Emergency Water Heater Repair in {city}, TX",
     urgency: "Medium",
     symptoms: ["tank leaking", "no hot water", "rusty water", "popping sounds", "water near heater"],
@@ -439,7 +439,7 @@ export const services: Service[] = [
   seoH1: "Tankless Water Heater Repair in Dallas-Fort Worth",
   seoIntro: "Tankless water heater repair in Dallas-Fort Worth is for a unit giving lukewarm water, an error code, or no hot water at all -- usually scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault.",
   seoDescription:
-    "Tankless water heater repair in Dallas-Fort Worth: error codes, scale buildup, no hot water or lukewarm showers -- what to check and when to call a plumber.",
+    "Tankless water heater repair cost in DFW depends on flush, part or heat exchanger. Plumbing Hands connects you with a local provider; confirm diagnosis and price first. Call {phone}.",
   cityHeading: "Tankless Water Heater Repair in {city}, TX",
   urgency: "Medium",
   symptoms: ["no hot water", "lukewarm water", "error code on display", "hot then cold water", "water leaking from unit"],
@@ -449,7 +449,7 @@ export const services: Service[] = [
   mistakesToAvoid: ["Do not keep resetting a unit that locks out repeatedly.", "Do not ignore an error code and hope it clears.", "Do not relight gas if you smell gas.", "Do not assume a scaled-up unit needs replacing."],
   costDiscussion: "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger -- and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included.",
   costFactors: ["repair versus replacement", "heat exchanger condition", "parts needed", "unit age", "access and venting"],
-  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?", "How much does it cost to repair a tankless water heater?"]
+  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?"]
 },
 
   // Week 1 (2026-12-03): plumber-for-toilet-leak service page. No city combos
