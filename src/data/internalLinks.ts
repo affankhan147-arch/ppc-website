@@ -42,14 +42,23 @@
 // the #1 entry, absorbing a sitewide link from 345 pages while sitting at
 // position 29.1 with 1 click. The DFW 24-hour service page takes its place
 // at #1, so the head query's link equity flows to the service page.
+// 2026-12-13 (Gate G1 priority): money service pages were missing from the
+// surfaced top 8 -- tankless, sewer-line-repair and slab-leak-repair were
+// not in the pool at all (only their calculators were), and the water-heater
+// service sat at #7 where page extras usually push it out of the cap-8
+// render. They now occupy slots 5-8 so sitewide equity flows to the money
+// pages; Richardson/Fort Worth/McKinney hubs shift down but stay in pool.
 export const internalLinkGroups = [
   { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" },
   { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
   { label: "Emergency plumber in Plano", href: "/cities/plano" },
   { label: "Emergency plumber in Dallas", href: "/cities/dallas" },
+  { label: "Emergency hot water heater repair", href: "/services/water-heater-emergency" },
+  { label: "Tankless water heater repair", href: "/services/tankless-water-heater-repair" },
+  { label: "Sewer line repair", href: "/services/sewer-line-repair" },
+  { label: "Slab leak repair", href: "/services/slab-leak-repair" },
   { label: "Emergency plumber in Richardson", href: "/cities/richardson" },
   { label: "Emergency plumber in Fort Worth", href: "/cities/fort-worth" },
-  { label: "Emergency hot water heater repair", href: "/services/water-heater-emergency" },
   { label: "Emergency plumber in McKinney", href: "/cities/mckinney" },
   { label: "Emergency plumber in Carrollton", href: "/cities/carrollton" },
   { label: "Emergency plumber in Garland", href: "/cities/garland" },
