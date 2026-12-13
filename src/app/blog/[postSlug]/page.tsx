@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { notFound } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import { DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
@@ -35,7 +35,14 @@ export async function generateMetadata({ params }: Props) {
 export default async function BlogPostPage({ params }: Props) {
   const { postSlug } = await params;
   const post = blogPosts.find((item) => item.slug === postSlug);
-  if (!post) notFound();
+  // GSC 404 fix (2026-12-13): retired/unknown old blog slugs that Google still
+  // crawls (Aug-Oct 2026 404 examples) permanently redirect to the live blog
+  // index instead of returning 404. Known old posts with a closer live
+  // equivalent keep their specific next.config redirects, which run first;
+  // live posts are unaffected. A next.config /blog/:slug wildcard cannot be
+  // used here because config redirects run before the filesystem and would
+  // intercept every live blog post.
+  if (!post) permanentRedirect("/blog");
   const postIndex = blogPosts.findIndex((item) => item.slug === post.slug);
   const heroImage = getArticleImage(post.relatedServiceSlug, postIndex);
   const relatedService = services.find((service) => service.slug === post.relatedServiceSlug);
