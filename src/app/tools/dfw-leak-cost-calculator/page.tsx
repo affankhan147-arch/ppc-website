@@ -80,6 +80,7 @@ export default function LeakCostCalculatorPage() {
           <LeakCostCalculator />
           <ToolServiceCta
             links={[
+              { label: "Water leak repair help in Dallas-Fort Worth", href: "/services/water-leak-repair" },
               { label: "24-hour emergency plumber", href: "/services/24-hour-emergency-plumber" }
             ]}
           />
