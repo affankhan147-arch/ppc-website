@@ -130,8 +130,9 @@ const nextConfig = {
       // live city page. Cities with no live page (Abilene, Amarillo, Beaumont,
       // Brownsville, Haltom City, Lancaster, North Richland Hills) go to /cities,
       // the live cities hub, instead of to a page that would 404 again.
-      // /guides is left as a 404: there is no /guides index page in the repo and no
-      // single equivalent target; the 8 dead top-rated blog posts below go to /blog.
+      // /guides now has a live index page (src/app/guides/page.tsx, verified
+      // 200 on 2026-12-13), so it needs no redirect; the 8 dead top-rated
+      // blog posts below go to /blog.
       { source: '/cities/allen-tx', destination: '/cities/allen', permanent: true },
       { source: '/cities/arlington-tx', destination: '/cities/arlington', permanent: true },
       { source: '/cities/austin-tx', destination: '/cities/austin', permanent: true },
