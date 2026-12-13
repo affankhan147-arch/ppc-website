@@ -267,7 +267,7 @@ export const services: Service[] = [
     slug: "toilet-backup",
     name: "toilet backup",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A toilet backing up -- water or waste coming back up into the bowl instead of flushing away -- is usually a clog in the toilet trap, a blocked branch line, or a main sewer restriction. The pattern tells you which: one toilet alone points to the fixture, several fixtures together points to the main line. Stop flushing, avoid using other fixtures, and request help if water keeps rising or other drains back up too.",
+    shortAnswer: "A toilet backing up means water or waste comes back into the bowl. It does not flush away. The cause is usually a clog in the toilet trap. It may be a blocked branch line. It may be a main sewer restriction. The pattern tells you which. One toilet alone points to the fixture. Several fixtures together point to the main line. Stop flushing. Avoid using other fixtures. Request help if water keeps rising. Request help if other drains back up too.",
     // M-18 (Batch C-ML, 2026-12-02): differentiated from toilet-overflow-emergency
     // (active overflow, call-now intent) -- this page is the diagnostic angle:
     // why it keeps backing up, and whether the cause is the fixture or the main line.
@@ -290,7 +290,7 @@ export const services: Service[] = [
     slug: "water-heater-not-heating",
     name: "water heater not heating",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A water heater that is not heating usually comes down to a failed heating element, a tripped thermostat, a pilot light that will not stay lit, a gas supply problem, or heavy sediment. Run the safe first checks -- breaker, gas supply, pilot light -- then describe what you found when you request water heater help, so the provider arrives knowing what to look for.",
+    shortAnswer: "A water heater that is not heating usually has a short list of causes. The heating element may have failed. The thermostat may have tripped. The pilot light may not stay lit. There may be a gas supply problem, or heavy sediment. Run the safe first checks. Check the breaker, the gas supply, and the pilot light. Then describe what you found when you request water heater help. The provider then arrives knowing what to look for.",
     // M-18 (Batch C-ML, 2026-12-02): differentiated from water-heater-emergency
     // (leak / no-hot-water emergency, call-now intent) -- this page is the
     // troubleshooting angle: diagnose the cause first, then decide repair vs replace.
@@ -345,7 +345,7 @@ export const services: Service[] = [
     slug: "slab-leak-repair",
     name: "slab leak repair",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "A slab leak -- a water line leaking under your concrete foundation -- is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle and 1960s-80s copper lines buried under it develop pinhole leaks. Run the free meter test first, then request slab leak detection: a provider pinpoints the leak with acoustic listening, thermal imaging or tracer gas before any concrete is opened.",
+    shortAnswer: "A slab leak is a water line leaking under your concrete foundation. It is one of the most common DFW plumbing problems. Expansive clay soil shifts the slab every wet-dry cycle. Copper lines from the 1960s to 1980s sit buried under it. They develop pinhole leaks. Run the free meter test first. Then request slab leak detection. A provider pinpoints the leak before any concrete is opened. The tools are acoustic listening, thermal imaging, or tracer gas.",
     seoTitle: "Slab Leak Repair in DFW: Detection, Costs & Repair",
     seoH1: "Slab Leak Repair & Detection in Dallas-Fort Worth",
     seoIntro: "Slab leak repair in Dallas-Fort Worth starts with the free meter test: a water line leaking under your concrete foundation is one of the most common DFW plumbing problems, because expansive clay soil shifts the slab every wet-dry cycle.",
@@ -365,7 +365,7 @@ export const services: Service[] = [
     slug: "gas-leak-detection",
     name: "gas leak detection",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "If you smell gas, leave the house immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance -- do not touch switches, phones or appliances inside. A plumber comes after the emergency response, not before: once the site is confirmed safe, a licensed plumber finds the leak with a gas detector survey, a meter test, leak detection fluid and a pressure test.",
+    shortAnswer: "If you smell gas, leave the house immediately. Call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. Do not touch switches, phones, or appliances inside. A plumber comes after the emergency response, not before. Once the site is confirmed safe, a licensed plumber finds the leak. The checks are a gas detector survey and a meter test. Leak detection fluid and a pressure test finish the job.",
     seoTitle: "Gas Leak Plumber in DFW: Detection & What to Do First",
     seoH1: "Gas Leak Plumber in Dallas-Fort Worth",
     seoIntro: "Gas leak detection in Dallas-Fort Worth starts with leaving the house: if you smell gas, leave immediately and call 911 and Atmos Energy at 1-866-322-8667 from a safe distance. A plumber comes after the emergency response, not before.",
@@ -385,7 +385,7 @@ export const services: Service[] = [
     slug: "hydro-jetting",
     name: "hydro jetting",
     categorySlug: "drain-cleaning",
-    shortAnswer: "Hydro jetting uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line. It is the right call when the same drain keeps clogging after snaking, or several fixtures slow at once. A camera inspection comes first: jetting a collapsed or badly bellied line makes it worse, not better.",
+    shortAnswer: "Hydro jetting uses high-pressure water. The pressure is roughly 1,500 to 4,000 PSI, matched to the pipe. It scours grease, scale, and tree roots off the pipe wall. It cleans the full inside of a drain or sewer line. It is the right call when the same drain keeps clogging after snaking. It also fits when several fixtures slow at once. A camera inspection comes first. Jetting a collapsed or badly bellied line makes it worse, not better.",
     seoTitle: "Hydro Jetting Services in DFW: Costs & When to Jet",
     seoH1: "Hydro Jetting Services in Dallas-Fort Worth: Costs & When to Jet",
     seoIntro: "Hydro jetting services in Dallas-Fort Worth use high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line.",
@@ -405,7 +405,7 @@ export const services: Service[] = [
     slug: "sewer-line-repair",
     name: "sewer line repair",
     categorySlug: "sewer-help",
-    shortAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain. The fix is a spot repair, trenchless lining, pipe bursting, or open-trench replacement -- which one fits depends on what the camera finds, so check the plumber's Texas license and ask which method the footage supports.",
+    shortAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection. Several drains slow at once is one sign. Gurgling toilets are another. Sewage backing into a tub is a third. Those signs usually mean the main line, not one drain. The fix may be a spot repair or trenchless lining. It may be pipe bursting or open-trench replacement. The right choice depends on what the camera finds. Check the plumber's Texas license. Ask which method the footage supports.",
     seoTitle: "Sewer Line Repair in DFW: Trenchless vs Dig",
     seoH1: "Sewer Line Repair in Dallas-Fort Worth: Trenchless vs Dig",
     seoIntro: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain.",
@@ -428,7 +428,7 @@ export const services: Service[] = [
   slug: "tankless-water-heater-repair",
   name: "tankless water heater repair",
   categorySlug: "emergency-plumbing",
-  shortAnswer: "A tankless water heater that gives you lukewarm water, an error code, or no hot water at all in Dallas-Fort Worth usually has one of a short list of problems -- scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault. Most of them are repairable, and the first step is working out which one you have before anyone quotes a replacement.",
+  shortAnswer: "A tankless water heater may give you lukewarm water. It may show an error code. It may give no hot water at all. In Dallas-Fort Worth, the cause is usually on a short list. Scale may build up in the heat exchanger. The flow sensor may be tired. The igniter or flame sensor may have given up. There may be a venting fault. Most of these problems are repairable. First, work out which one you have. Do that before anyone quotes a replacement.",
   // Week 1 (2026-12-03): tankless-only transactional hub, commercial intent.
   // "tankless water heater repair" 18,100/mo, KD 12%. Differentiated from
   // water-heater-emergency (leak / no-hot-water emergency, call-now intent)
@@ -458,7 +458,7 @@ export const services: Service[] = [
   slug: "toilet-leak-repair",
   name: "plumber for toilet leak",
   categorySlug: "emergency-plumbing",
-  shortAnswer: "A plumber for a toilet leak in Dallas-Fort Worth finds where the water is going -- a worn flapper leaking tank water into the bowl, a weeping supply line or shut-off valve, a failed tank-to-bowl gasket, a broken wax-ring seal at the base, or a cracked tank or bowl -- then stops it before it ruins the floor or runs up the water bill. Shut off the toilet supply valve, soak up standing water, and call if water is coming from the base, the floor feels soft, or water is showing through the ceiling below.",
+  shortAnswer: "A plumber for a toilet leak in Dallas-Fort Worth first finds where the water is going. Common causes are a worn flapper, a weeping supply line, or a failed shut-off valve. The tank-to-bowl gasket may have failed. The wax-ring seal at the base may be broken. The tank or bowl may be cracked. The plumber stops the leak before it ruins the floor or runs up the water bill. Shut off the toilet supply valve. Soak up standing water. Call if water is coming from the base. Call if the floor feels soft. Call if water shows through the ceiling below.",
   seoTitle: "Plumber for Toilet Leak in DFW",
   seoDescription:
     "Toilet leaking in Dallas-Fort Worth? A plumber for toilet leak repair finds the source -- flapper, supply line, wax ring or crack -- and stops the waste fast.",
@@ -485,7 +485,7 @@ export const services: Service[] = [
   slug: "water-leak-repair",
   name: "plumber for water leaks",
   categorySlug: "emergency-plumbing",
-  shortAnswer: "A plumber for water leaks in Dallas-Fort Worth finds where the water is coming from -- a weeping supply line or shut-off valve, a loose connection under a sink, a cracked fixture, a pinhole in a copper line behind a wall, or a hidden leak that only shows as a damp ceiling or a water bill that keeps climbing -- then stops it before it soaks the floor, the drywall, or the slab below. Shut off the closest valve, or the main valve if you cannot find the source, soak up standing water, and call if water is still moving, the ceiling is sagging, or the meter keeps spinning with every tap off.",
+  shortAnswer: "A plumber for water leaks in Dallas-Fort Worth first finds the source. It may be a weeping supply line or shut-off valve. It may be a loose connection under a sink, or a cracked fixture. It may be a pinhole in a copper line behind a wall. Some leaks stay hidden. They show up as a damp ceiling, or a water bill that keeps climbing. The plumber stops the leak before it soaks the floor, the drywall, or the slab below. Shut off the closest valve. Use the main valve if you cannot find the source. Soak up standing water. Call if water is still moving. Call if the ceiling is sagging. Call if the meter keeps spinning with every tap off.",
   seoTitle: "Plumber for Water Leaks in DFW",
   seoH1: "Plumber for Water Leaks in Dallas-Fort Worth",
   seoIntro: "A plumber for water leaks in Dallas-Fort Worth finds where the water is coming from -- a weeping supply line, a loose connection under a sink, a cracked fixture, a pinhole behind a wall, or a hidden leak that only shows as a damp ceiling or a climbing water bill -- then stops it before it soaks the floor, the drywall, or the slab below.",
@@ -512,7 +512,7 @@ export const services: Service[] = [
     slug: "whole-house-repiping",
     name: "whole house repiping",
     categorySlug: "emergency-plumbing",
-    shortAnswer: "Whole-house repiping in Dallas-Fort Worth replaces the home's aging supply pipes -- usually with PEX or copper -- when the original lines keep failing. DFW homes built in the 1978-1995 window often still run polybutylene supply pipe, and older neighborhoods still run galvanized steel; both fail with age, and when leaks keep coming in different places, the fix is usually a full repipe rather than another patch. A repipe is a planned job, not a midnight emergency, but an active leak from a failed line still needs the water shut off first.",
+    shortAnswer: "Whole-house repiping in Dallas-Fort Worth replaces aging supply pipes. The new pipe is usually PEX or copper. A repipe makes sense when the original lines keep failing. Many DFW homes built from 1978 to 1995 still run polybutylene supply pipe. Older neighborhoods often still run galvanized steel. Both fail with age. When leaks keep coming in different places, patching stops working. A full repipe is usually the fix. A repipe is a planned job, not a midnight emergency. But shut the water off first if a failed line is leaking now.",
     seoTitle: "Whole-House Repiping in DFW: Home Repipe Services",
     seoH1: "Whole-House Repiping in Dallas-Fort Worth",
     seoIntro: "Whole-house repiping in Dallas-Fort Worth replaces aging supply pipes -- usually with PEX or copper -- when the original lines keep failing in different places. DFW homes built in the 1978-1995 window often still run polybutylene pipe, and older neighborhoods still run galvanized steel; both fail with age, and a repipe solves the pattern instead of patching one leak at a time.",

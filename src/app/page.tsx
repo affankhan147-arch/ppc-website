@@ -127,6 +127,29 @@ export default function HomePage() {
       </section>
 
       <div className="page-shell">
+        <section className="content-section" aria-label="About Plumbing Hands">
+          <p className="text-sm font-black uppercase tracking-wide text-accent">What Plumbing Hands does</p>
+          <h2 className="display-title mt-2 text-3xl font-bold text-ink sm:text-4xl">
+            One call connects you with a local plumber.
+          </h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-ink-2">
+            Plumbing Hands is a free referral service for Dallas-Fort Worth. We do not
+            do plumbing work. We connect you with a local plumbing provider who can.
+            Call day or night. Tell us the problem and your city. We help you reach
+            the right provider fast.
+          </p>
+          <p className="mt-3 max-w-3xl leading-7 text-ink-2">
+            Homeowners call about <Link className="font-bold text-accent underline" href="/services/burst-pipe-emergency">burst pipes</Link>,{" "}
+            <Link className="font-bold text-accent underline" href="/services/emergency-drain-cleaning">blocked drains</Link>,{" "}
+            <Link className="font-bold text-accent underline" href="/services/sewer-backup-help">sewer backups</Link>,{" "}
+            <Link className="font-bold text-accent underline" href="/services/toilet-leak-repair">toilet leaks</Link> and{" "}
+            <Link className="font-bold text-accent underline" href="/services/water-heater-emergency">water heater problems</Link>.
+            We cover Dallas, Fort Worth, Arlington, Plano, Irving, Garland and Mesquite,
+            plus the wider DFW area. Need help now? See{" "}
+            <Link className="font-bold text-accent underline" href="/services/24-hour-emergency-plumber">24-hour emergency plumber help in Dallas-Fort Worth</Link>.
+          </p>
+        </section>
+
         <section id="urgent-help" className="content-section">
           <h2 className="display-title text-3xl font-bold text-ink sm:text-4xl">What Needs Attention Right Now?</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -226,6 +249,21 @@ export default function HomePage() {
   </div>
 </section>
 
+
+<section className="content-section">
+  <p className="text-sm font-black uppercase tracking-wide text-accent">Popular help in Dallas and Fort Worth</p>
+  <h2 className="mt-2 text-2xl font-black text-ink">Drain, sewer, burst pipe and water heater help by city</h2>
+  <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+    <li><Link className="font-bold text-accent underline" href="/cities/dallas/emergency-drain-cleaning">Emergency drain cleaning in Dallas</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/fort-worth/emergency-drain-cleaning">Emergency drain cleaning in Fort Worth</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/dallas/water-heater-emergency">Water heater emergency help in Dallas</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/fort-worth/water-heater-emergency">Water heater emergency help in Fort Worth</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/dallas/burst-pipe-emergency">Burst pipe help in Dallas</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/fort-worth/burst-pipe-emergency">Burst pipe help in Fort Worth</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/dallas/sewer-backup-help">Sewer backup help in Dallas</Link></li>
+    <li><Link className="font-bold text-accent underline" href="/cities/fort-worth/sewer-backup-help">Sewer backup help in Fort Worth</Link></li>
+  </ul>
+</section>
 
         <section className="content-section">
           <div className="mx-auto max-w-5xl text-center">
