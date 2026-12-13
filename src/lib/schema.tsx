@@ -53,19 +53,46 @@ export function organizationSchema() {
     // PH-S-F02: no logo yet — public/logo.png is 404 on master and there is
     // no other raster logo asset in public/. Do not invent one; logo is
     // BLOCKED until a real logo file exists.
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "00:00",
-      closes: "23:59"
-    }
+    // Semrush audit fix (2026-12-13): openingHoursSpecification is defined
+    // for LocalBusiness/Place, not Organization — it flagged schema
+    // validation on all 573 crawled pages. Do NOT change @type to
+    // Plumber/LocalBusiness (referral service, no publishable street
+    // address). The 24/7 signal moves to contactPoint.hoursAvailable,
+    // which is valid on ContactPoint (added below with the phone).
   };
 
   if (hasConfiguredPhone()) {
     schema.telephone = siteConfig.phoneE164;
+    schema.contactPoint = {
+      "@type": "ContactPoint",
+      telephone: siteConfig.phoneE164,
+      contactType: "customer service",
+      areaServed: "US",
+      hoursAvailable: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "00:00",
+        closes: "23:59"
+      }
+    };
   }
 
   return schema;
+}
+
+// Semrush audit fix (2026-12-13): WebPage.isPartOf references webSiteId on
+// every page, but no WebSite node was emitted anywhere — the reference
+// dangled. Emit the node sitewide from the layout graph; publisher points
+// back to the Organization.
+export function webSiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": webSiteId,
+    url: siteConfig.baseUrl,
+    name: siteConfig.brandName,
+    publisher: { "@id": organizationId }
+  };
 }
 
 export function webPageSchema(path: string, name: string, description: string, opts: { dateModified?: string } = {}) {
@@ -167,10 +194,14 @@ export function serviceSchema(
     "@context": "https://schema.org",
     "@type": "Service",
     // PH-S-F03 / PH-S-F10: stable @id; serviceType names the service kind.
-    "@id": url,
+    // Semrush audit fix (2026-12-13): #service suffix so the Service node
+    // no longer shares the page URL @id with the WebPage node.
+    "@id": `${url}#service`,
     name,
     description,
-    areaServed,
+    // Semrush audit fix (2026-12-13): areaServed was a bare string;
+    // schema.org expects Place/AdministrativeArea/GeoShape.
+    areaServed: { "@type": "AdministrativeArea", name: areaServed },
     // PH-S-F01: NO provider. The matched provider varies per call and is
     // un-named, so naming Plumbing Hands as the provider contradicted the
     // referral model (the audit's central schema finding). Do not re-add a
