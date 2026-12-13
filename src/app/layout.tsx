@@ -8,7 +8,7 @@ import { Header } from "@/components/Header";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { AdSenseScript } from "@/components/AdSenseScript";
 import { ConsentModeDefaults } from "@/components/ConsentModeDefaults";
-import { JsonLd, organizationSchema } from "@/lib/schema";
+import { JsonLd, organizationSchema, webSiteSchema } from "@/lib/schema";
 import { siteConfig } from "@/data/site";
 import { isEEARegionCountry } from "@/lib/eeaRegion";
 
@@ -55,7 +55,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <AdSenseScript />
       </head>
       <body>
-        <JsonLd data={organizationSchema()} />
+        <JsonLd data={[organizationSchema(), webSiteSchema()]} />
         <Header />
         {children}
         <Footer isEEARegion={isEEARegion} />
