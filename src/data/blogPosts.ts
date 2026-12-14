@@ -188,7 +188,7 @@ const directAnswerOverrides: Record<string, string> = {
   "Plumber or Water-Restoration Company First After a Leak":
     "After a burst pipe or major leak, the plumbing side usually needs to be controlled first -- stopping the water source and addressing the pipe -- before a water-restoration company can safely dry the space and check for hidden moisture or mold risk.",
   "Hydro Jetting vs. Drain Snaking: Which Does DFW Need?":
-    "A hydro jetting plumber uses pressurized water to scour the full interior of the pipe, while snaking breaks through one clog. Which one fits depends on whether the problem is a single blockage or recurring buildup, grease, or root intrusion -- a camera inspection or provider assessment usually determines which is appropriate.",
+    "A plumbing snake (drain snake) breaks through one clog, while a hydro jetting plumber uses pressurized water to scour the full interior of the pipe. Which one fits depends on whether the problem is a single blockage or recurring buildup, grease, or root intrusion -- a camera inspection or provider assessment usually determines which is appropriate.",
   "Leaking Water Heater: Repair or Replace? DFW Guide":
     "A water heater leaking from a fitting, valve, or connection is sometimes repairable, while a leak from the tank body itself generally is not; age, tank condition, and leak location are the main factors a provider will check before recommending repair or replacement.",
   "Emergency Plumber in Irving, TX: Before You Call":
