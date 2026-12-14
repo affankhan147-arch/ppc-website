@@ -16,12 +16,14 @@ export const metadata = buildMetadata({
   // Ahrefs 14 Dec 2026: plumbing services 81K/KD5, plumbing company 67K/KD1,
   // plumbing companies 15K/KD8, plumbing contractor 10K/KD1, residential
   // plumbing services 5.1K/KD0 -- this hub owns the cluster.
+  // KD0-20 add 14 Dec 2026: local plumber 11K/KD15, residential
+  // plumbing 8.2K/KD12 -- hub owns both (not near-me/navigational).
   title: "Plumbing Services in Dallas-Fort Worth: 24/7 Help",
   // Batch #1 (7 Dec 2026): snippet rewritten against the actual GSC queries
   // ("emergency plumbing services" 851 @ 10.8, "emergency plumbing" 3,064 @
   // 11.3) -- phone first, then the service list. Page was 28-day @ 7.3, 0 clicks.
   description: truncateForMeta(
-    "Plumbing services in Dallas-Fort Worth: Plumbing Hands connects you with a local plumbing company for residential plumbing services. Call 1-844-397-8298."
+    "Plumbing services in Dallas-Fort Worth: Plumbing Hands connects you with a local plumber for residential plumbing services. Call 1-844-397-8298."
   ),
   path: "/services"
 });
@@ -61,6 +63,10 @@ const hubFaqs = [
     answer: "Residential plumbing services requested through this page cover emergency leaks and burst pipes, drain and sewer backups, toilet and water-heater problems, slab leak and hidden-leak detection, and same day help for urgent fixture failures across Dallas-Fort Worth."
   },
   {
+    question: "How do I find a local plumber in Dallas-Fort Worth?",
+    answer: "Call Plumbing Hands and describe the problem and your city. As a free referral service we connect you with a local plumber for residential plumbing across Dallas-Fort Worth; confirm the Texas license, scope and price in writing with the matched provider before work starts."
+  },
+  {
     question: "Do you serve my specific DFW city?",
     answer: "Coverage spans Dallas-Fort Worth and surrounding communities. Visit the city service-area pages to confirm coverage and see priority local pages for your area."
   }
@@ -94,8 +100,9 @@ export default function ServicesHubPage() {
             </h1>
             <p className="mt-4 text-lg font-semibold leading-8 text-ink-2">
               Plumbing Hands is a free referral service for Dallas-Fort Worth -- we do
-              not do plumbing work. We connect you with a local plumbing company for
-              residential plumbing services, from a burst pipe in a Plano attic to a
+              not do plumbing work. We connect you with a local plumber from a
+              local plumbing company for residential plumbing -- residential
+              plumbing services from a burst pipe in a Plano attic to a
               sewer backup in Fort Worth, day or night.
             </p>
             <ul className="mt-5 grid gap-3 text-lg font-bold text-ink sm:grid-cols-2">

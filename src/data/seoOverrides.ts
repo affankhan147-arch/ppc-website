@@ -225,11 +225,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
   },
   // Ahrefs 14 Dec 2026 (KD<10, vol>=5k): emergency plumber 124K/KD9,
   // emergency plumbing 77K/KD6, emergency plumbing services 51K/KD0,
-  // 24 hour plumber 23K/KD0.
+  // 24 hour plumber 23K/KD0. KD0-20 add: 24 7 plumber 19K/KD19.
   "/services/24-hour-emergency-plumber": {
     title: "24 Hour Plumber in DFW: Emergency Help",
     description:
-      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a local provider for emergency plumbing services. Call 1-844-397-8298."
+      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a 24 7 plumber for emergency plumbing services. Call 1-844-397-8298."
   },
   // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
   // commercial plumber 6.3K/KD0.
@@ -282,8 +282,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Plumbing vent diagram explained for DFW homes: roof stack, branch vents and traps, plus clog signs like gurgling drains. Call 1 844-397-8298 for help."
   },
+  // Ahrefs KD0-20 14 Dec 2026: plumbing snake 13K/KD10.
   "/blog/hydro-jetting-vs-drain-snaking-dfw": {
-    title: "Hydro Jetting Plumber in DFW: Jetting vs. Snaking"
+    title: "Plumbing Snake vs Hydro Jetting in DFW: Which Fits?",
+    description:
+      "Plumbing snake or hydro jetting for a DFW drain clog? A snake breaks through one blockage; jetting scours grease and roots off the pipe wall. Call 1 844-397-8298."
   },
   "/blog/drain-smell-in-bathroom-sewer-gas-or-simple-clog": {
     title: "Plumber for Sewer Smell in DFW: Gas or Simple Clog"

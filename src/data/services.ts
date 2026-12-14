@@ -44,9 +44,9 @@ export const services: Service[] = [
     // Title/H1 already carry the exact "24 Hour Plumber" phrase; meta, intro
     // and FAQ strengthened with the other three exact phrases.
     seoDescription:
-      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a local provider for emergency plumbing services. Call {phone}.",
+      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a 24 7 plumber for emergency plumbing services. Call {phone}.",
     seoH1: "24 Hour Plumber in DFW: Emergency Help",
-    seoIntro: "Looking for an emergency plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work, we connect you with a local provider for emergency plumbing, day or night. Emergency plumbing services through a 24 hour plumber cover water leaking across a slab floor, a drain backing up into a tub, a burst pipe in an attic wall, or the only toilet in the house failing after hours -- shut off the closest valve first, then request help, nights, weekends, and holidays included.",
+    seoIntro: "Looking for an emergency plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work, we connect you with a local provider for emergency plumbing, day or night. Emergency plumbing services through a 24 hour plumber -- a 24 7 plumber for nights, weekends and holidays -- cover water leaking across a slab floor, a drain backing up into a tub, a burst pipe in an attic wall, or the only toilet in the house failing after hours -- shut off the closest valve first, then request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",
     symptoms: ["active leak", "water near electrical fixtures", "overflowing toilet", "no usable bathroom", "after-hours plumbing failure"],
@@ -56,7 +56,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not keep running water to test the problem.", "Do not stand in water near electrical fixtures.", "Do not accept guaranteed pricing before diagnosis.", "Do not delay if damage is spreading."],
     costDiscussion: "Emergency plumbing cost in Dallas-Fort Worth depends on timing, diagnosis, access, parts, and whether property damage is active. Confirm dispatch, diagnostic, and repair pricing directly with the matched provider before work starts.",
     costFactors: ["time of day", "severity", "access", "parts needed", "service distance"],
-    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?", "What emergency plumbing services are available in DFW?", "How do I reach an emergency plumber at night in Dallas-Fort Worth?", "Is emergency plumbing available on weekends and holidays in DFW?"]
+    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?", "What emergency plumbing services are available in DFW?", "How do I reach an emergency plumber at night in Dallas-Fort Worth?", "Is emergency plumbing available on weekends and holidays in DFW?", "How do I reach a 24 7 plumber in Dallas-Fort Worth?"]
   },
   {
     slug: "emergency-drain-cleaning",
