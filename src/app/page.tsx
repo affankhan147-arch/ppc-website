@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 import {
   AlertTriangle,
@@ -78,7 +78,7 @@ export const metadata = buildMetadata({
   // Homepage keeps brand + broad DFW positioning; it passes equity to the
   // service page through the services grid instead of competing with it.
   title: "Plumbing Hands: Plumbing Help Across Dallas-Fort Worth",
-  description: truncateForMeta("Call 1 844-397-8298 — Plumbing Hands connects Dallas-Fort Worth homeowners with local plumbers for leaks, burst pipes, sewer backups and drain cleaning."),
+  description: truncateForMeta("Call 1 844-397-8298 — Plumbing Hands connects you with a local plumbing company for plumbing services across Dallas-Fort Worth, day or night."),
   path: "/"
 });
 
@@ -134,7 +134,9 @@ export default function HomePage() {
           </h2>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-ink-2">
             Plumbing Hands is a free referral service for Dallas-Fort Worth. We do not
-            do plumbing work. We connect you with a local plumbing provider who can.
+            do plumbing work. We connect you with a local plumbing company who can --
+            see all <Link className="font-bold text-accent underline" href="/services">plumbing services</Link> and
+            residential plumbing services we can route.
             Call day or night. Tell us the problem and your city. We help you reach
             the right provider fast.
           </p>
@@ -146,7 +148,7 @@ export default function HomePage() {
             <Link className="font-bold text-accent underline" href="/services/water-heater-emergency">plumber for water heater repair</Link>.
             We cover Dallas, Fort Worth, Arlington, Plano, Irving, Garland and Mesquite,
             plus the wider DFW area. Need help now? See{" "}
-            <Link className="font-bold text-accent underline" href="/services/24-hour-emergency-plumber">24-hour emergency plumber help in Dallas-Fort Worth</Link>.
+            <Link className="font-bold text-accent underline" href="/services/24-hour-emergency-plumber">emergency plumber and 24 hour plumber help in Dallas-Fort Worth</Link>, or a <Link className="font-bold text-accent underline" href="/services/same-day-plumber-connection">same day plumber</Link> for urgent problems that can wait until daylight.
           </p>
         </section>
 
@@ -184,7 +186,7 @@ export default function HomePage() {
         <section id="services" className="content-section">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div><h2 className="display-title text-4xl font-bold text-ink">Help Organized Around Your Plumbing Problem.</h2></div>
-            <Link href="/services" className="inline-flex items-center gap-2 font-black text-accent">Browse all 24/7 emergency plumbing services</Link>
+            <Link href="/services" className="inline-flex items-center gap-2 font-black text-accent">Browse all plumbing services</Link>
           </div>
           <div className="mt-7 grid gap-4 md:grid-cols-2">
             {/* PH-G-S5: show all services, not the first 6. services.ts has

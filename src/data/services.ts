@@ -39,10 +39,14 @@ export const services: Service[] = [
     seoTitle: "24 Hour Plumber in DFW: Emergency Help",
     // Oct 2026 GSC: 3,933 impressions for the local-intent "emergency plumber" query at position ~7, 0 clicks.
     // The old snippet ("If water is leaking ... --...") never said emergency, DFW, or the number.
+    // Ahrefs 14 Dec 2026: emergency plumber 124K/KD9, emergency plumbing
+    // 77K/KD6, emergency plumbing services 51K/KD0, 24 hour plumber 23K/KD0.
+    // Title/H1 already carry the exact "24 Hour Plumber" phrase; meta, intro
+    // and FAQ strengthened with the other three exact phrases.
     seoDescription:
-      "Need an emergency plumber in Dallas-Fort Worth, day or night? Plumbing Hands connects you with a local provider for leaks, backups and burst pipes. 24 hour emergency plumbing help: {phone}.",
+      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a local provider for emergency plumbing services. Call {phone}.",
     seoH1: "24 Hour Plumber in DFW: Emergency Help",
-    seoIntro: "Looking for an emergency plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider, day or night. A 24 hour plumber in Dallas-Fort Worth is for water leaking, a drain backing up, or a fixture that cannot be used safely after hours -- shut off the closest valve and request help, nights, weekends, and holidays included.",
+    seoIntro: "Looking for an emergency plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work, we connect you with a local provider for emergency plumbing, day or night. Emergency plumbing services through a 24 hour plumber cover water leaking across a slab floor, a drain backing up into a tub, a burst pipe in an attic wall, or the only toilet in the house failing after hours -- shut off the closest valve first, then request help, nights, weekends, and holidays included.",
     cityHeading: "24 Hour Plumber in {city}, TX: Nights & Weekends",
     urgency: "High",
     symptoms: ["active leak", "water near electrical fixtures", "overflowing toilet", "no usable bathroom", "after-hours plumbing failure"],
@@ -52,7 +56,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not keep running water to test the problem.", "Do not stand in water near electrical fixtures.", "Do not accept guaranteed pricing before diagnosis.", "Do not delay if damage is spreading."],
     costDiscussion: "Emergency plumbing cost in Dallas-Fort Worth depends on timing, diagnosis, access, parts, and whether property damage is active. Confirm dispatch, diagnostic, and repair pricing directly with the matched provider before work starts.",
     costFactors: ["time of day", "severity", "access", "parts needed", "service distance"],
-    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?", "What emergency plumbing services are available in DFW?"]
+    faqSeed: ["What counts as a plumbing emergency?", "Should I shut off the main water valve?", "Can I wait until morning?", "What counts as a 24-hour plumbing emergency?", "Do 24-hour plumbers charge more at night?", "What emergency plumbing services are available in DFW?", "How do I reach an emergency plumber at night in Dallas-Fort Worth?", "Is emergency plumbing available on weekends and holidays in DFW?"]
   },
   {
     slug: "emergency-drain-cleaning",
@@ -188,10 +192,13 @@ export const services: Service[] = [
     name: "commercial emergency plumbing",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A commercial plumber in DFW helps businesses when plumbing stops operations -- drain backups, restrooms out of service, water-heater failure, and leaks that stop work. A commercial plumbing contractor covers the fixtures and equipment a business depends on, and businesses should call quickly when plumbing affects customers or risks property damage, since downtime and code compliance matter.",
-    seoH1: "Commercial Plumbing Companies in Dallas-Fort Worth: 24/7 Help",
+    // Ahrefs 14 Dec 2026: commercial plumbing 15K/KD0, commercial plumbing
+    // services 14K/KD0, commercial plumber 6.3K/KD0.
+    seoTitle: "Commercial Plumbing Services in DFW: 24/7 Help",
+    seoH1: "Commercial Plumbing in Dallas-Fort Worth: 24/7 Help",
     seoDescription:
-      "Commercial plumbing emergency in Dallas-Fort Worth: drain backups, restrooms out of service, water-heater failure. Call {phone} -- downtime and code compliance matter.",
-    seoIntro: "Commercial plumbing companies in Dallas-Fort Worth help businesses when plumbing stops operations -- drain backups, restrooms out of service, water-heater failure, and leaks that stop work. Call quickly when plumbing affects customers or risks property damage.",
+      "Commercial plumbing services in Dallas-Fort Worth: Plumbing Hands connects you with a commercial plumber for backups, restrooms and leaks. Call {phone}.",
+    seoIntro: "Commercial plumbing in Dallas-Fort Worth is for the moment plumbing stops a business working -- a restaurant kitchen drain backing up during service, restrooms out of use in an office or retail unit, a water heater failing, or a leak spreading across a shop floor. Plumbing Hands is a free referral service: we do not do plumbing work, we connect you with a local provider for commercial plumbing services, and a commercial plumber who covers the fixtures, grease lines and equipment your premises depend on. Call quickly when plumbing affects customers, tenants or code compliance.",
     urgency: "High",
     symptoms: ["restroom shutdown", "kitchen drain backup", "water on floor", "tenant complaints", "business interruption"],
     steps: ["Stop affected equipment.", "Block off unsafe areas.", "Document impacted fixtures.", "Request commercial plumbing help."],
@@ -200,18 +207,19 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not leave unsafe wet areas open.", "Do not run equipment tied to backed-up drains.", "Do not promise tenants a fixed repair time without confirmation.", "Do not ignore recurring business interruptions."],
     costDiscussion: "Commercial emergency plumbing cost depends on business hours, fixture count, access, equipment, and downtime needs. Ask about after-hours options and what is included in the visit.",
     costFactors: ["business hours", "fixture count", "access", "required equipment", "downtime impact"],
-    faqSeed: ["When should a business call an emergency plumber?", "Can work happen after hours?", "What information should a manager provide?", "What commercial plumbing work do you cover?", "Do you handle commercial plumbing maintenance?", "What should a business do first in a drain backup?", "What commercial plumbing services do you cover?"]
+    faqSeed: ["When should a business call an emergency plumber?", "Can work happen after hours?", "What information should a manager provide?", "What commercial plumbing work do you cover?", "Do you handle commercial plumbing maintenance?", "What should a business do first in a drain backup?", "What commercial plumbing services do you cover?", "How do I reach a commercial plumber in Dallas-Fort Worth after hours?"]
   },
   {
     slug: "same-day-plumber-connection",
     name: "same-day plumber connection",
     categorySlug: "emergency-plumbing",
     shortAnswer: "A same-day plumber connection routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
-    seoTitle: "Same-Day Plumber in DFW: Fast Plumbing Help",
-    seoH1: "Same-Day Plumber in Dallas-Fort Worth",
+    // Ahrefs 14 Dec 2026: same day plumber 16K/KD7 (exact phrase, no hyphen).
+    seoTitle: "Same Day Plumber in DFW: Fast Plumbing Help",
+    seoH1: "Same Day Plumber in Dallas-Fort Worth",
     seoDescription:
-      "Need a plumber today in Dallas-Fort Worth? Request a same-day plumber connection for urgent leaks, drain problems and water heater issues.",
-    seoIntro: "A same-day plumber connection in Dallas-Fort Worth routes urgent non-life-safety plumbing needs to available local providers for issues that need prompt attention.",
+      "Need a same day plumber in Dallas-Fort Worth? Plumbing Hands connects you with a local provider for urgent leaks, drains and water heaters. Call {phone}.",
+    seoIntro: "Need a same day plumber in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work, we connect you with a local provider the same day where availability allows. A same day plumber fits the problems that cannot wait for a routine booking but are not flooding the house: a toilet that will not flush in a one-bathroom home, a slow drain getting worse before guests arrive, a water heater that has gone cold, or a small leak you have already shut off at the valve. Availability is confirmed with the provider, never guaranteed.",
     cityHeading: "Same-Day Plumber in {city}, TX",
     urgency: "Medium",
     symptoms: ["urgent leak", "no usable fixture", "slow drain worsening", "water heater issue", "fixture failure"],
@@ -221,7 +229,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not describe an active emergency as routine.", "Do not hide prior chemical use.", "Do not wait if water is spreading.", "Do not assume same-day availability is guaranteed."],
     costDiscussion: "Same-day plumbing cost depends on urgency, availability, distance, and the actual diagnosis. Same-day connection does not guarantee a specific price or arrival time.",
     costFactors: ["availability", "problem type", "service area", "parts", "timing"],
-    faqSeed: ["How does a plumber connection work?", "Is same-day service guaranteed?", "What details should I share?"]
+    faqSeed: ["How does a plumber connection work?", "Is same-day service guaranteed?", "What details should I share?", "What problems can a same day plumber usually handle in DFW?"]
   },
   {
     slug: "sink-and-shower-drain-backup",
@@ -386,11 +394,12 @@ export const services: Service[] = [
     name: "hydro jetting",
     categorySlug: "drain-cleaning",
     shortAnswer: "Hydro jetting uses high-pressure water. The pressure is roughly 1,500 to 4,000 PSI, matched to the pipe. It scours grease, scale, and tree roots off the pipe wall. It cleans the full inside of a drain or sewer line. It is the right call when the same drain keeps clogging after snaking. It also fits when several fixtures slow at once. A camera inspection comes first. Jetting a collapsed or badly bellied line makes it worse, not better.",
-    seoTitle: "Hydro Jetting Services in DFW: Costs & When to Jet",
-    seoH1: "Hydro Jetting Services in Dallas-Fort Worth: Costs & When to Jet",
-    seoIntro: "Hydro jetting services in Dallas-Fort Worth use high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line.",
+    // Ahrefs 14 Dec 2026: hydrojet plumbing 28K/KD3 (exact one-word phrase).
+    seoTitle: "Hydrojet Plumbing in DFW: Costs & When to Jet",
+    seoH1: "Hydrojet Plumbing in Dallas-Fort Worth: Costs & When to Jet",
+    seoIntro: "Hydrojet plumbing in Dallas-Fort Worth uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line, where a snake only punches a hole through the blockage. Plumbing Hands is a free referral service: we do not do plumbing work, we connect you with a local provider, and a plumbing camera inspection should come first so a collapsed or bellied line is never jetted.",
     seoDescription:
-      "Same drain clogging again? Call {phone} -- hydro jetting scours grease, scale and roots off the pipe wall where a snake only punches through.",
+      "Hydrojet plumbing in Dallas-Fort Worth scours grease, scale and roots off the pipe wall. Plumbing Hands connects you with a local provider. Call {phone}.",
     urgency: "Medium",
     symptoms: ["same drain clogging within weeks of being snaked", "several drains slow at the same time", "water backing up into the lowest fixture", "recurring grease or root blockages", "slow drains that keep returning"],
     steps: ["Stop running water into the affected line.", "Note which fixtures are affected and how often it has been snaked.", "Ask for a camera inspection before any jetting.", "Ask to see the camera footage before and after.", "Get the price in writing, with camera, root cutting and access broken out."],
@@ -399,7 +408,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not jet a line that has never had a camera inspection.", "Do not jet a collapsed or badly bellied line.", "Do not rent a hydro jetter and do it yourself -- the pressure can cut skin and a hose in a damaged line can break the pipe.", "Do not pay in full up front.", "Do not accept jetting as a fix for a broken pipe."],
     costDiscussion: "Hydro jetting cost depends on line length, access, root severity and whether a camera inspection is included. Published national ranges put a standard residential visit at roughly $350 to $600 -- heavy roots, long main lines, commercial grease lines and jobs with no cleanout cost more. Confirm the camera, root cutting and access are broken out in the quote.",
     costFactors: ["line length", "root severity", "cleanout access", "camera inspection included", "commercial vs residential"],
-    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?", "What is hydro jet plumbing, and when is it the right service?"]
+    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?", "What is hydrojet plumbing, and when is it the right service?"]
   },
   {
     slug: "sewer-line-repair",
@@ -486,11 +495,12 @@ export const services: Service[] = [
   name: "plumber for water leaks",
   categorySlug: "emergency-plumbing",
   shortAnswer: "A plumber for water leaks in Dallas-Fort Worth first finds the source. It may be a weeping supply line or shut-off valve. It may be a loose connection under a sink, or a cracked fixture. It may be a pinhole in a copper line behind a wall. Some leaks stay hidden. They show up as a damp ceiling, or a water bill that keeps climbing. The plumber stops the leak before it soaks the floor, the drywall, or the slab below. Shut off the closest valve. Use the main valve if you cannot find the source. Soak up standing water. Call if water is still moving. Call if the ceiling is sagging. Call if the meter keeps spinning with every tap off.",
-  seoTitle: "Plumber for Water Leaks in DFW",
-  seoH1: "Plumber for Water Leaks in Dallas-Fort Worth",
-  seoIntro: "A plumber for water leaks in Dallas-Fort Worth finds where the water is coming from -- a weeping supply line, a loose connection under a sink, a cracked fixture, a pinhole behind a wall, or a hidden leak that only shows as a damp ceiling or a climbing water bill -- then stops it before it soaks the floor, the drywall, or the slab below.",
+  // Ahrefs 14 Dec 2026: plumbing leak detection 5.2K/KD0.
+  seoTitle: "Plumbing Leak Detection in DFW: Find & Fix Leaks",
+  seoH1: "Plumbing Leak Detection in Dallas-Fort Worth",
+  seoIntro: "Plumbing leak detection in Dallas-Fort Worth finds where the water is coming from before anyone opens a wall or a floor -- a weeping supply line, a loose connection under a sink, a cracked fixture, a pinhole behind drywall, or a hidden leak under a slab that only shows as a damp ceiling, a warm patch of tile, or a water bill that keeps climbing. Plumbing Hands is a free referral service: we do not do plumbing work, we connect you with a local provider who can pinpoint the leak and stop it before it soaks the floor, the drywall, or the slab below.",
   seoDescription:
-    "Water leaking in Dallas-Fort Worth? A plumber for water leaks finds the source -- supply line, fixture, wall or slab -- and stops it fast. Call {phone}.",
+    "Plumbing leak detection in Dallas-Fort Worth: Plumbing Hands connects you with a local provider to find hidden leaks and stop the damage. Call {phone}.",
   cityHeading: "Plumber for Water Leaks in {city}, TX",
   urgency: "High",
   symptoms: ["water pooling under a sink, behind a toilet, or beside a water heater", "a damp patch, bubble, or stain on a ceiling or wall", "a floor that feels soft, warped, or warm in one spot", "a water bill that climbs month after month with no change in use", "a hissing or faint running-water sound when every tap is off", "the water meter dial still moving with every tap and appliance off"],
@@ -500,7 +510,7 @@ export const services: Service[] = [
   mistakesToAvoid: ["Do not ignore a small drip under a sink -- a slow leak soaks cabinets and subfloor for weeks before it shows.", "Do not caulk or tape over a leaking joint to hide it -- the water finds another path, usually inside the wall.", "Do not keep running water through a fixture that leaks at its base -- every use pushes more water under the floor.", "Do not open a sagging ceiling yourself -- a waterlogged ceiling can come down, and the water above it may be near wiring.", "Do not wait for a damp patch to dry out on its own -- if the source is still leaking, the patch comes back bigger."],
   costDiscussion: "Water leak repair cost depends on where the leak is and what has to be opened to reach it. A visible supply line or valve is usually a contained repair; a leak behind a wall, under a slab, or inside a ceiling changes the scope, because access, drying, and putting the wall or floor back are separate from the plumbing fix. Ask the provider to name the failed part, to say what access work is included, and to separate the repair price from any drying, drywall, or flooring work before authorising anything.",
   costFactors: ["leak location -- visible fixture, wall cavity, ceiling, or under the slab", "whether a wall, ceiling, or floor has to be opened to reach it", "pipe material and whether a section needs replacing", "water damage already done -- drying, drywall, and flooring are usually separate", "house age and whether original supply lines are involved", "after-hours timing"],
-  faqSeed: ["How do I find a hidden water leak in my house?", "Should I shut off the main water valve for a leak?", "Is a small water leak an emergency?", "Who fixes a leak between the water meter and the house?", "What does a plumber do for a water leak?"]
+  faqSeed: ["How do I find a hidden water leak in my house?", "Should I shut off the main water valve for a leak?", "Is a small water leak an emergency?", "Who fixes a leak between the water meter and the house?", "What does a plumber do for a water leak?", "What does plumbing leak detection involve in a DFW home?"]
   },
   // B3-PH-6 (2026-12-07): new service page for "home repiping" (2,900/mo,
   // KD 14%), "repiping services" (2,900/mo, KD 13%) and "whole house
