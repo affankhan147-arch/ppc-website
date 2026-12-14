@@ -13,12 +13,15 @@ import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
-  title: "24/7 Emergency Plumbing Services in Dallas-Fort Worth",
+  // Ahrefs 14 Dec 2026: plumbing services 81K/KD5, plumbing company 67K/KD1,
+  // plumbing companies 15K/KD8, plumbing contractor 10K/KD1, residential
+  // plumbing services 5.1K/KD0 -- this hub owns the cluster.
+  title: "Plumbing Services in Dallas-Fort Worth: 24/7 Help",
   // Batch #1 (7 Dec 2026): snippet rewritten against the actual GSC queries
   // ("emergency plumbing services" 851 @ 10.8, "emergency plumbing" 3,064 @
   // 11.3) -- phone first, then the service list. Page was 28-day @ 7.3, 0 clicks.
   description: truncateForMeta(
-    "Call 1-844-397-8298 for 24/7 emergency plumbing in Dallas-Fort Worth. One call connects you with a local plumber for burst pipes, drains, sewer lines and water heaters."
+    "Plumbing services in Dallas-Fort Worth: Plumbing Hands connects you with a local plumbing company for residential plumbing services. Call 1-844-397-8298."
   ),
   path: "/services"
 });
@@ -50,6 +53,14 @@ const hubFaqs = [
     answer: "Emergency plumbing covers urgent pipe, fixture, and water-heater issues. Drain cleaning covers slow or blocked individual drains. Sewer line help covers main-line backups that can affect an entire property. If you are unsure which applies, describe the symptoms when you call and the provider can help route it correctly."
   },
   {
+    question: "How do I choose between plumbing companies in Dallas-Fort Worth?",
+    answer: "Plumbing Hands is a free referral service -- we do not do plumbing work, we connect you with a local plumbing company. Whichever plumbing contractor you are matched with, check the Texas license, ask what the visit includes, and get the price in writing before work starts. Comparing plumbing companies on those three points beats comparing headline prices."
+  },
+  {
+    question: "What residential plumbing services can I request through Plumbing Hands?",
+    answer: "Residential plumbing services requested through this page cover emergency leaks and burst pipes, drain and sewer backups, toilet and water-heater problems, slab leak and hidden-leak detection, and same day help for urgent fixture failures across Dallas-Fort Worth."
+  },
+  {
     question: "Do you serve my specific DFW city?",
     answer: "Coverage spans Dallas-Fort Worth and surrounding communities. Visit the city service-area pages to confirm coverage and see priority local pages for your area."
   }
@@ -66,8 +77,8 @@ export default function ServicesHubPage() {
         data={[
           webPageSchema(
             path,
-            "24/7 Emergency Plumbing Services in Dallas-Fort Worth",
-            "Hub page listing every emergency plumbing, drain cleaning, and sewer line service available across Dallas-Fort Worth."
+            "Plumbing Services in Dallas-Fort Worth: 24/7 Help",
+            "Hub page listing every plumbing service available across Dallas-Fort Worth: emergency plumbing, drain cleaning, and sewer line help."
           ),
           breadcrumbSchema([{ name: "Services", path }]),
           faqSchema(faqs)
@@ -79,8 +90,14 @@ export default function ServicesHubPage() {
         <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
           <div className="min-w-0">
             <h1 className="display-title font-bold text-ink">
-              24/7 Emergency Plumbing Services in Dallas-Fort Worth
+              Plumbing Services in Dallas-Fort Worth: 24/7 Emergency Help
             </h1>
+            <p className="mt-4 text-lg font-semibold leading-8 text-ink-2">
+              Plumbing Hands is a free referral service for Dallas-Fort Worth -- we do
+              not do plumbing work. We connect you with a local plumbing company for
+              residential plumbing services, from a burst pipe in a Plano attic to a
+              sewer backup in Fort Worth, day or night.
+            </p>
             <ul className="mt-5 grid gap-3 text-lg font-bold text-ink sm:grid-cols-2">
               {hubBullets.map((item) => (
                 <li key={item} className="flex gap-2 rounded-card border border-rule bg-paper p-3">
@@ -151,6 +168,11 @@ export default function ServicesHubPage() {
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[
+          { label: "emergency plumber and 24 hour plumber help", href: "/services/24-hour-emergency-plumber" },
+          { label: "same day plumber", href: "/services/same-day-plumber-connection" },
+          { label: "commercial plumbing services", href: "/services/commercial-emergency-plumbing" },
+          { label: "hydrojet plumbing", href: "/services/hydro-jetting" },
+          { label: "plumbing leak detection", href: "/services/water-leak-repair" },
           { label: "24 hour plumber dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
           { label: "All Texas service areas", href: "/cities" },
           { label: "DFW Emergency Plumbing Cost Guide", href: "/guides/dfw-emergency-plumbing-costs" },

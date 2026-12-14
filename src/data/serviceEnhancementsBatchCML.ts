@@ -161,7 +161,8 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
   },
 
   "hydro-jetting": {
-    decisionTitle: "How to decide whether a line needs jetting",
+    // Ahrefs 14 Dec 2026: hydrojet plumbing 28K/KD3.
+    decisionTitle: "Hydrojet plumbing: how to decide whether a line needs jetting",
     decisionIntro:
       "Jetting cleans the pipe; it does not fix a broken one. Work through these in order before anyone feeds a hose into your line.",
     decisionItems: [

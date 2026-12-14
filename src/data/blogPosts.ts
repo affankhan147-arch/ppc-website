@@ -552,8 +552,9 @@ blogPosts.push(austinWaterLeakAdjustmentPost);
 
 export const sewerCameraInspectionPost: BlogPost = {
   slug: "sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds",
-  title: "Sewer Camera Inspection Cost in DFW: What It Finds",
-  directAnswer: "A sewer camera inspection -- also called a sewer scope -- is a video inspection of the lateral sewer line, the pipe that runs from your house to the municipal sewer tap, and it is the only way to see the condition of the buried line a standard home inspection does not cover. It is usually booked for repeat drain backups, buying an older home, or before approving a large sewer repair, and what it costs depends on access, line length, and whether the video, written report, and defect locating are included.",
+  // Ahrefs 14 Dec 2026: plumbing camera 46K/KD2.
+  title: "Plumbing Camera Inspection in DFW: What It Finds",
+  directAnswer: "A plumbing camera inspection -- a sewer camera inspection -- also called a sewer scope -- is a video inspection of the lateral sewer line, the pipe that runs from your house to the municipal sewer tap, and it is the only way to see the condition of the buried line a standard home inspection does not cover. It is usually booked for repeat drain backups, buying an older home, or before approving a large sewer repair, and what it costs depends on access, line length, and whether the video, written report, and defect locating are included.",
   category: "Drain and sewer guidance",
   relatedServiceSlug: "main-sewer-line-clog"
 };
@@ -635,8 +636,9 @@ blogPosts.push(castIronDrainPipePost);
 
 export const pexVsCopperRepipePost: BlogPost = {
   slug: "pex-vs-copper-repipe-dallas-fort-worth",
-  title: "PEX vs Copper Repipe in DFW: Which Is Better?",
-  directAnswer: "A repipe is the replacement of the water supply lines in a home, and in Dallas-Fort Worth the question in almost every repipe conversation is the same: PEX or copper? Both are used in DFW homes today, and neither is the right answer for every house -- the honest comparison is about which fits your home.",
+  // Ahrefs 14 Dec 2026: pex plumbing 7.5K/KD6.
+  title: "PEX Plumbing vs Copper Repipe in DFW: Which Is Better?",
+  directAnswer: "A repipe is the replacement of the water supply lines in a home, and in Dallas-Fort Worth the question in almost every repipe conversation is the same: PEX plumbing or copper? Both are used in DFW homes today, and neither is the right answer for every house -- the honest comparison is about which fits your home.",
   category: "Cost and decision guides",
   relatedServiceSlug: "24-hour-emergency-plumber"
 };
@@ -685,8 +687,9 @@ blogPosts.push(sewerLineBelliedPost);
 
 export const bathroomPlumberPost: BlogPost = {
   slug: "bathroom-plumber-dallas-fort-worth",
-  title: "Bathroom Plumber in DFW: Toilet, Sink & Shower Help",
-  directAnswer: "A bathroom plumber in Dallas-Fort Worth handles the fixtures that fail most often -- running toilets, leaking toilet bases, slow sink and shower drains, sewer smells, and leaks behind walls or under floors -- and the first step is telling the plumber which fixture is affected and whether water is spreading.",
+  // Ahrefs 14 Dec 2026: bathroom plumbing 6.7K/KD3.
+  title: "Bathroom Plumbing in DFW: Toilet, Sink & Shower Help",
+  directAnswer: "Bathroom plumbing in Dallas-Fort Worth covers the fixtures that fail most often -- running toilets, leaking toilet bases, slow sink and shower drains, sewer smells, and leaks behind walls or under floors -- and the first step is telling the plumber which fixture is affected and whether water is spreading.",
   category: "Emergency steps",
   relatedServiceSlug: "toilet-overflow-emergency"
 };
@@ -725,8 +728,9 @@ blogPosts.push(kitchenPlumbingServicesPost);
 
 export const plumbingFixtureInstallationPost: BlogPost = {
   slug: "plumbing-fixture-installation-dallas-fort-worth",
-  title: "Plumbing Fixture Installation in DFW: What to Know",
-  directAnswer: "Plumbing fixture installation in Dallas-Fort Worth covers faucets, sinks, toilets, shower valves, and hose bibs -- and the work that matters most is the part you cannot see: the supply connections, the seals, and whether the fixture is fitted to the existing lines without a leak.",
+  // Ahrefs 14 Dec 2026: plumbing installation 9.9K/KD2.
+  title: "Plumbing Installation in DFW: Fixtures & What to Know",
+  directAnswer: "Plumbing installation in Dallas-Fort Worth covers faucets, sinks, toilets, shower valves, and hose bibs -- and the work that matters most is the part you cannot see: the supply connections, the seals, and whether the fixture is fitted to the existing lines without a leak.",
   category: "Cost and decision guides",
   relatedServiceSlug: "24-hour-emergency-plumber"
 };
@@ -755,8 +759,11 @@ blogPosts.push(homePlumbingSystemPost);
 
 export const cloggedPlumbingVentPost: BlogPost = {
   slug: "clogged-plumbing-vent-dallas-fort-worth",
-  title: "Clogged Plumbing Vent in DFW: Signs & Fixes",
-  directAnswer: "A clogged plumbing vent in a Dallas-Fort Worth home usually announces itself with gurgling drains, slow fixtures, and a sewer smell -- the vent stack on the roof lets air into the drain system so wastewater can flow, and when it is blocked the drains cannot breathe.",
+  // Ahrefs 14 Dec 2026: plumbing vent diagram 5.2K/KD0 -- the vent path is
+  // described in words (roof stack, branch vents, traps); no diagram image
+  // is claimed.
+  title: "Plumbing Vent Diagram: How DFW Vents Work & Clog Signs",
+  directAnswer: "Read a plumbing vent diagram from the roof down: the main vent stack pokes through the roof, branch vents tie each bathroom and kitchen drain into that stack inside the walls, and every fixture trap below holds a plug of water that stops sewer gas coming back into the room. A clogged plumbing vent in a Dallas-Fort Worth home usually announces itself with gurgling drains, slow fixtures, and a sewer smell -- the vent stack on the roof lets air into the drain system so wastewater can flow, and when it is blocked the drains cannot breathe.",
   category: "Drain and sewer guidance",
   relatedServiceSlug: "main-sewer-line-clog"
 };

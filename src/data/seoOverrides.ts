@@ -223,13 +223,64 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/toilet-leaking-at-base-wax-ring-failure-signs-dallas": {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
   },
+  // Ahrefs 14 Dec 2026 (KD<10, vol>=5k): emergency plumber 124K/KD9,
+  // emergency plumbing 77K/KD6, emergency plumbing services 51K/KD0,
+  // 24 hour plumber 23K/KD0.
   "/services/24-hour-emergency-plumber": {
     title: "24 Hour Plumber in DFW: Emergency Help",
     description:
-      "Need an emergency plumber in Dallas-Fort Worth, day or night? Plumbing Hands connects you with a local provider for leaks, backups and burst pipes. 24 hour emergency plumbing help: 1-844-397-8298."
+      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a local provider for emergency plumbing services. Call 1-844-397-8298."
   },
+  // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
+  // commercial plumber 6.3K/KD0.
   "/services/commercial-emergency-plumbing": {
-    title: "Commercial Plumbing Companies in DFW: 24/7 Help"
+    title: "Commercial Plumbing Services in DFW: 24/7 Help",
+    description:
+      "Commercial plumbing services in Dallas-Fort Worth: Plumbing Hands connects you with a commercial plumber for backups, restrooms and leaks. Call 1-844-397-8298."
+  },
+  // same day plumber 16K/KD7; hydrojet plumbing 28K/KD3;
+  // plumbing leak detection 5.2K/KD0.
+  "/services/same-day-plumber-connection": {
+    title: "Same Day Plumber in DFW: Fast Plumbing Help",
+    description:
+      "Need a same day plumber in Dallas-Fort Worth? Plumbing Hands connects you with a local provider for urgent leaks, drains and water heaters. Call 1-844-397-8298."
+  },
+  "/services/hydro-jetting": {
+    title: "Hydrojet Plumbing in DFW: Costs & When to Jet",
+    description:
+      "Hydrojet plumbing in Dallas-Fort Worth scours grease, scale and roots off the pipe wall. Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
+  },
+  "/services/water-leak-repair": {
+    title: "Plumbing Leak Detection in DFW: Find & Fix Leaks",
+    description:
+      "Plumbing leak detection in Dallas-Fort Worth: Plumbing Hands connects you with a local provider to find hidden leaks and stop the damage. Call 1-844-397-8298."
+  },
+  // plumbing camera 46K/KD2; bathroom plumbing 6.7K/KD3; pex plumbing
+  // 7.5K/KD6; plumbing installation 9.9K/KD2; plumbing vent diagram 5.2K/KD0.
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
+    title: "Plumbing Camera Inspection in DFW: What It Finds",
+    description:
+      "Plumbing camera inspection in Dallas-Fort Worth: what a sewer camera finds, when it is worth booking, and what drives the cost. Call 1 844-397-8298."
+  },
+  "/blog/bathroom-plumber-dallas-fort-worth": {
+    title: "Bathroom Plumbing in DFW: Toilet, Sink & Shower Help",
+    description:
+      "Bathroom plumbing in Dallas-Fort Worth: toilets, sinks, showers and hidden leaks. Plumbing Hands connects you with a local provider. Call 1 844-397-8298."
+  },
+  "/blog/pex-vs-copper-repipe-dallas-fort-worth": {
+    title: "PEX Plumbing vs Copper Repipe in DFW: Which Is Better?",
+    description:
+      "PEX plumbing vs copper for a Dallas-Fort Worth repipe: cost factors, lifespan, freeze risk and which pipe fits your home. Call 1 844-397-8298 for help."
+  },
+  "/blog/plumbing-fixture-installation-dallas-fort-worth": {
+    title: "Plumbing Installation in DFW: Fixtures & What to Know",
+    description:
+      "Plumbing installation in Dallas-Fort Worth: faucets, toilets, sinks and shower valves, plus the seals and supply lines that stop leaks. Call 1 844-397-8298."
+  },
+  "/blog/clogged-plumbing-vent-dallas-fort-worth": {
+    title: "Plumbing Vent Diagram: How DFW Vents Work & Clog Signs",
+    description:
+      "Plumbing vent diagram explained for DFW homes: roof stack, branch vents and traps, plus clog signs like gurgling drains. Call 1 844-397-8298 for help."
   },
   "/blog/hydro-jetting-vs-drain-snaking-dfw": {
     title: "Hydro Jetting Plumber in DFW: Jetting vs. Snaking"
