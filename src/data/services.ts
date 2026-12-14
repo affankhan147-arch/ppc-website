@@ -152,7 +152,7 @@ export const services: Service[] = [
     // Task245 (2026-11-14): Semrush "emergency hot water heater repair" 3.6K/mo, KD 6; PH ranked ~16.
     seoTitle: "Plumber for Water Heater Repair in DFW",
     seoH1: "Plumber for Water Heater Repair in Dallas-Fort Worth",
-    seoIntro: "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work. We connect you with a local provider for a leaking water heater, no hot water, or an unsafe unit. Shut off water and power or gas if safe, then call {phone}. Emergency water heater repair help is available day or night.",
+    seoIntro: "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service -- we do not do plumbing work. We connect you with a local provider for a leaking water heater, no hot water, or an unsafe unit. Shut off water and power or gas if safe, then call {phone}. Emergency water heater repair help is available day or night, whether yours is a 40 gallon water heater or a 50 gallon water heater -- share the size from the label when you call.",
     seoDescription:
       "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider for leaking, no-hot-water and unsafe units. Call {phone}.",
     cityHeading: "Emergency Water Heater Repair in {city}, TX",
@@ -164,7 +164,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not touch electrical components near water.", "Do not relight gas if you smell gas.", "Do not assume a tank leak can always be repaired.", "Do not ignore rusty or expanding leaks."],
     costDiscussion: "Water heater emergency cost depends on repair versus replacement, tank size, access, parts, and code requirements. Confirm whether the provider can explain options before work begins.",
     costFactors: ["tank age", "leak location", "repair versus replacement", "capacity", "code requirements"],
-    faqSeed: ["Is a leaking water heater an emergency?", "Should I turn off the breaker?", "Can a water heater leak be repaired?", "Do you repair hot water heaters or only replace them?", "What should I do first if my water heater stops making hot water?"]
+    faqSeed: ["Should I replace a 40 gallon water heater or a 50 gallon water heater?", "Is a leaking water heater an emergency?", "Should I turn off the breaker?", "Can a water heater leak be repaired?", "Do you repair hot water heaters or only replace them?", "What should I do first if my water heater stops making hot water?"]
   },
   {
     slug: "sewer-backup-help",
@@ -240,7 +240,7 @@ export const services: Service[] = [
     seoH1: "Sink & Shower Drain Backup in Dallas-Fort Worth",
     seoDescription:
       "Sink and shower backing up together in Dallas-Fort Worth? The clog is often deeper than one fixture -- what to check and when to call for drain help.",
-    seoIntro: "Sink and shower drain backup in Dallas-Fort Worth means a sink and shower backing up together -- the problem may be deeper than one fixture. Stop water use and request drain guidance.",
+    seoIntro: "Sink and shower drain backup in Dallas-Fort Worth means a sink and shower backing up together -- the problem may be deeper than one fixture. Learning how to clean shower drain hair and soap buildup helps one slow shower drain, and how to unclog shower drain traps is a first step, but a sink drain and shower backing up together point deeper: stop water use and request drain guidance. Plumbing Hands is a free referral service -- we connect you with a local provider.",
     urgency: "Medium",
     symptoms: ["sink backs into tub", "shower fills when sink runs", "bathroom odor", "slow shared drain", "recurring clog"],
     steps: ["Stop running water.", "Check if other fixtures are affected.", "Avoid chemicals after backup.", "Call for drain help."],
@@ -249,7 +249,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not keep running water to force the clog.", "Do not add chemicals to a backed-up shower.", "Do not ignore toilet gurgling.", "Do not assume it is only a surface clog."],
     costDiscussion: "Shared drain backup cost depends on where the blockage sits and whether the main line is involved. Ask whether the provider is clearing a fixture branch or diagnosing a wider line issue.",
     costFactors: ["shared line access", "clog depth", "equipment", "repeat issue", "building layout"],
-    faqSeed: ["Why do sink and shower drains back up together?", "Is it a main line problem?", "Should I snake it myself?"]
+    faqSeed: ["Why do sink and shower drains back up together?", "Is it a main line problem?", "Should I snake it myself?", "How to clean shower drain buildup safely?", "How to unclog shower drain traps without chemicals?"]
   },
   {
     slug: "emergency-plumbing-under-200",
@@ -397,7 +397,7 @@ export const services: Service[] = [
     // Ahrefs 14 Dec 2026: hydrojet plumbing 28K/KD3 (exact one-word phrase).
     seoTitle: "Hydrojet Plumbing in DFW: Costs & When to Jet",
     seoH1: "Hydrojet Plumbing in Dallas-Fort Worth: Costs & When to Jet",
-    seoIntro: "Hydrojet plumbing in Dallas-Fort Worth uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line, where a snake only punches a hole through the blockage. Plumbing Hands is a free referral service: we do not do plumbing work, we connect you with a local provider, and a plumbing camera inspection should come first so a collapsed or bellied line is never jetted.",
+    seoIntro: "Hydrojet drain cleaning -- hydrojet plumbing in Dallas-Fort Worth -- uses high-pressure water -- roughly 1,500 to 4,000 PSI, matched to the pipe -- to scour grease, scale and tree roots off the full inside wall of a drain or sewer line, where a snake only punches a hole through the blockage. Plumbing Hands is a free referral service: we do not do plumbing work, we connect you with a local provider, and a plumbing camera inspection should come first so a collapsed or bellied line is never jetted.",
     seoDescription:
       "Hydrojet plumbing in Dallas-Fort Worth scours grease, scale and roots off the pipe wall. Plumbing Hands connects you with a local provider. Call {phone}.",
     urgency: "Medium",
@@ -408,7 +408,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not jet a line that has never had a camera inspection.", "Do not jet a collapsed or badly bellied line.", "Do not rent a hydro jetter and do it yourself -- the pressure can cut skin and a hose in a damaged line can break the pipe.", "Do not pay in full up front.", "Do not accept jetting as a fix for a broken pipe."],
     costDiscussion: "Hydro jetting cost depends on line length, access, root severity and whether a camera inspection is included. Published national ranges put a standard residential visit at roughly $350 to $600 -- heavy roots, long main lines, commercial grease lines and jobs with no cleanout cost more. Confirm the camera, root cutting and access are broken out in the quote.",
     costFactors: ["line length", "root severity", "cleanout access", "camera inspection included", "commercial vs residential"],
-    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?", "What is hydrojet plumbing, and when is it the right service?"]
+    faqSeed: ["How much does hydro jetting cost?", "Is hydro jetting safe for old pipes?", "How is hydro jetting different from snaking?", "Can I rent a hydro jetter and do it myself?", "When should a drain be jetted instead of snaked?", "What is hydrojet plumbing, and when is it the right service?", "What is hydrojet drain cleaning and when does a drain need it?"]
   },
   {
     slug: "sewer-line-repair",
@@ -417,7 +417,7 @@ export const services: Service[] = [
     shortAnswer: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection. Several drains slow at once is one sign. Gurgling toilets are another. Sewage backing into a tub is a third. Those signs usually mean the main line, not one drain. The fix may be a spot repair or trenchless lining. It may be pipe bursting or open-trench replacement. The right choice depends on what the camera finds. Check the plumber's Texas license. Ask which method the footage supports.",
     seoTitle: "Sewer Line Repair in DFW: Trenchless vs Dig",
     seoH1: "Sewer Line Repair in Dallas-Fort Worth: Trenchless vs Dig",
-    seoIntro: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain.",
+    seoIntro: "Sewer line repair in Dallas-Fort Worth starts with a camera inspection: several drains slow at once, toilets gurgling, or sewage backing into a tub usually means the main line, not one drain. Where the pipe allows it, trenchless sewer line replacement can renew the line with far less digging -- the camera footage decides. Plumbing Hands is a free referral service connecting you with a local provider.",
     seoDescription:
       "Sewer line repair starts with a camera inspection. Call {phone} -- spot repair, trenchless lining, pipe bursting or open trench, compared line by line.",
     urgency: "High",
@@ -428,7 +428,7 @@ export const services: Service[] = [
     mistakesToAvoid: ["Do not agree to a full replacement without a camera in the ground.", "Do not accept a single-number quote with no breakdown.", "Do not pay in full up front.", "Do not ignore restoration and permits in the quote.", "Do not assume the city owns the lateral -- in DFW the homeowner generally owns it to the city main."],
     costDiscussion: "Sewer line repair cost depends on method, length and depth: a typical DFW residential lateral is 40 to 60 feet from the house to the city main. Published Texas ranges put full replacement at $3,800 to $13,500 at $60 to $180 per foot, with a camera inspection at roughly $150 to $400. Compare quotes line by line -- inspection, cleaning, access, repair, reconnections, restoration, permits and a final camera check.",
     costFactors: ["repair method -- spot, lining, bursting or trench", "line length and depth", "access and cleanout", "restoration of yard, driveway or patio", "permits"],
-    faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?", "How much does sewer line repair cost in DFW?", "Do I need a sewer camera inspection before a sewer line repair?"]
+    faqSeed: ["How do I know if it is the sewer line or just a clogged drain?", "Can a sewer line be repaired without digging up my yard?", "What should a sewer line repair quote include?", "How long does sewer line repair take?", "Who owns the sewer line -- me or the city?", "How much does sewer line repair cost in DFW?", "Do I need a sewer camera inspection before a sewer line repair?", "When does trenchless sewer line replacement make sense?"]
   },
 
   // Week 1 (2026-12-03): tankless-only transactional hub. No city combos exist
@@ -446,7 +446,7 @@ export const services: Service[] = [
   // Informational sibling: /blog/tankless-water-heater-repair-dallas-fort-worth.
   seoTitle: "Tankless Water Heater Repair in DFW",
   seoH1: "Tankless Water Heater Repair in Dallas-Fort Worth",
-  seoIntro: "Tankless water heater repair in Dallas-Fort Worth is for a unit giving lukewarm water, an error code, or no hot water at all -- usually scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault.",
+  seoIntro: "Tankless water heater repair in Dallas-Fort Worth is for a tankless hot water heater giving lukewarm water, an error code, or no hot water at all -- usually scale in the heat exchanger, a tired flow sensor, an igniter or flame sensor that has given up, or a venting fault.",
   seoDescription:
     "Tankless water heater repair cost in DFW depends on flush, part or heat exchanger. Plumbing Hands connects you with a local provider; confirm diagnosis and price first. Call {phone}.",
   cityHeading: "Tankless Water Heater Repair in {city}, TX",
@@ -458,7 +458,7 @@ export const services: Service[] = [
   mistakesToAvoid: ["Do not keep resetting a unit that locks out repeatedly.", "Do not ignore an error code and hope it clears.", "Do not relight gas if you smell gas.", "Do not assume a scaled-up unit needs replacing."],
   costDiscussion: "Tankless water heater repair cost depends on whether the fix is a flush, a part, or the heat exchanger -- and on repair versus replacement. Published national ranges put most repairs at $150 to $600; confirm the price with the matched provider before work starts, and ask whether diagnosis is included.",
   costFactors: ["repair versus replacement", "heat exchanger condition", "parts needed", "unit age", "access and venting"],
-  faqSeed: ["Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?"]
+  faqSeed: ["What is the best tankless water heater for a DFW home?", "Is a tankless water heater worth repairing?", "Why is my tankless water heater not making hot water?", "What does a tankless error code mean?", "How long does a tankless water heater last in DFW?", "Do you repair tankless water heaters or only replace them?"]
 },
 
   // Week 1 (2026-12-03): plumber-for-toilet-leak service page. No city combos

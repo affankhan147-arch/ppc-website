@@ -248,7 +248,27 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/hydro-jetting": {
     title: "Hydrojet Plumbing in DFW: Costs & When to Jet",
     description:
-      "Hydrojet plumbing in Dallas-Fort Worth scours grease, scale and roots off the pipe wall. Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
+      "Hydrojet drain cleaning in Dallas-Fort Worth scours grease, scale and roots off the pipe wall. Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
+  },
+  // Ahrefs comprehensive 14 Dec 2026: how to clean shower drain 69K/KD0,
+  // shower drain 15K/KD0, sink drain 12K/KD0; hydrojet drain cleaning
+  // 19K/KD2; tankless hot water heater 17K/KD2, best tankless water
+  // heater 7.9K/KD0; 50 gallon water heater 15K/KD1, 40 gallon 9.9K/KD0;
+  // trenchless sewer line replacement 7.4K/KD0.
+  "/services/sink-and-shower-drain-backup": {
+    title: "How to Clean Shower Drain & Sink Drain Backup Help in DFW",
+    description:
+      "How to clean shower drain buildup, and when a sink drain and shower backing up together means a deeper clog. Plumbing Hands connects you with a DFW provider."
+  },
+  "/services/tankless-water-heater-repair": {
+    title: "Tankless Hot Water Heater Repair in DFW",
+    description:
+      "Tankless hot water heater giving lukewarm water or an error code in DFW? How to judge the best tankless water heater repair vs replacement. Call 1-844-397-8298."
+  },
+  "/services/sewer-line-repair": {
+    title: "Trenchless Sewer Line Replacement & Repair in DFW",
+    description:
+      "Trenchless sewer line replacement in Dallas-Fort Worth starts with a camera inspection. Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
   },
   "/services/water-leak-repair": {
     title: "Plumbing Leak Detection in DFW: Find & Fix Leaks",
@@ -302,7 +322,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/water-heater-emergency": {
     title: "Plumber for Water Heater Repair in DFW",
     description:
-      "Need a plumber for water heater repair in Dallas-Fort Worth? Plumbing Hands is a free referral service connecting you with a local provider for leaking, no-hot-water and unsafe units. Call 1-844-397-8298."
+      "Need a plumber for water heater repair in DFW, from a 40 gallon water heater to a 50 gallon water heater? Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
   },
 
   // Title-length fix (2026-11-22 audit) -- 4 new titles, all <= 60 chars.
