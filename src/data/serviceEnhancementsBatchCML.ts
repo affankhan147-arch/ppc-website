@@ -26,7 +26,9 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       "A warm patch on the floor points to a hot water line; a cold damp patch points to a cold line. That distinction decides where detection starts.",
       "Ask the provider which detection methods they use -- meter isolation, pressure testing, acoustic listening, thermal imaging, tracer gas -- and whether they confirm with two methods before opening the floor.",
       "A spot repair through the floor makes sense only when the leak is local and the rest of the line is sound. Rerouting through the attic and walls bypasses the buried section entirely; lining repairs from inside the pipe.",
-      "Get the price of detection alone, separately from any repair, and get the repair price in writing with flooring restoration stated -- detection and repair are separate charges."
+      "Get the price of detection alone, separately from any repair, and get the repair price in writing with flooring restoration stated -- detection and repair are separate charges.",
+      "Slab leak detection cost is driven by method and access, not by the leak itself: a meter-and-pressure confirmation is the simplest job, acoustic listening and thermal imaging add time, and tracer gas or line isolation is used when the first pass cannot pinpoint the spot. Flooring over the suspected area, how many lines have to be isolated, and whether a second method is needed to confirm before opening concrete all move the price -- ask which methods are included before you agree.",
+      "Slab leak signs to check before you call: a water bill that climbs with no change in use, the meter moving with everything off, a warm or damp patch on the floor, running-water sounds at night, musty smell, buckling flooring or popping tiles, and new cracks or doors that suddenly stick as the slab shifts. One sign can have another cause; two or more together in a DFW clay-soil home is the pattern that justifies professional detection."
     ],
     providerTitle: "What a provider may need to check",
     providerItems: [
@@ -79,7 +81,7 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
     extraLinks: [
       { label: "Slab leaks in DFW: the guide", href: "/guides/dfw-slab-leaks" },
       { label: "Slab leak detection: how to find a leak under your foundation", href: "/blog/slab-leak-detection-dallas-fort-worth" },
-      { label: "Slab-leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
+      { label: "slab leak repair cost", href: "/tools/slab-leak-repair-cost-calculator" },
       { label: "Slab leak warning signs DFW homeowners should know", href: "/blog/slab-leak-warning-signs-dallas-fort-worth-homeowners" },
       { label: "How to check your water meter for a hidden leak", href: "/blog/how-to-check-your-water-meter-for-a-hidden-leak-dallas" },
       { label: "Emergency plumber in Dallas", href: "/cities/dallas" },
@@ -238,7 +240,9 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       "Spot repair fixes a short damaged section by digging just that area; it is the cheapest option when the damage truly is local.",
       "Trenchless lining (CIPP) forms a new pipe inside the old one through one or two small access points; it cannot fix a collapsed or badly bellied pipe. Pipe bursting pulls a new pipe through the old one while breaking the old pipe apart -- full replacement without a trench, where the layout allows.",
       "Open-trench replacement is the most straightforward and the most disruptive; restoration of the yard, driveway, or patio should be in the quote or explicitly excluded.",
-      "Get several written quotes and compare them line by line, not just the total -- camera, cleaning, access, the repair itself, reconnections, restoration, permits, and a final camera check."
+      "Get several written quotes and compare them line by line, not just the total -- camera, cleaning, access, the repair itself, reconnections, restoration, permits, and a final camera check.",
+      "Sewer line repair cost is set by method, length and depth before anything else: a short spot repair through one dig is the smallest job, trenchless lining or pipe bursting prices by the foot through small access points, and a full open-trench replacement adds excavation and restoration of yard, driveway or patio. Depth matters -- a line three feet down is a different job from one eight feet down -- and so do cleanout access, reconnections, permits and whether a final camera check is included. Compare the line items, not just the total.",
+      "Emergency sewer line repair is the same diagnosis at higher stakes: sewage backing up into the lowest fixture, an overflowing outdoor cleanout, or several drains failing at once means stop using water inside and call now. The camera still decides the method -- an emergency is a reason to move fast, not a reason to skip the inspection or accept a full replacement quote with no footage behind it."
     ],
     providerTitle: "What a provider may need to check",
     providerItems: [
@@ -283,6 +287,11 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
           "A spot repair is usually a day. A trenchless lining or pipe bursting job is typically one to two days. An open-trench replacement on a long or deep line can take several days, plus restoration time for the yard, driveway, or patio."
       },
       {
+        question: "Should I repair or replace my sewer line, and what drives the replacement cost?",
+        answer:
+          "Repair when the damage is local -- one cracked or root-invaded section in an otherwise sound pipe is a spot repair or a lining job. Replace when the camera shows collapse, a badly bellied section that holds water, repeated failures along the line, or old material at the end of its life. Sewer line replacement cost then depends on length (a typical DFW lateral runs 40 to 60 feet), depth, whether trenchless bursting is possible or a trench has to be opened, and how much surface -- yard, driveway, patio -- has to be restored afterwards. Get the camera footage and a line-by-line quote either way."
+      },
+      {
         question: "Who owns the sewer line -- me or the city?",
         answer:
           "In Dallas-Fort Worth, the homeowner generally owns the sewer lateral to the city main, including the section under the sidewalk and street -- so a failed lateral is the homeowner's repair. If you are in Fort Worth, our post on who is responsible for the sewer line there explains the split in detail."
@@ -292,7 +301,7 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       { label: "Main sewer line clog service", href: "/services/main-sewer-line-clog" },
       { label: "Sewer line repair: signs, methods and how to choose", href: "/blog/sewer-line-repair-dallas-fort-worth" },
       { label: "Sewer line repair quote: how to read and compare it", href: "/blog/sewer-line-repair-quote-dallas-fort-worth" },
-      { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
+      { label: "sewer line repair cost", href: "/tools/sewer-line-repair-cost-calculator" },
       { label: "Sewer line clog cost guide", href: "/cost-guides/sewer-line-clog-cost-guide" },
       { label: "Sewer root intrusion in DFW", href: "/guides/dfw-sewer-root-intrusion" },
       { label: "Who is responsible for a sewer line in Fort Worth", href: "/blog/who-is-responsible-for-sewer-line-fort-worth" },
@@ -314,7 +323,9 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
     "Ask how old the unit is and when it was last descaled. In Dallas-Fort Worth, a tankless unit that has never been flushed and is more than two years old is very often simply scaled up: the heat exchanger is coated in mineral scale from hard water, and a descaling flush is the repair. If nobody in the house remembers a flush, start there.",
     "Work out whether the problem is the unit or the demand on it. One shower going cold when the dishwasher starts, or lukewarm water only when two taps run together, usually means the unit is undersized for the household -- or that scale has narrowed the heat exchanger so it cannot keep up. A unit that is fine with one tap open and fails with two is telling you something different from a unit that never heats at all.",
     "Use the 50 percent rule before agreeing to a big repair. If the repair costs more than half of a new installed unit, replace it -- especially if the unit is fifteen years or older or this is the second major repair in two years. A heat exchanger repair is the one that most often tips the balance.",
-    "Separate a leak at a connection from a leak in the heat exchanger. Water dripping from a valve, fitting or condensate line is usually repairable. Water leaking from the heat exchanger itself is serious, and on an older unit it usually ends the repair conversation. Know which one you have before you agree to anything."
+    "Separate a leak at a connection from a leak in the heat exchanger. Water dripping from a valve, fitting or condensate line is usually repairable. Water leaking from the heat exchanger itself is serious, and on an older unit it usually ends the repair conversation. Know which one you have before you agree to anything.",
+    "Tankless water heater cost -- repair or new unit -- is driven by fuel type, capacity and installation work, not just the box. A gas tankless unit needs the right gas line size and venting; an electric tankless unit needs panel capacity and heavy-gauge wiring, which is why whole-home electric models often cost more to install than the unit price suggests; a propane tankless unit suits homes off the gas main but adds a tank and regulator to the picture. Flow rate for simultaneous showers, relocating the unit, condensate drainage and permits all move the installed price, so compare written quotes that itemise unit, venting or wiring, and labour separately.",
+    "Electric vs gas vs propane, plainly: gas tankless heats the most water at once and is the usual DFW whole-home choice where a gas line exists; electric tankless is simpler and vent-free but limited by panel capacity, so it fits smaller homes and point-of-use jobs better; propane tankless matches gas performance where there is no gas main, with fuel delivery as the trade-off. In DFW hard water all three scale the same way -- the descaling schedule matters as much as the fuel."
   ],
   providerTitle: "What a provider may need to check",
   providerItems: [
@@ -359,6 +370,16 @@ export const serviceEnhancementsBatchCML: Record<string, PageEnhancement> = {
       question: "Can a tankless water heater freeze in Texas?",
       answer:
         "Yes -- and it has, most famously in February 2021. The heat exchanger holds very little water in thin walls, and when the power goes out the built-in freeze protection stops working, so the exchanger can crack. Keep power to the unit during a freeze if you can, know where the shutoff is, and if a long outage is coming, ask about draining the unit: the safe procedure is to shut off the cold water and gas, disconnect power, and open the hot and cold drain valves."
+    },
+    {
+      question: "Tankless vs tank water heater: which is better for a DFW home?",
+      answer:
+        "A tank heater stores 40 to 50 gallons hot and ready, costs less to install, and runs out during back-to-back showers; it typically lasts 8 to 12 years, less in hard water without flushing. A tankless unit heats only on demand, never runs out while flow stays within its capacity, frees up floor space, and can last around twenty years with annual descaling -- but it costs more up front, needs the right gas line or panel capacity, and struggles when several fixtures demand hot water at once if it is undersized. For a busy household with a gas line, tankless usually wins on comfort and lifespan; for a small household or a tight budget, a tank is still the sensible buy."
+    },
+    {
+      question: "What are the pros and cons of a tankless water heater?",
+      answer:
+        "Pros: endless hot water within capacity, no standby heat loss, a compact wall-mounted unit, and a longer service life when descaled yearly. Cons: higher installed cost, flow limits when showers, laundry and dishwasher run together, a short cold-water gap when a tap first opens, and real sensitivity to DFW hard water -- skip descaling and scale narrows the heat exchanger until the unit locks out. None of the cons are deal-breakers, but they should be priced into the decision before installation, not discovered after."
     },
     {
       question: "Should I repair or replace my tankless water heater?",

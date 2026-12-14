@@ -18,7 +18,7 @@ export const metadata = buildMetadata({
   // ("emergency plumbing services" 851 @ 10.8, "emergency plumbing" 3,064 @
   // 11.3) -- phone first, then the service list. Page was 28-day @ 7.3, 0 clicks.
   description: truncateForMeta(
-    "Call 1 844-397-8298 for 24/7 emergency plumbing services in Dallas-Fort Worth: burst pipes, drain cleaning, sewer lines, water heaters, toilet emergencies."
+    "Call 1-844-397-8298 for 24/7 emergency plumbing in Dallas-Fort Worth. One call connects you with a local plumber for burst pipes, drains, sewer lines and water heaters."
   ),
   path: "/services"
 });
@@ -151,6 +151,7 @@ export default function ServicesHubPage() {
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[
+          { label: "24 hour plumber dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
           { label: "All Texas service areas", href: "/cities" },
           { label: "DFW Emergency Plumbing Cost Guide", href: "/guides/dfw-emergency-plumbing-costs" },
           { label: "Water Heater Lifespan & Maintenance in DFW", href: "/guides/dfw-water-heater-lifespan" },

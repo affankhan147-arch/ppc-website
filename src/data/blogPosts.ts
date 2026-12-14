@@ -847,7 +847,7 @@ blogPosts.push(tanklessWaterHeaterRepairDallasFortWorthPost);
 export const slabLeakDetectionDallasFortWorthPost: BlogPost = {
   slug: "slab-leak-detection-dallas-fort-worth",
   title: "Slab Leak Detection in Dallas-Fort Worth: How to Find a Leak Under Your Foundation Before It Finds Your Floors",
-  directAnswer: "A slab leak is a leak in a pipe under your concrete foundation. The first signs are a water bill that climbs for no reason, a warm patch on the floor, the sound of running water when everything is off, or damp flooring -- and a free water meter test can confirm a leak in about half an hour. Professional detection uses line isolation, pressure testing, acoustic listening, thermal imaging, and tracer gas to pinpoint the leak within inches before any concrete is opened.",
+  directAnswer: "Slab leak detection in Dallas starts with the signs, not the jackhammer. A slab leak is a leak in a pipe under your concrete foundation. The first signs are a water bill that climbs for no reason, a warm patch on the floor, the sound of running water when everything is off, or damp flooring -- and a free water meter test can confirm a leak in about half an hour. Professional detection uses line isolation, pressure testing, acoustic listening, thermal imaging, and tracer gas to pinpoint the leak within inches before any concrete is opened.",
   category: "Drain and sewer guidance",
   relatedServiceSlug: "burst-pipe-emergency"
 };
