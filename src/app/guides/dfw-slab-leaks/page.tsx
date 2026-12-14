@@ -150,6 +150,32 @@ export default function SlabLeaksGuidePage() {
             </p>
           </section>
 
+          <section className="content-section">
+            <h2 className="text-2xl font-bold text-ink mb-3">Slab Leak Signs: A Homeowner Checklist</h2>
+            <p className="text-ink-2 mb-4">
+              Slab leak signs rarely arrive one at a time. Walk the house and tick off what you find -- two or more of these together, in a DFW home on expansive clay, is the pattern that justifies professional detection rather than waiting for the next water bill.
+            </p>
+            <ul className="list-disc list-inside text-ink-2 space-y-2 mb-4">
+              <li><strong>A water bill that climbs for no reason</strong> -- same household, same habits, higher use.</li>
+              <li><strong>The meter moves with everything off</strong> -- the free meter test: turn every fixture off and watch the leak indicator for 15 to 30 minutes.</li>
+              <li><strong>A warm patch on the floor</strong> points to a hot water line; a cold damp patch points to a cold line.</li>
+              <li><strong>Running-water sounds at night</strong> when no tap, toilet or appliance is running.</li>
+              <li><strong>Musty smell, buckling flooring or popping tiles</strong> -- water spreading under the slab lifts and loosens floor finishes.</li>
+              <li><strong>New cracks, or doors that suddenly stick</strong> -- escaping water washes soil from under the slab and the foundation shifts.</li>
+              <li><strong>Low water pressure</strong> at several fixtures at once, with no city-side explanation.</li>
+            </ul>
+            <p className="text-ink-2 mb-4">
+              How to detect a slab leak, in order: start with the meter test yourself, note whether the patch is warm or cold, then let a provider confirm with a second method -- pressure testing, acoustic listening, thermal imaging or tracer gas -- before anyone opens concrete. Detection first, opening second, and only over a confirmed location. One call to PlumbingHands connects you with a local plumber who does this work; we do not do plumbing work ourselves.
+            </p>
+            <p className="text-ink-2">
+              Before you agree to a repair, run the numbers with our{" "}
+              <a href="/tools/slab-leak-repair-cost-calculator" className="text-accent underline">
+                slab leak repair cost
+              </a>{" "}
+              calculator, and read how slab leak detection in Dallas works step by step in the linked article below.
+            </p>
+          </section>
+
           { /* LOCAL SECTIONS 3 & 4 (unchanged, approved) */ }
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">Section 3: The Insurance Gray Area</h2>
@@ -195,7 +221,8 @@ export default function SlabLeaksGuidePage() {
           <div className="mt-10">
             <InternalLinks
               extra={[
-                { label: "Slab Leak Repair Cost Calculator", href: "/tools/slab-leak-repair-cost-calculator" },
+                { label: "slab leak repair cost", href: "/tools/slab-leak-repair-cost-calculator" },
+                { label: "slab leak detection dallas", href: "/blog/slab-leak-detection-dallas-fort-worth" },
                 { label: "Polybutylene Pipe Replacement Guide", href: "/guides/dfw-polybutylene-pipe-replacement" },
                 { label: "Texas Insurance & Plumbing Claims", href: "/guides/texas-insurance-plumbing-claims" },
                 { label: "Free DFW Data Badges (Embeddable)", href: "/tools/dfw-data-badges" }

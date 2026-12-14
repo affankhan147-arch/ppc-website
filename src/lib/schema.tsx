@@ -251,7 +251,9 @@ export function webApplicationSchema(path: string, name: string, description: st
   return {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "@id": url,
+    // Batch 2 (14 Dec 2026): distinct @id so WebApplication no longer shares
+    // the WebPage @id (Semrush invalid-structured-data on /tools pages).
+    "@id": `${url}#webapplication`,
     name,
     description,
     url,
