@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import { seoOverrides } from "@/data/seoOverrides";
 import { joinUrl } from "@/lib/format";
+import { getOgImageForPath } from "@/lib/articleImages";
 
 type SeoInput = {
   title: string;
@@ -22,11 +23,12 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
   const title = override?.title ?? rawTitle;
   const description = override?.description ? truncateForMeta(override.description) : rawDescription;
   const canonical = joinUrl(siteConfig.baseUrl, path);
-  // PH-T-M1 / PH-I-I3: every page shares the site hero as its social image
-  // (1200x630 is the recommended og size; the hero file is 1600x1200, so the
-  // width/height below state its real dimensions). No new asset: this is the
-  // homepage hero photo already served on every visit.
-  const ogImage = joinUrl(siteConfig.baseUrl, "https://images.pexels.com/photos/9737806/pexels-photo-9737806.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  // Unique OG image per page: the page's own main image from ogImageByPath.
+  // Pexels URLs are absolute (never joinUrl them — that produced the malformed
+  // plumbinghands.com/https://images.pexels.com/... double-domain URL on all
+  // 527 pages); site-relative paths are joined to the base URL.
+  const ogImagePath = getOgImageForPath(path);
+  const ogImage = ogImagePath.startsWith("http") ? ogImagePath : joinUrl(siteConfig.baseUrl, ogImagePath);
   const useAbsolute =
     absoluteTitle || title.includes(siteConfig.brandName) || title.length + BRAND_SUFFIX.length > MAX_DISPLAY_TITLE;
   const fullTitle = useAbsolute ? title : `${title}${BRAND_SUFFIX}`;
@@ -48,7 +50,7 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
           url: ogImage,
           width: 1000,
           height: 667,
-          alt: "Plumber in a red shirt tightening a white plastic drain trap under a sink"
+          alt: "Plumbing repair work in a Texas home"
         }
       ]
     },
