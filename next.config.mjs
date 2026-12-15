@@ -27,6 +27,12 @@ const nextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   images: {
+    // Image speed (15 Dec 2026): bypass the Next /_next/image optimiser —
+    // its first-hit processing (0.8-1.1s) left card images blank/slow.
+    // Custom loader serves Pexels direct from its CDN at the exact width
+    // the browser picks from srcSet; local files serve as-is (hero 87KB).
+    loader: 'custom',
+    loaderFile: './src/lib/imageLoader.ts',
     // AVIF disabled because the w=1920 hero and w=1200 toilet-overflow AVIF optimiser-cache entries are poisoned — WebP body served under image/avif Content-Type — and the optimiser cache is not cleared by Cloudflare purge or redeploy; WebP verified correct at every width.
     formats: ['image/webp'],
     remotePatterns: [{ protocol: 'https', hostname: 'images.pexels.com' }],
