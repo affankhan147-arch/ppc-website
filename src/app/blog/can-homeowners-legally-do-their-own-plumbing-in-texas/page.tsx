@@ -68,7 +68,7 @@ const faqs = [
 ];
 
 export default function DiyPlumbingLegalityPage() {
-  const heroImage = getArticleImage("24-hour-emergency-plumber", 3);
+  const heroImage = getArticleImage(undefined, 159);
 
   return (
     <main className="page-shell">

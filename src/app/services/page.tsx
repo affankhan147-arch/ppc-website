@@ -130,7 +130,7 @@ export default function ServicesHubPage() {
 
       <div className="photo-frame relative mt-2 h-64 w-full overflow-hidden sm:h-80">
         <Image
-          src={getArticleImage(undefined, 3)}
+          src={getArticleImage(undefined, 148)}
           alt="24/7 emergency plumbing technician responding to a service call in Dallas-Fort Worth"
           fill
           sizes="(min-width: 1024px) 56rem, 100vw"

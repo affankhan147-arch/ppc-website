@@ -124,7 +124,7 @@ export default function SewerRepairCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 1)}
+              src={getArticleImage(undefined, 156)}
               alt={`${TITLE} - Sewer camera inspection equipment used to diagnose a DFW sewer line before repair`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

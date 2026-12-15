@@ -41,7 +41,7 @@ export default async function ProblemPage({ params }: Props) {
   if (!problem) notFound();
 
   const problemIndex = problems.findIndex((item) => item.slug === problem.slug);
-  const heroImage = getArticleImage(problem.relatedServiceSlug, problemIndex);
+  const heroImage = getArticleImage(problem.slug, problemIndex);
   const relatedService = services.find((service) => service.slug === problem.relatedServiceSlug);
   const relatedCostGuide = costGuides.find((guide) => guide.slug === problem.relatedCostGuideSlug);
   const path = `/problems/${problem.slug}`;

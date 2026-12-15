@@ -84,7 +84,7 @@ export default function SlabLeaksGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("burst-pipe-emergency", 0)}
+              src={getArticleImage(undefined, 167)}
               alt="Slab leak repair in progress inside a Dallas-Fort Worth home's foundation area"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

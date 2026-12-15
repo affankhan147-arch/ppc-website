@@ -60,7 +60,7 @@ export default function CostGuidesIndexPage() {
 
       <div className="photo-frame relative mt-2 h-64 w-full sm:h-80">
         <Image
-          src={getArticleImage(undefined, 5)}
+          src={getArticleImage(undefined, 147)}
           alt="Homeowner reviewing an emergency plumbing cost estimate in Dallas-Fort Worth"
           fill
           sizes="(min-width: 1024px) 56rem, 100vw"

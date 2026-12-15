@@ -26,7 +26,7 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
   // (1200x630 is the recommended og size; the hero file is 1600x1200, so the
   // width/height below state its real dimensions). No new asset: this is the
   // homepage hero photo already served on every visit.
-  const ogImage = joinUrl(siteConfig.baseUrl, "/images/hero/hero-emergency-plumber-repair.jpg");
+  const ogImage = joinUrl(siteConfig.baseUrl, "https://images.pexels.com/photos/9737806/pexels-photo-9737806.jpeg?auto=compress&cs=tinysrgb&w=1200");
   const useAbsolute =
     absoluteTitle || title.includes(siteConfig.brandName) || title.length + BRAND_SUFFIX.length > MAX_DISPLAY_TITLE;
   const fullTitle = useAbsolute ? title : `${title}${BRAND_SUFFIX}`;
@@ -46,8 +46,8 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
       images: [
         {
           url: ogImage,
-          width: 1600,
-          height: 1200,
+          width: 1000,
+          height: 667,
           alt: "Plumber in a red shirt tightening a white plastic drain trap under a sink"
         }
       ]

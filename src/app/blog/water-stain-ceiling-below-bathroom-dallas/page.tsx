@@ -58,7 +58,7 @@ export default function WaterStainBelowBathroomPage() {
 
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
-            src={getArticleImage("burst-pipe-emergency", 2)}
+            src={getArticleImage(undefined, 162)}
             alt="Water stain forming on a ceiling below a bathroom in a Dallas home"
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"

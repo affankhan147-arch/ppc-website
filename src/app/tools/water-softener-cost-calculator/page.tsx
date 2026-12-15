@@ -77,7 +77,7 @@ export default function WaterSoftenerCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 3)}
+              src={getArticleImage(undefined, 152)}
               alt={`${TITLE} - Water heater inspection in a DFW home with hard water scale buildup`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

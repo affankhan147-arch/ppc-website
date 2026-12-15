@@ -77,7 +77,7 @@ export default function WaterHeaterAgeLookupPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage("water-heater-emergency", 0)}
+              src={getArticleImage(undefined, 172)}
               alt={`${TITLE} - Water heater rating plate showing the model and serial number used to determine its age`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

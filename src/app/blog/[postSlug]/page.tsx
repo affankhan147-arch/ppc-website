@@ -44,7 +44,7 @@ export default async function BlogPostPage({ params }: Props) {
   // intercept every live blog post.
   if (!post) permanentRedirect("/blog");
   const postIndex = blogPosts.findIndex((item) => item.slug === post.slug);
-  const heroImage = getArticleImage(post.relatedServiceSlug, postIndex);
+  const heroImage = getArticleImage(post.slug, postIndex);
   const relatedService = services.find((service) => service.slug === post.relatedServiceSlug);
   const relatedPosts = blogPosts
     .filter((item) => item.slug !== post.slug && item.category === post.category && !retiredBlogSlugs.has(item.slug))

@@ -65,7 +65,7 @@ export default function CostGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("24-hour-emergency-plumber", 0)}
+              src={getArticleImage(undefined, 164)}
               alt="Emergency plumber arriving at a Dallas-Fort Worth home to give a homeowner a cost estimate"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

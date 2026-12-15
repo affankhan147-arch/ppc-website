@@ -75,7 +75,7 @@ export default function LeakCostCalculatorPage() {
             <CallButton location="tool-dfw-leak-cost-calculator-top" />
           </div>
 
-          <WidgetHero alt={`${TITLE} - plumber checking under a sink for a hidden water leak`} serviceSlug="sink-and-shower-drain-backup" />
+          <WidgetHero seed={176} alt={`${TITLE} - plumber checking under a sink for a hidden water leak`} />
 
           <LeakCostCalculator />
           <ToolServiceCta

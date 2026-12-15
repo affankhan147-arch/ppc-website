@@ -48,7 +48,7 @@ export default function SewerRootGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("main-sewer-line-clog", 0)}
+              src={getArticleImage(undefined, 166)}
               alt="Sewer camera inspection revealing root intrusion in a DFW sewer line"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

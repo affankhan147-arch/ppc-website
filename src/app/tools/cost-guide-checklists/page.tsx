@@ -70,7 +70,7 @@ export default function CostGuideChecklistsPage() {
             </p>
           </div>
 
-          <WidgetHero alt="Free DFW cost guide checklist badges listing the questions to ask before approving plumbing work" serviceSlug="24-hour-emergency-plumber" seed={2} />
+          <WidgetHero alt="Free DFW cost guide checklist badges listing the questions to ask before approving plumbing work" seed={174} />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-4">Pick a cost checklist badge, copy the code</h2>

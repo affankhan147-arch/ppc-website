@@ -75,7 +75,7 @@ export default async function CostGuidePage({ params }: Props) {
         </div>
         <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
           <Image
-            src={getArticleImage(guide.relatedServiceSlug, costGuides.findIndex((item) => item.slug === guide.slug))}
+            src={getArticleImage(guide.slug, 0)}
             alt={`${guide.title} - Dallas-Fort Worth plumbing cost reference photo`}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"

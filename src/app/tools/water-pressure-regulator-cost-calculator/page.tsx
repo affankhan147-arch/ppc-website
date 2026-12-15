@@ -73,7 +73,7 @@ export default function PressureRegulatorCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 4)}
+              src={getArticleImage(undefined, 157)}
               alt={`${TITLE} - Plumber inspecting a water pressure regulator valve on a home's main water line in Dallas-Fort Worth`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"
