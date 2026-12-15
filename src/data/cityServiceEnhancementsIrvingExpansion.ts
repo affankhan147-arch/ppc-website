@@ -102,49 +102,6 @@ export const irvingExpansionCityServiceEnhancements: Record<string, PageEnhancem
       { label: "24-hour emergency plumber in Irving", href: "/cities/irving/24-hour-emergency-plumber" }
     ]
   },
-  "irving/toilet-overflow-emergency": {
-    decisionTitle: "Irving toilet overflow decision guide",
-    decisionIntro:
-      "Newer multi-family and townhome buildings near the DFW Airport corridor often share vertical stacks, so a toilet overflow can affect a neighboring unit, while older Las Colinas-area homes are single-family with independent waste lines.",
-    decisionItems: [
-      "Say whether you're in an older Las Colinas-area single-family home or a newer multi-family/townhome unit with shared stacks.",
-      "Describe whether the toilet is overflowing from a simple clog or backing up alongside other fixtures.",
-      "In shared-stack construction, note whether a neighboring unit may also be affected.",
-      "Mention if water has reached flooring outside the bathroom or a shared wall, which changes response urgency."
-    ],
-    providerTitle: "What an Irving toilet overflow provider may check",
-    providerItems: [
-      "Whether the blockage is isolated to the toilet's trap or extends into a shared stack in multi-family construction.",
-      "Independent waste line condition in older Las Colinas-area single-family homes.",
-      "Water damage risk to a neighboring unit or shared wall in denser construction.",
-      "Whether property management needs to be notified for a shared-stack issue."
-    ],
-    safetyTitle: "When an Irving toilet overflow is urgent",
-    safetyItems: [
-      "Water continuing to rise after the shutoff valve behind the toilet has been closed.",
-      "Overflow reaching a neighboring unit in shared-stack multi-family construction.",
-      "Multiple fixtures backing up at the same time as the toilet.",
-      "Wastewater rather than clean water, which raises cleanup and health urgency."
-    ],
-    preventionTitle: "Irving-specific prevention notes",
-    preventionItems: [
-      "Multi-family residents benefit from knowing whether their building has shared stacks before an overflow happens.",
-      "Older Las Colinas-area homeowners with independent waste lines benefit from periodic camera inspection.",
-      "Know the location of the toilet's shutoff valve in advance so water flow can be stopped immediately."
-    ],
-    extraFaqs: [
-      {
-        question: "Can an Irving toilet overflow affect a neighboring unit?",
-        answer:
-          "In newer multi-family and townhome buildings near the DFW Airport corridor that share vertical stacks, yes -- an overflow can affect a neighboring unit. Mentioning your building type helps the provider and property management respond appropriately."
-      }
-    ],
-    extraLinks: [
-      { label: "Irving service area", href: "/cities/irving" },
-      { label: "Toilet overflow emergency service", href: "/services/toilet-overflow-emergency" },
-      { label: "Sink and shower drain backup", href: "/services/sink-and-shower-drain-backup" }
-    ]
-  },
   "irving/burst-pipe-emergency": {
     decisionTitle: "Irving burst pipe decision guide",
     decisionIntro:
@@ -189,50 +146,6 @@ export const irvingExpansionCityServiceEnhancements: Record<string, PageEnhancem
       { label: "24-hour emergency plumber in Irving", href: "/cities/irving/24-hour-emergency-plumber" }
     ]
   },
-  "irving/sewer-backup-help": {
-    decisionTitle: "Irving sewer backup decision guide",
-    decisionIntro:
-      "A shared lateral serving several units in newer multi-family or townhome construction near the DFW Airport corridor can back up for all of them at once, while an older Las Colinas-area single-family home has an independent lateral that fails on its own.",
-    decisionItems: [
-      "Say whether your property is an older Las Colinas-area single-family home or shares a lateral with other units.",
-      "For shared-lateral properties, ask neighbors or property management if others are experiencing similar backups.",
-      "Describe whether the backup affects the lowest fixtures first, a common main-line symptom.",
-      "Ask whether the provider can distinguish a private lateral issue from a municipal main-line issue."
-    ],
-    providerTitle: "What an Irving sewer backup provider may check",
-    providerItems: [
-      "Independent lateral condition in older Las Colinas-area single-family homes.",
-      "Shared lateral configuration and whether multiple units are affected in newer construction.",
-      "Camera inspection of the lateral to rule out a structural break.",
-      "Whether the issue is isolated to the property or points to a broader municipal main-line problem."
-    ],
-    safetyTitle: "When an Irving sewer backup is urgent",
-    safetyItems: [
-      "Sewage backing up into the lowest fixtures or floor drains.",
-      "A shared-lateral backup affecting more than one unit in multi-family construction.",
-      "Standing wastewater in a yard, garage, or living space.",
-      "A backup that recurs shortly after a previous clearing, pointing to a structural issue."
-    ],
-    preventionTitle: "Irving-specific prevention notes",
-    preventionItems: [
-      "Older Las Colinas-area homes benefit from periodic lateral inspection even without an active backup.",
-      "Shared-lateral property owners benefit from knowing their HOA's emergency plumbing coordination process in advance.",
-      "Note whether neighbors have reported similar issues, which helps distinguish a private-line from a municipal-line problem."
-    ],
-    extraFaqs: [
-      {
-        question: "Why might several Irving units back up at the same time?",
-        answer:
-          "Newer multi-family and townhome construction near the DFW Airport corridor often shares a lateral across several units, so a backup in one can point to a shared-line issue affecting others -- unlike an older, independent Las Colinas-area single-family home."
-      }
-    ],
-    extraLinks: [
-      { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
-      { label: "Irving service area", href: "/cities/irving" },
-      { label: "Sewer backup help service", href: "/services/sewer-backup-help" },
-      { label: "Main sewer line clog in Irving", href: "/cities/irving/main-sewer-line-clog" }
-    ]
-  },
   "irving/commercial-emergency-plumbing": {
     decisionTitle: "Irving commercial emergency plumbing decision guide",
     decisionIntro:
@@ -274,49 +187,6 @@ export const irvingExpansionCityServiceEnhancements: Record<string, PageEnhancem
       { label: "Irving service area", href: "/cities/irving" },
       { label: "Commercial emergency plumbing service", href: "/services/commercial-emergency-plumbing" },
       { label: "Same-day plumber connection in Irving", href: "/cities/irving/same-day-plumber-connection" }
-    ]
-  },
-  "irving/same-day-plumber-connection": {
-    decisionTitle: "Irving same-day plumber decision guide",
-    decisionIntro:
-      "Irving's central location between Dallas and Fort Worth near DFW Airport generally supports good same-day coverage, though shared-line multi-family properties may need extra lead time to coordinate with an HOA or property manager.",
-    decisionItems: [
-      "Share your neighborhood or property type (older Las Colinas-area home versus newer multi-family/townhome) so provider proximity and access needs can be considered.",
-      "Describe why the request is time-sensitive -- a move-in date, an inspection deadline, or a non-emergency issue you'd still like resolved today.",
-      "For multi-family or townhome properties, confirm whether property management needs to authorize access in advance.",
-      "Mention if this is a follow-up to a previous repair, since context can help the provider prepare before arriving."
-    ],
-    providerTitle: "What helps an Irving same-day request move faster",
-    providerItems: [
-      "Neighborhood or property-type information so the request can be matched to a provider realistically able to reach you today.",
-      "A clear description of the issue and any time constraints, such as a closing date or move timeline.",
-      "Confirmation that HOA or property management access requirements, if any, are already handled.",
-      "Confirmation that someone will be available at the property during the arranged window."
-    ],
-    safetyTitle: "When a same-day request should be treated as more urgent",
-    safetyItems: [
-      "The issue is worsening while waiting for a scheduled appointment.",
-      "A property sale, lease, or move-in deadline depends on same-day resolution.",
-      "Multiple fixtures or a whole section of the property is currently unusable.",
-      "The issue was flagged during an inspection and needs resolution before a closing date."
-    ],
-    preventionTitle: "Irving-specific scheduling notes",
-    preventionItems: [
-      "Irving's central DFW-area location generally supports consistent same-day coverage.",
-      "Multi-family or townhome requests may need extra lead time if HOA or property management authorization is required first.",
-      "Confirm pricing and arrival windows directly with the matched provider once availability is known."
-    ],
-    extraFaqs: [
-      {
-        question: "Does living in an Irving HOA community affect same-day plumbing service?",
-        answer:
-          "It can add a step. If your property requires HOA or property management authorization for a provider to access shared areas or lines, handling that in advance helps keep a same-day request on schedule."
-      }
-    ],
-    extraLinks: [
-      { label: "Irving service area", href: "/cities/irving" },
-      { label: "Same-day plumber connection service", href: "/services/same-day-plumber-connection" },
-      { label: "Commercial emergency plumbing in Irving", href: "/cities/irving/commercial-emergency-plumbing" }
     ]
   },
   "irving/sink-and-shower-drain-backup": {

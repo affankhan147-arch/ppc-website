@@ -379,59 +379,6 @@ export const houstonH1H7CityServiceEnhancements: Record<string, PageEnhancement>
     ],
   },
 
-  "houston/24-hour-emergency-plumber": {
-    decisionTitle: "When to call a 24-hour emergency plumber in Houston",
-    decisionIntro:
-      "Houston's plumbing emergencies follow the city's geography more than its calendar. The ground is expansive Gulf Coast clay, gumbo soil that swells when it rains and shrinks when it dries, and that movement works on foundations and on the slab-based supply and drain lines beneath them all year, so a leak or a sewer backup here is often a soil problem before it is a pipe problem. The city is also flat, and its sewers can overload during the heavy downpours and hurricane-season storms the Gulf Coast is known for. Housing splits the picture further: older inner-loop homes in The Heights, Montrose, and Oak Forest still run original cast-iron drains and clay sewer laterals that corrode and catch roots, while newer homes in Katy, Cypress, Sugar Land, and The Woodlands area, built from the 1990s onward, run PEX plumbing on slab-on-grade construction and more often see construction debris or a single fixture fault. The first decision on any Houston call is the same one the city itself draws: water coming up in the street or at the city's meter is a City of Houston repair, reported through 311, which takes water leak reports 24 hours a day; water inside the home or in the yard line between the meter and the house is a plumber's job.",
-    decisionItems: [
-      "Water coming up in the street or at the city's meter is a City of Houston repair -- report it through 311, which takes water leak reports 24 hours a day.",
-      "Water inside the home or in the yard line between the meter and the house is a plumber's job: close the main shutoff valve first, then call.",
-      "Several drains backing up at once, often after heavy rain, points to the main line or an overloaded sewer -- say how many fixtures are affected.",
-      "Mention foundation movement or repair history: Houston clay soil means it changes what the plumber checks first.",
-    ],
-    providerTitle: "What a Houston emergency plumber may check",
-    providerItems: [
-      "Whether the home sits on a slab or pier-and-beam foundation, since access and the likely failure point differ.",
-      "Foundation movement history and its relationship to a suspected slab leak.",
-      "Whether the problem is one fixture or the main line, and whether it started during heavy rain.",
-      "Cleanout access, so a blocked main line can be reached quickly.",
-    ],
-    safetyTitle: "Immediate safety steps in Houston before help arrives",
-    safetyItems: [
-      "Turn off the main water valve if you see flooding.",
-      "Avoid using any electrical devices near standing water.",
-      "Open windows if you smell gas or sewer fumes.",
-      "Never use chemical drain cleaners -- they can corrode older cast-iron pipes and damage newer fittings alike.",
-    ],
-    preventionTitle: "Preventing plumbing emergencies in Houston",
-    preventionItems: [
-      "Schedule annual sewer line inspections to catch issues early.",
-      "Insulate exposed pipes in attics and garages before a freeze, and test the main shutoff valve once a year so it turns when you need it.",
-      "If your street is low-lying, ask a plumber whether a backwater valve suits your sewer line.",
-    ],
-    extraFaqs: [
-      {
-        question: "Is there a 24 hour plumber in Houston for a leak tonight?",
-        answer:
-          "Yes. Calls from Houston are routed to providers who take night and weekend work. Shut off your main water valve first, then call with your address and what is leaking. If the water is coming up in the street or at the city's meter, report it to 311 instead -- that is a City of Houston repair, and 311 takes water leak reports 24 hours a day.",
-      },
-      {
-        question: "Who do I call first for a water emergency in Houston -- 311 or a plumber?",
-        answer:
-          "It depends on which side of the meter the water is on. Water bubbling up in the street, a sidewalk, or the meter box is the city's side: call the City of Houston through 311. A leak inside the house, under the slab, or in the yard line between the meter and the house is yours: close the main shutoff valve and call a plumber.",
-      },
-      {
-        question: "Why do Houston plumbing emergencies so often happen after heavy rain?",
-        answer:
-          "Houston is flat, its soil is expansive clay that shifts with moisture, and its sewers can overload during the heavy downpours the Gulf Coast is known for. A storm can push a partly blocked main line over the edge, back water up through the lowest drains, and expose a joint that clay-soil movement had already separated. That is why the first question on a Houston call is often whether the problem started in the rain.",
-      },
-    ],
-    extraLinks: [
-      { label: "Emergency drain cleaning in Houston", href: "/cities/houston/emergency-drain-cleaning" },
-      { label: "Sewer backup help in Houston", href: "/cities/houston/sewer-backup-help" },
-      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
-    ],
-  },
 
   "houston/emergency-drain-cleaning": {
     decisionTitle: "Emergency drain cleaning in Houston: when to call",

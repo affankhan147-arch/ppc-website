@@ -100,49 +100,6 @@ export const garlandExpansionCityServiceEnhancements: Record<string, PageEnhance
       { label: "24-hour emergency plumber in Garland", href: "/cities/garland/24-hour-emergency-plumber" }
     ]
   },
-  "garland/toilet-overflow-emergency": {
-    decisionTitle: "Garland toilet overflow decision guide",
-    decisionIntro:
-      "Garland's older central homes are more likely to still have original clay or cast-iron waste lines prone to buildup, while newer construction near Lake Ray Hubbard typically runs modern PVC less prone to that kind of blockage.",
-    decisionItems: [
-      "Note your home's approximate age and section of Garland, since waste line material differs significantly.",
-      "Describe whether the toilet is overflowing from a simple clog or backing up alongside other fixtures.",
-      "Mention if water has reached flooring outside the bathroom, which changes response urgency.",
-      "Ask whether a camera inspection is appropriate for a recurring overflow in an older home."
-    ],
-    providerTitle: "What a Garland toilet overflow provider may check",
-    providerItems: [
-      "Whether the blockage is isolated to the toilet's trap or extends into a shared branch or lateral line.",
-      "Original clay or cast-iron waste line condition in older central Garland homes.",
-      "Newer PVC waste line condition in Lake Ray Hubbard-area construction.",
-      "Water damage to flooring, particularly relevant in slab-foundation homes typical of the era."
-    ],
-    safetyTitle: "When a Garland toilet overflow is urgent",
-    safetyItems: [
-      "Water continuing to rise after the shutoff valve behind the toilet has been closed.",
-      "Overflow reaching flooring outside the bathroom.",
-      "Multiple fixtures backing up at the same time as the toilet.",
-      "Wastewater rather than clean water, which raises cleanup and health urgency."
-    ],
-    preventionTitle: "Garland-specific prevention notes",
-    preventionItems: [
-      "Older central Garland homes with original clay or cast-iron waste lines benefit from periodic camera inspection.",
-      "Know the location of the toilet's shutoff valve in advance so water flow can be stopped immediately.",
-      "Note the home's build era when requesting service so the right equipment is dispatched."
-    ],
-    extraFaqs: [
-      {
-        question: "Why do older Garland homes see more toilet overflow issues?",
-        answer:
-          "Original clay or cast-iron waste lines common in Garland's 1960s-80s housing stock are more prone to buildup that shows up first as a toilet backup, unlike the modern PVC waste lines typical of newer Lake Ray Hubbard-area construction."
-      }
-    ],
-    extraLinks: [
-      { label: "Garland service area", href: "/cities/garland" },
-      { label: "Toilet overflow emergency service", href: "/services/toilet-overflow-emergency" },
-      { label: "Sink and shower drain backup", href: "/services/sink-and-shower-drain-backup" }
-    ]
-  },
   "garland/burst-pipe-emergency": {
     decisionTitle: "Garland burst pipe decision guide",
     decisionIntro:
@@ -270,49 +227,6 @@ export const garlandExpansionCityServiceEnhancements: Record<string, PageEnhance
       { label: "Garland service area", href: "/cities/garland" },
       { label: "Commercial emergency plumbing service", href: "/services/commercial-emergency-plumbing" },
       { label: "Same-day plumber connection in Garland", href: "/cities/garland/same-day-plumber-connection" }
-    ]
-  },
-  "garland/same-day-plumber-connection": {
-    decisionTitle: "Garland same-day plumber decision guide",
-    decisionIntro:
-      "Garland's mix of established central neighborhoods and newer Lake Ray Hubbard-area development generally supports consistent same-day coverage across northeast Dallas County.",
-    decisionItems: [
-      "Share your neighborhood or nearby cross streets so provider proximity within Garland can be considered.",
-      "Describe why the request is time-sensitive -- a move-in date, an inspection deadline, or a non-emergency issue you'd still like resolved today.",
-      "Note whether your home is older central Garland construction or newer Lake Ray Hubbard-area construction.",
-      "Mention if this is a follow-up to a previous repair, since context can help the provider prepare before arriving."
-    ],
-    providerTitle: "What helps a Garland same-day request move faster",
-    providerItems: [
-      "Neighborhood or cross-street information so the request can be matched to a provider realistically able to reach you today.",
-      "A clear description of the issue and any time constraints, such as a closing date or move timeline.",
-      "Whether the request is an inspection, a repair, or an installation, since these often need different scheduling windows.",
-      "Confirmation that someone will be available at the property during the arranged window."
-    ],
-    safetyTitle: "When a same-day request should be treated as more urgent",
-    safetyItems: [
-      "The issue is worsening while waiting for a scheduled appointment.",
-      "A property sale, lease, or move-in deadline depends on same-day resolution.",
-      "Multiple fixtures or a whole section of the home is currently unusable.",
-      "The issue was flagged during an inspection and needs resolution before a closing date."
-    ],
-    preventionTitle: "Garland-specific scheduling notes",
-    preventionItems: [
-      "Garland's mix of established and newer neighborhoods generally supports consistent same-day coverage citywide.",
-      "Sharing flexible timing when possible increases the chance of same-day availability.",
-      "Confirm pricing and arrival windows directly with the matched provider once availability is known."
-    ],
-    extraFaqs: [
-      {
-        question: "Does it matter which part of Garland I'm in for same-day service?",
-        answer:
-          "Generally not much -- Garland's mix of established central neighborhoods and newer Lake Ray Hubbard-area development supports fairly consistent same-day coverage. Sharing your neighborhood still helps match the closest available provider."
-      }
-    ],
-    extraLinks: [
-      { label: "Garland service area", href: "/cities/garland" },
-      { label: "Same-day plumber connection service", href: "/services/same-day-plumber-connection" },
-      { label: "Commercial emergency plumbing in Garland", href: "/cities/garland/commercial-emergency-plumbing" }
     ]
   },
   "garland/sink-and-shower-drain-backup": {

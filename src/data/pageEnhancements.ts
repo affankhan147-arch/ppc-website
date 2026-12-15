@@ -4884,39 +4884,6 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       { label: "Emergency plumbing help in Arlington", href: "/cities/arlington" }
     ]
   },
-  "burst-pipe-in-dallas-what-to-shut-off-first": {
-    checklistTitle: "What to shut off first when a pipe bursts",
-    checklistIntro:
-      "The order of steps matters during a burst pipe -- stopping the water source comes before anything else, and a few follow-up steps can limit how much damage happens before help arrives.",
-    checklistItems: [
-      "Shut off the main water valve first, not just the valve nearest the burst. A burst pipe can be fed from more than one direction depending on where it is in the system.",
-      "If the burst is near an electrical outlet, panel, or fixture, turn off power to that area at the breaker if it is safe to reach -- do not touch a wet outlet or switch directly.",
-      "Open a low faucet in the house after shutting off the main valve to relieve remaining pressure in the lines and slow any continued dripping from the burst point.",
-      "Move furniture, electronics, and belongings away from the spreading water as quickly as you safely can.",
-      "If the burst is inside a wall or ceiling, resist the urge to cut into it yourself -- note the approximate location and let the technician assess it.",
-      "Take photos of the damage and the shutoff valve position before cleanup begins, since this documentation can matter for an insurance claim."
-    ],
-    proofTitle: "What to confirm when requesting burst pipe help",
-    proofItems: [
-      "Confirm the main valve is fully closed and mention this when requesting help, since it changes what the technician expects on arrival.",
-      "Ask about dispatch and diagnostic fees before approving work, especially for an after-hours burst pipe call.",
-      "Ask whether the visit covers the pipe repair itself, water extraction, or both, since these are often separate scopes.",
-      "If water reached drywall, flooring, or cabinetry, ask whether the provider coordinates with restoration services or whether that is a separate call."
-    ],
-    extraFaqs: [
-      {
-        question: "Why shut off the main valve instead of just the nearest one?",
-        answer:
-          "A nearby shutoff may only control part of the system. The main valve stops all incoming water, which is the safest first step until the exact source of the burst is confirmed."
-      }
-    ],
-    extraLinks: [
-      { label: "Burst pipe emergency service", href: "/services/burst-pipe-emergency" },
-      { label: "Burst pipe first steps", href: "/problems/burst-pipe-first-steps" },
-      { label: "Burst pipe emergency cost guide", href: "/cost-guides/burst-pipe-emergency-cost-guide" },
-      { label: "Plumber or water-restoration company first?", href: "/blog/plumber-or-water-restoration-company-first" }
-    ]
-  },
   "drain-smell-in-bathroom-sewer-gas-or-simple-clog": {
     checklistTitle: "Is that bathroom drain smell sewer gas or just a clog?",
     checklistIntro:
@@ -6213,48 +6180,6 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       { label: "Water heater leaking in Dallas: emergency signs", href: "/blog/water-heater-leaking-in-dallas-emergency-signs-to-watch" },
       { label: "Water heater emergency cost guide", href: "/cost-guides/water-heater-emergency-cost-guide" },
       { label: "DFW water heater lifespan guide", href: "/guides/dfw-water-heater-lifespan" }
-    ]
-  },
-  "dfw-water-hardness-by-city-what-it-does-to-your-water-heater": {
-    checklistTitle: "What DFW's water hardness numbers mean for your water heater",
-    checklistIntro:
-      "Hardness is measured in grains per gallon (GPG) of dissolved calcium and magnesium, and every DFW-area city in this dataset falls in the \"Hard\" to \"Very Hard\" range -- the practical difference is how fast scale accumulates inside a tank, not whether it happens at all.",
-    checklistItems: [
-      "Forney, Rockwall, Frisco, and McKinney test in the 10-17 grains-per-gallon range -- classified \"Very Hard\" -- based on municipal water utility reports and regional water-treatment provider field testing.",
-      "Plano and Allen run slightly lower at 9-13 GPG (\"Hard to Very Hard\"), while Dallas (7-11 GPG) and Fort Worth (7-10 GPG) sit at the lower end of the DFW range but are still classified \"Hard\" by the same municipal-report data.",
-      "Inside a tank water heater, dissolved minerals precipitate out as the water is heated, settling as sediment on the tank floor and scaling onto the heating element or burner area -- the higher the GPG, the faster this layer builds.",
-      "A thickening sediment and scale layer insulates the water from the heat source, which is the mechanical reason harder-water homes tend to notice popping or rumbling water heater sounds sooner, and can mean the unit works harder to reach the same temperature.",
-      "Tankless water heaters are affected differently -- scale accumulates inside the narrow heat-exchanger passages rather than as loose sediment, which is why manufacturers in hard-water regions generally recommend more frequent descaling flushes than in soft-water areas.",
-      "A whole-house water softener reduces scale formation going forward but does not remove buildup that has already accumulated inside an existing tank -- it is a prevention measure for future scale, not a fix for a tank that already has years of sediment in it."
-    ],
-    proofTitle: "What to check or ask based on your city's hardness range",
-    proofItems: [
-      "Find your city's exact range using the free DFW water hardness widget, then mention that GPG range when describing symptoms to a plumber -- it changes what is likely versus what needs an actual inspection.",
-      "If you are in the 10+ GPG range (Forney, Rockwall, Frisco, McKinney) and have not had a tank water heater flushed or serviced in the last year, ask whether a sediment flush is due -- manufacturers generally recommend more frequent flushing in this hardness range than the standard annual interval.",
-      "Popping, rumbling, or a water heater that seems to take longer to reach temperature than it used to are consistent with sediment buildup, but confirm with a technician rather than assuming -- the same symptoms can have other causes.",
-      "If considering a softener specifically to protect a water heater's lifespan, ask an installer how it is sized for your household's actual water use, not just your city's average hardness number."
-    ],
-    extraFaqs: [
-      {
-        question: "Does harder water mean I need a water softener?",
-        answer:
-          "Not automatically. A softener is one option to reduce future scale buildup, but it is a household decision based on symptoms (fixture spotting, scale buildup, appliance wear) and water use, not something every home in a \"Hard\" or \"Very Hard\" city needs. If you are weighing it, our water softener cost and sizing calculator gives a grain-capacity estimate and real installed cost range for your city and household size. Ask a plumber whether your specific symptoms point to a softener or to a more immediate issue like an overdue tank flush."
-      },
-      {
-        question: "Can I check my own city's water hardness number?",
-        answer:
-          "Yes. Use the free DFW water hardness widget for a quick city-by-city range, or check your city's or regional water utility's annual water quality report, which typically publishes hardness figures directly."
-      }
-    ],
-    extraLinks: [
-      { label: "Water softener cost & sizing calculator", href: "/tools/water-softener-cost-calculator" },
-      { label: "Free DFW water hardness widget", href: "/tools/water-hardness-widget" },
-      { label: "Water heater emergency service", href: "/services/water-heater-emergency" },
-      { label: "DFW water heater lifespan guide", href: "/guides/dfw-water-heater-lifespan" },
-      { label: "Water heater anode rod: signs it needs replacing", href: "/blog/water-heater-anode-rod-signs-it-needs-replacing-dallas" },
-      { label: "Dallas hard water and drain problems", href: "/blog/dallas-hard-water-and-drain-problems-homeowners-should-know" },
-      { label: "DFW plumbing data report", href: "/guides/dfw-plumbing-data" },
-      { label: "DFW lead service line inventory by city", href: "/blog/dfw-lead-service-line-inventory-by-city" }
     ]
   },
   "dfw-lead-service-line-inventory-by-city": {

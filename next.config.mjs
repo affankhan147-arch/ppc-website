@@ -24,6 +24,7 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  experimental: { optimizePackageImports: ['lucide-react'] },
   poweredByHeader: false,
   trailingSlash: false,
   images: {

@@ -27,119 +27,6 @@ import type { PageEnhancement } from "./pageEnhancements";
 // knowledge about Houston's soil, climate, and housing stock.
 
 export const houstonExpansionCityServiceEnhancements: Record<string, PageEnhancement> = {
-  "houston/main-sewer-line-clog": {
-    decisionTitle: "Main Sewer Line Clogs in Houston",
-    decisionIntro:
-      "A main sewer line clog in Houston can stem from foundation movement in the region's expansive clay soil pulling on underground lines, from root intrusion into older clay laterals common in inner-loop neighborhoods, or from construction debris in newer suburban PVC mains.",
-    decisionItems: [
-      "Mention any known history of foundation movement or repair on your property",
-      "Older inner-loop homes should consider root intrusion from nearby mature trees",
-      "Newer suburban homes with a recent backup should consider construction debris",
-      "A camera inspection confirms the exact cause before any digging is proposed",
-    ],
-    providerTitle: "What a Houston Plumber Checks First",
-    providerItems: [
-      "Camera inspection of the main line for offset joints from soil movement",
-      "Root intrusion in older clay laterals near mature trees",
-      "Construction debris in newer suburban PVC mains",
-      "Cleanout access appropriate to the property's era",
-    ],
-    safetyTitle: "Sewage Backup Safety",
-    safetyItems: [
-      "Stop using water in the home until the line is cleared",
-      "Avoid contact with backed-up wastewater",
-      "Ventilate the area if sewer gas odor is present",
-    ],
-    extraLinks: [
-      { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-      { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
-    ],
-  },
-  "houston/water-heater-emergency": {
-    decisionTitle: "Water Heater Emergencies in Houston",
-    decisionIntro:
-      "Houston's humid climate and high water table can accelerate corrosion in older tank-style water heaters, and hurricane-season power outages add another layer of urgency, while newer suburban homes more commonly run tankless units that fail differently.",
-    decisionItems: [
-      "Older tank units in humid conditions are more prone to corrosion and sediment buildup",
-      "Power outages during storm season can affect both tank and tankless recovery time",
-      "Newer suburban homes with tankless units should check for error codes first",
-      "Mention your unit type and approximate age when requesting service",
-    ],
-    providerTitle: "What a Houston Plumber Checks First",
-    providerItems: [
-      "Tank corrosion and sediment buildup in humid, high-water-table conditions",
-      "Tankless error codes and scale buildup in newer installs",
-      "Power or gas supply status during storm-related outages",
-      "Venting and ignition condition appropriate to the unit type",
-    ],
-    safetyTitle: "Water Heater Safety",
-    safetyItems: [
-      "Shut off gas or electric supply if you smell gas or see sparking",
-      "Don't attempt to relight a tankless unit's ignition system yourself",
-      "Watch for scalding water from a malfunctioning thermostat",
-    ],
-    extraLinks: [
-      { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-      { label: "Water heater emergency service", href: "/services/water-heater-emergency" },
-    ],
-  },
-  "houston/toilet-overflow-emergency": {
-    decisionTitle: "Toilet Overflow Emergencies in Houston",
-    decisionIntro:
-      "During Houston's heavy rain events, an overloaded municipal sewer system can occasionally cause backpressure that shows up as a toilet overflowing on its own, which is a different situation from an isolated clog and calls for different handling.",
-    decisionItems: [
-      "Note whether the overflow happened during or shortly after heavy rainfall",
-      "An overflow with no clog present may indicate municipal system backpressure rather than a home plumbing issue",
-      "Older homes with original supply lines should check shutoff valve condition",
-      "Multiple fixtures overflowing at once points to a broader line issue, not just the toilet",
-    ],
-    providerTitle: "What a Houston Plumber Checks First",
-    providerItems: [
-      "Whether the overflow coincides with heavy rainfall and municipal system load",
-      "Backflow prevention device condition where installed",
-      "Shutoff valve condition on older supply lines",
-      "Whether the issue is isolated to the fixture or a broader line problem",
-    ],
-    safetyTitle: "Overflow Safety",
-    safetyItems: [
-      "Shut off the toilet's supply valve immediately to stop the overflow",
-      "Avoid flushing again until the cause is identified",
-      "Clean up standing water promptly to prevent flooring damage",
-    ],
-    extraLinks: [
-      { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-      { label: "Emergency drain cleaning in Houston", href: "/cities/houston/emergency-drain-cleaning" },
-    ],
-  },
-  "houston/burst-pipe-emergency": {
-    decisionTitle: "Burst Pipe Emergencies in Houston",
-    decisionIntro:
-      "Burst pipes in Houston most often trace back to two very different causes: ongoing stress on slab plumbing from the region's expansive clay soil shifting with moisture, or rare but serious winter freeze events like February 2021's Winter Storm Uri, which caused widespread burst-pipe damage across the Houston area.",
-    decisionItems: [
-      "A slab leak from soil movement often shows as unexplained hot spots on flooring or a rising water bill before any visible burst",
-      "A sudden burst during or after a hard freeze points to frozen-pipe rupture rather than gradual slab stress",
-      "Older homes with original piping are more vulnerable to both causes than newer PEX systems",
-      "Document any prior foundation repair history when requesting service",
-    ],
-    providerTitle: "What a Houston Plumber Checks First",
-    providerItems: [
-      "Slab movement history and its relationship to a suspected slab leak",
-      "Freeze-related rupture points after a hard freeze event",
-      "Pipe material and age relative to the home's construction era",
-      "Water shutoff and immediate damage mitigation",
-    ],
-    safetyTitle: "Burst Pipe Safety",
-    safetyItems: [
-      "Shut off the main water supply immediately",
-      "Turn off electricity to any affected areas near standing water",
-      "Document damage with photos before cleanup for insurance claims",
-    ],
-    extraLinks: [
-      { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-      { label: "Burst pipe emergency service", href: "/services/burst-pipe-emergency" },
-      { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
-    ],
-  },
   "houston/sewer-backup-help": {
     decisionTitle: "Sewer Backup Help for Houston Homeowners",
     decisionIntro:
@@ -186,30 +73,6 @@ export const houstonExpansionCityServiceEnhancements: Record<string, PageEnhance
       { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
     ],
   },
-  "houston/commercial-emergency-plumbing": {
-    decisionTitle: "Commercial Emergency Plumbing in Houston",
-    decisionIntro:
-      "Houston's mix of older downtown and inner-loop commercial buildings on original cast-iron and clay infrastructure alongside rapidly developed suburban retail and office corridors means commercial plumbing emergencies here range from aging-pipe failures to fixture wear from high daily traffic in newer construction.",
-    decisionItems: [
-      "Older inner-loop commercial buildings should have aging supply and drain lines assessed periodically",
-      "Newer suburban commercial buildouts may have warranty coverage worth checking before paying for repairs",
-      "Heavy rain events can add urgency for businesses in flood-prone areas",
-      "Multi-tenant buildings may need property management coordination before access",
-    ],
-    providerTitle: "What a Houston Commercial Plumber Checks First",
-    providerItems: [
-      "Aging supply and drain line condition in older commercial buildings",
-      "Contractor warranty status for newer commercial buildouts",
-      "Fixture-level wear from high daily customer or employee traffic",
-      "Backflow prevention and code compliance appropriate to the building's age",
-    ],
-    safetyTitle: "Commercial Plumbing Safety",
-    safetyItems: [
-      "Shut off water to the affected fixture or area to limit damage",
-      "Post appropriate signage to keep customers or employees away from hazards",
-      "Document the issue for property management or insurance records",
-    ],
-  },
   "houston/same-day-plumber-connection": {
     decisionTitle: "Same-Day Plumber Connection for Houston Homeowners",
     decisionIntro:
@@ -254,34 +117,6 @@ export const houstonExpansionCityServiceEnhancements: Record<string, PageEnhance
     extraLinks: [
       { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
       { label: "24-hour emergency plumber service", href: "/services/24-hour-emergency-plumber" },
-    ],
-  },
-  "houston/sink-and-shower-drain-backup": {
-    decisionTitle: "Sink and Shower Drain Backups in Houston",
-    decisionIntro:
-      "In older Houston inner-loop homes, sink and shower drain backups are more likely tied to aging cast-iron fixture drains and corrosion buildup, while newer suburban homes more commonly see construction debris, grease, or fixture-level clogs typical of recent construction.",
-    decisionItems: [
-      "Older homes should consider aging fixture drain material and corrosion as a factor",
-      "Homes finished within the last few years should rule out leftover construction debris first",
-      "Grease and soap buildup are common causes in both older and newer kitchens",
-      "A slow drain that worsens over days usually means a building clog, not a sudden blockage",
-    ],
-    providerTitle: "What a Houston Plumber Checks First",
-    providerItems: [
-      "Aging fixture drain material and corrosion in older inner-loop homes",
-      "Construction debris in drains of recently built or renovated homes",
-      "Grease and soap buildup in kitchen lines regardless of neighborhood",
-      "Whether the issue is isolated to one fixture or affects multiple drains",
-    ],
-    safetyTitle: "Drain Backup Safety",
-    safetyItems: [
-      "Avoid chemical drain cleaners, which can damage older cast-iron pipes and newer PVC/PEX fittings alike",
-      "Stop using the affected fixture until the clog is cleared",
-      "Watch for water damage under sinks or around shower bases",
-    ],
-    extraLinks: [
-      { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-      { label: "Emergency drain cleaning in Houston", href: "/cities/houston/emergency-drain-cleaning" },
     ],
   },
 };
