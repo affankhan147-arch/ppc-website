@@ -21,6 +21,26 @@ const securityHeaders = [
     key: 'Permissions-Policy',
     value: 'camera=(), microphone=(), geolocation=()'
   },
+  {
+    // CSP (15 Dec 2026): this policy previously existed only as a Cloudflare
+    // edge Transform Rule, whose img-src did not include images.pexels.com —
+    // every direct-CDN Pexels image was blocked by the browser (blank cards).
+    // Kept identical to the live edge policy, with https://images.pexels.com
+    // added to img-src. The Cloudflare rule must be updated to match (or
+    // removed) or it will overwrite this header at the edge.
+    key: 'Content-Security-Policy',
+    value: [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.googletagmanager.com",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: https://images.pexels.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net",
+      "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
+      "connect-src 'self' https://pagead2.googlesyndication.com https://www.google-analytics.com",
+      "font-src 'self'",
+      "object-src 'none'",
+      "base-uri 'self'",
+    ].join('; ')
+  },
 ];
 
 const nextConfig = {

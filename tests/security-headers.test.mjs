@@ -14,7 +14,7 @@ test("applies required browser security headers to every route", async () => {
     "x-frame-options",
     "referrer-policy",
     "permissions-policy",
-    "content-security-policy-report-only"
+    "content-security-policy"
   ]) {
     assert.ok(headers.has(name), `${name} must be configured`);
     assert.ok(headers.get(name).trim().length > 0, `${name} must not be empty`);
@@ -22,6 +22,7 @@ test("applies required browser security headers to every route", async () => {
   assert.equal(headers.get("x-content-type-options"), "nosniff");
   assert.equal(headers.get("x-frame-options"), "DENY");
   assert.match(headers.get("strict-transport-security"), /max-age=63072000/);
-  assert.match(headers.get("content-security-policy-report-only"), /default-src 'self'/);
+  assert.match(headers.get("content-security-policy"), /default-src 'self'/);
+  assert.match(headers.get("content-security-policy"), /img-src[^;]*https:\/\/images\.pexels\.com/);
   assert.match(headers.get("permissions-policy"), /camera=\(\)/);
 });
