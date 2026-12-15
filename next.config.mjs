@@ -29,6 +29,7 @@ const nextConfig = {
   images: {
     // AVIF disabled because the w=1920 hero and w=1200 toilet-overflow AVIF optimiser-cache entries are poisoned — WebP body served under image/avif Content-Type — and the optimiser cache is not cleared by Cloudflare purge or redeploy; WebP verified correct at every width.
     formats: ['image/webp'],
+    remotePatterns: [{ protocol: 'https', hostname: 'images.pexels.com' }],
     // PH-I-SRC: cap the default next/image src width. Next.js defaults go up
     // to 3840w, so the src fallback on every image tag was w=3840. The widest
     // source on the site is 1600px and the widest layout is a full-width hero,
