@@ -70,7 +70,24 @@ export function getPhotoAlt(imagePath: string): string {
   return "Plumbing repair work in a Texas home";
 }
 
+// Homepage service-card photos for grid indexes 0-14. Pool 111-125 are the
+// OG images of /partners, /cities, /blog, /faq, /contact, /partner-with-us,
+// /privacy, /terms, /disclosure, /about, /tools,
+// /tools/toilet-installation-cost-calculator, /problems,
+// /guides/dfw-slab-leaks and /guides/dfw-gas-line-safety, so cards using
+// them repeated another page's image. These 15 Pexels photos (verified live
+// 15 Dec 2026, unused anywhere else on the site) are card-only; OG and pool
+// assignments are unchanged.
+const cardPhotoIds: number[] = [
+  8486927, 8486928, 8486923, 8486931, 8486932, 8486934, 8486936, 8486935,
+  8486968, 8486970, 8486971, 8486972, 8486937, 8486978, 14953886,
+];
+
 export function getGridImage(index: number) {
+  if (index < cardPhotoIds.length) {
+    const id = cardPhotoIds[index];
+    return `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=800`;
+  }
   return uniquePhotos[111 + index];
 }
 
