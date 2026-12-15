@@ -50,7 +50,7 @@ export default function BurstPipesGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("burst-pipe-emergency", 0)}
+              src={getArticleImage(undefined, 163)}
               alt="Burst pipe emergency response in a Dallas-Fort Worth home"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

@@ -86,7 +86,7 @@ export default function ToiletInstallCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage("toilet-overflow-emergency", 1)}
+              src={getArticleImage(undefined, 171)}
               alt={`${TITLE} - Plumber installing a new toilet in a DFW bathroom`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

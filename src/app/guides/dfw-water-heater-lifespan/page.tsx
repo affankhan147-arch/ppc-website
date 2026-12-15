@@ -50,7 +50,7 @@ export default function WaterHeaterLifespanGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("water-heater-emergency", 0)}
+              src={getArticleImage(undefined, 168)}
               alt="Tank water heater installed in a Dallas-Fort Worth home, showing age-related wear"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

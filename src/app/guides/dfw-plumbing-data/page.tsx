@@ -49,7 +49,7 @@ export default function DfwPlumbingDataPage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage(undefined, 4)}
+              src={getArticleImage(undefined, 149)}
               alt="Plumbing service data and research for the Dallas-Fort Worth area"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

@@ -96,7 +96,7 @@ export default function SlabLeakRepairCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage("burst-pipe-emergency", 2)}
+              src={getArticleImage(undefined, 170)}
               alt={`${TITLE} - Plumber diagnosing a slab leak under a Dallas-Fort Worth home's foundation`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

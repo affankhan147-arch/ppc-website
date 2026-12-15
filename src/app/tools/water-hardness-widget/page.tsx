@@ -75,7 +75,7 @@ export default function WaterHardnessWidgetPage() {
             </p>
           </div>
 
-          <WidgetHero alt="Free DFW water hardness widget showing grains-per-gallon data by city" serviceSlug="water-heater-emergency" seed={3} />
+          <WidgetHero alt="Free DFW water hardness widget showing grains-per-gallon data by city" seed={175} />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-4">

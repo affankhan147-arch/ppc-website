@@ -177,8 +177,8 @@ export default async function CityPage({ params }: Props) {
         </article>
         <div className="photo-frame mt-6 h-64 w-full sm:h-80">
           <Image
-            src={getArticleImage(undefined, cities.findIndex((item) => item.slug === city.slug))}
-            alt={getPhotoAlt(getArticleImage(undefined, cities.findIndex((item) => item.slug === city.slug)))}
+            src={getArticleImage(undefined, 178 + cities.findIndex((item) => item.slug === city.slug))}
+            alt={getPhotoAlt(getArticleImage(undefined, 178 + cities.findIndex((item) => item.slug === city.slug)))}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"

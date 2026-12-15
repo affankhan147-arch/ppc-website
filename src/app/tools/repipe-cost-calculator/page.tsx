@@ -82,7 +82,7 @@ export default function RepipeCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 6)}
+              src={getArticleImage(undefined, 150)}
               alt={`${TITLE} - Homeowner discussing a whole-house repipe estimate with a DFW plumber`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

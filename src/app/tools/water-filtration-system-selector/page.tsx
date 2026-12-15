@@ -78,7 +78,7 @@ export default function WaterFiltrationSelectorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 6)}
+              src={getArticleImage(undefined, 153)}
               alt={`${TITLE} - Homeowner discussing water filtration options for a DFW home`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

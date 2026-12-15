@@ -50,7 +50,7 @@ export default function DfwHousingAgeByCityPage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage(undefined, 6)}
+              src={getArticleImage(undefined, 151)}
               alt="Homeowner reviewing an older DFW home's plumbing with a technician"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

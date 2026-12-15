@@ -101,7 +101,7 @@ export default function LicenseVerificationPage() {
       <Byline path={path} />
       <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
         <Image
-          src={getArticleImage("24-hour-emergency-plumber", 1)}
+          src={getArticleImage(undefined, 160)}
           alt="Homeowner verifying a Texas plumber's license and paperwork before a job"
           fill
           sizes="(min-width: 1024px) 56rem, 100vw"

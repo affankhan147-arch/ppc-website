@@ -18,19 +18,11 @@ import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { problems } from "@/data/problems";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getGridImage, getPhotoAlt } from "@/lib/articleImages";
+import { getGridImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, faqSchema, webPageSchema } from "@/lib/schema";
 
-const serviceImages: Record<string, string> = {
-  "24-hour-emergency-plumber": "/images/services/service-24hr-emergency-plumber.jpg",
-  "emergency-drain-cleaning": "/images/services/service-emergency-drain-cleaning.jpg",
-  "main-sewer-line-clog": "/images/services/service-main-sewer-line-clog.jpg",
-  "toilet-overflow-emergency": "/images/services/service-toilet-overflow-emergency.jpg",
-  "burst-pipe-emergency": "/images/services/service-burst-pipe-emergency.jpg",
-  "water-heater-emergency": "/images/services/service-water-heater-emergency.jpg",
-};
 
 const processImages: string[] = [
   "/images/process/process-step1-call-for-help.jpg",
@@ -194,14 +186,14 @@ export default function HomePage() {
                 featuredServices slice(0, 6) showed only 6 cards, so the claim
                 and the grid disagreed. There is no documented "featured"
                 criterion, so all are carded. */}
-            {services.map((service) => {
-              const image = serviceImages[service.slug] ?? "/images/hero/hero-emergency-plumber-repair.jpg";
+            {services.map((service, index) => {
+              const image = getGridImage(index);
               return (
               <article key={service.slug} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={image}
-                    alt={getPhotoAlt(image)}
+                    alt={`${titleCase(service.name)} in Dallas-Fort Worth`}
                     fill
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover"
@@ -341,8 +333,8 @@ export default function HomePage() {
               <Link key={guide.slug} href={`/cost-guides/${guide.slug}`} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src={getGridImage(index)}
-                    alt={getPhotoAlt(getGridImage(index))}
+                    src={getGridImage(index + 22)}
+                    alt={guide.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"
@@ -367,8 +359,8 @@ export default function HomePage() {
               <Link key={problem.slug} href={`/problems/${problem.slug}`} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src={getGridImage(index)}
-                    alt={getPhotoAlt(getGridImage(index))}
+                    src={getGridImage(index + 30)}
+                    alt={problem.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"

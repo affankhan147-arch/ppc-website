@@ -61,7 +61,7 @@ export default function WaterHeaterPoppingNoisePage() {
 
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
-            src={getArticleImage("water-heater-emergency", 5)}
+            src={getArticleImage(undefined, 161)}
             alt="Tank-style water heater in a Dallas home being checked for popping or rumbling noises"
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"

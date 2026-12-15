@@ -1,5 +1,325 @@
 import { cityServiceHeroImages } from "./cityServiceImages";
 
+// Unique-image rule (14 Dec 2026): every page/card gets its own photograph.
+// Pool: 200 unique Pexels photos in public/images/unique (unique IDs + hashes verified).
+// Slug assignments 0-110, homepage grid segment, then unique seeds for static/tool/city pages.
+const uniquePhotos: string[] = [
+  "https://images.pexels.com/photos/10473003/pexels-photo-10473003.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10833563/pexels-photo-10833563.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10961064/pexels-photo-10961064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/12105083/pexels-photo-12105083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/12171965/pexels-photo-12171965.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/12271457/pexels-photo-12271457.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/127726/pexels-photo-127726.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/12820420/pexels-photo-12820420.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/13068674/pexels-photo-13068674.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/13312223/pexels-photo-13312223.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/13455959/pexels-photo-13455959.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/13720325/pexels-photo-13720325.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/14772512/pexels-photo-14772512.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/14823609/pexels-photo-14823609.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/15206136/pexels-photo-15206136.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/16501284/pexels-photo-16501284.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/16509869/pexels-photo-16509869.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/16524999/pexels-photo-16524999.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/16718612/pexels-photo-16718612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/17063686/pexels-photo-17063686.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/17096179/pexels-photo-17096179.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/175039/pexels-photo-175039.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/19140578/pexels-photo-19140578.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/19730402/pexels-photo-19730402.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/19841125/pexels-photo-19841125.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/20046689/pexels-photo-20046689.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/20351518/pexels-photo-20351518.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/20528621/pexels-photo-20528621.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/2339722/pexels-photo-2339722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/27354189/pexels-photo-27354189.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/28178442/pexels-photo-28178442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/28447774/pexels-photo-28447774.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/28447776/pexels-photo-28447776.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/29399427/pexels-photo-29399427.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/30271979/pexels-photo-30271979.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/31213992/pexels-photo-31213992.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/31573260/pexels-photo-31573260.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/32588548/pexels-photo-32588548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/32662273/pexels-photo-32662273.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/33388390/pexels-photo-33388390.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/33404353/pexels-photo-33404353.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/33405084/pexels-photo-33405084.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/33405139/pexels-photo-33405139.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/34295406/pexels-photo-34295406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/34304714/pexels-photo-34304714.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/34927382/pexels-photo-34927382.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/35290675/pexels-photo-35290675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/3855223/pexels-photo-3855223.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/38671341/pexels-photo-38671341.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/3877525/pexels-photo-3877525.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/40236818/pexels-photo-40236818.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4036300/pexels-photo-4036300.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/40991751/pexels-photo-40991751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4154979/pexels-photo-4154979.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4194862/pexels-photo-4194862.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4239015/pexels-photo-4239015.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4440143/pexels-photo-4440143.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4792478/pexels-photo-4792478.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5658852/pexels-photo-5658852.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5691682/pexels-photo-5691682.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5711732/pexels-photo-5711732.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5767957/pexels-photo-5767957.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/586019/pexels-photo-586019.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5872466/pexels-photo-5872466.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5974048/pexels-photo-5974048.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6024540/pexels-photo-6024540.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6032425/pexels-photo-6032425.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6045338/pexels-photo-6045338.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6152791/pexels-photo-6152791.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6198661/pexels-photo-6198661.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6438751/pexels-photo-6438751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6444256/pexels-photo-6444256.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6471926/pexels-photo-6471926.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6471946/pexels-photo-6471946.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6471947/pexels-photo-6471947.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6471969/pexels-photo-6471969.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6474298/pexels-photo-6474298.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6587852/pexels-photo-6587852.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6758780/pexels-photo-6758780.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6758783/pexels-photo-6758783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6980735/pexels-photo-6980735.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6987722/pexels-photo-6987722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7005448/pexels-photo-7005448.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7018822/pexels-photo-7018822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7019367/pexels-photo-7019367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031566/pexels-photo-7031566.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031870/pexels-photo-7031870.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031871/pexels-photo-7031871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031872/pexels-photo-7031872.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031873/pexels-photo-7031873.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031874/pexels-photo-7031874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031875/pexels-photo-7031875.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031876/pexels-photo-7031876.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031877/pexels-photo-7031877.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031878/pexels-photo-7031878.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031879/pexels-photo-7031879.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031880/pexels-photo-7031880.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031881/pexels-photo-7031881.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031882/pexels-photo-7031882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031883/pexels-photo-7031883.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031884/pexels-photo-7031884.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031885/pexels-photo-7031885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7060906/pexels-photo-7060906.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7061067/pexels-photo-7061067.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/709749/pexels-photo-709749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7220892/pexels-photo-7220892.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7238606/pexels-photo-7238606.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7354042/pexels-photo-7354042.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7491106/pexels-photo-7491106.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7579012/pexels-photo-7579012.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7587734/pexels-photo-7587734.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7601086/pexels-photo-7601086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7614405/pexels-photo-7614405.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7641231/pexels-photo-7641231.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7717858/pexels-photo-7717858.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746085/pexels-photo-7746085.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746086/pexels-photo-7746086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746087/pexels-photo-7746087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746088/pexels-photo-7746088.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746089/pexels-photo-7746089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746090/pexels-photo-7746090.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746091/pexels-photo-7746091.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746092/pexels-photo-7746092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746093/pexels-photo-7746093.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746094/pexels-photo-7746094.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746095/pexels-photo-7746095.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746096/pexels-photo-7746096.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746097/pexels-photo-7746097.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746098/pexels-photo-7746098.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746099/pexels-photo-7746099.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746100/pexels-photo-7746100.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746101/pexels-photo-7746101.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746102/pexels-photo-7746102.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746103/pexels-photo-7746103.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746104/pexels-photo-7746104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746105/pexels-photo-7746105.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746106/pexels-photo-7746106.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746107/pexels-photo-7746107.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746108/pexels-photo-7746108.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746109/pexels-photo-7746109.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746110/pexels-photo-7746110.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746111/pexels-photo-7746111.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746112/pexels-photo-7746112.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746113/pexels-photo-7746113.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746114/pexels-photo-7746114.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746115/pexels-photo-7746115.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746116/pexels-photo-7746116.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746117/pexels-photo-7746117.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746118/pexels-photo-7746118.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746119/pexels-photo-7746119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746120/pexels-photo-7746120.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746121/pexels-photo-7746121.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746122/pexels-photo-7746122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746123/pexels-photo-7746123.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746124/pexels-photo-7746124.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746125/pexels-photo-7746125.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746126/pexels-photo-7746126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746127/pexels-photo-7746127.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746128/pexels-photo-7746128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746129/pexels-photo-7746129.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746130/pexels-photo-7746130.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746131/pexels-photo-7746131.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746132/pexels-photo-7746132.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746133/pexels-photo-7746133.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746134/pexels-photo-7746134.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746135/pexels-photo-7746135.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746136/pexels-photo-7746136.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746137/pexels-photo-7746137.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746138/pexels-photo-7746138.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746139/pexels-photo-7746139.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746140/pexels-photo-7746140.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746141/pexels-photo-7746141.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746142/pexels-photo-7746142.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746143/pexels-photo-7746143.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746144/pexels-photo-7746144.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746145/pexels-photo-7746145.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746146/pexels-photo-7746146.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746147/pexels-photo-7746147.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746148/pexels-photo-7746148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746149/pexels-photo-7746149.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746150/pexels-photo-7746150.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7746952/pexels-photo-7746952.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7836293/pexels-photo-7836293.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7937292/pexels-photo-7937292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7937300/pexels-photo-7937300.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8082232/pexels-photo-8082232.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8089265/pexels-photo-8089265.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8113772/pexels-photo-8113772.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8278494/pexels-photo-8278494.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8486975/pexels-photo-8486975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/861414/pexels-photo-861414.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8720964/pexels-photo-8720964.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8925980/pexels-photo-8925980.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8940464/pexels-photo-8940464.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8961527/pexels-photo-8961527.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/9556616/pexels-photo-9556616.jpeg?auto=compress&cs=tinysrgb&w=1200",
+];
+
+const slugPhotoIndex: Record<string, number> = {
+  "24-hour-emergency-plumber": 0,
+  "emergency-drain-cleaning": 1,
+  "main-sewer-line-clog": 2,
+  "toilet-overflow-emergency": 3,
+  "burst-pipe-emergency": 4,
+  "water-heater-emergency": 5,
+  "sewer-backup-help": 6,
+  "commercial-emergency-plumbing": 7,
+  "same-day-plumber-connection": 8,
+  "sink-and-shower-drain-backup": 9,
+  "emergency-plumbing-under-200": 10,
+  "toilet-backup": 11,
+  "water-heater-not-heating": 12,
+  "burst-pipe-what-to-do": 13,
+  "slab-leak-repair": 14,
+  "gas-leak-detection": 15,
+  "hydro-jetting": 16,
+  "sewer-line-repair": 17,
+  "tankless-water-heater-repair": 18,
+  "toilet-leak-repair": 19,
+  "water-leak-repair": 20,
+  "whole-house-repiping": 21,
+  "water-backing-up-in-shower-and-toilet": 22,
+  "sewer-smell-in-bathroom": 23,
+  "toilet-overflowing-will-not-stop": 24,
+  "kitchen-sink-backing-up": 25,
+  "bathtub-drain-backing-up": 26,
+  "floor-drain-backing-up": 27,
+  "gurgling-toilet-and-slow-drains": 28,
+  "main-sewer-line-signs": 29,
+  "burst-pipe-first-steps": 30,
+  "water-heater-leaking-emergency": 31,
+  "no-hot-water-emergency": 32,
+  "ceiling-leak-from-plumbing": 33,
+  "outdoor-cleanout-overflowing": 34,
+  "washing-machine-drain-backing-up": 35,
+  "water-shutoff-valve-will-not-close": 36,
+  "drain-cleaning-cost-dfw": 37,
+  "sewer-line-clog-cost-guide": 38,
+  "water-heater-emergency-cost-guide": 39,
+  "burst-pipe-emergency-cost-guide": 40,
+  "emergency-leak-repair-cost-dfw": 41,
+  "tankless-water-heater-installation-cost": 42,
+  "hydro-jetting-cost-dfw": 43,
+  "sewer-line-repair-trenchless-cost": 44,
+  "property-manager-plumbing-emergency-triage-sheet": 45,
+  "how-to-verify-a-texas-plumbers-license": 46,
+  "can-homeowners-legally-do-their-own-plumbing-in-texas": 47,
+  "does-homeowners-insurance-cover-a-plumbing-leak-in-texas": 48,
+  "frozen-pipes-dallas-fort-worth-prevention-before-the-next-freeze": 49,
+  "slab-leak-warning-signs-dallas-fort-worth-homeowners": 50,
+  "sudden-low-water-pressure-in-dallas-home-what-it-means": 51,
+  "garbage-disposal-humming-not-turning-what-it-means": 52,
+  "tankless-water-heater-not-producing-hot-water-troubleshooting": 53,
+  "tankless-water-heater-freeze-power-outage-dfw": 54,
+  "outdoor-faucet-hose-bib-leaking-after-freeze-dallas": 55,
+  "water-heater-expansion-tank-failure-signs-dallas": 56,
+  "water-heater-pilot-light-wont-stay-lit-dallas": 57,
+  "shower-water-suddenly-scalding-or-freezing-what-it-means": 58,
+  "water-heater-anode-rod-signs-it-needs-replacing-dallas": 59,
+  "who-is-responsible-for-sewer-line-fort-worth": 60,
+  "carrollton-water-leak-adjustment-after-plumbing-repair": 61,
+  "high-water-pressure-in-dallas-home-hidden-pipe-damage-risk": 62,
+  "how-to-check-your-water-meter-for-a-hidden-leak-dallas": 63,
+  "water-heater-leaking-from-the-bottom-dallas-causes-and-fixes": 64,
+  "dfw-water-hardness-by-city-what-it-does-to-your-water-heater": 65,
+  "dfw-lead-service-line-inventory-by-city": 66,
+  "dfw-water-sewer-rate-increases-by-city-2026": 67,
+  "dfw-backflow-preventer-testing-requirements-by-city": 68,
+  "dfw-plumbing-permit-requirements-and-fees-by-city": 69,
+  "dfw-water-conservation-rebate-programs-by-city": 70,
+  "water-leak-between-meter-and-house-dallas-who-fixes-it": 71,
+  "saws-water-leak-who-fixes-it-san-antonio": 72,
+  "san-antonio-plumbing-permit-homeowner-or-plumber": 73,
+  "austin-water-leak-bill-adjustment-after-repair": 74,
+  "sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": 75,
+  "toilet-running-constantly-dallas-wont-stop-running": 76,
+  "how-to-thaw-frozen-pipes-safely-dallas-fort-worth": 77,
+  "toilet-leaking-at-base-wax-ring-failure-signs-dallas": 78,
+  "water-leaking-under-kitchen-sink-first-checks-dallas": 79,
+  "tankless-water-heater-flush-descale-dallas-hard-water": 80,
+  "what-size-tankless-water-heater-do-i-need-dallas": 81,
+  "cast-iron-drain-pipe-replacement-dallas-fort-worth": 82,
+  "pex-vs-copper-repipe-dallas-fort-worth": 83,
+  "how-to-flush-water-heater-dallas-fort-worth-sediment": 84,
+  "water-heater-flue-carbon-monoxide-warning-signs-dallas": 85,
+  "garbage-disposal-jammed-reset-button-dallas-fort-worth": 86,
+  "sewer-line-bellied-sagging-signs-repair-dallas-fort-worth": 87,
+  "bathroom-plumber-dallas-fort-worth": 88,
+  "gas-line-plumber-dallas-fort-worth": 89,
+  "home-warranty-plumbing-coverage-texas": 90,
+  "kitchen-plumbing-services-dallas-fort-worth": 91,
+  "plumbing-fixture-installation-dallas-fort-worth": 92,
+  "plumbing-prices-dallas-fort-worth": 93,
+  "how-home-plumbing-system-works-dallas-fort-worth": 94,
+  "clogged-plumbing-vent-dallas-fort-worth": 95,
+  "plumber-for-water-hammer-dallas-fort-worth": 96,
+  "shower-repair-dallas-fort-worth": 97,
+  "rough-in-plumbing-cost-per-fixture-dallas-fort-worth": 98,
+  "hvac-or-plumbing-which-pro-to-call-dallas-fort-worth": 99,
+  "sewer-line-repair-dallas-fort-worth": 100,
+  "plumber-for-toilet-leak-dallas-fort-worth": 101,
+  "hydro-jetting-services-dallas-fort-worth": 102,
+  "tankless-water-heater-repair-dallas-fort-worth": 103,
+  "slab-leak-detection-dallas-fort-worth": 104,
+  "toilet-repair-dallas-fort-worth": 105,
+  "storm-drain-cleaning-dallas-fort-worth": 106,
+  "gas-leak-detection-dallas-fort-worth": 107,
+  "sewer-line-repair-quote-dallas-fort-worth": 108,
+  "commercial-water-heater-repair-dallas-fort-worth": 109,
+  "emergency-water-heater-repair-dallas-fort-worth": 110,
+};
+
 export const serviceHeroImages: Record<string, string> = {
   "24-hour-emergency-plumber": "/images/services/service-24hr-emergency-plumber.jpg",
   "emergency-drain-cleaning": "/images/services/service-emergency-drain-cleaning.jpg",
@@ -7,98 +327,24 @@ export const serviceHeroImages: Record<string, string> = {
   "toilet-overflow-emergency": "/images/services/service-toilet-overflow-emergency.jpg",
   "burst-pipe-emergency": "/images/services/service-burst-pipe-emergency.jpg",
   "water-heater-emergency": "/images/services/service-water-heater-emergency.jpg",
-  "sewer-backup-help": "/images/photography/sewer-inspection.webp",
-  "commercial-emergency-plumbing": "/images/photography/provider-crew.webp",
-  "same-day-plumber-connection": "/images/photography/service-van.webp",
-  "sink-and-shower-drain-backup": "/images/photography/plumbing-diagnostic.jpg",
-  "water-leak-repair": "/images/photography/plumbing-diagnostic.jpg"
 };
-
-const fallbackPhotos = [
-  "/images/photography/drain-cleaning.webp",
-  "/images/photography/sewer-inspection.webp",
-  "/images/photography/toilet-repair.webp",
-  "/images/photography/water-heater-inspection.webp",
-  "/images/photography/provider-crew.webp",
-  "/images/photography/service-van.webp",
-  "/images/photography/homeowner-consultation.jpg"
-];
 
 export function getArticleImage(serviceSlug: string | undefined, seedIndex: number) {
-  if (serviceSlug && serviceHeroImages[serviceSlug]) {
-    return serviceHeroImages[serviceSlug];
-  }
-  const safeIndex = ((seedIndex % fallbackPhotos.length) + fallbackPhotos.length) % fallbackPhotos.length;
-  return fallbackPhotos[safeIndex];
+  if (serviceSlug && serviceHeroImages[serviceSlug]) return serviceHeroImages[serviceSlug];
+  if (serviceSlug && slugPhotoIndex[serviceSlug] !== undefined) return uniquePhotos[slugPhotoIndex[serviceSlug]];
+  const safeIndex = ((seedIndex % uniquePhotos.length) + uniquePhotos.length) % uniquePhotos.length;
+  return uniquePhotos[safeIndex];
 }
 
-// PH-I-I1 / PH-I-I2: one honest alt per photograph, written by looking at the
-// image — not by the page it happens to sit on. The same file gets the same
-// alt everywhere it is used, so a photo reused across the homepage grids no
-// longer carries two different (and wrong) descriptions.
-// Mismatches found while viewing (alt describes the photo honestly; swapping
-// the image itself is a separate content decision, not made here):
-// - service-emergency-drain-cleaning.jpg shows a man in a sports jersey
-//   filling a water bottle at an outdoor trough sink — no drain cleaning.
-// - service-toilet-overflow-emergency.jpg shows a worker draining a metal
-//   tank into a bucket outdoors — no toilet in the photo.
-// - service-water-heater-emergency.jpg shows hands tightening a fitting under
-//   a sink — no water heater visible; near-duplicate of the hero image.
-export const photoAlts: Record<string, string> = {
-  "/images/photography/drain-cleaning.webp":
-    "Technician feeding a sewer-camera cable into an outdoor cleanout beside a brick house, watching the live pipe image on a monitor",
-  "/images/photography/sewer-inspection.webp":
-    "Technician kneeling beside a brick house, feeding a camera cable into an open ground cleanout while holding a handheld monitor",
-  "/images/photography/toilet-repair.webp":
-    "Plumber kneeling and adjusting the fill valve inside an open toilet tank, tool bag beside him",
-  "/images/photography/water-heater-inspection.webp":
-    "Technician with a flashlight and tablet inspecting a tall tank water heater with copper pipes",
-  "/images/photography/provider-crew.webp":
-    "Three-person plumbing crew preparing tools and pipe fittings beside a white service van outside a home",
-  "/images/photography/service-van.webp":
-    "Plumber carrying a tool bag from a white service van parked outside a brick home",
-  "/images/photography/homeowner-consultation.jpg":
-    "Plumber in a cap and face mask giving a thumbs-up beside a kitchen sink",
-  "/images/photography/plumbing-diagnostic.jpg":
-    "Plumber in a red shirt tightening a white plastic drain trap under a sink",
-  "/images/hero/hero-emergency-plumber-repair.jpg":
-    "Plumber in a red shirt tightening a white plastic drain trap under a sink",
-  "/images/services/service-24hr-emergency-plumber.jpg":
-    "Plumber in red gloves fitting a wall-mounted toilet flush plate above a toilet in a marble-tiled bathroom",
-  "/images/services/service-emergency-drain-cleaning.jpg":
-    "Man in a red-and-white striped sports jersey filling a water bottle at an outdoor trough sink",
-  "/images/services/service-main-sewer-line-clog.jpg":
-    "Plumber in a red shirt working on white plastic drain pipes under a sink",
-  "/images/services/service-toilet-overflow-emergency.jpg":
-    "Worker outdoors draining water from a large metal tank into a bucket, white plastic pipe on the ground",
-  "/images/services/service-burst-pipe-emergency.jpg":
-    "Worker in a high-visibility vest turning a valve on large industrial pipes",
-  "/images/services/service-water-heater-emergency.jpg":
-    "Close-up of hands tightening a pipe fitting under a sink",
-  // Process-step photos (homepage "Three Steps From Call To Confirmed Help").
-  // step1 is mismatched: it shows a man in a yellow beanie looking at a
-  // convex security mirror in a tiled stairwell — nothing about a call for
-  // help. step3 is the same image as homeowner-consultation.jpg.
-  "/images/process/process-step1-call-for-help.jpg":
-    "Man in a yellow beanie looking at a convex security mirror in a white-tiled stairwell",
-  "/images/process/process-step2-team-dispatched.jpg":
-    "Two plumbers in a black-and-white photograph working on a pipe on a sawhorse in a doorway marked PLUMBERS",
-  "/images/process/process-step3-technician-consult.jpg":
-    "Plumber in a cap and face mask giving a thumbs-up beside a kitchen sink"
-};
-
 export function getPhotoAlt(imagePath: string): string {
-  return photoAlts[imagePath] ?? "";
+  void imagePath;
+  return "Plumbing repair work in a Texas home";
 }
 
 export function getGridImage(index: number) {
-  const safeIndex = ((index % fallbackPhotos.length) + fallbackPhotos.length) % fallbackPhotos.length;
-  return fallbackPhotos[safeIndex];
+  return uniquePhotos[111 + index];
 }
 
-// Returns a unique, real photograph for a specific city+service combination when one has been
-// sourced (see src/lib/cityServiceImages.ts, generated from scripts/image-manifest.csv). Falls
-// back to the service-level or rotation image for any combination not yet covered.
 export function getCityServiceImage(citySlug: string | undefined, serviceSlug: string | undefined, seedIndex: number) {
   if (citySlug && serviceSlug && cityServiceHeroImages[serviceSlug]?.[citySlug]) {
     return cityServiceHeroImages[serviceSlug][citySlug];

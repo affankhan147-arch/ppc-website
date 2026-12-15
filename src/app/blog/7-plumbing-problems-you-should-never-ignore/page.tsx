@@ -64,7 +64,7 @@ export default function PlumbingProblemsArticlePage() {
 
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
-            src={getArticleImage("24-hour-emergency-plumber", 4)}
+            src={getArticleImage(undefined, 158)}
             alt="Plumber checking a DFW home for the plumbing problems homeowners should never ignore"
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"

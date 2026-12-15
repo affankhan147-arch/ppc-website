@@ -76,7 +76,7 @@ export default function WaterHeaterReplaceCalculatorPage() {
             <CallButton location="tool-water-heater-repair-or-replace-calculator-top" />
           </div>
 
-          <WidgetHero alt={`${TITLE} - tank water heater being inspected in a DFW home`} serviceSlug="water-heater-emergency" />
+          <WidgetHero seed={177} alt={`${TITLE} - tank water heater being inspected in a DFW home`} />
 
           <WaterHeaterReplaceCalculator />
           <ToolServiceCta

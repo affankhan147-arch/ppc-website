@@ -50,7 +50,7 @@ export default function DfwFreezeHistoryPage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage("burst-pipe-emergency", 0)}
+              src={getArticleImage(undefined, 165)}
               alt="Frozen pipe risk during a Dallas-Fort Worth winter freeze"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

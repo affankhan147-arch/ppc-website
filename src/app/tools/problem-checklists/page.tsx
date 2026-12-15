@@ -90,7 +90,7 @@ export default function ProblemChecklistsPage() {
             </p>
           </div>
 
-          <WidgetHero alt="Free DFW plumbing problem checklist badges for real estate, property management and home inspection sites" serviceSlug="burst-pipe-emergency" seed={1} />
+          <WidgetHero alt="Free DFW plumbing problem checklist badges for real estate, property management and home inspection sites" seed={173} />
 
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-4">Pick a problem checklist badge, copy the code</h2>

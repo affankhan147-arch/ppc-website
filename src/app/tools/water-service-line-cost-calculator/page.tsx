@@ -68,7 +68,7 @@ export default function WaterServiceLineCostCalculatorPage() {
 
           <div className="photo-frame relative mt-2 mb-8 h-56 w-full sm:h-72">
             <Image
-              src={getArticleImage(undefined, 1)}
+              src={getArticleImage(undefined, 155)}
               alt={`${TITLE} - Underground water service line being inspected before replacement at a DFW home`}
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"

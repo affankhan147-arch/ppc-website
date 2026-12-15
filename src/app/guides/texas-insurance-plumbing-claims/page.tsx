@@ -49,7 +49,7 @@ export default function InsuranceGuidePage() {
 
           <div className="photo-frame relative mt-6 h-64 w-full sm:h-80">
             <Image
-              src={getArticleImage(undefined, 6)}
+              src={getArticleImage(undefined, 154)}
               alt="Homeowner reviewing a plumbing insurance claim with a consultant in Texas"
               fill
               sizes="(min-width: 1024px) 56rem, 100vw"
