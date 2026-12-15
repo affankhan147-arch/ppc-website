@@ -23,7 +23,7 @@ export function buildMetadata({ title: rawTitle, description: rawDescription, pa
   const title = override?.title ?? rawTitle;
   const description = override?.description ? truncateForMeta(override.description) : rawDescription;
   const canonical = joinUrl(siteConfig.baseUrl, path);
-  // Unique OG image per page: the page's own main image from ogImageByPath.
+  // Unique OG image per page: derived from the page's own unique image assignment.
   // Pexels URLs are absolute (never joinUrl them — that produced the malformed
   // plumbinghands.com/https://images.pexels.com/... double-domain URL on all
   // 527 pages); site-relative paths are joined to the base URL.
