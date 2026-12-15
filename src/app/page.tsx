@@ -18,7 +18,7 @@ import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { problems } from "@/data/problems";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getGridImage } from "@/lib/articleImages";
+import { getGridImage, getPhotoAlt } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, faqSchema, webPageSchema } from "@/lib/schema";
