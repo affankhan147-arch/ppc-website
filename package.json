@@ -24,13 +24,13 @@
   },
   "dependencies": {
     "@next/third-parties": "^16.2.10",
+    "@opennextjs/cloudflare": "1.20.1",
     "lucide-react": "1.24.0",
     "next": "16.2.10",
     "next-sitemap": "4.2.3",
     "react": "19.2.7",
     "react-dom": "19.2.7",
-    "zod": "4.4.3",
-    "@opennextjs/cloudflare": "1.20.1"
+    "zod": "4.4.3"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.45.0",
@@ -53,7 +53,7 @@
     "typescript": "5.9.3",
     "vinext": "0.0.50",
     "vite": "8.1.4",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.173.1"
   },
   "type": "module",
   "packageManager": "npm@11.16.0"
