@@ -90,7 +90,7 @@ export default function LicenseVerificationPage() {
           { name: "Guides", path: "/blog" },
           { name: title, path }
         ]),
-        faqSchema(faqs)
+        faqSchema(faqs, path)
       ]} />
       <JsonLd data={articleSchema(path, title, description)} />
       <Breadcrumbs items={[

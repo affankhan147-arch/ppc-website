@@ -220,7 +220,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // Keyword upgrade (2026-11-21, Semrush pasted keywords) -- 7 new titles (R1-R7).
   // Titles only; H1 and body unchanged. All titles <= 60 chars.
   "/services/burst-pipe-emergency": {
-    title: "Burst Pipe Repair in DFW: 24/7 Emergency Plumber"
+    title: "Burst Pipe Repair in DFW: 24/7 Emergency Plumber",
+    description:
+      "Burst pipe repair in Dallas-Fort Worth: shut off the water, then call 1 844-397-8298 for a 24/7 plumber connection. Free referral service, day or night."
   },
   "/blog/toilet-leaking-at-base-wax-ring-failure-signs-dallas": {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
@@ -322,9 +324,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Plumber for Running Toilet in DFW: When to Call"
   },
   "/services/water-heater-emergency": {
-    title: "Plumber for Water Heater Repair in DFW",
+    title: "Emergency Water Heater Repair in DFW: 24/7 Help",
     description:
-      "Need a plumber for water heater repair in DFW, from a 40 gallon water heater to a 50 gallon water heater? Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
+      "Emergency hot water heater repair in Dallas-Fort Worth for leaks, no hot water and tank failures. Free referral service: call 1 844-397-8298, day or night."
   },
 
   // Title-length fix (2026-11-22 audit) -- 4 new titles, all <= 60 chars.
@@ -364,9 +366,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // now lead with the city-specific value proposition instead. All titles
   // <= 60 chars, all descriptions <= 158 chars (verified by character count).
   "/cities/dallas": {
-    title: "Dallas TX Emergency Plumber: 24/7 Help",
+    title: "Emergency Plumber in Dallas, TX: 24/7 Help",
     description:
-      "Dallas sits on Blackland Prairie clay and most homes are slab-on-grade. Call 1 844-397-8298 for 24/7 emergency plumbing — say the home's age and neighborhood."
+      "Emergency plumber in Dallas, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures, slab or pier-and-beam. Call 1 844-397-8298."
   },
   // Batch #4 (2026-12-07, A-PH-2): title now leads with the exact query
   // "emergency plumber fort worth" (390/mo, KD 7%). Description kept.
@@ -513,7 +515,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   },
   "/cities/austin/24-hour-emergency-plumber": {
     description:
-      "Austin plumbing help at night and on weekends — leaks, burst pipes, sewer backups. Request a 24-hour plumber connection in Austin. Call 1 844-397-8298."
+      "Emergency plumber in Austin, TX: 24 hour help for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
   },
   "/cities/mansfield/emergency-drain-cleaning": {
     title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
@@ -567,6 +569,52 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Emergency Plumber in Denton, TX: 24/7 Help",
     description:
       "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1 844-397-8298."
+  },
+  // CTR batch 2, premium lane A (STAGED 2026-12-16, not pushed). Next
+  // top-impression pages not in batch 1 (PR #85). GSC 3 months to
+  // 2026-12-03; near-me excluded. Referral wording only; no licence
+  // claim, no price figure, no review. Titles <= 60, descriptions <= 158.
+  // Combo pages are meta-only by design (template title "24 Hour Plumber
+  // in {city}, TX: Nights & Weekends" kept) to avoid duplicating the
+  // city-hub titles fixed in batch 1.
+  // 4,391 impr / 0% / pos 20.8 (page).
+  "/cities/houston/24-hour-emergency-plumber": {
+    description:
+      "24 hour plumber in Houston, TX for leaks, burst pipes, backed-up drains and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
+  },
+  // 3,030 impr / 0% / pos 23.2 (page); "emergency plumber fort worth tx"
+  // 679 @ 19.5, "emergency plumbing fort worth tx" 543 @ 19.5.
+  "/cities/fort-worth/24-hour-emergency-plumber": {
+    description:
+      "Emergency plumber in Fort Worth, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, day or night."
+  },
+  // 2,908 impr / 0.1% / pos 25.1 (page).
+  "/cities/san-antonio/24-hour-emergency-plumber": {
+    description:
+      "Emergency plumber in San Antonio, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, day or night."
+  },
+  // 1,942 impr / 0% / pos 29.6 (page); "emergency plumber plano tx" 484 @ 23.3.
+  "/cities/plano/24-hour-emergency-plumber": {
+    description:
+      "Emergency plumber in Plano, TX: 24 hour help for active leaks, burst pipes, sewer backups and no-hot-water calls. Call 1 844-397-8298, nights and weekends."
+  },
+  // 1,903 impr / 0% / pos 28.2 (page); McKinney TX variants 402+397+374 impr.
+  "/cities/mckinney/24-hour-emergency-plumber": {
+    description:
+      "Emergency plumber in McKinney, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, nights and weekends."
+  },
+  // 1,817 impr / 0% / pos 33.5 (page); "burst pipe repair cost" 452 @ 30.7.
+  // Meta only; live title already query-led. No price figure in snippet.
+  "/cost-guides/burst-pipe-emergency-cost-guide": {
+    description:
+      "Burst pipe repair cost in DFW depends on pipe location, access, material and after-hours timing. See what drives the range before you approve any repair."
+  },
+  // 1,756 impr / 0% / pos 43.9 (page). Template title had no emergency
+  // or plumber query term and the meta had no phone or referral wording.
+  "/cities": {
+    title: "Emergency Plumber Service Areas in Texas",
+    description:
+      "Browse 34 Texas service areas across Dallas-Fort Worth, Houston, Austin and San Antonio. Free referral service: call 1 844-397-8298 for a local plumber."
   }
 
 };

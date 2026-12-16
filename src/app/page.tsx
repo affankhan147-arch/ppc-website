@@ -90,7 +90,7 @@ export default function HomePage() {
         // a local provider; it is not itself the plumber doing the work.
         webPageSchema("/", "Plumbing Help Across Dallas-Fort Worth", "Call Plumbing Hands to request plumbing help across Dallas-Fort Worth — we connect you with a local provider for drain, sewer, pipe, toilet, leak, and water-heater problems, day or night."),
         // PH-S-F09: no single-item home breadcrumb.
-        faqSchema(faqs)
+        faqSchema(faqs, "/")
       ]} />
 
       <section className="hero-field flex min-h-[620px] items-center text-ink lg:min-h-[min(calc(100svh-110px),800px)]">

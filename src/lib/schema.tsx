@@ -45,7 +45,9 @@ export function organizationSchema() {
     // PH-G-L5: each served city is a linked City node, not a bare name.
     areaServed: cities.map((city) => ({
       "@type": "City",
-      "@id": joinUrl(siteConfig.baseUrl, `/cities/${city.slug}`),
+      // Premium schema lane (2026-12-16): #city suffix so the City node no
+      // longer shares its @id with that city page's WebPage node (same URL).
+      "@id": `${joinUrl(siteConfig.baseUrl, `/cities/${city.slug}`)}#city`,
       name: city.name
     })),
     // PH-S-F03: sameAs is deliberately omitted — the site has no real social
@@ -209,30 +211,85 @@ export function serviceSchema(
     // "@id-linked provider" suggestion is rejected for this reason; the
     // serviceType param above is the part of F10 that is implemented.)
     ...(serviceType ? { serviceType } : {}),
+    // Premium schema lane (2026-12-16): the request channel is this page /
+    // phone line. This names how to request a connection without naming a
+    // provider (see PH-S-F01 above) and without LocalBusiness/Review markup.
+    availableChannel: {
+      "@type": "ServiceChannel",
+      serviceUrl: url,
+      ...(hasConfiguredPhone()
+        ? {
+            servicePhone: {
+              "@type": "ContactPoint",
+              telephone: siteConfig.phoneE164,
+              contactType: "customer service",
+              areaServed: "US"
+            }
+          }
+        : {})
+    },
     url
   };
 }
 
-export function faqSchema(faqs: FAQ[]) {
+export function faqSchema(faqs: FAQ[], path?: string) {
+  // Premium schema lane (2026-12-16): only emit Q&As that are visible on the
+  // page (callers pass the same array they render), drop blanks, and dedupe
+  // by normalised question so template assembly (extraFaqs + generic sets)
+  // can never emit the same Question twice. When the caller passes its page
+  // path, the FAQPage node gets a stable @id/url distinct from the WebPage
+  // node instead of floating unattached in the @graph.
+  const seen = new Set<string>();
+  const visibleFaqs = faqs.filter((faq) => {
+    const question = faq.question.trim();
+    const answer = faq.answer.trim();
+    if (!question || !answer) return false;
+    const key = question.toLowerCase().replace(/\s+/g, " ");
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  const url = path ? joinUrl(siteConfig.baseUrl, path) : null;
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
+    ...(url
+      ? {
+          "@id": `${url}#faq`,
+          url,
+          isPartOf: { "@id": webSiteId },
+          inLanguage: "en-US"
+        }
+      : {}),
+    mainEntity: visibleFaqs.map((faq) => ({
       "@type": "Question",
-      name: faq.question,
+      name: faq.question.trim(),
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.answer
+        text: faq.answer.trim()
       }
     }))
   };
 }
 
 export function breadcrumbSchema(items: { name: string; path: string }[]) {
+  // Premium schema lane (2026-12-16): the visible <Breadcrumbs> component
+  // always renders "Home" first, but most callers passed only the trail
+  // below Home, so schema positions/names did not match the visible trail.
+  // Prepend Home here (unless the caller already did, as the tool pages do)
+  // so every BreadcrumbList matches what the visitor sees.
+  const trail =
+    items.length && items[0].path !== "/"
+      ? [{ name: "Home", path: "/" }, ...items]
+      : items;
+  const last = trail[trail.length - 1];
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: items.map((item, index) => ({
+    ...(last
+      ? { "@id": `${joinUrl(siteConfig.baseUrl, last.path)}#breadcrumb` }
+      : {}),
+    itemListElement: trail.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: item.name,

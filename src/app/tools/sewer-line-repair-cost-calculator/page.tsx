@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
 import { InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import SewerRepairCostCalculator from "@/components/SewerRepairCostCalculator";
@@ -99,7 +99,8 @@ export default function SewerRepairCostCalculatorPage() {
       <JsonLd
         data={[
           webPageSchema(PATH, TITLE, DESCRIPTION),
-          faqSchema(faqs),
+          webApplicationSchema(PATH, TITLE, DESCRIPTION),
+          faqSchema(faqs, PATH),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Tools", path: "/tools" },

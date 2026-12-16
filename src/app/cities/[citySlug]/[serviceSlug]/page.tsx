@@ -126,7 +126,7 @@ export default async function CityServicePage({ params }: Props) {
             { name: city.name, path: `/cities/${city.slug}` },
             { name: displayName, path }
           ]),
-          faqSchema(faqs)
+          faqSchema(faqs, path)
         ]}
       />
       <Breadcrumbs items={[{ label: city.name, href: `/cities/${city.slug}` }, { label: displayName, href: path }]} />
