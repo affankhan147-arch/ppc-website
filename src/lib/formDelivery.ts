@@ -66,20 +66,32 @@ export async function deliverToWebhook(
       "user-agent": "Mozilla/5.0 (compatible; PlumbingHands-FormDelivery/1.0)",
       ...(token ? { authorization: `Bearer ${token}` } : {})
     },
-    body: JSON.stringify(payload),
-    cache: "no-store",
-    redirect: "error",
-    signal: AbortSignal.timeout(10_000)
+    body: JSON.stringify(payload)
   };
+  // Prefer the service binding: a direct Worker-to-Worker call that
+  // bypasses the public workers.dev fetch path entirely. Binding fetch
+  // uses a synthetic host (only the path matters) and a minimal init —
+  // cache/redirect/signal options can make binding fetch throw.
+  const binding = cloudflareEnv?.LEAD_WEBHOOKS;
+  if (binding && !fetcher) {
+    try {
+      const path = new URL(destination).pathname;
+      const response = await binding.fetch(`https://lead-webhooks.internal${path}`, init);
+      console.log(`formDelivery binding ${environmentVariable} status=${response.status}`);
+      if (response.ok) return { ok: true };
+    } catch (error) {
+      console.log(`formDelivery binding ${environmentVariable} error=${error instanceof Error ? error.message : String(error)}`);
+    }
+    // Fall through to direct fetch.
+  } else {
+    console.log(`formDelivery binding ${environmentVariable} unavailable, direct fetch`);
+  }
   try {
-    // Prefer the service binding: a direct Worker-to-Worker call that
-    // bypasses the public workers.dev fetch path entirely.
-    const binding = cloudflareEnv?.LEAD_WEBHOOKS;
-    const response = binding
-      ? await binding.fetch(destination, init)
-      : await (fetcher ?? fetch)(destination, init);
+    const response = await (fetcher ?? fetch)(destination, init);
+    console.log(`formDelivery direct ${environmentVariable} status=${response.status}`);
     return response.ok ? { ok: true } : { ok: false, reason: "delivery-failed" };
-  } catch {
+  } catch (error) {
+    console.log(`formDelivery direct ${environmentVariable} error=${error instanceof Error ? error.message : String(error)}`);
     return { ok: false, reason: "delivery-failed" };
   }
 }
