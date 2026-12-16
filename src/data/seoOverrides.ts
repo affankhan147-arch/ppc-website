@@ -209,7 +209,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // "Cost Calculator". Title rewritten for the quote phrasing; the page TITLE
   // const (H1) and description were rewritten the same way.
   "/tools/sewer-line-repair-cost-calculator": {
-    title: "Sewer Line Repair Cost Calculator: Free Quote"
+    title: "Sewer Line Repair Quote: Free Cost Calculator",
+    description:
+      "Sewer line repair quote in DFW: use the free calculator for a planning estimate by line length and method, then compare written quotes."
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -229,7 +231,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/24-hour-emergency-plumber": {
     title: "24 Hour Plumber in DFW: Emergency Help",
     description:
-      "Emergency plumber in Dallas-Fort Worth, day or night: Plumbing Hands connects you with a 24 7 plumber for emergency plumbing services. Call 1-844-397-8298."
+      "24 hour plumber in Dallas-Fort Worth for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
   },
   // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
   // commercial plumber 6.3K/KD0.
@@ -348,7 +350,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // Descriptions only; titles unchanged. All descriptions <= 158 chars.
   "/tools/slab-leak-repair-cost-calculator": {
     description:
-      "Free calculator: see 2026 cost ranges for trenchless pipe relining vs. rerouting a slab leak, plus what leak detection costs before repair."
+      "Slab leak repair cost calculator: compare free 2026 ranges for relining vs. rerouting, plus leak detection, before you approve any repair."
   },
   "/tools/water-pressure-regulator-cost-calculator": {
     description:
@@ -371,17 +373,17 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/fort-worth": {
     title: "Emergency Plumber Fort Worth: 24/7 Help",
     description:
-      "Fort Worth mixes pier-and-beam homes in Fairmount and Ryan Place with newer slab builds toward Alliance. Call 1 844-397-8298 for 24/7 help."
+      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures, pier-and-beam or slab. Call 1 844-397-8298."
   },
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
     description:
-      "East and Central Plano's 1970s–80s copper lines fail past 40–50 years; West Plano's PEX systems fail at fittings. Call 1 844-397-8298 any time."
+      "Emergency plumber in Plano, TX: 24/7 help for active leaks, backed-up drains, sewer backups and no-hot-water calls. Call 1 844-397-8298 any time."
   },
   "/cities/arlington": {
     title: "Emergency Plumber in Arlington, TX: 24/7 Help",
     description:
-      "Arlington went up in the 1970s–90s slab boom — the median home was built in 1986 — so original copper lines are now 40–50 years old. Call 1 844-397-8298."
+      "Emergency plumber in Arlington, TX: 24/7 help for burst pipes, drain backups, sewer backups and water heater leaks. Call 1 844-397-8298, day or night."
   },
   // Batch #4 (2026-12-07, A-PH-2): new hub overrides. San Antonio leads
   // with "drain cleaning san antonio" (1,300/mo, KD 8%) and carries
@@ -519,19 +521,52 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Emergency drain cleaning in Mansfield, TX: water backing up into sinks, tubs or floor drains. Call 1 844-397-8298 for 24/7 drain help."
   },
   "/cities/carrollton": {
+    title: "Emergency Plumber in Carrollton, TX: 24/7 Help",
     description:
       "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
   },
   "/cities/richardson": {
+    title: "Emergency Plumber in Richardson, TX: 24/7 Help",
     description:
       "Emergency plumber in Richardson, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
   },
   "/cities/frisco": {
+    title: "Emergency Plumber in Frisco, TX: 24/7 Help",
     description:
       "Emergency plumber in Frisco, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
   },
   "/cities/garland": {
+    title: "Emergency Plumber in Garland, TX: 24/7 Help",
     description:
       "Emergency plumber in Garland, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+  },
+  // CTR audit 2026-12-16 (STAGED, not pushed). GSC 3 months to 2026-12-03
+  // unless noted; near-me excluded. Referral wording only; no price, review
+  // or licence claim. Titles <= 60 chars, descriptions <= 158 chars.
+  // /services: "24 hour plumber dallas" pos ~6, 351 impr, 0% CTR (known,
+  // Dec 2026); "emergency plumbing services" 851 @ 10.8, 0 clicks (3m).
+  "/services": {
+    title: "Emergency Plumbing Services in DFW: 24 Hour Plumber",
+    description:
+      "Emergency plumbing services in Dallas-Fort Worth, day or night. Plumbing Hands is a free referral service connecting you with a local plumber: 1 844-397-8298."
+  },
+  // 4,077 impr / 0% / pos 12.1 (page); "emergency plumber mckinney" 874 @ 16.0.
+  "/cities/mckinney": {
+    title: "Emergency Plumber in McKinney, TX: 24/7 Help",
+    description:
+      "Emergency plumber in McKinney, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, nights and weekends."
+  },
+  // 2,618 impr / 0% / pos 11.8 (page).
+  "/cities/lewisville": {
+    title: "Emergency Plumber in Lewisville, TX: 24/7 Help",
+    description:
+      "Emergency plumber in Lewisville, TX: 24/7 help for burst pipes, drain cleaning, sewer backups and overflowing toilets. Call 1 844-397-8298."
+  },
+  // 2,402 impr / 0.1% / pos 12.6 (page).
+  "/cities/denton": {
+    title: "Emergency Plumber in Denton, TX: 24/7 Help",
+    description:
+      "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1 844-397-8298."
   }
+
 };
