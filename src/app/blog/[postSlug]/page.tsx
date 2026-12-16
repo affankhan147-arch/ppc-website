@@ -3,7 +3,7 @@ import Image from "next/image";
 import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -152,6 +152,7 @@ export default async function BlogPostPage({ params }: Props) {
       />
       {/* M-5 (Batch C-ML): author box -- org byline, no person invented. */}
       <AuthorBox path={path} />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

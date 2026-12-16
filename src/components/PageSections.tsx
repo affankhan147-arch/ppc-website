@@ -6,6 +6,7 @@ import type { SourceLink } from "@/data/externalSources";
 import { internalLinkGroups } from "@/data/internalLinks";
 import type { PageEnhancement } from "@/data/pageEnhancements";
 import { siteConfig } from "@/data/site";
+import { contextualInterlinks, lowRankDepth } from "@/data/lowRankPremium";
 
 // Bold run-in that restates the page topic at the start of an intro paragraph.
 // NOTE (design.md): templates no longer render LeadIn — the H1 echo is a gate 69
@@ -185,6 +186,50 @@ export function InternalLinks({ extra = [] }: { extra?: { label: string; href: s
           </Link>
         ))}
       </div>
+    </section>
+  );
+}
+
+// Low-rank premium (16 Dec 2026): in-body depth prose + contextual sentence
+// links for owning/source pages. Rendered inside page body, never footer/card.
+export function LowRankDepth({ path }: { path: string }) {
+  const depth = lowRankDepth[path];
+  if (!depth) return null;
+  return (
+    <section className="content-section">
+      <h2 className="text-2xl font-bold text-ink">{depth.title}</h2>
+      {depth.sections.map((section, si) => (
+        <div key={si}>
+          {section.heading ? <h3 className="mt-6 text-xl font-bold text-ink">{section.heading}</h3> : null}
+          {section.paragraphs.map((paragraph, pi) => (
+            <p key={pi} className="mt-3 leading-7 text-ink-2">
+              {paragraph.map((segment, gi) =>
+                segment.href ? (
+                  <Link key={gi} className="font-bold text-accent underline" href={segment.href}>{segment.text}</Link>
+                ) : (
+                  <span key={gi}>{segment.text}</span>
+                )
+              )}
+            </p>
+          ))}
+        </div>
+      ))}
+    </section>
+  );
+}
+
+export function ContextualInterlinks({ path }: { path: string }) {
+  const links = contextualInterlinks[path];
+  if (!links?.length) return null;
+  return (
+    <section className="content-section">
+      {links.map((link) => (
+        <p key={link.href + link.anchor} className="mt-3 leading-7 text-ink-2">
+          {link.prefix}
+          <Link className="font-bold text-accent underline" href={link.href}>{link.anchor}</Link>
+          .
+        </p>
+      ))}
     </section>
   );
 }

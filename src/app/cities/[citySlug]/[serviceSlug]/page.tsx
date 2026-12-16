@@ -3,12 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { cities, isPriorityCityService, priorityCityServiceCombos } from "@/data/cities";
 import { cityServicePagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { costGuides } from "@/data/costGuides";
 import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { cityServiceEnhancements } from "@/data/pageEnhancements";
 import { problems } from "@/data/problems";
 import { isPrunedCombo } from "@/data/prunedCombos";
@@ -97,7 +98,7 @@ export default async function CityServicePage({ params }: Props) {
   // H-4: once a combo has >= 4 local FAQs, drop the generic safety Q&As
   // (they stay on /faq) and render local-only; otherwise keep the current
   // assembly so untouched combos still show 8 FAQs.
-  const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
+  const faqs = [...(lowRankFaqs[path] || []), ...(localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs])].slice(0, 8);
 
   // D-13 (Week 1) + B3-PH-4 (2026-12-07): nearby cities are the 8 closest by
   // list order, regardless of market. The old same-market-only filter left the
@@ -229,6 +230,8 @@ export default async function CityServicePage({ params }: Props) {
         intro={`These official sources help ${city.name} homeowners check a plumber's Texas license, find local water service contacts and understand what a home policy usually covers before approving ${displayName.toLowerCase()} work.`}
         links={getCitySources(city.slug, city.name, service.slug)}
       />
+      <LowRankDepth path={path} />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

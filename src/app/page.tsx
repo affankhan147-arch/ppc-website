@@ -70,7 +70,7 @@ export const metadata = buildMetadata({
   // Homepage keeps brand + broad DFW positioning; it passes equity to the
   // service page through the services grid instead of competing with it.
   title: "Plumbing Hands: Plumbing Help Across Dallas-Fort Worth",
-  description: truncateForMeta("Call 1 844-397-8298 — Plumbing Hands connects you with a local plumbing company for plumbing services across Dallas-Fort Worth, day or night."),
+  description: truncateForMeta("Call 1-844-397-8298 — Plumbing Hands connects you with a local plumbing company for plumbing services across Dallas-Fort Worth, day or night."),
   path: "/"
 });
 

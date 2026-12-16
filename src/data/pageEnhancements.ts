@@ -7849,7 +7849,7 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       {
         question: "How fast can a plumber come out in DFW?",
         answer:
-          "It depends on the provider, the time of day, and whether water is actively leaking. If a pipe is leaking now, that is an emergency and a provider is dispatched as soon as possible. If the noise is the only symptom and nothing is leaking, it is usually a scheduled visit, and the provider can give you a time window when you call. Call 1 844-397-8298 and describe when the noise happens and which fixture triggers it -- that is what decides how fast the visit needs to be."
+          "It depends on the provider, the time of day, and whether water is actively leaking. If a pipe is leaking now, that is an emergency and a provider is dispatched as soon as possible. If the noise is the only symptom and nothing is leaking, it is usually a scheduled visit, and the provider can give you a time window when you call. Call 1-844-397-8298 and describe when the noise happens and which fixture triggers it -- that is what decides how fast the visit needs to be."
       },
     ],
     extraLinks: [
@@ -7908,7 +7908,7 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       {
         question: "How fast can a plumber come out in DFW?",
         answer:
-          "It depends on the provider, the time of day, and the symptom. Water leaking through a ceiling, sewage backing up through the drain, or a scalding shower is an emergency and a provider is dispatched as soon as possible. A dripping head, low pressure, or a slow drain is usually a scheduled visit, and the provider can give you a time window when you call. Call 1 844-397-8298 and describe the symptom: which one it is, when it started, and whether water is leaking anywhere you can see it."
+          "It depends on the provider, the time of day, and the symptom. Water leaking through a ceiling, sewage backing up through the drain, or a scalding shower is an emergency and a provider is dispatched as soon as possible. A dripping head, low pressure, or a slow drain is usually a scheduled visit, and the provider can give you a time window when you call. Call 1-844-397-8298 and describe the symptom: which one it is, when it started, and whether water is leaking anywhere you can see it."
       },
     ],
     extraLinks: [
@@ -8034,7 +8034,7 @@ export const blogEnhancements: Record<string, BlogEnhancement> = {
       {
         question: "How fast can a plumber come out in DFW?",
         answer:
-          "It depends on the provider, the time of day, and the symptom. Water actively leaking, sewage backing up, or a gas smell is an emergency and a provider is dispatched as soon as possible. A water heater that makes no hot water but is not leaking is usually a scheduled visit, and the provider can give you a time window when you call. Call 1 844-397-8298 and describe the symptom in plain language: what it is, when it started, and whether water is leaking anywhere you can see it."
+          "It depends on the provider, the time of day, and the symptom. Water actively leaking, sewage backing up, or a gas smell is an emergency and a provider is dispatched as soon as possible. A water heater that makes no hot water but is not leaking is usually a scheduled visit, and the provider can give you a time window when you call. Call 1-844-397-8298 and describe the symptom in plain language: what it is, when it started, and whether water is leaking anywhere you can see it."
       },
     ],
     extraLinks: [

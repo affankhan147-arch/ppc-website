@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { CostFactors, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, CostFactors, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { costGuideEnhancements, costGuideFaqEnhancements } from "@/data/pageEnhancements";
 import { getArticleImage } from "@/lib/articleImages";
@@ -145,6 +145,7 @@ export default async function CostGuidePage({ params }: Props) {
         intro="Prices vary by provider, so check the facts that do not vary: the plumber's Texas license and what a typical home policy covers. These official sources help you do both before you approve an estimate."
         links={getTopicSources(`${guide.title} ${guide.slug}`, guide.relatedServiceSlug)}
       />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[
