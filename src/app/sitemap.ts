@@ -30,6 +30,11 @@ import { isPrunedComboPath } from "@/data/prunedCombos";
 // sitemap loc must match it exactly.
 
 const SERVICE_LAST_CHANGE: Record<string, string> = {
+  "gutter-services": "2026-12-16",
+  "gutter-installation": "2026-12-16",
+  "gutter-guards": "2026-12-16",
+  "gutter-repair": "2026-12-16",
+  "gutter-cleaning-service": "2026-12-16",
   "24-hour-emergency-plumber": "2026-12-11",
   "burst-pipe-emergency": "2026-11-25",
   "burst-pipe-what-to-do": "2026-11-25",
