@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { InternalLinks } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -226,6 +226,7 @@ export default function CostGuidePage() {
           </div>
 
           <div className="mt-10">
+            <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
             <InternalLinks
               extra={[
                 { label: "Water Heater Lifespan & Maintenance in DFW", href: "/guides/dfw-water-heater-lifespan" },

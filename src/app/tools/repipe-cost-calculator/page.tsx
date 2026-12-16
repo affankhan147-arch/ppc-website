@@ -3,7 +3,7 @@ import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
-import { InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import RepipeCostCalculator from "@/components/RepipeCostCalculator";
 import { getArticleImage } from "@/lib/articleImages";
@@ -174,6 +174,7 @@ export default function RepipeCostCalculatorPage() {
           />
 
           <div className="mt-10">
+            <ContextualInterlinks path="/tools/repipe-cost-calculator" />
             <InternalLinks
               extra={[
                 { label: "Polybutylene Pipe in DFW: Risks & Replacement", href: "/guides/dfw-polybutylene-pipe-replacement" },

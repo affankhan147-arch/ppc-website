@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import { WidgetHero } from "@/components/WidgetPageExtras";
 import WaterHeaterReplaceCalculator from "@/components/WaterHeaterReplaceCalculator";
@@ -165,6 +165,7 @@ export default function WaterHeaterReplaceCalculatorPage() {
           />
 
           <div className="mt-10">
+            <ContextualInterlinks path="/tools/water-heater-repair-or-replace-calculator" />
             <InternalLinks
               extra={[
                 { label: "Water Heater Age Lookup (by serial number)", href: "/tools/water-heater-age-lookup" },

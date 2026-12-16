@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ToolServiceCta } from "@/components/ToolServiceCta";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import { WidgetHero } from "@/components/WidgetPageExtras";
 import LeakCostCalculator from "@/components/LeakCostCalculator";
@@ -168,6 +168,7 @@ export default function LeakCostCalculatorPage() {
           />
 
           <div className="mt-10">
+            <ContextualInterlinks path="/tools/dfw-leak-cost-calculator" />
             <InternalLinks
               extra={[
                 { label: "How to check your water meter for a hidden leak", href: "/blog/how-to-check-your-water-meter-for-a-hidden-leak-dallas" },

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { cities, priorityCityServiceCombos } from "@/data/cities";
 import { costGuides } from "@/data/costGuides";
 import { getServiceSources } from "@/data/externalSources";
@@ -12,6 +12,7 @@ import { serviceEnhancements, serviceFaqEnhancements } from "@/data/pageEnhancem
 import { problems } from "@/data/problems";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { getLiveBlogPosts } from "@/data/blogPosts";
 import { getArticleImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
@@ -73,7 +74,7 @@ export async function generateMetadata({ params }: Props) {
         ? `${titleCase(service.name)} in Dallas-Fort Worth`
         : `24/7 ${titleCase(service.name)} in Dallas-Fort Worth`),
     description: truncateForMeta(
-      service.seoDescription?.replace("{phone}", siteConfig.phoneDisplay) ??
+      service.seoDescription?.replaceAll("{phone}", siteConfig.phoneDisplay) ??
         (service.seoTitle
           ? service.shortAnswer
           : `Need ${service.name} in Dallas-Fort Worth? ${service.shortAnswer}`)
@@ -99,6 +100,7 @@ export default async function ServicePage({ params }: Props) {
     svcFaqEnh.map((faq) => faq.question.toLowerCase().trim().replace(/\s+/g, " "))
   );
   const faqs = [
+    ...(lowRankFaqs[path] || []),
     ...(enhancement?.extraFaqs || []),
     ...svcFaqEnh,
     ...service.faqSeed
@@ -152,7 +154,7 @@ export default async function ServicePage({ params }: Props) {
         <article>
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
           <p className="lead mt-4 text-ink-2">
-            {service.seoIntro ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."}
+            {service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."}
           </p>
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
@@ -235,6 +237,8 @@ export default async function ServicePage({ params }: Props) {
           </ul>
         </section>
       ) : null}
+      <LowRankDepth path={path} />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

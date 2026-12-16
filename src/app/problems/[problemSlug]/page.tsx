@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { DirectAnswer, EmergencySteps, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, EmergencySteps, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
 import { costGuides } from "@/data/costGuides";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -128,6 +128,7 @@ export default async function ProblemPage({ params }: Props) {
         intro="These official sources go deeper on the problem above. They cover how to confirm a plumber's Texas license and what a typical Texas home policy covers when water damage is sudden rather than gradual."
         links={getTopicSources(`${problem.title} ${problem.whatItMeans}`, problem.relatedServiceSlug)}
       />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

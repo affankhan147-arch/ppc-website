@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { InternalLinks } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -148,6 +148,7 @@ export default function BurstPipesGuidePage() {
           </div>
 
           <div className="mt-10">
+            <ContextualInterlinks path="/guides/dfw-burst-pipes" />
             <InternalLinks
               extra={[
                 { label: "Burst Pipe Emergency Service", href: "/services/burst-pipe-emergency" },

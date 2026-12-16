@@ -222,7 +222,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/burst-pipe-emergency": {
     title: "Burst Pipe Repair in DFW: 24/7 Emergency Plumber",
     description:
-      "Burst pipe repair in Dallas-Fort Worth: shut off the water, then call 1 844-397-8298 for a 24/7 plumber connection. Free referral service, day or night."
+      "Burst pipe repair in Dallas-Fort Worth: shut off the water, then call 1-844-397-8298 for a 24/7 plumber connection. Free referral service, day or night."
   },
   "/blog/toilet-leaking-at-base-wax-ring-failure-signs-dallas": {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
@@ -231,9 +231,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // emergency plumbing 77K/KD6, emergency plumbing services 51K/KD0,
   // 24 hour plumber 23K/KD0. KD0-20 add: 24 7 plumber 19K/KD19.
   "/services/24-hour-emergency-plumber": {
-    title: "24 Hour Plumber in DFW: Emergency Help",
+    title: "Emergency Plumbing in DFW — 24/7 Referral Help",
     description:
-      "24 hour plumber in Dallas-Fort Worth for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
+      "Emergency plumbing in Dallas-Fort Worth: burst pipes, backups and leaks. Call 1-844-397-8298 for a free referral to a local plumbing company."
   },
   // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
   // commercial plumber 6.3K/KD0.
@@ -284,33 +284,33 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
     title: "Plumbing Camera Inspection in DFW: What It Finds",
     description:
-      "Plumbing camera inspection in Dallas-Fort Worth: what a sewer camera finds, when it is worth booking, and what drives the cost. Call 1 844-397-8298."
+      "Plumbing camera inspection in Dallas-Fort Worth: what a sewer camera finds, when it is worth booking, and what drives the cost. Call 1-844-397-8298."
   },
   "/blog/bathroom-plumber-dallas-fort-worth": {
     title: "Bathroom Plumbing in DFW: Toilet, Sink & Shower Help",
     description:
-      "Bathroom plumbing in Dallas-Fort Worth: toilets, sinks, showers and hidden leaks. Plumbing Hands connects you with a local provider. Call 1 844-397-8298."
+      "Bathroom plumbing in Dallas-Fort Worth: toilets, sinks, showers and hidden leaks. Plumbing Hands connects you with a local provider. Call 1-844-397-8298."
   },
   "/blog/pex-vs-copper-repipe-dallas-fort-worth": {
     title: "PEX Plumbing vs Copper Repipe in DFW: Which Is Better?",
     description:
-      "PEX plumbing vs copper for a Dallas-Fort Worth repipe: cost factors, lifespan, freeze risk and which pipe fits your home. Call 1 844-397-8298 for help."
+      "PEX plumbing vs copper for a Dallas-Fort Worth repipe: cost factors, lifespan, freeze risk and which pipe fits your home. Call 1-844-397-8298 for help."
   },
   "/blog/plumbing-fixture-installation-dallas-fort-worth": {
     title: "Plumbing Installation in DFW: Fixtures & What to Know",
     description:
-      "Plumbing installation in Dallas-Fort Worth: faucets, toilets, sinks and shower valves, plus the seals and supply lines that stop leaks. Call 1 844-397-8298."
+      "Plumbing installation in Dallas-Fort Worth: faucets, toilets, sinks and shower valves, plus the seals and supply lines that stop leaks. Call 1-844-397-8298."
   },
   "/blog/clogged-plumbing-vent-dallas-fort-worth": {
     title: "Plumbing Vent Diagram: How DFW Vents Work & Clog Signs",
     description:
-      "Plumbing vent diagram explained for DFW homes: roof stack, branch vents and traps, plus clog signs like gurgling drains. Call 1 844-397-8298 for help."
+      "Plumbing vent diagram explained for DFW homes: roof stack, branch vents and traps, plus clog signs like gurgling drains. Call 1-844-397-8298 for help."
   },
   // Ahrefs KD0-20 14 Dec 2026: plumbing snake 13K/KD10.
   "/blog/hydro-jetting-vs-drain-snaking-dfw": {
     title: "Plumbing Snake vs Hydro Jetting in DFW: Which Fits?",
     description:
-      "Plumbing snake or hydro jetting for a DFW drain clog? A snake breaks through one blockage; jetting scours grease and roots off the pipe wall. Call 1 844-397-8298."
+      "Plumbing snake or hydro jetting for a DFW drain clog? A snake breaks through one blockage; jetting scours grease and roots off the pipe wall. Call 1-844-397-8298."
   },
   "/blog/drain-smell-in-bathroom-sewer-gas-or-simple-clog": {
     title: "Plumber for Sewer Smell in DFW: Gas or Simple Clog"
@@ -324,9 +324,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Plumber for Running Toilet in DFW: When to Call"
   },
   "/services/water-heater-emergency": {
-    title: "Emergency Water Heater Repair in DFW: 24/7 Help",
+    title: "Emergency Hot Water Repair in DFW — No Hot Water?",
     description:
-      "Emergency hot water heater repair in Dallas-Fort Worth for leaks, no hot water and tank failures. Free referral service: call 1 844-397-8298, day or night."
+      "No hot water or a leaking heater in DFW? Call 1-844-397-8298, day or night. Free referral to a local plumbing company for emergency help."
   },
 
   // Title-length fix (2026-11-22 audit) -- 4 new titles, all <= 60 chars.
@@ -351,8 +351,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // CTR optimization Batch A (2026-11-22, GSC 28 days to 2026-11-21) -- 2 new descriptions.
   // Descriptions only; titles unchanged. All descriptions <= 158 chars.
   "/tools/slab-leak-repair-cost-calculator": {
+    title: "Slab Leak Cost Calculator — DFW Repair Ranges",
     description:
-      "Slab leak repair cost calculator: compare free 2026 ranges for relining vs. rerouting, plus leak detection, before you approve any repair."
+      "Estimate slab leak cost in DFW: detection, relining vs reroute, before concrete is opened. Call 1-844-397-8298 - free referral service."
   },
   "/tools/water-pressure-regulator-cost-calculator": {
     description:
@@ -368,24 +369,24 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/dallas": {
     title: "Emergency Plumber in Dallas, TX: 24/7 Help",
     description:
-      "Emergency plumber in Dallas, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures, slab or pier-and-beam. Call 1 844-397-8298."
+      "Emergency plumber in Dallas, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures, slab or pier-and-beam. Call 1-844-397-8298."
   },
   // Batch #4 (2026-12-07, A-PH-2): title now leads with the exact query
   // "emergency plumber fort worth" (390/mo, KD 7%). Description kept.
   "/cities/fort-worth": {
     title: "Emergency Plumber Fort Worth: 24/7 Help",
     description:
-      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures, pier-and-beam or slab. Call 1 844-397-8298."
+      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures, pier-and-beam or slab. Call 1-844-397-8298."
   },
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
     description:
-      "Emergency plumber in Plano, TX: 24/7 help for active leaks, backed-up drains, sewer backups and no-hot-water calls. Call 1 844-397-8298 any time."
+      "Emergency plumber in Plano, TX: 24/7 help for active leaks, backed-up drains, sewer backups and no-hot-water calls. Call 1-844-397-8298 any time."
   },
   "/cities/arlington": {
     title: "Emergency Plumber in Arlington, TX: 24/7 Help",
     description:
-      "Emergency plumber in Arlington, TX: 24/7 help for burst pipes, drain backups, sewer backups and water heater leaks. Call 1 844-397-8298, day or night."
+      "Emergency plumber in Arlington, TX: 24/7 help for burst pipes, drain backups, sewer backups and water heater leaks. Call 1-844-397-8298, day or night."
   },
   // Batch #4 (2026-12-07, A-PH-2): new hub overrides. San Antonio leads
   // with "drain cleaning san antonio" (1,300/mo, KD 8%) and carries
@@ -395,12 +396,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/san-antonio": {
     title: "Drain Cleaning & Emergency Plumber in San Antonio",
     description:
-      "Drain cleaning in San Antonio plus 24 hour emergency plumbing — leaks, sewer backups and clogged drains. Call 1 844-397-8298, nights and weekends."
+      "Drain cleaning in San Antonio plus 24 hour emergency plumbing — leaks, sewer backups and clogged drains. Call 1-844-397-8298, nights and weekends."
   },
   "/cities/houston": {
     title: "Houston TX Emergency Plumber: 24/7 Help",
     description:
-      "Houston 311 takes water leak reports 24 hours a day — but leaks inside your home are a plumber's job. Call 1 844-397-8298 for 24/7 help."
+      "Houston 311 takes water leak reports 24 hours a day — but leaks inside your home are a plumber's job. Call 1-844-397-8298 for 24/7 help."
   },
 
   // Re-based 2026-11-27 (PR #35 merged): new sewer line repair article. "sewer line repair" 90,500/mo, KD 12%.
@@ -411,47 +412,47 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/sewer-line-repair-dallas-fort-worth": {
     title: "Sewer Line Repair in DFW: Methods, Signs & How to Choose",
     description:
-      "Sewer line repair in Dallas-Fort Worth: warning signs, what a camera inspection finds, trenchless vs. digging, and how to choose. Call 1 844-397-8298."
+      "Sewer line repair in Dallas-Fort Worth: warning signs, what a camera inspection finds, trenchless vs. digging, and how to choose. Call 1-844-397-8298."
   },
 
   // New 2026-11-27 — "plumber for toilet leak" 22,200/mo, KD 10%. No dedicated page existed for the head term; new blog post.
   "/blog/plumber-for-toilet-leak-dallas-fort-worth": {
     title: "Plumber for Toilet Leak in DFW: Find It, Fix It Fast",
     description:
-      "Toilet leaking in Dallas-Fort Worth? Find where the water is coming from — wax ring, supply line, tank, or base — and when to call a plumber. 1 844-397-8298."
+      "Toilet leaking in Dallas-Fort Worth? Find where the water is coming from — wax ring, supply line, tank, or base — and when to call a plumber. 1-844-397-8298."
   },
 
   // New 2026-11-27 — "hydro jetting services" 6,600/mo, KD 14%. No dedicated page existed for the head term; new blog post.
   "/blog/hydro-jetting-services-dallas-fort-worth": {
     title: "Hydro Jetting Services in DFW: When You Need It & Costs",
     description:
-      "Hydro jetting services in Dallas-Fort Worth: what jetting does, when it beats snaking, what it costs, and when it is not safe. Call 1 844-397-8298."
+      "Hydro jetting services in Dallas-Fort Worth: what jetting does, when it beats snaking, what it costs, and when it is not safe. Call 1-844-397-8298."
   },
 
   // New 2026-11-27 — "tankless water heater repair" 18,100/mo, KD 12%. No dedicated page existed for the head term; new blog post.
   "/blog/tankless-water-heater-repair-dallas-fort-worth": {
     title: "Tankless Water Heater Repair in DFW: What Breaks & Costs",
     description:
-      "Tankless water heater repair in Dallas-Fort Worth: the common failures, what hard water does to a heat exchanger, error codes, and repair vs. replace. Call 1 844-397-8298."
+      "Tankless water heater repair in Dallas-Fort Worth: the common failures, what hard water does to a heat exchanger, error codes, and repair vs. replace. Call 1-844-397-8298."
   },
 
   // New 2026-11-27 -- "slab leak detection" 6,600/mo, KD 14%. No dedicated page existed for the head term; new blog post.
   "/blog/slab-leak-detection-dallas-fort-worth": {
     title: "Slab Leak Detection in DFW: Signs, Tests & Costs",
     description:
-      "Slab leak detection in Dallas-Fort Worth: the warning signs, the free water meter test, and how professionals pinpoint a leak under concrete without tearing up your floor. Call 1 844-397-8298."
+      "Slab leak detection in Dallas-Fort Worth: the warning signs, the free water meter test, and how professionals pinpoint a leak under concrete without tearing up your floor. Call 1-844-397-8298."
   },
   // New 2026-11-27 -- "plumber toilet repair" 4,400/mo, KD 6%. No dedicated page existed for the head term; new blog post.
   "/blog/toilet-repair-dallas-fort-worth": {
     title: "Toilet Repair in DFW: Diagnose It Before You Call",
     description:
-      "Toilet repair in Dallas-Fort Worth: a running toilet, a weak flush, a leak at the base, or a clog that will not clear — what causes each, what you can fix, and when to call a plumber. 1 844-397-8298."
+      "Toilet repair in Dallas-Fort Worth: a running toilet, a weak flush, a leak at the base, or a clog that will not clear — what causes each, what you can fix, and when to call a plumber. 1-844-397-8298."
   },
   // New 2026-11-27 -- "storm drain cleaning services" 4,400/mo, KD 5%. No dedicated page existed for the head term; new blog post.
   "/blog/storm-drain-cleaning-dallas-fort-worth": {
     title: "Storm Drain Cleaning in DFW: Before the Next Storm",
     description:
-      "Storm drain cleaning in Dallas-Fort Worth: yard drains, catch basins, and area drains — what clogs them, how they are cleaned, and when to book before the next big storm. Call 1 844-397-8298."
+      "Storm drain cleaning in Dallas-Fort Worth: yard drains, catch basins, and area drains — what clogs them, how they are cleaned, and when to book before the next big storm. Call 1-844-397-8298."
   },
   // Batch #1 (2026-12-07, D-11): the blog shared the service page's exact
   // title. Retitled to informational intent -- signs, safety steps, who to
@@ -466,13 +467,13 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/sewer-line-repair-quote-dallas-fort-worth": {
     title: "Sewer Line Repair Quote in DFW: Read & Compare",
     description:
-      "Sewer line repair quote in Dallas-Fort Worth: what a quote should include line by line, how to compare quotes, and the red flags that mean walk away. Get the price before work starts: 1 844-397-8298."
+      "Sewer line repair quote in Dallas-Fort Worth: what a quote should include line by line, how to compare quotes, and the red flags that mean walk away. Get the price before work starts: 1-844-397-8298."
   },
   // New 2026-11-27 -- "commercial water heater repair" 1,900/mo, KD 5%. No dedicated page existed for the head term; new blog post.
   "/blog/commercial-water-heater-repair-dallas-fort-worth": {
     title: "Commercial Water Heater Repair in DFW: Downtime",
     description:
-      "Commercial water heater repair in Dallas-Fort Worth: restaurants, offices, apartments, and gyms — the common failures, what downtime costs, and how to get a local licensed plumber fast. Call 1 844-397-8298."
+      "Commercial water heater repair in Dallas-Fort Worth: restaurants, offices, apartments, and gyms — the common failures, what downtime costs, and how to get a local licensed plumber fast. Call 1-844-397-8298."
   },
 
   // Batch #1 (2026-12-07, D-01): this Dec 3 blog post outranked the
@@ -485,7 +486,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/emergency-water-heater-repair-dallas-fort-worth": {
     title: "Water Heater Repair in DFW: What Breaks, What It Costs",
     description:
-      "Water heater repair in Dallas-Fort Worth: what breaks, what it costs, and when to call — no hot water, leaks, and gas smells explained. Call 1 844-397-8298."
+      "Water heater repair in Dallas-Fort Worth: what breaks, what it costs, and when to call — no hot water, leaks, and gas smells explained. Call 1-844-397-8298."
   },
 
   // L-11 (Batch C-ML, 2026-12-02): the post was retitled in blogPosts.ts
@@ -493,9 +494,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // there, so the URL is unchanged and no redirect is needed. This override
   // now carries only the hand-written meta description.
   "/blog/emergency-plumber-near-me-open-now-before-help-arrives": {
-    title: "Emergency Plumber Open Now: Before Help Arrives",
+    title: "Emergency Plumber Near Me in DFW — Open Now",
     description:
-      "Water spreading or a fixture backing up in Dallas-Fort Worth? First steps before emergency plumbing help arrives, and what to have ready when you call."
+      "Emergency plumber near you in DFW? Shut off water, then call 1-844-397-8298. Free referral to a local plumbing company, day or night."
   },
 
   // Batch #1 (2026-12-07, D-05): page-1/edge snippet fixes for the 3-month
@@ -510,37 +511,38 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // meta-only by design — the meta supports the 24-hour service page rather
   // than competing with it (cannibalisation-sensitive combo).
   "/cities/dallas/24-hour-emergency-plumber": {
+    title: "24 Hour Plumber in Dallas — Call Now, Nights Too",
     description:
-      "Dallas TX emergency plumber — 24 hour service for leaks, burst pipes and sewer backups in Dallas. Call 1 844-397-8298, nights and weekends."
+      "Need a 24 hour plumber in Dallas for a leak or backup? Call 1-844-397-8298. Free referral to a local plumbing company, nights and weekends."
   },
   "/cities/austin/24-hour-emergency-plumber": {
     description:
-      "Emergency plumber in Austin, TX: 24 hour help for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
+      "Emergency plumber in Austin, TX: 24 hour help for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1-844-397-8298."
   },
   "/cities/mansfield/emergency-drain-cleaning": {
     title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
     description:
-      "Emergency drain cleaning in Mansfield, TX: water backing up into sinks, tubs or floor drains. Call 1 844-397-8298 for 24/7 drain help."
+      "Emergency drain cleaning in Mansfield, TX: water backing up into sinks, tubs or floor drains. Call 1-844-397-8298 for 24/7 drain help."
   },
   "/cities/carrollton": {
     title: "Emergency Plumber in Carrollton, TX: 24/7 Help",
     description:
-      "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+      "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
   },
   "/cities/richardson": {
     title: "Emergency Plumber in Richardson, TX: 24/7 Help",
     description:
-      "Emergency plumber in Richardson, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+      "Emergency plumber in Richardson, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
   },
   "/cities/frisco": {
     title: "Emergency Plumber in Frisco, TX: 24/7 Help",
     description:
-      "Emergency plumber in Frisco, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+      "Emergency plumber in Frisco, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
   },
   "/cities/garland": {
     title: "Emergency Plumber in Garland, TX: 24/7 Help",
     description:
-      "Emergency plumber in Garland, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1 844-397-8298 — no form to fill in."
+      "Emergency plumber in Garland, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
   },
   // CTR audit 2026-12-16 (STAGED, not pushed). GSC 3 months to 2026-12-03
   // unless noted; near-me excluded. Referral wording only; no price, review
@@ -550,25 +552,25 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services": {
     title: "Emergency Plumbing Services in DFW: 24 Hour Plumber",
     description:
-      "Emergency plumbing services in Dallas-Fort Worth, day or night. Plumbing Hands is a free referral service connecting you with a local plumber: 1 844-397-8298."
+      "Emergency plumbing services in Dallas-Fort Worth, day or night. Plumbing Hands is a free referral service connecting you with a local plumber: 1-844-397-8298."
   },
   // 4,077 impr / 0% / pos 12.1 (page); "emergency plumber mckinney" 874 @ 16.0.
   "/cities/mckinney": {
     title: "Emergency Plumber in McKinney, TX: 24/7 Help",
     description:
-      "Emergency plumber in McKinney, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, nights and weekends."
+      "Emergency plumber in McKinney, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, nights and weekends."
   },
   // 2,618 impr / 0% / pos 11.8 (page).
   "/cities/lewisville": {
     title: "Emergency Plumber in Lewisville, TX: 24/7 Help",
     description:
-      "Emergency plumber in Lewisville, TX: 24/7 help for burst pipes, drain cleaning, sewer backups and overflowing toilets. Call 1 844-397-8298."
+      "Emergency plumber in Lewisville, TX: 24/7 help for burst pipes, drain cleaning, sewer backups and overflowing toilets. Call 1-844-397-8298."
   },
   // 2,402 impr / 0.1% / pos 12.6 (page).
   "/cities/denton": {
     title: "Emergency Plumber in Denton, TX: 24/7 Help",
     description:
-      "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1 844-397-8298."
+      "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1-844-397-8298."
   },
   // CTR batch 2, premium lane A (STAGED 2026-12-16, not pushed). Next
   // top-impression pages not in batch 1 (PR #85). GSC 3 months to
@@ -580,28 +582,28 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // 4,391 impr / 0% / pos 20.8 (page).
   "/cities/houston/24-hour-emergency-plumber": {
     description:
-      "24 hour plumber in Houston, TX for leaks, burst pipes, backed-up drains and sewer backups, nights and weekends. Free referral service: call 1 844-397-8298."
+      "24 hour plumber in Houston, TX for leaks, burst pipes, backed-up drains and sewer backups, nights and weekends. Free referral service: call 1-844-397-8298."
   },
   // 3,030 impr / 0% / pos 23.2 (page); "emergency plumber fort worth tx"
   // 679 @ 19.5, "emergency plumbing fort worth tx" 543 @ 19.5.
   "/cities/fort-worth/24-hour-emergency-plumber": {
     description:
-      "Emergency plumber in Fort Worth, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, day or night."
+      "Emergency plumber in Fort Worth, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, day or night."
   },
   // 2,908 impr / 0.1% / pos 25.1 (page).
   "/cities/san-antonio/24-hour-emergency-plumber": {
     description:
-      "Emergency plumber in San Antonio, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, day or night."
+      "Emergency plumber in San Antonio, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, day or night."
   },
   // 1,942 impr / 0% / pos 29.6 (page); "emergency plumber plano tx" 484 @ 23.3.
   "/cities/plano/24-hour-emergency-plumber": {
     description:
-      "Emergency plumber in Plano, TX: 24 hour help for active leaks, burst pipes, sewer backups and no-hot-water calls. Call 1 844-397-8298, nights and weekends."
+      "Emergency plumber in Plano, TX: 24 hour help for active leaks, burst pipes, sewer backups and no-hot-water calls. Call 1-844-397-8298, nights and weekends."
   },
   // 1,903 impr / 0% / pos 28.2 (page); McKinney TX variants 402+397+374 impr.
   "/cities/mckinney/24-hour-emergency-plumber": {
     description:
-      "Emergency plumber in McKinney, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1 844-397-8298, nights and weekends."
+      "Emergency plumber in McKinney, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, nights and weekends."
   },
   // 1,817 impr / 0% / pos 33.5 (page); "burst pipe repair cost" 452 @ 30.7.
   // Meta only; live title already query-led. No price figure in snippet.
@@ -614,7 +616,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities": {
     title: "Emergency Plumber Service Areas in Texas",
     description:
-      "Browse 34 Texas service areas across Dallas-Fort Worth, Houston, Austin and San Antonio. Free referral service: call 1 844-397-8298 for a local plumber."
+      "Browse 34 Texas service areas across Dallas-Fort Worth, Houston, Austin and San Antonio. Free referral service: call 1-844-397-8298 for a local plumber."
+  },
+  // Low-rank premium lane5 (16 Dec 2026): trenchless quote CTR.
+  "/cost-guides/sewer-line-repair-trenchless-cost": {
+    title: "Trenchless Sewer Repair Quote in DFW — Cost Guide",
+    description:
+      "Get a trenchless sewer repair quote in DFW: lining vs bursting and what drives cost. Call 1-844-397-8298 - free referral to a local company."
   }
-
 };

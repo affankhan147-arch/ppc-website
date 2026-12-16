@@ -1,6 +1,6 @@
-﻿export const phoneConfig = {
-  did: "+1 844-397-8298",
-  display: "1 844-397-8298",
+export const phoneConfig = {
+  did: "+1-844-397-8298",
+  display: "1-844-397-8298",
   e164: "+18443978298",
   href: "tel:+18443978298"
 } as const;
