@@ -19,5 +19,14 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "ppc-website"
     }
-  ]
+  ],
+  "vars": {
+    "LEAD_WEBHOOK_URL": "https://ph-lead-webhooks.affan-khan147.workers.dev/lead",
+    "NEXT_PUBLIC_BRAND_NAME": "Plumbing Hands",
+    "NEXT_PUBLIC_PRIMARY_MARKET": "Dallas-Fort Worth",
+    "NEXT_PUBLIC_SITE_URL": "https://plumbinghands.com",
+    "NEXT_PUBLIC_TEMPORARY_DOMAIN_MODE": "false",
+    "NEXT_PUBLIC_TRACKED_PHONE": "+18443978298",
+    "PARTNER_WEBHOOK_URL": "https://ph-lead-webhooks.affan-khan147.workers.dev/partner"
+  }
 }
