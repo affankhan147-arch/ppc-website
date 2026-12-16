@@ -10,7 +10,7 @@ import { services } from "@/data/services";
 import { getArticleImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   // Ahrefs 14 Dec 2026: plumbing services 81K/KD5, plumbing company 67K/KD1,
@@ -86,8 +86,17 @@ export default function ServicesHubPage() {
             "Plumbing Services in Dallas-Fort Worth: 24/7 Help",
             "Hub page listing every plumbing service available across Dallas-Fort Worth: emergency plumbing, drain cleaning, and sewer line help."
           ),
+          // Premium schema lane (2026-12-16): referral Service node for the
+          // hub (no provider, no LocalBusiness/Review/AggregateRating).
+          serviceSchema(
+            "Emergency Plumbing Provider Referral in Dallas-Fort Worth",
+            path,
+            "Free referral service connecting Dallas-Fort Worth homeowners with a local plumbing provider for emergency plumbing, drain cleaning, and sewer line help. Plumbing Hands does not do plumbing work.",
+            "Dallas-Fort Worth",
+            "Plumbing provider referral"
+          ),
           breadcrumbSchema([{ name: "Services", path }]),
-          faqSchema(faqs)
+          faqSchema(faqs, path)
         ]}
       />
       <Breadcrumbs items={[{ label: "Services", href: path }]} />

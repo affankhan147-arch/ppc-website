@@ -94,12 +94,14 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
   "24-hour-emergency-plumber": {
     decisionTitle: "24 hour emergency plumbing in Dallas-Fort Worth",
     decisionIntro:
-      "Use the emergency path when the plumbing issue can cause damage, expose people to unsafe water, or leave the property without an essential fixture.",
+      "Use the emergency path when the plumbing issue can cause damage, expose people to unsafe water, or leave the property without an essential fixture. In Dallas-Fort Worth that decision usually comes down to whether water is still moving: a burst pipe on a freeze night, sewage rising in the lowest tub, or a water heater leaking across a garage floor will not improve by morning, while a single slow sink usually will keep. PlumbingHands is a referral service, so the request connects you with an available local provider rather than dispatching its own crew -- confirm the arrival window, the after-hours fee and what can be made safe tonight before you authorise the visit.",
     decisionItems: [
       "Choose urgent help when water is active, spreading, or near electrical fixtures.",
       "Use a same-day request when the issue is contained but likely to worsen before the next business day.",
       "Call when the problem is stable enough to describe clearly and you need provider availability confirmed.",
-      "Ask the matched provider to explain diagnostic fees, arrival expectations, and repair approval steps before work begins."
+      "Ask the matched provider to explain diagnostic fees, arrival expectations, and repair approval steps before work begins.",
+      "While you wait, move what you can off a wet floor, keep people and pets out of any room with wastewater, and take dated photos of the damage -- they help both the provider and any later insurance conversation.",
+      "Ask whether the provider can stop the problem tonight and finish the full repair in daylight; a temporary shutoff or cap at 2 a.m. is often the sensible split, but get both prices before agreeing."
     ],
     providerTitle: "What a provider may need to check",
     providerItems: [
@@ -119,7 +121,8 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
     preventionItems: [
       "Label the main water shutoff and fixture shutoffs before an emergency happens.",
       "Keep photos of water heater labels, fixture model numbers, and visible pipe materials.",
-      "Do not ignore repeated slow drains, gurgling, or small leaks that return after temporary fixes."
+      "Do not ignore repeated slow drains, gurgling, or small leaks that return after temporary fixes.",
+      "On a forecast freeze night in DFW, drip an interior faucet on an exterior wall and open cabinet doors under sinks; the freeze watch tool on this site tracks when local temperatures put pipes at risk."
     ],
     extraFaqs: [
       {
@@ -136,6 +139,16 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
         question: "Can Plumbing Hands guarantee an emergency plumber will arrive?",
         answer:
           "No. Availability and timing depend on the matched provider, location, schedule, and problem type. Confirm those details directly before authorizing work."
+      },
+      {
+        question: "Should I call tonight or wait until morning?",
+        answer:
+          "Call tonight if water is still flowing where it should not, if sewage is rising, if the only toilet is unusable, or if a leaking water heater is spreading across the floor. Waiting is usually reasonable when the water is shut off, the affected fixture can simply stay unused, and nothing is getting wetter. If you are unsure, describe what is still moving when you call -- that one detail tells the matched provider whether it can wait, and a morning visit for a stable problem normally costs less than an after-hours one."
+      },
+      {
+        question: "I rent my home in DFW. Who should I call first at night?",
+        answer:
+          "Shut off the water if you can do it safely, then call your landlord or property manager, since repairs to the building's plumbing are normally theirs to authorise. If water is actively damaging the property and nobody responsible answers, document your attempts, keep the water off, and say clearly that you are a tenant when you request a provider connection, so approval and payment are sorted out before any work starts."
       }
     ],
     // B3-PH-4 (2026-12-07): the three under-linked service pages go FIRST so
@@ -143,11 +156,15 @@ export const serviceEnhancements: Record<string, PageEnhancement> = {
     // 5 city-hub links ahead of this list). The older links below still render
     // in the page's "by city" section (Houston / San Antonio combos) or are
     // linked sitewide (costs guide, problems pages).
+    // Premium depth lane B (2026-12-16): cost guide + freeze tool moved to
+    // the front -- the service template renders 5 city-hub links first and
+    // caps the related block at 8, so only the first 3 extraLinks show.
     extraLinks: [
+      { label: "Emergency plumbing cost factors", href: "/guides/dfw-emergency-plumbing-costs" },
+      { label: "Live DFW freeze watch tool", href: "/tools/freeze-watch-widget" },
       { label: "Tankless water heater repair in DFW", href: "/services/tankless-water-heater-repair" },
       { label: "Toilet leak repair in DFW", href: "/services/toilet-leak-repair" },
       { label: "Sewer backup help in DFW", href: "/services/sewer-backup-help" },
-      { label: "Emergency plumbing cost factors", href: "/guides/dfw-emergency-plumbing-costs" },
       { label: "Burst pipe first steps", href: "/problems/burst-pipe-first-steps" },
       { label: "Toilet overflow steps", href: "/problems/toilet-overflowing-will-not-stop" },
       { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
@@ -3619,12 +3636,14 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   arlington: {
     decisionTitle: "Arlington water emergency: city line or plumber?",
     decisionIntro:
-      "In Arlington, the first call depends on what you need. Arlington Water Utilities runs a 24-Hour Emergency Service line, 817-459-5900, for help turning off your water or a suspected water main break after hours or on weekends. A leak inside the house or in your own pipes is a job for a licensed plumber. Much of Arlington went up in the 1970s-90s slab-construction boom -- the median home was built in 1986 -- so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start.",
+      "In Arlington, the first call depends on what you need. Arlington Water Utilities runs a 24-Hour Emergency Service line, 817-459-5900, for help turning off your water or a suspected water main break after hours or on weekends. A leak inside the house or in your own pipes is a job for a licensed plumber. Much of Arlington went up in the 1970s-90s slab-construction boom -- the median home was built in 1986 -- so original copper supply lines in those homes are now 40 to 50 years old, the age when pinhole leaks start. That age profile is why Arlington calls so often start as something small -- a hiss in a wall, a damp patch on drywall, a bill that creeps up -- rather than a dramatic burst. Catching it at that stage matters: the water is usually still controllable at the shutoff, and you can ask the matched provider whether a section repair or a wider repipe conversation makes sense before flooring and drywall get involved. PlumbingHands is a referral service, so confirm the provider's licence, price and arrival window directly.",
     decisionItems: [
       "Cannot turn your water off, or think a water main has broken? After hours or on weekends, call Arlington Water Utilities' 24-Hour Emergency Service line at 817-459-5900.",
       "During business hours, Arlington Water Utilities answers at 817-275-5931, 8 a.m. to 5 p.m. Monday through Friday.",
       "Once the water is off, call a plumber for the leak itself and say whether it is inside the house, in the yard or at an outside faucet.",
-      "Mention if the leak started during or right after a freeze, since a frozen pipe can split in more than one place."
+      "Mention if the leak started during or right after a freeze, since a frozen pipe can split in more than one place.",
+      "A soggy patch in the yard with no rain, or a meter that moves with everything off, points to the line between the meter and the house -- say whether the wettest spot is inside, in the yard, or at the meter box.",
+      "If several drains back up together, stop using water and say which fixture backed up first; the lowest drain in the house usually tells the provider where the blockage sits."
     ],
     providerTitle: "What an Arlington plumber may check",
     providerItems: [
@@ -3644,7 +3663,8 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
     preventionItems: [
       "Before a hard freeze, remove hoses and insulate outdoor faucets. Arlington Water Utilities suggests wrapping outdoor faucets and exposed pipes with rags tied on with bungee cords or zip ties.",
       "Check for a hidden leak the way Arlington Water Utilities describes: turn off the water inside and outside the home, read the meter, wait 15 minutes and read it again.",
-      "If your sprinkler system has a main shut-off valve, turn the water supply off there too before a freeze."
+      "If your sprinkler system has a main shut-off valve, turn the water supply off there too before a freeze.",
+      "In a 1970s-90s Arlington home, write down the build year and the pipe material you can see at the water heater; that one note speeds up every future call, because copper, galvanized and gray polybutylene each fail differently."
     ],
     extraFaqs: [
       {
@@ -3661,13 +3681,25 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "My Arlington home was built in the 1980s. What plumbing should I watch for?",
         answer:
           "Original copper supply lines from the 1970s-90s slab-construction boom are now 40 to 50 years old, the age when pinhole leaks start: a hiss inside a wall, a damp patch on drywall, or a water bill that creeps up. Homes built between 1978 and 1995 may also have gray polybutylene pipe, which tends to fail at its fittings. Mention the build decade when you call, and check the meter the way Arlington Water Utilities describes: turn off all water, read the meter, wait 15 minutes and read it again."
+      },
+      {
+        question: "The leak is in my Arlington yard, not the house. Who fixes it?",
+        answer:
+          "It depends which side of the meter it is on. Water pouring from the street or the meter box itself is usually the city's side, and Arlington Water Utilities' emergency line is the first call. A wet patch between the meter and the house, with the meter moving while every fixture is off, is normally the homeowner's line and a plumber's job. Say where the wettest ground is and whether the meter moves when you call, and the matched provider can confirm whose line it is before digging starts."
+      },
+      {
+        question: "No hot water in Arlington: repair or replace the heater?",
+        answer:
+          "Start with the heater's age, which is on its label. A younger tank that stops heating often has a repairable part -- an element, a thermostat or a pilot problem -- while an older tank that is also leaking from the bottom has usually reached the end. Mention any popping or rumbling sounds, rusty hot water, and whether the leak is at a fitting or under the tank. Ask the provider to price the repair and the replacement separately so you can compare them before authorising work."
       }
     ],
     extraLinks: [
       { label: "24-hour emergency plumber in Arlington", href: "/cities/arlington/24-hour-emergency-plumber" },
       { label: "Burst pipe help in Arlington", href: "/cities/arlington/burst-pipe-emergency" },
       { label: "Emergency drain cleaning in Arlington", href: "/cities/arlington/emergency-drain-cleaning" },
-      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
+      { label: "Sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" },
+      { label: "Water heater emergency help in Arlington", href: "/cities/arlington/water-heater-emergency" }
     ]
   },
 
@@ -3836,12 +3868,14 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   "fort-worth": {
     decisionTitle: "Fort Worth emergency plumbing: old house or new build?",
     decisionIntro:
-      "Fort Worth mixes historic pier-and-beam homes in areas like Fairmount and Ryan Place with newer slab construction farther north and west toward Alliance, so the first useful detail in any request is which kind of house it is. Crawlspace access is a real factor for some dispatches, and pipe material and age often differ between the older central neighborhoods and the newer far-north and west subdivisions.",
+      "Fort Worth mixes historic pier-and-beam homes in areas like Fairmount and Ryan Place with newer slab construction farther north and west toward Alliance, so the first useful detail in any request is which kind of house it is. Crawlspace access is a real factor for some dispatches, and pipe material and age often differ between the older central neighborhoods and the newer far-north and west subdivisions. Fort Worth also sits on expansive clay that swells when wet and shrinks in drought, which stresses pipes under a slab and shifts older sewer laterals -- so a leak that appears after a long dry spell, or a backup that only follows heavy rain, is worth mentioning exactly that way when you call. PlumbingHands connects you with an available local provider; it does not do the work itself, so confirm licensing, price and timing with the provider before authorising anything.",
     decisionItems: [
       "Mention if the home has a crawlspace or pier-and-beam foundation, since this can change how a provider accesses the affected supply line.",
       "Share whether the property is in an older central Fort Worth neighborhood or a newer far-north or west subdivision, since pipe material and age often differ.",
       "Describe the fixture affected and whether the shutoff is reachable in a crawlspace or a standard interior location.",
-      "For drain backups, say whether the home is near the historic core, where original cast-iron or clay sewer laterals are more prone to root intrusion, or in a newer subdivision with PVC lines."
+      "For drain backups, say whether the home is near the historic core, where original cast-iron or clay sewer laterals are more prone to root intrusion, or in a newer subdivision with PVC lines.",
+      "A warm patch on the floor, the sound of water running with every fixture off, or a meter that keeps moving points under the slab rather than at a fixture -- say which of those you have noticed.",
+      "If the outdoor cleanout is overflowing, stop running water in the house and say so when you call; that pattern puts the blockage in the main line, not in one bathroom."
     ],
     providerTitle: "What a Fort Worth provider may check",
     providerItems: [
@@ -3863,7 +3897,8 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       "Pier-and-beam homes benefit from periodic crawlspace inspection since leaks there are less visible than slab leaks.",
       "Homes near the historic core benefit from periodic camera inspection of cast-iron or clay laterals to catch root intrusion early.",
       "Note whether your home is pier-and-beam or slab when requesting service so the right equipment is dispatched.",
-      "Fort Worth water runs comparatively softer than much of DFW at 7-10 grains per gallon, but scale still builds in tank water heaters over time, so note the heater's age when calling about no hot water."
+      "Fort Worth water runs comparatively softer than much of DFW at 7-10 grains per gallon, but scale still builds in tank water heaters over time, so note the heater's age when calling about no hot water.",
+      "Photograph the water meter reading once a month during drought; a slow climb with no change in habits is often the first sign of a slab or yard-line leak in clay soil."
     ],
     extraFaqs: [
       {
@@ -3875,12 +3910,24 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "How do I know if a Fort Worth leak is under the slab or in the crawlspace?",
         answer:
           "In a pier-and-beam home, water pooling in the crawlspace is the giveaway, and it can go unnoticed longer than a slab leak. In a slab home, the signs are warm spots on the floor, the sound of running water with everything off, or a meter that keeps moving — the same warning signs our slab leak post for DFW homeowners covers in detail."
+      },
+      {
+        question: "There is a sewer smell in my Fort Worth yard. Is that urgent?",
+        answer:
+          "It depends what comes with it. A smell near the cleanout plus slow drains indoors, a soggy patch of lawn that stays wet between rains, or sewage at the cleanout cap suggests the lateral is cracked or root-filled, which is common in older cast-iron and clay lines near the historic core. Keep people and pets off any wet area, stop heavy water use if drains are backing up, and ask the matched provider about a camera inspection before anyone talks about digging -- the camera shows where the break is and whether a spot repair is enough."
+      },
+      {
+        question: "My Fort Worth water heater is leaking in the garage. What first?",
+        answer:
+          "Close the cold-water valve above the heater, switch off its power or gas if you can do so safely, and open a hot tap to relieve pressure. A leak from a valve or fitting can sometimes be repaired; water coming from the bottom of the tank usually means the tank itself has failed. Note the heater's age from its label when you call, because that decides whether the conversation is about a repair or a replacement, and confirm the price with the provider before authorising either."
       }
     ],
     extraLinks: [
       { label: "24-hour emergency plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" },
       { label: "Emergency drain cleaning in Fort Worth", href: "/cities/fort-worth/emergency-drain-cleaning" },
-      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
+      { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
+      { label: "Sewer line repair in DFW", href: "/services/sewer-line-repair" }
     ]
   },
   "grand-prairie": grandPrairieCityPageEnhancement,
@@ -3992,13 +4039,15 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
   mckinney: {
     decisionTitle: "McKinney plumbing emergency: downtown or new subdivision?",
     decisionIntro:
-      "McKinney's plumbing splits between its historic downtown and its rapidly developed outer subdivisions. Older downtown sewer laterals face more root-intrusion risk from mature trees than the newer PVC lines common in the outer subdivisions, and McKinney water tests in the 10-17 grains-per-gallon Very Hard range, so mineral scale builds inside tank water heaters faster here than in much of DFW.",
+      "McKinney's plumbing splits between its historic downtown and its rapidly developed outer subdivisions. Older downtown sewer laterals face more root-intrusion risk from mature trees than the newer PVC lines common in the outer subdivisions, and McKinney water tests in the 10-17 grains-per-gallon Very Hard range, so mineral scale builds inside tank water heaters faster here than in much of DFW. McKinney is also one of the newest big cities in the Metroplex, with a median home built in 2007, so many calls come from newer subdivisions where the plumbing is modern PVC and PEX and the problem is a fitting, a fixture, or construction debris left in a line -- a very different first check from a downtown root intrusion. Saying which McKinney you live in, historic core or newer subdivision, is the fastest way to get the right equipment sent. PlumbingHands is a referral service; confirm the matched provider's licence, price and timing before work starts.",
     decisionItems: [
       "Mention whether your property is in historic downtown McKinney or a newer outer subdivision.",
       "For downtown properties, note any mature trees near the suspected sewer line path.",
       "For newer subdivisions, describe whether the backup started shortly after construction, suggesting debris rather than root intrusion.",
       "For no-hot-water calls, mention the water heater's age: hard water scale shortens tank life, and the provider will want to know what it is working with.",
-      "If your water bill jumped well beyond the city's published rate increase, say so — that gap usually points to a hidden leak, not the rate itself."
+      "If your water bill jumped well beyond the city's published rate increase, say so — that gap usually points to a hidden leak, not the rate itself.",
+      "Popping or rumbling from a tank heater, or hot water that runs out sooner than it used to, usually means scale has built up on the bottom of the tank -- mention the heater's age and those sounds together.",
+      "If a backup started within weeks of moving into a newer home, say so plainly; debris in the line and builder warranty questions come before anyone talks about jetting."
     ],
     providerTitle: "What a McKinney plumber may check",
     providerItems: [
@@ -4019,7 +4068,8 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
     preventionItems: [
       "Historic downtown homeowners should consider periodic root-intrusion inspection.",
       "Newer subdivision homeowners should report early backups to their builder if within warranty.",
-      "Tank water heaters in Very Hard water benefit from noting the install date: scale builds faster here, so age matters more than it does in softer-water cities."
+      "Tank water heaters in Very Hard water benefit from noting the install date: scale builds faster here, so age matters more than it does in softer-water cities.",
+      "Check the water hardness for your part of McKinney before buying a softener or a tankless unit; sizing either one off a guess is how households end up with equipment that cannot keep up."
     ],
     extraFaqs: [
       {
@@ -4031,25 +4081,38 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "Does McKinney's hard water affect my water heater?",
         answer:
           "Yes. McKinney tests in the 10-17 grains-per-gallon Very Hard range, while Fort Worth runs lower at 7-10. The harder the water, the faster mineral scale builds inside a tank water heater, cutting efficiency and shortening the tank's service life — so mention the heater's age and whether you have noticed popping sounds or rusty water when you call."
+      },
+      {
+        question: "Is a tankless water heater a good fit for a McKinney home?",
+        answer:
+          "It can be, but McKinney's Very Hard water makes maintenance part of the deal: tankless units need regular descaling here or scale narrows the heat exchanger and shortens the unit's life. Sizing matters just as much -- a larger newer home with several bathrooms running at once needs a unit matched to that demand, not to the size of the old tank. Ask the matched provider about descaling intervals and sizing for your household before comparing prices, and confirm what the quote includes."
+      },
+      {
+        question: "My McKinney drains gurgle when the washing machine runs. Urgent?",
+        answer:
+          "Gurgling while another fixture drains means air is being pushed through the line, which usually points to a partial blockage or a venting problem further down the shared drain. It becomes urgent when water starts rising in the lowest tub or shower, or when sewage appears at a floor drain. Until it is checked, avoid running the washer and showers at the same time, and tell the provider which fixtures react together -- that pattern locates the problem faster than any single symptom."
       }
     ],
     extraLinks: [
       { label: "24-hour emergency plumber in McKinney", href: "/cities/mckinney/24-hour-emergency-plumber" },
       { label: "Emergency drain cleaning in McKinney", href: "/cities/mckinney/emergency-drain-cleaning" },
-      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" },
+      { label: "DFW water hardness widget", href: "/tools/water-hardness-widget" },
+      { label: "Tankless water heater repair in DFW", href: "/services/tankless-water-heater-repair" }
     ]
   },
 
   plano: {
     decisionTitle: "Plano plumbing emergency: East Plano or West Plano?",
     decisionIntro:
-      "Plano's plumbing splits by side of the city. East and Central Plano's original 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years, while West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Plano's median home was built in 1993, right inside the 1978-1995 polybutylene pipe era, so the age of the house is the first thing a provider wants to know. In older East and Central Plano, mature trees near Downtown Plano also push roots into older sewer laterals, and North Texas clay soil shrinks and swells with the weather and can shift older sewer pipe.",
+      "Plano's plumbing splits by side of the city. East and Central Plano's original 1970s-80s copper and galvanized lines can fail suddenly as they age past 40-50 years, while West Plano's newer PEX manifold systems rarely burst outright but can fail at a manifold valve or fitting. Plano's median home was built in 1993, right inside the 1978-1995 polybutylene pipe era, so the age of the house is the first thing a provider wants to know. In older East and Central Plano, mature trees near Downtown Plano also push roots into older sewer laterals, and North Texas clay soil shrinks and swells with the weather and can shift older sewer pipe. Plano calls therefore tend to fall into two honest buckets: age failures in the older east and centre of the city, and fitting or valve failures in newer west-side systems. Naming your bucket when you call -- build year, side of the city, and the pipe material you can actually see -- saves the matched provider a guessing game. PlumbingHands connects you with an available local provider and does not do the work, so confirm price, licensing and timing directly.",
     decisionItems: [
       "Say whether your home is in East or Central Plano's older construction or West Plano's newer PEX-manifold construction.",
       "For an older home, note whether the failure is a sudden rupture or a worsening pinhole leak.",
       "For a newer PEX manifold home, describe whether the failure point is at a manifold valve or fitting versus mid-line.",
       "Homes built between 1978 and 1995 may have gray polybutylene supply pipe, which tends to fail at fittings, so mention the age of the house when you call.",
-      "Confirm whether the home's main shutoff has already been closed to stop water flow before a provider arrives."
+      "Confirm whether the home's main shutoff has already been closed to stop water flow before a provider arrives.",
+      "For a water heater problem, note the install year from the label and whether the leak is at a fitting or under the tank; that decides whether the visit is a repair or a replacement conversation."
     ],
     providerTitle: "What a Plano provider may check",
     providerItems: [
@@ -4070,7 +4133,8 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
     preventionItems: [
       "Homes from the polybutylene era benefit from knowing where their supply lines run and what material they are before an emergency.",
       "After-hours work costs more almost everywhere in DFW: ask for the dispatch fee and the hourly or flat rate before the plumber drives out, and ask whether a temporary fix tonight and the full repair tomorrow would cost less.",
-      "If water is pouring from the street, the curb, or the meter box, that is usually a city water main or service line, and the City of Plano's utility department handles it, not a private plumber."
+      "If water is pouring from the street, the curb, or the meter box, that is usually a city water main or service line, and the City of Plano's utility department handles it, not a private plumber.",
+      "Before a hard freeze, insulate outdoor faucets and any pipe run through an unheated garage wall; Plano's older copper lines and newer manifold fittings both dislike a sudden thaw."
     ],
     extraFaqs: [
       {
@@ -4087,6 +4151,11 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
         question: "Why does the same Plano drain keep backing up?",
         answer:
           "In older East and Central Plano, mature trees push roots into older sewer laterals, and North Texas clay soil shifts pipe as it shrinks and swells with the weather. A drain that clogs again weeks after clearing usually has a cause clearing alone does not fix, and that is when a camera inspection earns its keep. Mention whether the home is in an older tree-lined section or newer West Plano when you call, since the likely cause changes with the neighborhood."
+      },
+      {
+        question: "Should I repipe my Plano home or just repair the leak?",
+        answer:
+          "One leak in otherwise sound pipe is usually a repair. The repipe conversation starts when leaks repeat in different places, when the home still has gray polybutylene from the 1978-1995 era, or when original galvanized lines have rusted enough to drop pressure and discolour the water. Ask the matched provider what material is actually in your walls, how much of it is original, and to price a section repair against a full repipe separately -- then decide with both numbers in front of you rather than in the middle of a flood."
       }
     ],
     extraLinks: [
@@ -4096,7 +4165,71 @@ export const cityPageEnhancements: Record<string, PageEnhancement> = {
       // B3-PH-4 (2026-12-07): Plano hub links the new tankless combo and the
       // hydro-jetting service page from the second-highest-impression hub.
       { label: "Tankless water heater repair in Plano", href: "/cities/plano/tankless-water-heater-repair" },
-      { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" }
+      { label: "Hydro jetting services in DFW", href: "/services/hydro-jetting" },
+      { label: "Water heater repair-or-replace calculator", href: "/tools/water-heater-repair-or-replace-calculator" }
+    ]
+  },
+  // Premium depth lane B (2026-12-16): Richardson was the only top hub with
+  // no cityPageEnhancement at all. Facts grounded in the site's own
+  // Richardson data (cityServiceEnhancementsRichardsonExpansion +
+  // citySearchAnswers): 1960s-80s development peak, median home age ~45
+  // years, original galvanized supply lines, Telecom Corridor multi-family
+  // density, harder NTMWD water, clay-soil slab movement. Referral framing.
+  richardson: {
+    decisionTitle: "Richardson plumbing emergency: galvanized line or shared drain?",
+    decisionIntro:
+      "Richardson was largely built between the 1960s and 1980s, and with a median home age around 45 years, many houses still run on original galvanized steel supply lines that are well past typical service life. That is why Richardson emergencies so often announce themselves slowly first -- orange or brown discoloured water, pressure that fades at busy times of day, a damp patch that was not there last month. The other Richardson pattern sits around the Telecom Corridor, where apartments and multi-family housing are denser than in neighbouring cities: there, a backup may belong to a shared drain line rather than to your unit alone. Saying whether it is a house or an apartment, and roughly when it was built, is the most useful first detail. PlumbingHands connects you with an available local provider and does not do the work itself, so confirm licensing, price and timing with the provider.",
+    decisionItems: [
+      "Discoloured orange or brown water in the weeks before a leak is a classic warning sign of advanced galvanized corrosion -- mention it, because it changes the repair conversation.",
+      "In an apartment or condo, say whether neighbours on the same stack are affected; several units backing up together points to a shared line and usually involves the property manager.",
+      "A single slow sink is usually a local clog; a tub that fills when a toilet flushes, or a washer pushing water into a shower, means the blockage is in the shared line.",
+      "Richardson sits on clay soil that moves with the seasons, so warm spots on the floor or a meter that moves with everything off are worth reporting as possible slab leak signs.",
+      "Have the build decade, the pipe material you can see at the water heater, and whether the water is already shut off ready when you call."
+    ],
+    providerTitle: "What a Richardson provider may check",
+    providerItems: [
+      "Galvanized supply line condition, given the city's older median home age, and whether a section repair or a repipe discussion makes sense.",
+      "Whether the problem is inside one unit or in a shared drain line serving several homes, especially near the Telecom Corridor.",
+      "Mineral scale in the water heater and fixtures, since Richardson's municipal water runs on the harder side for the region.",
+      "The outdoor cleanout, to tell a house-line backup from a street-side problem.",
+      "Water meter movement with every fixture off, a sign of a hidden leak under the slab or in the yard line."
+    ],
+    safetyTitle: "When to treat it as urgent in Richardson",
+    safetyItems: [
+      "Water you cannot shut off, or water reaching outlets, the electrical panel or light fixtures.",
+      "Sewage coming up through a tub, shower or floor drain, in a house or a ground-floor apartment.",
+      "A ceiling that sags or drips, especially below an upstairs bathroom.",
+      "No usable toilet in the home, or a shared-line backup affecting several units at once."
+    ],
+    preventionTitle: "Richardson-specific prevention notes",
+    preventionItems: [
+      "If your home still has galvanized lines, ask the provider about the condition of the rest of the run whenever one section is repaired; corrosion rarely limits itself to one spot.",
+      "Label the main shutoff and fixture valves now, while nothing is leaking, and make sure everyone in the house knows where they are.",
+      "In multi-family housing, keep the property manager's after-hours number with your lease; shared-line problems need their authorisation as well as a plumber.",
+      "Note the water heater's install year: harder water builds scale faster, so age matters more here when hot water starts running short."
+    ],
+    extraFaqs: [
+      {
+        question: "My Richardson home still has galvanized pipes. Should I repipe?",
+        answer:
+          "Not automatically, but plan for the conversation. Galvanized steel rusts from the inside, so the warning signs are discoloured water, falling pressure and leaks that start appearing in different places. One isolated leak in an otherwise sound run can be repaired; repeated leaks, heavy discolouration or pressure problems throughout the house usually mean the pipe has reached the end. Ask the matched provider to show you the condition of the pipe they cut out and to price a section repair against a full repipe separately, so the decision is based on evidence rather than urgency."
+      },
+      {
+        question: "The backup is in my Richardson apartment. Who do I call?",
+        answer:
+          "Stop using water in the affected fixtures and call your property manager or landlord first, because a shared drain line is normally theirs to authorise and pay for. If sewage is rising and nobody responsible answers, document your attempts, keep people away from the wastewater, and say clearly that you are a tenant in multi-family housing when you request a provider connection. Mention whether neighbours are affected too -- that single detail tells the provider whether to expect a unit clog or a building line problem."
+      },
+      {
+        question: "Why does my Richardson water heater rumble and run out early?",
+        answer:
+          "Richardson's municipal water runs on the harder side for the region, and mineral scale settling on the bottom of a tank heater causes exactly those symptoms: popping or rumbling as water boils under the scale, and less usable hot water because the sediment takes up space and insulates the burner or element. Mention the heater's age and those sounds when you call. A younger tank may respond to flushing; an older one that is also leaking from the bottom has usually finished, and the provider should price both paths before you authorise either."
+      }
+    ],
+    extraLinks: [
+      { label: "24-hour emergency plumber in Richardson", href: "/cities/richardson/24-hour-emergency-plumber" },
+      { label: "Burst pipe help in Richardson", href: "/cities/richardson/burst-pipe-emergency" },
+      { label: "Whole-house repipe cost calculator", href: "/tools/repipe-cost-calculator" },
+      { label: "Emergency plumber cost in DFW: what changes the price", href: "/guides/dfw-emergency-plumbing-costs" }
     ]
   },
   southlake: southlakeCityPageEnhancement,

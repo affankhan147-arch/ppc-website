@@ -53,7 +53,7 @@ export default function WaterHeaterAgeLookupPage() {
         data={[
           webPageSchema(PATH, TITLE, DESCRIPTION),
           webApplicationSchema(PATH, TITLE, DESCRIPTION),
-          faqSchema(faqs),
+          faqSchema(faqs, PATH),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Tools", path: "/tools" },

@@ -48,6 +48,12 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         answer:
           "Most shower clogs are hair and soap scum sitting just under the strainer, and pulling the cover with a plastic drain tool clears them in minutes. If the shower fills when a nearby toilet flushes, or the water smells like sewage, the problem is past the trap in the line those fixtures share, and plunging harder won't fix it.",
         link: { label: "Sink and shower backup help in Richardson", href: "/cities/richardson/sink-and-shower-drain-backup" }
+      },
+      {
+        question: "Orange water and weak pressure in my Richardson home: what is it?",
+        answer:
+          "That combination usually means original galvanized steel supply lines rusting from the inside. Richardson was largely built between the 1960s and 1980s, and with a median home age around 45 years, those lines are well past typical service life -- the rust narrows the pipe, drops pressure and discolours the water, and leaks tend to follow. It is rarely a tonight emergency unless water is actively leaking, but it is worth a planned conversation about repiping before a burst makes the decision for you.",
+        link: { label: "Whole-house repiping in DFW", href: "/services/whole-house-repiping" }
       }
     ]
   },
@@ -80,6 +86,12 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         answer:
           "After-hours work costs more almost everywhere in DFW. Our emergency cost guide found after-hours rates commonly running 1.5 to 3 times the daytime rate, plus a call-out fee. Ask for the dispatch fee and the hourly or flat rate before the plumber drives out, and ask whether a temporary fix tonight and the full repair tomorrow would cost less.",
         link: { label: "DFW emergency plumber cost guide", href: "/guides/dfw-emergency-plumbing-costs" }
+      },
+      {
+        question: "How old is my Plano water heater, and does it matter?",
+        answer:
+          "It matters a lot, and the label on the tank tells you: the serial number encodes the manufacture date, and our water heater age lookup decodes it for the common brands. Age is the first thing a provider weighs when a Plano heater leaks or stops heating, because a young tank with a failed element is a repair, while an older tank leaking from the bottom is a replacement. Check the age before you call and you will have a much shorter, clearer conversation about price.",
+        link: { label: "Water heater age lookup tool", href: "/tools/water-heater-age-lookup" }
       }
     ]
   },
@@ -112,6 +124,12 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         answer:
           "Two reasons. Homes built around the city's 1994 median fall inside the polybutylene era, and that gray plastic supply pipe is known to fail at its fittings. And Fort Worth sits on expansive clay that swells when wet and shrinks in drought, which stresses pipes running under the slab. A repipe isn't always needed, but knowing what's in your walls helps you decide.",
         link: { label: "Burst pipe help in Fort Worth", href: "/cities/fort-worth/burst-pipe-emergency" }
+      },
+      {
+        question: "Warm spot on my Fort Worth floor: is it a slab leak?",
+        answer:
+          "It is one of the classic signs, especially with the sound of water running when everything is off or a meter that keeps moving. Fort Worth's expansive clay stresses pipes under the slab as it swells and shrinks, so do not wait for a wet patch to appear on top of the flooring. Shut off the water if the meter is spinning, note which room feels warm, and get the leak located before anyone opens the floor -- finding the exact spot first is what keeps a slab repair from turning into a demolition project.",
+        link: { label: "Slab leak repair in DFW", href: "/services/slab-leak-repair" }
       }
     ]
   },
@@ -176,6 +194,12 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         answer:
           "The time of the call, the trip fee, how hard the problem is to reach, and parts. A clog cleared from an accessible cleanout costs far less than one that needs a toilet pulled or a camera run. Ask whether the fee you're quoted includes the diagnosis, and get the repair price in writing before work starts.",
         link: { label: "Main sewer line help in McKinney", href: "/cities/mckinney/main-sewer-line-clog" }
+      },
+      {
+        question: "Do I need a water softener in McKinney?",
+        answer:
+          "McKinney water tests in the 10-17 grains-per-gallon Very Hard range, so many households here do benefit -- scale is what makes tank heaters rumble, fixtures spot and tankless units need frequent descaling. Whether a softener pays for itself depends on your heater type, household size and how long you plan to stay. Check your hardness first, then use the softener cost calculator on this site to compare sizes and running costs before a salesperson sizes one for you.",
+        link: { label: "Water softener cost calculator", href: "/tools/water-softener-cost-calculator" }
       }
     ]
   },
@@ -305,6 +329,12 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         answer:
           "Most overflowing toilets need a clog cleared, not a new toilet. Replacement makes sense when the bowl or tank is cracked and leaking onto the floor, or the base keeps leaking after a new wax ring. Until it's fixed, turn the valve behind the toilet clockwise and use another bathroom if you have one.",
         link: { label: "Toilet overflow help in Arlington", href: "/cities/arlington/toilet-overflow-emergency" }
+      },
+      {
+        question: "Patch the leak or repipe my 1980s Arlington home?",
+        answer:
+          "One pinhole in otherwise sound copper is a patch. The repipe conversation starts when leaks repeat in different rooms, when the home still has gray polybutylene from the 1978-1995 era, or when original lines have thinned enough that every repair exposes the next weak spot. With Arlington's median home built in 1986, a lot of houses are reaching that decision now. Ask the provider to price a section repair and a full repipe separately, and use the repipe calculator on this site to sanity-check the range before you commit.",
+        link: { label: "Whole-house repipe cost calculator", href: "/tools/repipe-cost-calculator" }
       }
     ]
   },

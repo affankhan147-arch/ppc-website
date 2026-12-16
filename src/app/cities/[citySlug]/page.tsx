@@ -148,7 +148,7 @@ export default async function CityPage({ params }: Props) {
           webPageSchema(path, pageHeading, `Provider connection page for urgent plumbing in ${city.name}.`, { dateModified: cityPagesReviewed }),
           serviceSchema(`Emergency Plumbing in ${city.name}, TX`, path, `Request an emergency plumber connection serving ${city.name}, TX.`, city.name, "Emergency Plumbing"),
           breadcrumbSchema([{ name: "Cities", path: "/cities" }, { name: city.name, path }]),
-          faqSchema(faqs)
+          faqSchema(faqs, path)
         ]}
       />
       <Breadcrumbs items={[{ label: "Cities", href: "/cities" }, { label: city.name, href: path }]} />

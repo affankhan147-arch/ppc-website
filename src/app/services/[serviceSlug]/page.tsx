@@ -144,7 +144,7 @@ export default async function ServicePage({ params }: Props) {
             { name: "Services", path: "/services" },
             { name: displayName, path }
           ]),
-          faqSchema(faqs)
+          faqSchema(faqs, path)
         ]}
       />
       <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: displayName, href: path }]} />
