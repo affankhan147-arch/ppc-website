@@ -42,6 +42,7 @@ export async function deliverToWebhook(
       method: "POST",
       headers: {
         "content-type": "application/json",
+        "user-agent": "Mozilla/5.0 (compatible; PlumbingHands-FormDelivery/1.0)",
         ...(process.env.FORM_ROUTING_BEARER_TOKEN
           ? { authorization: `Bearer ${process.env.FORM_ROUTING_BEARER_TOKEN}` }
           : {})
