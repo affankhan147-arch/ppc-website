@@ -4,6 +4,25 @@ type DeliveryResult =
 
 type FetchLike = typeof fetch;
 
+type ServiceBinding = {
+  fetch: (input: string, init?: RequestInit) => Promise<Response>;
+};
+
+type CloudflareEnv = Record<string, unknown> & {
+  LEAD_WEBHOOKS?: ServiceBinding;
+  FORM_ROUTING_BEARER_TOKEN?: string;
+};
+
+async function getCloudflareEnv(): Promise<CloudflareEnv | null> {
+  try {
+    const { getCloudflareContext } = await import("@opennextjs/cloudflare");
+    const context = await getCloudflareContext({ async: true });
+    return (context.env ?? null) as CloudflareEnv | null;
+  } catch {
+    return null;
+  }
+}
+
 function isPrivateHostname(rawHostname: string) {
   const hostname = rawHostname.toLowerCase().replace(/^\[|\]$/g, "");
   if (hostname === "localhost" || hostname.endsWith(".localhost") || hostname.endsWith(".local") || hostname.endsWith(".internal")) return true;
@@ -32,26 +51,33 @@ function isAllowedDestination(value: string) {
 export async function deliverToWebhook(
   environmentVariable: "LEAD_WEBHOOK_URL" | "PARTNER_WEBHOOK_URL",
   payload: Record<string, unknown>,
-  fetcher: FetchLike = fetch
+  fetcher?: FetchLike
 ): Promise<DeliveryResult> {
-  const destination = process.env[environmentVariable]?.trim();
+  const cloudflareEnv = fetcher ? null : await getCloudflareEnv();
+  const envDestination = cloudflareEnv?.[environmentVariable];
+  const destination = (typeof envDestination === "string" ? envDestination : process.env[environmentVariable])?.trim();
   if (!destination) return { ok: false, reason: "not-configured" };
   if (!isAllowedDestination(destination)) return { ok: false, reason: "invalid-url" };
+  const token = cloudflareEnv?.FORM_ROUTING_BEARER_TOKEN || process.env.FORM_ROUTING_BEARER_TOKEN;
+  const init: RequestInit = {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "user-agent": "Mozilla/5.0 (compatible; PlumbingHands-FormDelivery/1.0)",
+      ...(token ? { authorization: `Bearer ${token}` } : {})
+    },
+    body: JSON.stringify(payload),
+    cache: "no-store",
+    redirect: "error",
+    signal: AbortSignal.timeout(10_000)
+  };
   try {
-    const response = await fetcher(destination, {
-      method: "POST",
-      headers: {
-        "content-type": "application/json",
-        "user-agent": "Mozilla/5.0 (compatible; PlumbingHands-FormDelivery/1.0)",
-        ...(process.env.FORM_ROUTING_BEARER_TOKEN
-          ? { authorization: `Bearer ${process.env.FORM_ROUTING_BEARER_TOKEN}` }
-          : {})
-      },
-      body: JSON.stringify(payload),
-      cache: "no-store",
-      redirect: "error",
-      signal: AbortSignal.timeout(10_000)
-    });
+    // Prefer the service binding: a direct Worker-to-Worker call that
+    // bypasses the public workers.dev fetch path entirely.
+    const binding = cloudflareEnv?.LEAD_WEBHOOKS;
+    const response = binding
+      ? await binding.fetch(destination, init)
+      : await (fetcher ?? fetch)(destination, init);
     return response.ok ? { ok: true } : { ok: false, reason: "delivery-failed" };
   } catch {
     return { ok: false, reason: "delivery-failed" };
