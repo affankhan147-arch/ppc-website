@@ -8,6 +8,7 @@ import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/
 import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { cityPageEnhancements } from "@/data/pageEnhancements";
 import { cityHubEnhancementsDay4, cityHubValuePropsDay4 } from "@/data/cityHubEnhancementsDay4";
 import { citySearchAnswers } from "@/data/citySearchAnswers";
@@ -139,7 +140,7 @@ export default async function CityPage({ params }: Props) {
   // (they stay on /faq) and render local-only; otherwise keep the current
   // assembly so untouched city pages still show 8 FAQs. (This template has
   // 3 local template questions, so >= 4 local means >= 1 extraFaq.)
-  const faqs = (localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs]).slice(0, 8);
+  const faqs = [...(lowRankFaqs[path] || []), ...(localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs])].slice(0, 8);
 
   return (
     <main className="page-shell">

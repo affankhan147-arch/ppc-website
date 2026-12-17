@@ -372,7 +372,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/dallas": {
     title: "Emergency Plumber in Dallas, TX: 24/7 Help",
     description:
-      "Emergency plumber in Dallas, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures, slab or pier-and-beam. Call 1-844-397-8298."
+      "Emergency plumber in Dallas, TX for leaks, tankless and tank water heaters and sewer backups. Free referral service — call 1-844-397-8298."
   },
   // Batch #4 (2026-12-07, A-PH-2): title now leads with the exact query
   // "emergency plumber fort worth" (390/mo, KD 7%). Description kept.
@@ -384,12 +384,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
     description:
-      "Emergency plumber in Plano, TX: 24/7 help for active leaks, backed-up drains, sewer backups and no-hot-water calls. Call 1-844-397-8298 any time."
+      "Emergency plumber in Plano, TX for slow shower drains, active leaks and no-hot-water calls. Free referral service — call 1-844-397-8298 any time."
   },
   "/cities/arlington": {
     title: "Emergency Plumber in Arlington, TX: 24/7 Help",
     description:
-      "Emergency plumber in Arlington, TX: 24/7 help for burst pipes, drain backups, sewer backups and water heater leaks. Call 1-844-397-8298, day or night."
+      "Emergency plumber in Arlington, TX for clogged drains, burst pipes and sewer backups. Free referral service — call 1-844-397-8298 day or night."
   },
   // Batch #4 (2026-12-07, A-PH-2): new hub overrides. San Antonio leads
   // with "drain cleaning san antonio" (1,300/mo, KD 8%) and carries
@@ -536,7 +536,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/richardson": {
     title: "Emergency Plumber in Richardson, TX: 24/7 Help",
     description:
-      "Emergency plumber in Richardson, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
+      "Emergency plumber in Richardson, TX for drain backups, leaks and water heater failures. Free referral service — call 1-844-397-8298."
   },
   "/cities/frisco": {
     title: "Emergency Plumber in Frisco, TX: 24/7 Help",
@@ -546,7 +546,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/garland": {
     title: "Emergency Plumber in Garland, TX: 24/7 Help",
     description:
-      "Emergency plumber in Garland, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
+      "Emergency plumber in Garland, TX for water heater failures, drain backups and burst pipes. Free referral service — call 1-844-397-8298."
   },
   // CTR audit 2026-12-16 (STAGED, not pushed). GSC 3 months to 2026-12-03
   // unless noted; near-me excluded. Referral wording only; no price, review
@@ -562,7 +562,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/mckinney": {
     title: "Emergency Plumber in McKinney, TX: 24/7 Help",
     description:
-      "Emergency plumber in McKinney, TX: 24/7 help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, nights and weekends."
+      "Emergency plumber in McKinney, TX for leaking water heaters, burst pipes and sewer backups. Free referral service — call 1-844-397-8298."
   },
   // 2,618 impr / 0% / pos 11.8 (page).
   "/cities/lewisville": {

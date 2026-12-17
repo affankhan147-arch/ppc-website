@@ -1245,6 +1245,325 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
         ]
       }
     ]
+  },
+  "/cities/arlington": {
+    "title": "Clogged drains in Arlington: when a drain snake works and when it does not",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Most Arlington drain calls start the same way: one fixture slows down, then a second one joins it. A single slow kitchen sink drain is usually grease, food residue and soap built up in the trap arm, and a homeowner drain snake worked gently through the trap often clears it. A clogged drain that affects a tub, a toilet and a sink at the same time is a different problem entirely — that pattern points past the fixture, toward the branch line or the main sewer, and no hand tool pushed through a sink will fix it."
+            }
+          ],
+          [
+            {
+              "text": "Knowing how to unclog a drain safely matters as much as knowing how to unclog it at all. Start with a plunger and a wet rag over the overflow, then a hand auger if the clog is close. Skip chemical cleaners in older Arlington homes with aging cast iron or galvanized lines: they sit on top of a complete blockage, generate heat, and leave the next person to open the line facing a pipe full of caustic water."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to clean a sink drain without making it worse",
+        "paragraphs": [
+          [
+            {
+              "text": "To learn how to clean a sink drain properly, remove the P-trap over a bucket, clear it by hand, and run a small plumbing snake a short distance into the wall arm. If the cable comes back with black sludge and hair, you found it. If it comes back clean and the sink still fills, the restriction is deeper, and repeated snaking from the sink only risks scratching or puncturing older pipe."
+            }
+          ],
+          [
+            {
+              "text": "A professional drain auger is longer, powered, and matched to the pipe diameter, which is why it reaches the clogs a hardware-store cable cannot. PlumbingHands is a free referral service connecting Arlington homeowners with independent local providers — describe which fixtures are affected and whether the lowest drain in the house is backing up, because that one detail separates a sink job from a sewer job. For the urgent version, see "
+            },
+            {
+              "text": "emergency plumber in Arlington",
+              "href": "/cities/arlington/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Arlington housing stock and drain behaviour",
+        "paragraphs": [
+          [
+            {
+              "text": "Arlington mixes 1960s and 1970s ranch homes around the older central neighborhoods with newer slab construction toward the south and west. In the older stock, original cast-iron drains corrode from the inside and catch paper and grease; in newer homes, kitchen grease and flushable-wipe buildup are the usual culprits. Either way, a drain that clogs again within weeks of clearing is telling you something structural, and a camera inspection answers it faster than a third snaking."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/dallas": {
+    "title": "Tankless water heaters in Dallas: sizing, fuel and what drives the quote",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A tankless water heater heats water only when a tap opens, which suits Dallas households that run showers, laundry and a dishwasher in the same morning window and keep running a tank dry. The trade-off is flow: the unit must raise incoming water to shower temperature instantly, so sizing is about simultaneous demand and winter inlet temperature, not about gallons stored. Undersize it and the second shower goes lukewarm; oversize it and you paid for capacity the gas line may not even support."
+            }
+          ],
+          [
+            {
+              "text": "That is why tankless water heater cost conversations in Dallas always start with infrastructure, not the box. A tankless gas water heater often needs a larger gas line, new venting through the roof or wall, and a condensate drain. An electric tankless water heater avoids venting but can demand panel capacity many older Lakewood, M Streets and Oak Cliff homes do not have spare. The honest quote itemises those three things separately."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Tankless hot water heater, on demand, instant: same family, different fits",
+        "paragraphs": [
+          [
+            {
+              "text": "Searchers use tankless hot water heater, on demand water heater and instant hot water heater interchangeably, but installers distinguish whole-house units from point-of-use models under a sink. A point-of-use instant unit is a sensible fix for a distant bathroom that takes minutes to get hot water; it is not a whole-house replacement. Hard Dallas water also matters: tankless heat exchangers scale up and need periodic descaling, and skipping it is the most common reason a unit loses flow or throws error codes early."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting Dallas homeowners with independent local providers. When you call, say how many bathrooms run at once, whether the home has gas, and where the current heater sits — attic, garage or closet — because venting and gas routing from that spot decide most of the scope. If the current heater is leaking now, start with "
+            },
+            {
+              "text": "water heater emergency help",
+              "href": "/services/water-heater-emergency"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Repair, replace, or convert?",
+        "paragraphs": [
+          [
+            {
+              "text": "If a tank heater is young and the failure is an element, igniter or valve, repair usually wins. Conversion to tankless makes most sense at natural replacement time, in a home staying long enough to use the efficiency, with gas and venting routes that do not fight the house. Ask any provider to separate equipment, gas work, venting and permits in writing before you compare quotes."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/plano": {
+    "title": "Slow shower and tub drains in Plano: hair, soap and the deeper warning signs",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A slow shower drain in Plano is, nine times out of ten, a mat of hair and soap scum caught on the drain cross or just below it. Lift the shower drain cover, pull the mat out with needle-nose pliers or a barbed plastic strip, and flush with hot water — that simple sequence resolves most cases without chemicals. If you are working out how to unclog shower drain lines that keep slowing every few weeks, the recurring mat is forming deeper, where a small hand cable reaches better than surface cleaning."
+            }
+          ],
+          [
+            {
+              "text": "A clogged shower drain that leaves standing water around your ankles is worth clearing promptly, not just for comfort: standing water finds grout cracks and pan seams, and in Plano's many upstairs primary bathrooms a slow pan leak shows up as a ceiling stain below long before anyone connects it to the shower."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Unclog shower drain problems vs. tub drain problems",
+        "paragraphs": [
+          [
+            {
+              "text": "Homeowners who search how to unclog shower drain and tub drain fixes together usually have both fixtures slowing, and that pairing matters. A tub drain has a trip-lever or lift-and-turn stopper mechanism inside the overflow that traps hair differently from a shower, so clearing one does not clear the other. When a shower, a bathtub drain and a toilet all misbehave together, stop thinking about hair: that is a branch or main-line restriction, and flushing adds water to the lowest fixture."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting Plano homeowners with independent local providers. Tell the dispatcher whether it is one fixture or several, and whether the home is in the older east-side stock or a newer west-side build, because pipe material and access differ. For overnight backups, see "
+            },
+            {
+              "text": "emergency plumber in Plano",
+              "href": "/cities/plano/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Keeping Plano drains clear between calls",
+        "paragraphs": [
+          [
+            {
+              "text": "A mesh cover over the shower drain, a monthly hot-water flush, and keeping cooking grease out of the kitchen sink prevent most repeat clogs. Avoid routine chemical cleaners in older Plano homes where drain lines may be aged cast iron; mechanical clearing is kinder to the pipe and tells you what actually caused the blockage."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/mckinney": {
+    "title": "Choosing a water heater size in McKinney: 40 gallon, 50 gallon and leak warning signs",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "The 50 gallon water heater is the default in most McKinney family homes for a reason: two showers, a load of laundry and a dishwasher in the same hour is a normal morning, and a 40 gallon water heater serving that pattern runs tepid by the second shower. Smaller households, a guest suite, or a home with a soaking tub nobody fills can be perfectly served by the smaller tank, which also recovers faster and fits tighter closets and attic pans."
+            }
+          ],
+          [
+            {
+              "text": "Fuel and footprint decide as much as gallons. A 50 gallon electric water heater and a 40 gallon electric water heater differ mainly in stored volume, while gas models recover faster between draws. Measure the closet or attic access before choosing: a taller tank that cannot make the turn at the top of the stairs is not an option no matter how good the specification looks."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Water heater leaking: the observation that decides repair or replace",
+        "paragraphs": [
+          [
+            {
+              "text": "A water heater leaking from a fitting, the drain valve or the relief-valve discharge pipe is often a parts repair. A tank leaking from its body has corroded through and is a replacement, full stop. Note exactly where the water appears, shut off the cold inlet, and check the manufacture date on the data plate; our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " helps you read it. North Texas hard water consumes anode rods and builds sediment, so McKinney tanks frequently age faster than the same model in a soft-water region."
+            }
+          ],
+          [
+            {
+              "text": "Two supporting parts deserve attention at replacement time. A water heater expansion tank absorbs thermal expansion in closed plumbing systems and protects valves and fixtures from pressure spikes. And knowing how to drain a water heater — hose on the drain valve, power or gas off first, hot tap open — is the maintenance step that slows sediment damage, though a heavily scaled older tank should be assessed before anyone disturbs it."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What to tell the provider",
+        "paragraphs": [
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting McKinney homeowners with independent local providers. Say the tank size and fuel, where it sits, whether water is actively leaking, and the age if you can read it. Those four facts decide whether the visit is a repair, a same-day replacement, or a planned conversion conversation. For active leaks tonight, see "
+            },
+            {
+              "text": "24 hour plumber in McKinney",
+              "href": "/cities/mckinney/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/richardson": {
+    "title": "Drain flies and drain cleaner in Richardson: treating the source, not the symptom",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Tiny moth-like flies hovering over a Richardson bathroom or kitchen sink are almost certainly drain flies, and they are not coming from outside. Drain fly larvae live in the gelatinous biofilm that coats the inside of a drain pipe above the water line, feeding on the organic sludge that builds up in slow or rarely used drains. Pouring drain cleaner down the pipe kills some adults and leaves the breeding film largely intact, which is why the flies return within days."
+            }
+          ],
+          [
+            {
+              "text": "Learning how to get rid of drain flies properly starts with mechanical cleaning: remove the stopper, scrub the pipe walls as far as a brush reaches, clear the trap, and flush with boiling water where the pipe material allows. An enzyme drain cleaner used over several nights then digests the remaining film that scrubbing missed. That sequence, repeated once, ends most infestations without harsh chemicals."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Drain gnats, larvae and the drains nobody uses",
+        "paragraphs": [
+          [
+            {
+              "text": "People call them drain gnats interchangeably, and the distinction matters less than the habitat: guest-bathroom sinks, floor drains, condensate lines and overflow channels that stay damp but never flush. Drain fly larvae in an overflow channel explain flies that persist after the main drain is spotless. Cover suspect drains with tape overnight; flies stuck to the underside confirm which drain is breeding them."
+            }
+          ],
+          [
+            {
+              "text": "The best drain cleaner for this job is the one matched to the cause — enzymatic for biofilm, mechanical for hair and grease mats, and a professional cable or camera when several fixtures slow together. PlumbingHands is a free referral service connecting Richardson homeowners with independent local providers; mention which fixtures are affected and whether any drain in the house is backing up, because a sewer-side problem changes the visit entirely. For urgent backups, see "
+            },
+            {
+              "text": "emergency drain cleaning help",
+              "href": "/services/emergency-drain-cleaning"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Richardson homes and repeat drain problems",
+        "paragraphs": [
+          [
+            {
+              "text": "Much of Richardson's housing dates to the 1960s through 1980s, and original cast-iron or galvanized drain lines in that stock roughen internally and hold biofilm better than smooth modern pipe. If flies or slow drains keep returning to the same fixture after proper cleaning, a camera look inside the line is cheaper than repeated treatments that never reach the cause."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/garland": {
+    "title": "Electric, heat pump and hybrid water heaters in Garland: choosing the next tank",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "An electric water heater remains the straightforward replacement in many Garland homes: no venting, no gas line, and a like-for-like swap in a garage or utility closet is usually the fastest route back to hot water. An electric hot water heater sized correctly for the household, with a working expansion tank and a drain pan where the location demands one, is a dependable choice — the decision gets interesting only when efficiency or placement enters the picture."
+            }
+          ],
+          [
+            {
+              "text": "A heat pump water heater pulls warmth from the surrounding air instead of making all of it with resistance elements, which suits Garland garages that stay warm most of the year. It needs air volume around it, produces condensate that must drain somewhere, and recovers more slowly in pure heat-pump mode, so households with back-to-back showers should ask how the hybrid modes behave on a cold morning."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Hybrid, solar and gas: where each fits",
+        "paragraphs": [
+          [
+            {
+              "text": "A hybrid water heater is the same heat-pump concept with resistance backup for heavy demand, and it is usually the practical efficiency upgrade. A solar water heater is a bigger commitment — roof collectors, storage and freeze protection for North Texas cold snaps — and makes sense mainly where roof orientation and long tenure justify it. Where gas is already present, a gas hot water heater still recovers fastest, and a propane water heater serves homes beyond the gas main; fuel availability at the house usually settles the shortlist before efficiency does."
+            }
+          ],
+          [
+            {
+              "text": "Chasing the best water heater on a spec sheet is less useful than matching recovery, footprint and fuel to the house. PlumbingHands is a free referral service connecting Garland homeowners with independent local providers. Say the current fuel and size, where the unit sits, and whether it is leaking or simply dead; if water is spreading now, start with "
+            },
+            {
+              "text": "water heater emergency help",
+              "href": "/services/water-heater-emergency"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Garland replacement details that matter",
+        "paragraphs": [
+          [
+            {
+              "text": "Garland's mix of 1960s ranch homes and newer construction means access varies from open garage corners to tight interior closets. Confirm the shutoff valve works, the pan drains somewhere safe, and the electrical circuit or gas line matches the new unit before installation day. Those checks prevent the common surprise of a new tank that cannot be connected without extra work."
+            }
+          ]
+        ]
+      }
+    ]
   }
 };
 
@@ -1518,10 +1837,156 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
       "question": "How does the free referral work in Carrollton?",
       "answer": "PlumbingHands connects you with an independent local provider and does not do the repair itself. Confirm credentials, timing and price directly with that provider."
     }
+  ],
+  "/cities/arlington": [
+    {
+      "question": "Can I clear a clogged drain myself in Arlington?",
+      "answer": "A single slow sink or shower usually responds to a plunger, trap cleaning or a short hand snake. Several fixtures backing up together, or sewage at the lowest drain, needs a professional cable or camera instead."
+    },
+    {
+      "question": "Is chemical drain cleaner safe in older Arlington homes?",
+      "answer": "Use caution with aging cast iron or galvanized lines. Chemicals sit on complete blockages, generate heat, and make opening the line hazardous. Mechanical clearing is safer and shows what caused the clog."
+    },
+    {
+      "question": "How do I know if it is a main sewer problem?",
+      "answer": "Multiple fixtures affected at once, gurgling toilets when other fixtures drain, or backup at a floor drain or cleanout all point beyond one fixture toward the branch or main line."
+    },
+    {
+      "question": "What should I tell PlumbingHands when I call?",
+      "answer": "Which fixtures are affected, whether the lowest drain is backing up, and your Arlington neighborhood. PlumbingHands is a free referral service, so the independent provider who accepts the job confirms scope and timing."
+    }
+  ],
+  "/cities/dallas": [
+    {
+      "question": "Is a tankless water heater worth it in Dallas?",
+      "answer": "It suits high simultaneous demand and long tenure, provided gas, venting or panel capacity support it. At natural replacement time the conversion case is strongest; mid-life, repair often wins."
+    },
+    {
+      "question": "Why does tankless water heater cost vary so much?",
+      "answer": "Equipment is only part of it. Gas-line upsizing, venting, condensate drainage and electrical work differ by house, so itemised written quotes are the only fair comparison."
+    },
+    {
+      "question": "Do tankless units need maintenance in Dallas water?",
+      "answer": "Yes. Hard water scales the heat exchanger, so periodic descaling protects flow and efficiency. Skipping it is a common cause of early error codes."
+    },
+    {
+      "question": "What details help when I call?",
+      "answer": "Bathrooms running at once, gas or electric, and where the current heater sits. PlumbingHands is a free referral service connecting you with an independent local provider."
+    }
+  ],
+  "/cities/plano": [
+    {
+      "question": "How do I unclog a shower drain without chemicals?",
+      "answer": "Remove the cover, pull the hair mat from the drain cross, flush with hot water, and use a barbed strip or small hand cable if it recurs. That clears most Plano shower clogs."
+    },
+    {
+      "question": "Why does my shower drain keep slowing down?",
+      "answer": "Hair and soap rebuild the mat, or the restriction sits deeper in the branch line. Recurrence within weeks after proper clearing deserves a cable or camera look."
+    },
+    {
+      "question": "Shower, tub and toilet all slow — what does that mean?",
+      "answer": "That pattern points past individual fixtures to a branch or main-line restriction. Stop adding water and get the line checked rather than snaking each fixture."
+    },
+    {
+      "question": "What should I tell the provider?",
+      "answer": "One fixture or several, and whether the home is older east-side or newer west-side Plano stock. PlumbingHands is a free referral service; the independent provider confirms scope."
+    }
+  ],
+  "/cities/mckinney": [
+    {
+      "question": "40 gallon or 50 gallon water heater for a McKinney family?",
+      "answer": "Most family homes running showers, laundry and dishes together suit 50 gallons. Smaller households or tight closets can do well with 40 gallons and faster recovery."
+    },
+    {
+      "question": "My water heater is leaking from the bottom. Repair or replace?",
+      "answer": "Leaks from fittings or valves are often repairable. A tank body leaking through corrosion is a replacement. Shut off the cold inlet and note exactly where water appears."
+    },
+    {
+      "question": "Do I need a water heater expansion tank?",
+      "answer": "In a closed plumbing system, yes — it absorbs thermal expansion and protects valves and fixtures from pressure spikes. Ask the provider to check yours at replacement."
+    },
+    {
+      "question": "What should I have ready when I call?",
+      "answer": "Tank size, fuel, location, age from the data plate, and whether water is actively leaking. PlumbingHands is a free referral service connecting you with an independent provider."
+    }
+  ],
+  "/cities/richardson": [
+    {
+      "question": "Why do drain flies keep coming back after drain cleaner?",
+      "answer": "Cleaner rarely removes the biofilm where larvae breed. Scrub the pipe walls and trap, clear overflow channels, then use an enzyme treatment over several nights."
+    },
+    {
+      "question": "How do I find which drain is breeding flies?",
+      "answer": "Tape over suspect drains overnight. Flies stuck to the underside confirm the source, including guest sinks and floor drains that rarely flush."
+    },
+    {
+      "question": "Are drain gnats a sewer problem?",
+      "answer": "Usually they are a local biofilm problem. Several fixtures backing up together is different — that suggests a branch or main-line issue needing a cable or camera."
+    },
+    {
+      "question": "When should I call instead of treating it myself?",
+      "answer": "When cleaning and enzyme treatment fail, drains are also slow, or backups appear. PlumbingHands is a free referral service connecting Richardson homeowners with independent providers."
+    }
+  ],
+  "/cities/garland": [
+    {
+      "question": "Is a heat pump water heater a good fit in Garland?",
+      "answer": "Often yes in a warm garage with enough air volume and a condensate drain. Ask about recovery speed on cold mornings if your household runs back-to-back showers."
+    },
+    {
+      "question": "Electric or gas water heater — which should I choose?",
+      "answer": "Fuel already at the house usually decides. Electric is the simplest like-for-like swap; gas recovers faster where a suitable line and venting exist."
+    },
+    {
+      "question": "What is a hybrid water heater?",
+      "answer": "A heat-pump unit with resistance backup for heavy demand. It is usually the practical efficiency upgrade over a standard electric tank."
+    },
+    {
+      "question": "What should I tell PlumbingHands?",
+      "answer": "Current fuel and size, where the unit sits, and whether it leaks or is simply dead. PlumbingHands is a free referral service; the independent provider confirms scope and timing."
+    }
   ]
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
+  "/cities/garland": [
+    {
+      "prefix": "For the overnight version, see ",
+      "anchor": "emergency plumber help across DFW",
+      "href": "/services/24-hour-emergency-plumber"
+    }
+  ],
+  "/cities/richardson": [
+    {
+      "prefix": "For the overnight version, see ",
+      "anchor": "emergency plumber help across DFW",
+      "href": "/services/24-hour-emergency-plumber"
+    }
+  ],
+  "/cities/dallas": [
+    {
+      "prefix": "North Dallas homeowners also use ",
+      "anchor": "emergency plumber in Richardson, TX",
+      "href": "/cities/richardson"
+    },
+    {
+      "prefix": "For the overnight version, see ",
+      "anchor": "24 hour emergency plumber in Dallas",
+      "href": "/cities/dallas/24-hour-emergency-plumber"
+    }
+  ],
+  "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas": [
+    {
+      "prefix": "For a city-level starting point, see ",
+      "anchor": "emergency plumber in Dallas, TX",
+      "href": "/cities/dallas"
+    },
+    {
+      "prefix": "Homeowners comparing options also use ",
+      "anchor": "emergency plumber in Garland, TX",
+      "href": "/cities/garland"
+    }
+  ],
   "/services/burst-pipe-emergency": [
     {
       "prefix": "If this cannot wait, start with ",
@@ -1629,6 +2094,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Hard-water scale shortens tank life fastest in Collin County. If yours fails overnight, see ",
       "anchor": "24 hour plumber in McKinney",
       "href": "/cities/mckinney/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "Sizing a replacement in Collin County? See ",
+      "anchor": "emergency plumber in McKinney, TX",
+      "href": "/cities/mckinney"
     }
   ],
   "/guides/dfw-water-heater-lifespan": [
@@ -1841,7 +2311,12 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
     { prefix: "Method and line length move the number most. Run the ", anchor: "sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" }
   ],
   "/problems/outdoor-cleanout-overflowing": [
-    { prefix: "An overflowing cleanout can mean a repair, not just a clearing. First ", anchor: "estimate sewer line repair cost", href: "/tools/sewer-line-repair-cost-calculator" }
+    { prefix: "An overflowing cleanout can mean a repair, not just a clearing. First ", anchor: "estimate sewer line repair cost", href: "/tools/sewer-line-repair-cost-calculator" },
+    {
+      "prefix": "In south Arlington, start with ",
+      "anchor": "emergency plumber in Arlington, TX",
+      "href": "/cities/arlington"
+    }
   ],
   "/blog/sewer-line-repair-quote-dallas-fort-worth": [
     { prefix: "A written quote is easier to judge with a planning number first. Use the ", anchor: "sewer line repair quote calculator", href: "/tools/sewer-line-repair-cost-calculator" }
@@ -1856,6 +2331,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "On the mid-cities side, the overnight route is ",
       "anchor": "emergency plumber in Arlington",
       "href": "/cities/arlington/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "Before you book in Plano, see ",
+      "anchor": "emergency plumber in Plano, TX",
+      "href": "/cities/plano"
     }
   ],
   "/tools/water-pressure-regulator-cost-calculator": [
@@ -1868,6 +2348,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "In tract-era homes the same failure calls for a ",
       "anchor": "24 hour plumber in Carrollton",
       "href": "/cities/carrollton/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "For Richardson homes, see ",
+      "anchor": "emergency plumber in Richardson, TX",
+      "href": "/cities/richardson"
     }
   ],
   "/cities/mckinney": [
