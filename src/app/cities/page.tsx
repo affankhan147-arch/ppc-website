@@ -13,7 +13,7 @@ import { JsonLd, breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "DFW, Houston, Austin & San Antonio Plumbing Areas",
-  description: truncateForMeta("Browse 34 Texas service-area pages across Dallas-Fort Worth, Houston, Austin, and San Antonio for emergency plumbing, drain, and leak help by city."),
+  description: truncateForMeta("Browse 34 Texas service-area pages across Dallas-Fort Worth, Houston, Austin, San Antonio, and San Marcos for emergency plumbing, drain, and leak help by city."),
   path: "/cities"
 });
 
@@ -43,7 +43,7 @@ export default function CitiesPage() {
           webPageSchema(
             path,
             "Emergency plumbing help by Texas location",
-            "Texas service-area hub covering Dallas-Fort Worth, Houston, Austin, and San Antonio for urgent plumbing, drain, sewer, leak, toilet, and water-heater requests."
+            "Texas service-area hub covering Dallas-Fort Worth, Houston, Austin, San Antonio, and San Marcos for urgent plumbing, drain, sewer, leak, toilet, and water-heater requests."
           ),
           breadcrumbSchema([{ name: "Cities", path }])
         ]}

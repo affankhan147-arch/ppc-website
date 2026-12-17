@@ -7,7 +7,7 @@ import { sources } from "@/data/externalSources";
 export const metadata = buildMetadata({
   title: "Partner with PlumbingHands – Referral Partnership",
   description: truncateForMeta(
-    "Become a referral partner with PlumbingHands. We connect DFW homeowners with trusted emergency plumbers. Partners gain visibility and mutual referrals."
+    "Become a referral partner with PlumbingHands. Free referral service connecting DFW homeowners with independent local plumbing providers. Partners gain visibility and mutual referrals."
   ),
   path: "/partners"
 });
@@ -37,7 +37,7 @@ export default function PartnersPage() {
         </h1>
 
         <div className="mt-5 rounded-card border border-rule border-l-4 border-l-call bg-paper p-5 text-ink-2">
-          <p>Work with us to provide reliable emergency plumbing service to homeowners across DFW. We offer mutual visibility and referral exchange for qualified partners.</p>
+          <p>PlumbingHands is a free referral service: we connect homeowners across DFW with independent local plumbing providers and do not do plumbing work ourselves. We offer mutual visibility and referral exchange for partners.</p>
         </div>
       </section>
 
@@ -46,8 +46,8 @@ export default function PartnersPage() {
         <p className="mt-3 leading-7 text-ink-2">We work with:</p>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-ink-2">
           <li><strong className="text-ink">Restoration companies</strong>: after you&apos;ve handled the cleanup, send us the plumbing repair.</li>
-          <li><strong className="text-ink">Insurance agents &amp; public adjusters</strong>: when your clients need a trusted emergency plumber, we&apos;re ready.</li>
-          <li><strong className="text-ink">Property managers &amp; HOAs</strong>: we&apos;re available 24/7 for your tenants and residents.</li>
+          <li><strong className="text-ink">Insurance agents &amp; public adjusters</strong>: when your clients need a plumber, we can connect them with an independent local provider.</li>
+          <li><strong className="text-ink">Property managers &amp; HOAs</strong>: our referral line is available 24/7 for your tenants and residents.</li>
           <li><strong className="text-ink">Real estate agents</strong>: a reliable plumbing partner is a great resource to offer your clients.</li>
         </ul>
       </section>
@@ -56,7 +56,7 @@ export default function PartnersPage() {
         <h2 className="text-2xl font-bold text-ink">How It Works</h2>
         <ol className="mt-4 list-decimal space-y-3 pl-5 leading-7 text-ink-2">
           <li>You refer a homeowner with an emergency plumbing issue (24‑hour plumber, drain cleaning, sewer backup, etc.).</li>
-          <li>We confirm the referral and connect the homeowner with a trusted provider.</li>
+          <li>We confirm the referral and connect the homeowner with an independent local provider.</li>
           <li>We reciprocate by featuring your business on our partner page and linking to your website.</li>
           <li>We also mention your service in relevant content where appropriate (with your consent).</li>
         </ol>
@@ -65,10 +65,10 @@ export default function PartnersPage() {
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Why Partner With Us?</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-ink-2">
-          <li>We serve all 30 DFW cities: from Dallas to Wylie, we&apos;ve got coverage.</li>
-          <li>We&apos;re available 24/7: your referrals never wait.</li>
-          <li>We use verified, licensed providers: your reputation stays safe.</li>
-          <li>We&apos;re transparent: you get clear reporting on each referral.</li>
+          <li>Service-area pages cover 30 DFW cities, from Dallas to Wylie, plus Houston, Austin, San Antonio and San Marcos.</li>
+          <li>Our referral line is available 24/7, day or night.</li>
+          <li>Providers are independent businesses: homeowners confirm the provider&apos;s Texas license, price and scope directly before work begins, as stated in our disclosure.</li>
+          <li>We are a referral service only and do not claim to be a licensed plumbing company.</li>
         </ul>
       </section>
 
