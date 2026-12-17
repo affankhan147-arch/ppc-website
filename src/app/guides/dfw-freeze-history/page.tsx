@@ -118,7 +118,7 @@ export default function DfwFreezeHistoryPage() {
           </p>
 
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
-            <p><strong>Worried about a freeze this week?</strong> Call PlumbingHands - DFW&apos;s trusted emergency plumber, available 24/7.</p>
+            <p><strong>Worried about a freeze this week?</strong> PlumbingHands is a free referral service — call <a href="tel:+18443978298" className="font-bold text-accent underline">1-844-397-8298</a> to be connected with a local plumbing provider, day or night.</p>
           </div>
 
           <div className="mt-10">

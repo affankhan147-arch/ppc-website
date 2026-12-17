@@ -125,7 +125,7 @@ export default function HomePage() {
             One call connects you with a local plumber.
           </h2>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-ink-2">
-            Plumbing Hands is a free referral service for Dallas-Fort Worth. We do not
+            Plumbing Hands is a free referral service centred on Dallas-Fort Worth, with service-area pages for Houston, Austin, San Antonio and San Marcos too. We do not
             do plumbing work. We connect you with a local plumbing company who can --
             see all <Link className="font-bold text-accent underline" href="/services">plumbing services</Link> and
             residential plumbing services we can route.
@@ -293,7 +293,7 @@ export default function HomePage() {
                 <div className="photo-frame relative h-24 w-36 flex-none overflow-hidden sm:h-28 sm:w-48">
                   <Image
                     src={processImages[index] ?? processImages[0]}
-                    alt={getPhotoAlt(processImages[index] ?? processImages[0])}
+                    alt={["Homeowner calling PlumbingHands for a free plumbing referral","Local plumbing provider travelling to a Texas home","Plumber discussing the repair scope with a homeowner"][index] ?? getPhotoAlt(processImages[0])}
                     fill
                     sizes="(min-width: 640px) 192px, 144px"
                     className="object-cover"
@@ -332,8 +332,9 @@ export default function HomePage() {
             {costGuides.map((guide, index) => (
               <Link key={guide.slug} href={`/cost-guides/${guide.slug}`} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
+                  {/* Offset 161 -> pool 272-279 (spare segment): old +22 repeated service-card photos 133-137. */}
                   <Image
-                    src={getGridImage(index + 22)}
+                    src={getGridImage(index + 161)}
                     alt={guide.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"

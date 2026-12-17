@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   description:
     "Emergency plumbing request help across Dallas-Fort Worth for urgent drain, sewer, pipe, toilet, and water-heater problems.",
   applicationName: siteConfig.brandName,
+  icons: { icon: "/icon.svg", shortcut: "/icon.svg", apple: "/icon.svg" },
   verification: {
     ...(googleVerification ? { google: googleVerification } : {}),
     ...(bingVerification ? { other: { "msvalidate.01": bingVerification } } : {})
@@ -55,9 +56,10 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <AdSenseScript />
       </head>
       <body>
+        <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-pill focus:bg-paper focus:px-4 focus:py-2 focus:font-bold focus:text-ink">Skip to main content</a>
         <JsonLd data={[organizationSchema(), webSiteSchema()]} />
         <Header />
-        {children}
+        <div id="main-content" tabIndex={-1}>{children}</div>
         <Footer isEEARegion={isEEARegion} />
         <StickyCallBar />
         <CookieConsent gaId="G-MQ820VTTB0" isEEARegion={isEEARegion} />

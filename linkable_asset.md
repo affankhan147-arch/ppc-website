@@ -26,4 +26,4 @@
 
 ---
 
-**Need emergency help?** Call PlumbingHands – DFW’s trusted emergency plumber.
+**Need emergency help?** PlumbingHands is a free referral service — call 1-844-397-8298 to be connected with a local plumbing provider.
