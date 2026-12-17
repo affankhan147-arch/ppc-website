@@ -15,7 +15,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/how-to-verify-a-texas-plumbers-license": {
     title: "TSBPE License Search: Verify a Texas Plumber in 60 Seconds",
     description:
-      "Direct link to the official TSBPE license lookup, plus how to read the result: license type, expiration date and the red flags to check before you hire."
+      "Official TSBPE license lookup plus how to read license type, expiration and red flags. Free referral: call 1-844-397-8298."
   },
   // 531 impr / 0.6% / pos 7.4
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": {
@@ -26,7 +26,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/tools/water-heater-age-lookup": {
     title: "Water Heater Age Lookup by Serial Number: AO Smith, Rheem",
     description:
-      "Free tool: pick your brand, type the first 4 digits of the serial number and see when your water heater was made. Covers Rheem, Ruud, AO Smith, State and GE."
+      "Free tool: enter the serial number to find your water heater age by brand. Leaking now? Free referral: call 1-844-397-8298."
   },
   // 370 impr / 0.3% / pos 7.7
   "/blog/toilet-shower-and-sink-backing-up-together-what-it-means": {
@@ -208,10 +208,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // 0 clicks for three months. The searcher wants a quote; the old title said
   // "Cost Calculator". Title rewritten for the quote phrasing; the page TITLE
   // const (H1) and description were rewritten the same way.
+  // 17 Dec GSC 3mo: 11,060 impr / 15 clk / 0.14% CTR / pos 23.11.
   "/tools/sewer-line-repair-cost-calculator": {
-    title: "Sewer Line Repair Cost Calculator | Free Quote",
+    title: "Sewer Line Repair Cost Calculator — Free Estimate",
     description:
-      "Estimate sewer line repair cost by length and method, then get a written quote. Free referral: call 1-844-397-8298 for a local company."
+      "Sewer line repair cost by length and method: trenchless lining vs dig. Free referral: call 1-844-397-8298 for a local provider quote."
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -355,9 +356,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Estimate slab leak cost in DFW: detection, relining vs reroute, before concrete is opened. Call 1-844-397-8298 - free referral service."
   },
+  // 17 Dec GSC 3mo: 5,832 impr / 23 clk / 0.39% CTR / pos 8.63.
   "/tools/water-pressure-regulator-cost-calculator": {
+    title: "Water Pressure Regulator Cost Calculator | PRV",
     description:
-      "Free calculator: pick your line size for a 2026 cost range to replace a failed water pressure regulator (PRV), plus the signs it failed open or closed."
+      "Free PRV cost calculator by line size, plus failed-open and failed-closed signs. Free referral: call 1-844-397-8298 for a local provider."
   },
 
   // PH-C-F2-top (Batch B, 2026-11-27): hand-written titles + metas for the four
@@ -376,7 +379,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/fort-worth": {
     title: "Emergency Plumber Fort Worth: 24/7 Help",
     description:
-      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures, pier-and-beam or slab. Call 1-844-397-8298."
+      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures. Free referral: call 1-844-397-8298."
   },
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
@@ -521,9 +524,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Emergency plumber in Austin, TX for burst pipes, leaks and sewer backups, nights and weekends. Free referral: call 1-844-397-8298."
   },
   "/cities/mansfield/emergency-drain-cleaning": {
-    title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
+    title: "Emergency Drain Cleaning in Mansfield, TX | 24/7",
     description:
-      "Emergency drain cleaning in Mansfield, TX: water backing up into sinks, tubs or floor drains. Call 1-844-397-8298 for 24/7 drain help."
+      "Emergency drain cleaning in Mansfield, TX for sewage backups and main-line clogs. Free referral: call 1-844-397-8298, day or night."
   },
   "/cities/carrollton": {
     title: "Emergency Plumber in Carrollton, TX: 24/7 Help",
@@ -600,14 +603,18 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Emergency plumber in San Antonio, TX for leaks, burst pipes and sewer backups, day or night. Free referral: call 1-844-397-8298."
   },
   // 1,942 impr / 0% / pos 29.6 (page); "emergency plumber plano tx" 484 @ 23.3.
+  // 17 Dec GSC 3mo: 2,387 impr / 0 clk / pos 34.63; "emergency plumber plano" 555 @ 16.17.
   "/cities/plano/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Plano, TX | 24 Hour Help",
     description:
-      "Emergency plumber in Plano, TX: 24 hour help for active leaks, burst pipes, sewer backups and no-hot-water calls. Call 1-844-397-8298, nights and weekends."
+      "Emergency plumber in Plano, TX: 24 hour help for leaks, burst pipes and sewer backups. Free referral: call 1-844-397-8298, nights and weekends."
   },
   // 1,903 impr / 0% / pos 28.2 (page); McKinney TX variants 402+397+374 impr.
+  // 17 Dec GSC 3mo: 1,655 impr / 0 clk / pos 28.66; "emergency plumber mckinney tx" 867 @ 22.33.
   "/cities/mckinney/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in McKinney, TX | 24 Hour",
     description:
-      "Emergency plumber in McKinney, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, nights and weekends."
+      "Emergency plumber in McKinney, TX: 24 hour help for leaks, burst pipes and sewer backups. Free referral: call 1-844-397-8298, nights and weekends."
   },
   // 1,817 impr / 0% / pos 33.5 (page); "burst pipe repair cost" 452 @ 30.7.
   // Meta only; live title already query-led. No price figure in snippet.
@@ -628,5 +635,23 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Trenchless Sewer Repair Quote in DFW — Cost Guide",
     description:
       "Get a trenchless sewer repair quote in DFW: lining vs bursting and what drives cost. Call 1-844-397-8298 - free referral to a local company."
+  },
+  // 17 Dec GSC 3mo low-rank premium batch: arlington24 1,949/0/pos30.28,
+  // frisco24 1,013/0/pos29.27, carrollton24 695/0/pos31.00,
+  // mansfield drain 3,132/0/0%/pos9.53 (page-1 CTR failure).
+  "/cities/arlington/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Arlington, TX | 24 Hour",
+    description:
+      "Emergency plumber in Arlington, TX: 24 hour help for burst pipes, slab leaks and sewer backups. Free referral: call 1-844-397-8298."
+  },
+  "/cities/frisco/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Frisco, TX | 24 Hour Help",
+    description:
+      "Emergency plumber in Frisco, TX: 24 hour help for PEX leaks, tankless failures and backups. Free referral: call 1-844-397-8298."
+  },
+  "/cities/carrollton/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Carrollton, TX | 24 Hour",
+    description:
+      "Emergency plumber in Carrollton, TX: 24 hour help for slab leaks, burst pipes and backups. Free referral: call 1-844-397-8298."
   }
 };
