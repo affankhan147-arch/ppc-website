@@ -3,7 +3,7 @@ import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import PressureRegulatorCostCalculator from "@/components/PressureRegulatorCostCalculator";
 import { getArticleImage } from "@/lib/articleImages";
@@ -145,6 +145,7 @@ export default function PressureRegulatorCostCalculatorPage() {
             <pre className="bg-paper text-ink-2 text-xs p-3 overflow-x-auto"><code>{embed}</code></pre>
           </section>
 
+          <ContextualInterlinks path="/tools/water-pressure-regulator-cost-calculator" />
           <OfficialSources
             title={sourcesHeading(TITLE, "Official resources for")}
             intro="Calculators give estimates. These official sources help with the decisions around them: confirming that the plumber who quotes the job holds a current Texas license, and checking what a typical home policy covers before you approve work."

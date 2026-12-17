@@ -833,6 +833,419 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
       }
     ]
   },
+  "/tools/sewer-line-repair-cost-calculator": {
+    "title": "Sewer line repair cost: what a camera inspection decides before any quote",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A sewer line repair cost estimate is only as good as the diagnosis behind it. Two DFW homes with the same backup can need opposite work: one has roots entering a clay lateral at a single joint, the other has a cast-iron line that has sagged into a belly where waste collects. That is why a sewer camera inspection comes before a firm quote. The drain camera shows cracks, offsets, root masses and standing water inside the pipe, and those findings decide whether clearing, lining, bursting or excavation is even on the table."
+            }
+          ],
+          [
+            {
+              "text": "Use this calculator as a planning range, not a promise. Length, depth, access, surface restoration and permit requirements in your city move the final figure, and none of those are visible from the street. PlumbingHands is a free referral service connecting you with an independent local provider; confirm the written scope, method and price directly with that provider before work starts."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Trenchless sewer line replacement is not always available",
+        "paragraphs": [
+          [
+            {
+              "text": "Trenchless sewer line replacement sounds attractive because it avoids tearing up the whole yard, and where the host pipe is sound it can be the right call. Lining needs a pipe that still holds its shape; bursting needs room to pull the new line through. A fully collapsed section, a severe belly, or a line that changes direction in ways the equipment cannot follow can rule both out. A sewer inspection camera run is what separates a genuine trenchless candidate from a sales pitch, so ask to see the footage and the distance readings, not just a summary."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Questions that protect you on quote day",
+        "paragraphs": [
+          [
+            {
+              "text": "Ask where the failure starts and ends in feet from the cleanout, what pipe material you have, whether the quote includes permits and surface restoration, and what happens if the crew finds a second break. Compare that with our "
+            },
+            {
+              "text": "trenchless sewer repair cost guide",
+              "href": "/cost-guides/sewer-line-repair-trenchless-cost"
+            },
+            {
+              "text": " and the "
+            },
+            {
+              "text": "sewer line repair service overview",
+              "href": "/services/sewer-line-repair"
+            },
+            {
+              "text": ". If sewage is coming up inside the house now, stop running water and use "
+            },
+            {
+              "text": "sewer backup help",
+              "href": "/services/sewer-backup-help"
+            },
+            {
+              "text": " first; costing the permanent repair comes after the home is safe and dry."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/fort-worth": {
+    "title": "Emergency plumber in Fort Worth: older housing, clay soil and what to do first",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Fort Worth emergency calls follow the age of its neighbourhoods. Older pier-and-beam and early slab homes near the core often still run cast-iron drains and galvanised or early copper supply lines, while newer subdivisions to the north and west run PEX and PVC. Expansive clay soil moves with wet and dry cycles in both, stressing buried laterals and slab penetrations. Telling the dispatcher your build era and whether the home is pier-and-beam or slab helps the independent provider who accepts your job bring the right equipment first time."
+            }
+          ],
+          [
+            {
+              "text": "If water is spreading, shut the main valve, open a tub faucet to drain pressure, and move belongings off the floor. If sewage is rising in the lowest tub or floor drain, stop all water use: every flush adds to the backup. PlumbingHands is a free referral service, not the company that does the work, so confirm arrival time, scope and price with the matched provider directly."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Clogged drain or main line? The pattern tells you",
+        "paragraphs": [
+          [
+            {
+              "text": "A single slow sink is usually a fixture-level clogged drain. Several fixtures reacting together — a toilet flush pushing water into the tub, gurgling after the washing machine drains — points to the main sewer line. Learning how to unclog a drain safely matters here: a hand auger on one fixture is reasonable, but chemical drain cleaner poured into a main-line backup rarely reaches the blockage and makes the eventual job hazardous. For the overnight route, see "
+            },
+            {
+              "text": "24 hour plumber help in Fort Worth",
+              "href": "/cities/fort-worth/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Water heater leaking: shut it down in the right order",
+        "paragraphs": [
+          [
+            {
+              "text": "A water heater leaking from its body has usually corroded through and will not reseal. Close the cold-water inlet valve above the tank, switch off power or gas to the unit if you can do so safely, and open a hot tap to relieve pressure. Hard water across Tarrant County shortens tank life, so age plus rusty water plus rumbling is a replacement conversation, not a patch. Start with "
+            },
+            {
+              "text": "water heater emergency help",
+              "href": "/services/water-heater-emergency"
+            },
+            {
+              "text": " and verify any provider first with "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/plano/24-hour-emergency-plumber": {
+    "title": "Emergency plumber in Plano at night: east-side copper, west-side PEX",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "An emergency plumber in Plano is really two different calls depending on which side of the city you live on. East and central Plano homes from the 1970s and 1980s run copper and galvanised lines now old enough to pinhole, and mature trees push roots into older sewer laterals. West Plano's newer builds run PEX manifolds and tankless heaters, where failures cluster at fittings and valves rather than in the pipe itself. Say which side you are on and your approximate build year when you call; it changes what the provider loads on the truck."
+            }
+          ],
+          [
+            {
+              "text": "Plano's median home sits inside the polybutylene era, so a sudden ceiling leak in a late-1980s or early-1990s home should be treated as a possible fitting failure until proven otherwise. Shut the main valve first, then call. PlumbingHands connects you with an independent local provider through a free referral; confirm timing and price with that provider directly."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Tankless water heater maintenance and the 2 a.m. no-hot-water call",
+        "paragraphs": [
+          [
+            {
+              "text": "Tankless units in west Plano fail differently from tanks: scale from hard water restricts the heat exchanger, and a unit that has skipped tankless water heater maintenance can lock out on a cold morning when demand spikes. A failed water heater expansion tank on a conventional system shows up as relief-valve weeping after heating cycles. Neither is a burst pipe, but both can look like one at night. If water is actively spreading, treat it as urgent and see "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": "; if it is only no hot water, a morning slot may serve you better."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "When hydro jetting is the answer, and when it is not",
+        "paragraphs": [
+          [
+            {
+              "text": "Repeated backups in older Plano laterals often mean roots, and hydrojet drain cleaning can scour a line back to full diameter where snaking only punches a hole. Jetting a fragile, cracked clay line can also make things worse, which is why a camera look should come first. Read "
+            },
+            {
+              "text": "hydro jetting service guidance",
+              "href": "/services/hydro-jetting"
+            },
+            {
+              "text": " before approving it, and use "
+            },
+            {
+              "text": "sewer backup help",
+              "href": "/services/sewer-backup-help"
+            },
+            {
+              "text": " if sewage is already inside the home."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/arlington/24-hour-emergency-plumber": {
+    "title": "Emergency plumber in Arlington: aging copper and the pinhole pattern",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Most emergency plumber in Arlington calls trace back to the city's 1970s to 1990s slab-building boom. Original copper supply lines in those homes are now at the age where pinhole leaks appear, often first as a warm spot on flooring, a hissing wall, or a water bill that jumps without a visible drip. One pinhole can be bad luck; several in a short span usually means the line as a whole is thinning, and that distinction decides whether a spot repair or a reroute conversation makes sense."
+            }
+          ],
+          [
+            {
+              "text": "Near UTA and the entertainment district, multi-family and shared-wall properties add a second problem: finding the right shutoff. Know whether your unit has its own valve before an emergency, not during one. PlumbingHands is a free referral service connecting you with an independent Arlington provider; confirm credentials, arrival and price directly with them."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to unclog a shower drain without making it worse",
+        "paragraphs": [
+          [
+            {
+              "text": "Hair and soap build-up is the usual cause, and learning how to unclog shower drain blockages mechanically — removing the cover, pulling the clog, flushing with hot water — beats pouring in drain cleaner, which can damage older metal pipe and still leave the mat of hair in place. If the tub, toilet and sink all react together, stop: that is a main-line pattern, not a shower problem, and "
+            },
+            {
+              "text": "main sewer line clog help",
+              "href": "/services/main-sewer-line-clog"
+            },
+            {
+              "text": " is the right route."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Slab leaks in Arlington: signs worth acting on tonight",
+        "paragraphs": [
+          [
+            {
+              "text": "A meter that moves with every fixture closed, flooring that feels warm, or the sound of running water with nothing on can mean a pressurised leak under the slab. Left alone it erodes soil and keeps moisture against flooring. See "
+            },
+            {
+              "text": "slab leak repair guidance",
+              "href": "/services/slab-leak-repair"
+            },
+            {
+              "text": " and estimate the scope with the "
+            },
+            {
+              "text": "slab leak repair cost calculator",
+              "href": "/tools/slab-leak-repair-cost-calculator"
+            },
+            {
+              "text": " before anyone opens concrete."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/mckinney/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in McKinney: historic downtown lines, new-subdivision fittings",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A 24 hour plumber in McKinney needs to know which McKinney you live in. Historic downtown homes run older supply lines and sewer laterals where mature trees find joints, while the 2000s to 2020s subdivisions run PEX, where fitting failures and construction settling are the likelier culprits. The same symptom — water at the base of a wall at midnight — has different probable causes in each, and saying your neighbourhood and build year gets the right diagnosis started sooner."
+            }
+          ],
+          [
+            {
+              "text": "McKinney water is very hard, so scale builds inside tank heaters faster than in much of DFW. Rumbling, rusty hot water and a tank near the end of its expected life together mean replacement planning, not another repair. PlumbingHands is a free referral service; the independent provider who accepts your job sets arrival time and price, so confirm both directly."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "40 gallon or 50 gallon water heater: sizing the replacement under pressure",
+        "paragraphs": [
+          [
+            {
+              "text": "When a tank fails at night, the rushed question is usually size. A 40 gallon water heater suits many smaller McKinney homes, while a 50 gallon water heater fits larger households with soaking tubs or back-to-back showers. Matching the existing size keeps venting, gas line and space simple; upsizing without checking those can delay the job. Note the brand, size and age from the data plate before you call, and use our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " if the label is hard to read."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "New subdivision, new problem: warranty and settling",
+        "paragraphs": [
+          [
+            {
+              "text": "In newer McKinney developments, a leak in the first years may be a builder-warranty item or a settling stress on a fitting. Document it with photos before anything is opened up, and keep the paperwork. If sewage is backing up or water is spreading now, do not wait on warranty queues: shut the water off and use "
+            },
+            {
+              "text": "emergency plumbing help across DFW",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": ", then sort responsibility once the home is dry."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/frisco/24-hour-emergency-plumber": {
+    "title": "Emergency plumber in Frisco: newer PEX homes, different failure points",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "An emergency plumber in Frisco rarely chases the aging-copper failures common in older DFW cities. Frisco's housing stock is overwhelmingly 2000s to 2020s construction with PEX supply lines, so overnight failures cluster at manifold valves, appliance connections, water heater fittings and settling stress in homes under five years old. A leak that appears after a freeze in a Frisco attic run is often a fitting that split, not a long pipe run, and isolating the manifold branch can stop the damage while you wait."
+            }
+          ],
+          [
+            {
+              "text": "Dense HOA subdivisions add access questions: gate codes, shared shutoffs in townhome rows, and parking for a service vehicle. Have those ready. PlumbingHands connects you with an independent local provider by free referral; confirm arrival, scope and price with that provider directly."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Tankless hot water heater lockouts on cold mornings",
+        "paragraphs": [
+          [
+            {
+              "text": "Tankless hot water heater systems are common in Frisco builds, and their emergency pattern is a lockout rather than a flood: scale restriction, a blocked condensate line, or gas supply issues on the coldest mornings when every home on the street calls for heat at once. If you are comparing the best tankless water heater options after a failure, size for simultaneous demand, not just bathroom count. For a unit actively leaking, shut its water and gas or power off and see "
+            },
+            {
+              "text": "tankless water heater repair help",
+              "href": "/services/tankless-water-heater-repair"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What can wait until morning in a newer Frisco home",
+        "paragraphs": [
+          [
+            {
+              "text": "A single slow drain, a running toilet you can isolate at its valve, or a drip contained in a bucket can usually wait for daylight. Spreading water, sewage indoors, or a manifold leak you cannot isolate cannot. If a split line is the problem, start with "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": " and read "
+            },
+            {
+              "text": "what to do when a pipe bursts",
+              "href": "/services/burst-pipe-what-to-do"
+            },
+            {
+              "text": " while the provider is on the way."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/carrollton/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in Carrollton: tract-built homes aging together",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Carrollton was built fast in the 1970s and early 1980s by large tract developers, so whole streets share the same original plumbing materials — and reach failure age together. A 24 hour plumber in Carrollton often finds galvanised or early PVC piping, clay-soil slab movement, and neighbours who have already had the same repair. Mentioning your build era and any recent repairs on your street genuinely helps the independent provider who takes your job judge what they are walking into."
+            }
+          ],
+          [
+            {
+              "text": "Water pooling near the foundation, a warm spot on flooring, or a shutoff valve that will not close during an active leak are tonight problems, not weekend problems. PlumbingHands is a free referral service, not the repair company; confirm credentials, timing and price directly with the matched provider."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "How to clean a shower drain in an older Carrollton bathroom",
+        "paragraphs": [
+          [
+            {
+              "text": "Slow shower drainage in tract-era homes is usually hair and mineral scale narrowing an already modest drain. Knowing how to clean shower drain traps mechanically — cover off, clog out, flush — restores flow without chemicals that attack older pipe. If several fixtures slow together, the problem is downstream in the main line; see "
+            },
+            {
+              "text": "emergency drain cleaning help",
+              "href": "/services/emergency-drain-cleaning"
+            },
+            {
+              "text": " instead of treating each fixture separately."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Yard drainage, french drains and storm water",
+        "paragraphs": [
+          [
+            {
+              "text": "Carrollton's flat lots and clay soil pond water after heavy rain, and french drain installation is a common long-term answer for yard flooding — but it is planned work, not a midnight emergency, and it does not fix a sewer backup. Sewage at a cleanout or floor drain is the urgent pattern: stop water use and use "
+            },
+            {
+              "text": "sewer backup help",
+              "href": "/services/sewer-backup-help"
+            },
+            {
+              "text": ". Keep the two problems separate when you describe them, so the right crew and equipment are dispatched."
+            }
+          ]
+        ]
+      }
+    ]
+  }
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -1016,6 +1429,96 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
       "answer": "Your address and cross streets, where water or sewage is showing, whether the main shutoff is closed, the age of the home and water heater if known, and access details such as a gate code. A clear photo of the failure helps the provider bring the right equipment."
     }
   ],
+  "/cities/plano/24-hour-emergency-plumber": [
+    {
+      "question": "Does east Plano versus west Plano change the emergency call?",
+      "answer": "Yes. Older east and central Plano homes more often have aging copper, galvanised lines and root-prone laterals, while west Plano's newer PEX and tankless systems fail at fittings and valves. Naming your side of the city and build year helps the provider arrive prepared."
+    },
+    {
+      "question": "My Plano home was built in the early 1990s. What should I mention?",
+      "answer": "Mention the build year. Homes from that era may have grey polybutylene supply pipe that fails at fittings, so a sudden leak should be checked with that in mind before assuming a fixture problem."
+    },
+    {
+      "question": "Is a tankless lockout in Plano an emergency?",
+      "answer": "Not usually, unless water is leaking. A lockout with no leak can often wait for a daytime slot; spreading water cannot. Shut off water to the unit if it is leaking and call for emergency help."
+    },
+    {
+      "question": "How does the free referral work in Plano?",
+      "answer": "PlumbingHands connects you with an independent local provider and does not do the repair itself. Confirm arrival time, scope and price directly with that provider before work begins."
+    }
+  ],
+  "/cities/arlington/24-hour-emergency-plumber": [
+    {
+      "question": "Why do Arlington homes get copper pinhole leaks?",
+      "answer": "Much of Arlington was built in the 1970s to 1990s slab boom, so original copper is now at an age where pinholes appear. Several leaks close together suggest broader line thinning rather than isolated bad luck."
+    },
+    {
+      "question": "Should I use drain cleaner on a backed-up Arlington drain?",
+      "answer": "Avoid it once a backup has started. It rarely reaches a main-line blockage, can harm older pipe, and makes the job hazardous for whoever opens the line next."
+    },
+    {
+      "question": "What slab leak signs should I act on tonight?",
+      "answer": "A meter moving with fixtures closed, warm flooring, or running-water sounds with nothing on. A pressurised slab leak erodes soil continuously, so arrange location help rather than waiting for visible damage."
+    },
+    {
+      "question": "How does the free referral work in Arlington?",
+      "answer": "PlumbingHands connects you with an independent local provider and does not perform the repair. Confirm credentials, arrival and price directly with that provider."
+    }
+  ],
+  "/cities/mckinney/24-hour-emergency-plumber": [
+    {
+      "question": "Does historic downtown McKinney differ from the subdivisions?",
+      "answer": "Yes. Downtown homes have older lines and root-prone laterals; newer subdivisions run PEX where fitting failures and settling are likelier. Naming your area and build year speeds diagnosis."
+    },
+    {
+      "question": "Why do McKinney water heaters fail early?",
+      "answer": "Very hard water builds scale inside tanks faster, insulating the bottom and shortening anode life. Rumbling plus rusty hot water near end of expected life points to replacement planning."
+    },
+    {
+      "question": "40 gallon or 50 gallon replacement tank?",
+      "answer": "Match household demand and the existing installation where possible. A 40 gallon unit suits many smaller homes; 50 gallon fits larger households. Note size and age from the data plate before calling."
+    },
+    {
+      "question": "How does the free referral work in McKinney?",
+      "answer": "PlumbingHands connects you with an independent local provider and does not do the work itself. Confirm arrival, scope and price directly with that provider."
+    }
+  ],
+  "/cities/frisco/24-hour-emergency-plumber": [
+    {
+      "question": "What plumbing emergencies are common in newer Frisco homes?",
+      "answer": "PEX manifold and fitting failures, appliance connection leaks, tankless lockouts and settling stress in homes under five years old, rather than aging-copper failures."
+    },
+    {
+      "question": "My tankless heater locked out on a cold morning. Emergency?",
+      "answer": "Usually not, unless it is leaking. Scale, condensate or gas supply issues commonly cause lockouts. If water is spreading, shut off water to the unit and call for emergency help."
+    },
+    {
+      "question": "What should I have ready in an HOA subdivision?",
+      "answer": "Gate codes, shutoff location, parking access and whether your row shares a shutoff. Those details remove the most common arrival delays in dense Frisco developments."
+    },
+    {
+      "question": "How does the free referral work in Frisco?",
+      "answer": "PlumbingHands connects you with an independent local provider and does not perform the repair. Confirm arrival time, scope and price directly with that provider."
+    }
+  ],
+  "/cities/carrollton/24-hour-emergency-plumber": [
+    {
+      "question": "Why do Carrollton plumbing problems cluster by street?",
+      "answer": "The city was tract-built rapidly in the 1970s and early 1980s, so neighbouring homes share original materials and reach failure age together. Mention build era and recent street repairs when you call."
+    },
+    {
+      "question": "Is yard flooding after rain a plumbing emergency?",
+      "answer": "Standing yard water is usually drainage work such as a french drain, planned in daylight. Sewage at a cleanout or floor drain is the emergency pattern and needs immediate help."
+    },
+    {
+      "question": "How should I clear a slow shower drain?",
+      "answer": "Mechanically: remove the cover, pull the hair and scale clog, and flush. Chemicals can harm older tract-era pipe and rarely clear the mat causing the slowdown."
+    },
+    {
+      "question": "How does the free referral work in Carrollton?",
+      "answer": "PlumbingHands connects you with an independent local provider and does not do the repair itself. Confirm credentials, timing and price directly with that provider."
+    }
+  ]
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
@@ -1036,6 +1539,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "For the urgent version of this problem, see ",
       "anchor": "overnight plumber for a drain emergency that cannot wait",
       "href": "/services/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "South Tarrant County backup tonight? See ",
+      "anchor": "emergency drain cleaning in Mansfield",
+      "href": "/cities/mansfield/emergency-drain-cleaning"
     }
   ],
   "/services/main-sewer-line-clog": [
@@ -1083,6 +1591,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "For the wider DFW picture, see ",
       "anchor": "DFW-wide 24-hour emergency plumber service",
       "href": "/services/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "Before approving a sewer repair quote, run the ",
+      "anchor": "sewer line repair cost calculator",
+      "href": "/tools/sewer-line-repair-cost-calculator"
     }
   ],
   "/services/water-heater-not-heating": [
@@ -1111,6 +1624,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "When timing matters more than price comparison, read about ",
       "anchor": "when an ageing water heater becomes an emergency",
       "href": "/services/water-heater-emergency"
+    },
+    {
+      "prefix": "Hard-water scale shortens tank life fastest in Collin County. If yours fails overnight, see ",
+      "anchor": "24 hour plumber in McKinney",
+      "href": "/cities/mckinney/24-hour-emergency-plumber"
     }
   ],
   "/guides/dfw-water-heater-lifespan": [
@@ -1223,6 +1741,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "A connected next step is ",
       "anchor": "Arlington slab leak repair cost estimator",
       "href": "/tools/slab-leak-repair-cost-calculator"
+    },
+    {
+      "prefix": "A pinhole spraying at midnight cannot wait for morning. See ",
+      "anchor": "24 hour plumber in Arlington",
+      "href": "/cities/arlington/24-hour-emergency-plumber"
     }
   ],
   "/cities/plano": [
@@ -1230,6 +1753,11 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Before you approve any work, compare ",
       "anchor": "Plano homeowners' slab leak cost calculator",
       "href": "/tools/slab-leak-repair-cost-calculator"
+    },
+    {
+      "prefix": "Leaks and backups do not wait for office hours. For overnight help, see ",
+      "anchor": "24 hour plumber in Plano",
+      "href": "/cities/plano/24-hour-emergency-plumber"
     }
   ],
   "/cities/plano/burst-pipe-emergency": [
@@ -1318,4 +1846,61 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   "/blog/sewer-line-repair-quote-dallas-fort-worth": [
     { prefix: "A written quote is easier to judge with a planning number first. Use the ", anchor: "sewer line repair quote calculator", href: "/tools/sewer-line-repair-cost-calculator" }
   ],
+  "/blog/how-to-verify-a-texas-plumbers-license": [
+    {
+      "prefix": "Verified the credentials and still need help tonight? In Collin County, see ",
+      "anchor": "emergency plumber in Plano",
+      "href": "/cities/plano/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "On the mid-cities side, the overnight route is ",
+      "anchor": "emergency plumber in Arlington",
+      "href": "/cities/arlington/24-hour-emergency-plumber"
+    }
+  ],
+  "/tools/water-pressure-regulator-cost-calculator": [
+    {
+      "prefix": "High pressure that splits a fitting overnight in a newer PEX home needs ",
+      "anchor": "emergency plumber in Frisco",
+      "href": "/cities/frisco/24-hour-emergency-plumber"
+    },
+    {
+      "prefix": "In tract-era homes the same failure calls for a ",
+      "anchor": "24 hour plumber in Carrollton",
+      "href": "/cities/carrollton/24-hour-emergency-plumber"
+    }
+  ],
+  "/cities/mckinney": [
+    {
+      "prefix": "Downtown lateral or subdivision fitting, overnight help starts with ",
+      "anchor": "emergency plumber in McKinney",
+      "href": "/cities/mckinney/24-hour-emergency-plumber"
+    }
+  ],
+  "/cities/frisco": [
+    {
+      "prefix": "Manifold leak after hours? Start with ",
+      "anchor": "24 hour plumber in Frisco",
+      "href": "/cities/frisco/24-hour-emergency-plumber"
+    }
+  ],
+  "/cities/carrollton": [
+    {
+      "prefix": "Tract-era pipes fail at night too. See ",
+      "anchor": "emergency plumber in Carrollton",
+      "href": "/cities/carrollton/24-hour-emergency-plumber"
+    }
+  ],
+  "/tools/sewer-line-repair-cost-calculator": [
+    {
+      "prefix": "If the camera shows the line qualifies, compare ",
+      "anchor": "trenchless sewer line replacement",
+      "href": "/services/sewer-line-repair"
+    },
+    {
+      "prefix": "Sewage backing up in Tarrant County tonight? See ",
+      "anchor": "emergency plumber in Fort Worth",
+      "href": "/cities/fort-worth"
+    }
+  ]
 };
