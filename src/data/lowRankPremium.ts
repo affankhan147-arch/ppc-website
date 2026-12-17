@@ -400,7 +400,439 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
         ]
       }
     ]
-  }
+  },
+  "/cities/austin/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in Austin: what a night emergency looks like from Hyde Park to Circle C",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "An Austin plumbing emergency rarely arrives politely. In older central neighbourhoods such as Hyde Park, Travis Heights and North Loop, galvanised supply lines and cast-iron drains installed decades ago can finally give way at a joint,. In newer slab neighbourhoods toward Circle C, Mueller and far south Austin, the failures look different: a water-heater connector lets go in a garage closet, an attic line splits after a hard freeze, or expansive soil movement stresses a buried line until the meter keeps turning with every fixture closed."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a referral service, not the crew that turns the wrench. It connects Austin homeowners with independent local providers who offer emergency plumbing services, so the detail you give at the start matters. Say your neighbourhood and nearest cross streets, whether water is still flowing, and whether the main shutoff is closed. Accurate location detail makes a faster same day plumber match possible."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The first ten minutes in an Austin home",
+        "paragraphs": [
+          [
+            {
+              "text": "Find the main shutoff before you need it. Many Austin homes have it in a meter box near the street, others on an exterior wall near a hose bib. Turn it clockwise, open a tub faucet to drain pressure, and move rugs, boxes and electronics off a wet floor. Stay out of standing water near outlets or a breaker panel. For a sewer backup, stop running water entirely, because every flush adds to what is returning through the lowest tub or shower drain. If the split line is the problem, start with "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Austin patterns: hard water, live oaks and freeze-thaw",
+        "paragraphs": [
+          [
+            {
+              "text": "Austin hard water scales water heaters, valves and fittings, shortening tank and anode-rod life. If a heater is leaking, check its data plate before deciding between repair and replacement; our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " decodes the serial number. Mature live oak roots also invade sewer joints, so repeated backups often mean structural drain damage. Winter adds a third pattern. Pipes in exterior walls, garages and uninsulated attic runs can split during a freeze and only reveal themselves at thaw, when melting ice stops plugging the break."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What can wait, and what an after-hours visit involves",
+        "paragraphs": [
+          [
+            {
+              "text": "A slow drip you can bucket, a running toilet you can shut off at the angle stop, or one clogged sink while other fixtures drain normally can usually wait for daylight. Actively spreading water, sewage indoors, a gas smell near a water heater, or a burst line the shutoff will not stop cannot wait. Cost is driven by time of night, water control needed, standard versus specialty parts, and drywall or attic access. No honest figure exists before someone sees the problem, so ask for the scope in writing and what the visit includes. For background, read our "
+            },
+            {
+              "text": "DFW emergency plumbing costs guide",
+              "href": "/guides/dfw-emergency-plumbing-costs"
+            },
+            {
+              "text": ", and before hiring anyone, see "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": ". For the statewide service picture, see "
+            },
+            {
+              "text": "24 hour plumber help across Texas",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/services/burst-pipe-emergency": {
+    "title": "Burst pipe in a Texas home: stop the water first, then work out why it split",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A burst pipe announces itself with sound before sight: rushing water inside a wall, a ceiling stain spreading in real time, or a meter spinning while nothing is running. In Texas homes the causes repeat. A freeze splits a line in an exterior wall, garage or uninsulated attic run, and the break only pours at thaw. Copper under a slab, flexed for years by expansive clay that swells when wet and shrinks in drought, finally opens at a pinhole. Hard water pits pipe from inside. Knowing the pattern decides whether the fix is a short pipe section, a reroute, or replacing ageing lines."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a referral service connecting homeowners with independent local providers who handle emergency plumbing; it does not perform the repair itself. Say whether the shutoff is closed and where water is showing; that helps match a same day plumber with the right equipment."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The first ten minutes decide the damage bill",
+        "paragraphs": [
+          [
+            {
+              "text": "Shut off the main water valve first, before moving furniture or calling anyone. In many Texas homes it sits in a meter box near the street or on an exterior wall near a hose bib. Turn it clockwise, then open a tub faucet to drain remaining pressure. If water is near outlets, a breaker panel or a water heater, stay out of standing water and switch off power to that area only if you can do so dry-handed. Then move rugs, boxes and electronics, photograph the damage for insurance before cleanup, and note when you first noticed it. If you need broader help tonight, see "
+            },
+            {
+              "text": "24 hour plumber help",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "emergency plumbing services across Texas",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Slab, attic and wall: where the break sits changes the repair",
+        "paragraphs": [
+          [
+            {
+              "text": "An attic break soaks insulation and ceiling drywall before it shows; a wall break soaks studs quietly; an under-slab break may show only as a warm floor spot or a jumped water bill. Providers locate slab leaks with listening equipment and pressure testing before opening concrete. If the failed line is a water heater connector or the tank itself is leaking, check the tank age with our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " before approving a replacement. Before anyone cuts or digs, read "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": " and ask for the scope in writing."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What drives cost, and preventing the next split",
+        "paragraphs": [
+          [
+            {
+              "text": "No honest figure exists before the break is located. Cost drivers are access, pipe material, whether the repair is a spot fix or a reroute of a failing buried line, how much drywall, flooring or concrete must be opened and restored, and after-hours timing. Our "
+            },
+            {
+              "text": "DFW emergency plumbing costs guide",
+              "href": "/guides/dfw-emergency-plumbing-costs"
+            },
+            {
+              "text": " explains how those drivers stack up. Prevention works: insulate exposed lines, drain garden hoses before a freeze, replace ageing supply connectors, and know your shutoff before winter."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/houston/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in Houston: bayou rain, gumbo clay and the failures they cause",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Houston plumbing emergencies follow Houston weather. Heavy rain saturates the gumbo clay, storm drains and bayous run high, and sewer lines that coped all year suddenly back up into the lowest tub or floor drain. A hard freeze does the opposite damage: pipes in attic runs, exterior walls and garages split quietly, then pour at thaw. In older neighbourhoods such as the Heights, Bellaire and parts of Memorial, cast-iron drains and ageing copper are common. In slab subdivisions toward Katy, Cypress and Pearland, under-slab lines stressed by soil movement and attic water heaters are the repeat offenders."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a referral service: it connects Houston homeowners with independent local providers offering emergency plumbing services and does not do the work itself. Give your neighbourhood, nearest cross streets, whether water is still flowing, and whether the main shutoff is closed. Houston distances punish vague addresses; accurate detail makes a same day plumber match realistic."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The first ten minutes in a Houston home",
+        "paragraphs": [
+          [
+            {
+              "text": "Shut off the main water valve if clean water is actively flowing. It is often in a meter box near the street or on an exterior wall near a hose bib; turn it clockwise and open a tub faucet to drain pressure. If sewage is backing up instead, stop running water entirely: every flush, shower and laundry load adds to what returns through the lowest drain. Photograph affected rooms before cleanup. If a line has split, start with "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": ". If the leak is at a water heater, note whether water comes from the tank body, a top fitting or the relief-valve discharge pipe, and check the tank age with our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Humidity, clay and why small leaks grow fast here",
+        "paragraphs": [
+          [
+            {
+              "text": "Houston humidity keeps hidden leaks wet, swelling baseboards and inviting mould. Expansive clay swells in wet months, shrinks in drought, and flexes buried lines until a joint or pinhole opens. Warning signs include a water bill that jumps, a warm spot on the floor, damp carpet along a wall, or a meter that moves with every fixture closed. An emergency plumber can test whether the loss is on the hot or cold side and locate it before anyone opens concrete or drywall. Before hiring, see "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What can wait until morning, and what drives cost",
+        "paragraphs": [
+          [
+            {
+              "text": "A bucketable drip, a running toilet shut off at its angle stop, or one slow sink while other fixtures drain normally can usually wait for daylight. Spreading water, indoor sewage, a gas smell near a heater, or a burst line that will not stop cannot. After-hours cost is driven by time of night, water control, parts, and drywall, attic or slab access. No honest figure exists before inspection, so ask for the written scope and what the visit includes. Read our "
+            },
+            {
+              "text": "DFW emergency plumbing costs guide",
+              "href": "/guides/dfw-emergency-plumbing-costs"
+            },
+            {
+              "text": " for how those drivers combine, and see "
+            },
+            {
+              "text": "emergency plumbing help across Texas",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": " for the wider service picture."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/fort-worth/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in Fort Worth: older pier-and-beam streets, new slab suburbs, same clay",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Fort Worth has two plumbing cities inside one. In Fairmount, Arlington Heights, Ridglea and other older streets, pier-and-beam homes hide ageing galvanised lines and cast-iron drains under floors, and a slow leak can rot joists long before it stains a ceiling. Toward Alliance, north Fort Worth and the newer subdivisions, slab homes fail differently: attic water heaters, supply connectors and under-slab lines flexed by expansive clay. The clay is the constant, swelling after rain and shrinking in drought until buried joints open."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a referral service connecting Fort Worth homeowners with independent local providers who offer emergency plumbing services; it does not perform the work itself. Say your neighbourhood and nearest cross streets, whether water is still flowing, and whether the shutoff is closed. For the city overview, see our "
+            },
+            {
+              "text": "Fort Worth plumbing page",
+              "href": "/cities/fort-worth"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The first ten minutes, from meter box to crawl space",
+        "paragraphs": [
+          [
+            {
+              "text": "If clean water is flowing where it should not, close the main shutoff. In many Fort Worth homes it sits in a meter box near the street or on an exterior wall near a hose bib; turn it clockwise, then open a tub faucet to drain pressure. Photograph what you can see from the crawl-space opening instead of crawling under a wet house. For a sewer backup, stop using water entirely, because every flush returns through the lowest tub or floor drain. If a pipe has split after a freeze, start with "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": ". If a water heater is leaking, note whether water comes from the tank body or a fitting, and check its age with our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Freeze-thaw, roots and the Fort Worth call pattern",
+        "paragraphs": [
+          [
+            {
+              "text": "Emergency plumbing calls here spike at thaw, not always on the coldest night: ice plugs a split line in an exterior wall or attic run, then melts and releases the full flow through a ceiling. Mature trees in older neighbourhoods send roots into sewer joints, so repeated backups usually signal a structural drain problem, not a one-off clog. Hard water scales water heaters and valves, shortening tank life. Ask a same day plumber what caused it and whether neighbouring pipe may follow; second splits after freezes are common. Before hiring anyone, read "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What can wait, and what an after-hours visit involves",
+        "paragraphs": [
+          [
+            {
+              "text": "A slow drip you can bucket, a running toilet shut off at the angle stop, or one clogged sink with other fixtures draining normally can usually wait for morning. Spreading water, indoor sewage, a gas smell near a heater, or a burst line the shutoff will not stop needs an emergency plumber tonight. Cost is driven by time of night, water control, parts, and drywall, attic, crawl-space or slab access. No honest figure exists before inspection, so ask for the scope in writing. Our "
+            },
+            {
+              "text": "DFW emergency plumbing costs guide",
+              "href": "/guides/dfw-emergency-plumbing-costs"
+            },
+            {
+              "text": " explains those drivers, and "
+            },
+            {
+              "text": "24 hour plumber help across Dallas-Fort Worth",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": " covers the metroplex-wide picture."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/san-antonio/24-hour-emergency-plumber": {
+    "title": "24 hour plumber in San Antonio: hard water, limestone ground and slab homes",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "San Antonio plumbing wears out in a recognisably local way. Very hard water scales water heaters, shower valves and supply fittings, so tanks and anode rods here often reach the end of their life sooner than the same equipment in a soft-water city. Older homes in King William, Monte Vista and parts of Alamo Heights still carry cast-iron drains and ageing supply lines, sometimes under pier-and-beam floors. Newer slab neighbourhoods toward Stone Oak, Alamo Ranch and the far northwest fail at attic water heaters, connectors and under-slab lines moved by soil that swells and shrinks with wet and dry seasons. Surface limestone can also slow digging."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a referral service: it connects San Antonio homeowners with independent local providers offering emergency plumbing services and does not do the repair itself. Give your neighbourhood, nearest cross streets, whether water is still flowing, and whether the main shutoff is closed. Accurate location detail makes a same day plumber match possible across a city this size."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "The first ten minutes in a San Antonio home",
+        "paragraphs": [
+          [
+            {
+              "text": "If clean water is actively flowing, close the main shutoff, often in a meter box near the street or on an exterior wall near a hose bib. Turn it clockwise, open a tub faucet to drain pressure, and move rugs, boxes and electronics off a wet floor. Stay out of standing water near outlets or a breaker panel. If sewage is backing up, stop running water entirely, because every flush adds to what returns through the lowest tub or shower drain. Photograph the failure before cleanup. A split line needs "
+            },
+            {
+              "text": "burst pipe emergency help",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": ". A leaking heater needs its age checked first with our "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": ", because a corroded tank body is a replacement, not a repair."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Heat, drought and freeze: three seasons, three failures",
+        "paragraphs": [
+          [
+            {
+              "text": "Summer heat cooks attic lines and water-heater components, and a small attic leak can soak insulation and ceiling drywall before it shows. Drought shrinks soil away from buried lines and slab edges; the next heavy rain swells it back, flexing joints that were already tired. Winter freezes split pipes in exterior walls and garages, with the damage appearing at thaw. During a citywide freeze, providers queue by severity: uncontrolled water and sewage first. An emergency plumber should explain where you sit in that queue. Before hiring, see "
+            },
+            {
+              "text": "how to verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What can wait until morning, and what drives cost",
+        "paragraphs": [
+          [
+            {
+              "text": "A bucketable drip, a running toilet shut off at its angle stop, or one slow sink while other fixtures drain normally can usually wait for daylight. Spreading water, indoor sewage, a gas smell near a heater, or a burst line that will not stop cannot. After-hours cost is driven by time of night, water control, parts, and access, with limestone digging adding time. No honest figure exists before inspection, so ask for the written scope. Read our "
+            },
+            {
+              "text": "DFW emergency plumbing costs guide",
+              "href": "/guides/dfw-emergency-plumbing-costs"
+            },
+            {
+              "text": " for how drivers combine, and see "
+            },
+            {
+              "text": "emergency plumbing help across Texas",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -493,7 +925,97 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
       "question": "What should I have ready when I call at night?",
       "answer": "Your address and nearest cross streets, where the water is coming from, whether the main valve is shut off, the age of the home if you know it, and any access issues such as a locked gate or a dog in the yard. A photo of the problem area helps more than a long description."
     }
-  ]
+  ],
+  "/cities/austin/24-hour-emergency-plumber": [
+    {
+      "question": "How fast can a 24 hour plumber reach my Austin home at night?",
+      "answer": "It depends on your part of Austin, the hour, and how many freeze or storm calls are already queued. PlumbingHands is a referral service, so arrival time is set by the independent provider who accepts your job. An accurate address, gate code and clear description remove the most common delays."
+    },
+    {
+      "question": "Should I shut off the water before calling an emergency plumber?",
+      "answer": "Yes, if clean water is actively flowing where it should not be. Closing the main valve stops damage growing while you wait and does not prevent diagnosis, because the provider can repressurise the system in a controlled way to find the failure."
+    },
+    {
+      "question": "Is a sewer backup in an older Austin home a night emergency?",
+      "answer": "Sewage coming up through a tub, shower or floor drain is a night emergency: stop using water, keep people and pets away, and call. In older streets with mature live oaks, repeated backups often point to roots in the sewer line rather than a single clog."
+    },
+    {
+      "question": "Can a same day plumber fix a leaking water heater, or is it replacement?",
+      "answer": "A failed valve, element or fitting on a younger tank is often repairable. A tank leaking from its body has corroded through and needs replacement. Checking the manufacture date first, and asking for both scopes in writing, keeps that decision honest."
+    }
+  ],
+  "/services/burst-pipe-emergency": [
+    {
+      "question": "What is the first thing to do when a pipe bursts?",
+      "answer": "Shut off the main water valve, then open a tub faucet to drain pressure. Only after the flow stops should you move belongings, photograph damage and call for emergency plumbing help. Stopping the source is what limits the damage."
+    },
+    {
+      "question": "Why did my pipe burst after the freeze ended, not during it?",
+      "answer": "Ice often plugs the split while temperatures stay below freezing. At thaw, the plug melts and full pressure returns to a pipe that is already cracked, so water pours through a wall or ceiling a day after the coldest night."
+    },
+    {
+      "question": "Can a burst pipe under my slab be repaired without digging up the floor?",
+      "answer": "Sometimes. Providers locate the leak with listening equipment and pressure testing, then choose between a small access opening for a spot repair and rerouting the line overhead to abandon the buried section. Widespread pitting usually favours reroute over repeated spot repairs."
+    },
+    {
+      "question": "Will insurance cover a burst pipe?",
+      "answer": "Policies vary. Many cover resulting water damage and access costs but not the pipe repair itself, and some treat slab leaks differently. Photograph everything before cleanup, note when you noticed it, and keep invoices itemised by detection, access, repair and restoration."
+    }
+  ],
+  "/cities/houston/24-hour-emergency-plumber": [
+    {
+      "question": "How fast can a 24 hour plumber reach my Houston home?",
+      "answer": "It depends on your part of Houston, the hour, and how many storm or freeze calls are queued ahead of you. PlumbingHands is a referral service, so timing is set by the independent provider who accepts the job. Accurate address and cross streets remove common delays."
+    },
+    {
+      "question": "Sewage backed up during heavy rain. Is that an emergency?",
+      "answer": "Yes. Stop running water, keep people and pets out of the affected area, and call for emergency plumbing help. Heavy rain can overwhelm sewer lines, but a backup that repeats in normal weather usually signals roots, a belly or a failing line that needs camera inspection."
+    },
+    {
+      "question": "My water bill jumped but I see no leak. What should I do?",
+      "answer": "Check whether the meter moves with every fixture closed. If it does, water is leaving somewhere, often under the slab or in a wall. In Houston humidity a hidden leak stays wet and damages flooring and baseboards, so book a same day plumber to test and locate it."
+    },
+    {
+      "question": "What should I have ready when I call at night?",
+      "answer": "Your address and cross streets, where the water or sewage is showing, whether the main shutoff is closed, the age of the home if known, and access details such as a gate code or dog in the yard. A photo of the problem helps more than a long description."
+    }
+  ],
+  "/cities/fort-worth/24-hour-emergency-plumber": [
+    {
+      "question": "How fast can a 24 hour plumber reach my Fort Worth home?",
+      "answer": "It depends on your neighbourhood, the hour, and how many freeze calls are queued. PlumbingHands is a referral service, so arrival is set by the independent provider who accepts your job. Cross streets and a clear description help match you with someone already nearby."
+    },
+    {
+      "question": "I have a pier-and-beam home. Should I crawl under it at night?",
+      "answer": "No. Wet crawl spaces can hide wiring and sharp debris. Close the main shutoff, photograph what you can see from the access opening, and let the emergency plumber inspect underneath with proper lighting and equipment."
+    },
+    {
+      "question": "Why do Fort Worth pipes burst at thaw rather than during the freeze?",
+      "answer": "Ice plugs the split while it stays cold. When temperatures recover, the plug melts and full pressure hits an already cracked pipe in an exterior wall or attic run, so the flood appears after the freeze seems over."
+    },
+    {
+      "question": "Can a same day plumber tell me if more pipes are about to fail?",
+      "answer": "A provider can inspect pipe of the same age and material near the break and flag obvious corrosion or freeze damage, but no one can guarantee hidden lines. Ask what caused this failure and whether neighbouring sections show the same wear before approving the scope."
+    }
+  ],
+  "/cities/san-antonio/24-hour-emergency-plumber": [
+    {
+      "question": "How fast can a 24 hour plumber reach my San Antonio home?",
+      "answer": "It depends on your part of the city, the hour, and how many freeze or storm calls are queued. PlumbingHands is a referral service, so arrival time is set by the independent provider who accepts your job. Accurate address and cross streets remove common delays."
+    },
+    {
+      "question": "Why do water heaters seem to fail early in San Antonio?",
+      "answer": "Very hard water builds sediment in the tank, insulates the bottom, makes the burner or element work harder and consumes the anode rod faster. Annual flushing helps, but a tank leaking from its body has corroded through and needs replacement, not a patch."
+    },
+    {
+      "question": "Is a slow leak under my slab safe to leave for a few weeks?",
+      "answer": "It is risky. A pressurised leak erodes soil under the slab continuously and keeps moisture against flooring and wall bases. If the meter moves with fixtures closed, arrange emergency plumbing help to locate it rather than waiting for visible damage."
+    },
+    {
+      "question": "What should I have ready when I call an emergency plumber at night?",
+      "answer": "Your address and cross streets, where water or sewage is showing, whether the main shutoff is closed, the age of the home and water heater if known, and access details such as a gate code. A clear photo of the failure helps the provider bring the right equipment."
+    }
+  ],
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
@@ -723,5 +1245,77 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "anchor": "24-hour emergency plumber help across Dallas-Fort Worth",
       "href": "/services/24-hour-emergency-plumber"
     }
-  ]
+  ],
+  "/cities/austin": [
+    { prefix: "Leaks and backups do not wait for office hours. For overnight help, see ", anchor: "emergency plumber in Austin", href: "/cities/austin/24-hour-emergency-plumber" }
+  ],
+  "/cities/austin/burst-pipe-emergency": [
+    { prefix: "A split line at 2 a.m. needs a fast local connection. Start with ", anchor: "24 hour plumber in Austin", href: "/cities/austin/24-hour-emergency-plumber" }
+  ],
+  "/cities/austin/sewer-backup-help": [
+    { prefix: "Sewage backing up overnight gets worse by the hour. See ", anchor: "Austin emergency plumber", href: "/cities/austin/24-hour-emergency-plumber" }
+  ],
+  "/services/24-hour-emergency-plumber": [
+    { prefix: "Outside Dallas-Fort Worth, the same overnight route applies. See ", anchor: "emergency plumbing in Austin", href: "/cities/austin/24-hour-emergency-plumber" }
+  ],
+  "/services/burst-pipe-what-to-do": [
+    { prefix: "Once the water is shut off, the next step is getting help out. See ", anchor: "burst pipe repair", href: "/services/burst-pipe-emergency" }
+  ],
+  "/cost-guides/burst-pipe-emergency-cost-guide": [
+    { prefix: "Costs matter after the water stops, not before. For help now, see ", anchor: "burst pipe emergency repair", href: "/services/burst-pipe-emergency" }
+  ],
+  "/cities/dallas/burst-pipe-emergency": [
+    { prefix: "The same first steps apply across the metroplex. See ", anchor: "emergency burst pipe repair in DFW", href: "/services/burst-pipe-emergency" }
+  ],
+  "/guides/dfw-polybutylene-pipe-replacement": [
+    { prefix: "Old polybutylene can split without warning. If it has, see ", anchor: "burst pipe repair in Dallas-Fort Worth", href: "/services/burst-pipe-emergency" }
+  ],
+  "/cities/houston": [
+    { prefix: "Houston leaks do not wait for office hours. For overnight help, see ", anchor: "24 hour plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
+  ],
+  "/cities/houston/burst-pipe-emergency": [
+    { prefix: "A burst line at night needs a fast local connection. Start with ", anchor: "emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
+  ],
+  "/cities/houston/sewer-backup-help": [
+    { prefix: "A sewer backup overnight gets worse by the hour. See ", anchor: "Houston 24 hour plumber", href: "/cities/houston/24-hour-emergency-plumber" }
+  ],
+  "/cities": [
+    { prefix: "Picking your city first gets a faster local match. In Houston, see ", anchor: "24 hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
+  ],
+  "/cities/fort-worth/burst-pipe-emergency": [
+    { prefix: "A split line at 2 a.m. needs a fast local connection. Start with ", anchor: "emergency plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" }
+  ],
+  "/cities/fort-worth/sewer-backup-help": [
+    { prefix: "Sewage backing up overnight gets worse by the hour. See ", anchor: "24 hour plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" }
+  ],
+  "/cities/dallas/24-hour-emergency-plumber": [
+    { prefix: "On the Fort Worth side of the metroplex, use ", anchor: "Fort Worth emergency plumber", href: "/cities/fort-worth/24-hour-emergency-plumber" }
+  ],
+  "/services": [
+    { prefix: "Overnight problems need the overnight route, not a daytime form. See ", anchor: "24 hour emergency plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" }
+  ],
+  "/cities/san-antonio": [
+    { prefix: "San Antonio leaks do not wait for office hours. For overnight help, see ", anchor: "emergency plumber in San Antonio", href: "/cities/san-antonio/24-hour-emergency-plumber" }
+  ],
+  "/cities/san-antonio/burst-pipe-emergency": [
+    { prefix: "A burst line at night needs a fast local connection. Start with ", anchor: "24 hour plumber in San Antonio", href: "/cities/san-antonio/24-hour-emergency-plumber" }
+  ],
+  "/cities/san-antonio/sewer-backup-help": [
+    { prefix: "A sewer backup overnight gets worse by the hour. See ", anchor: "San Antonio emergency plumber", href: "/cities/san-antonio/24-hour-emergency-plumber" }
+  ],
+  "/cities/san-antonio/water-heater-emergency": [
+    { prefix: "A leaking heater at night is still an emergency call. See ", anchor: "24 hour emergency plumber in San Antonio", href: "/cities/san-antonio/24-hour-emergency-plumber" }
+  ],
+  "/services/sewer-line-repair": [
+    { prefix: "Before you approve a dig or a lining job, estimate ", anchor: "sewer line repair cost", href: "/tools/sewer-line-repair-cost-calculator" }
+  ],
+  "/cost-guides/sewer-line-repair-trenchless-cost": [
+    { prefix: "Method and line length move the number most. Run the ", anchor: "sewer line repair cost calculator", href: "/tools/sewer-line-repair-cost-calculator" }
+  ],
+  "/problems/outdoor-cleanout-overflowing": [
+    { prefix: "An overflowing cleanout can mean a repair, not just a clearing. First ", anchor: "estimate sewer line repair cost", href: "/tools/sewer-line-repair-cost-calculator" }
+  ],
+  "/blog/sewer-line-repair-quote-dallas-fort-worth": [
+    { prefix: "A written quote is easier to judge with a planning number first. Use the ", anchor: "sewer line repair quote calculator", href: "/tools/sewer-line-repair-cost-calculator" }
+  ],
 };

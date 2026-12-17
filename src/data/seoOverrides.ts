@@ -209,9 +209,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // "Cost Calculator". Title rewritten for the quote phrasing; the page TITLE
   // const (H1) and description were rewritten the same way.
   "/tools/sewer-line-repair-cost-calculator": {
-    title: "Sewer Line Repair Quote: Free Cost Calculator",
+    title: "Sewer Line Repair Cost Calculator | Free Quote",
     description:
-      "Sewer line repair quote in DFW: use the free calculator for a planning estimate by line length and method, then compare written quotes."
+      "Estimate sewer line repair cost by length and method, then get a written quote. Free referral: call 1-844-397-8298 for a local company."
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -220,9 +220,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // Keyword upgrade (2026-11-21, Semrush pasted keywords) -- 7 new titles (R1-R7).
   // Titles only; H1 and body unchanged. All titles <= 60 chars.
   "/services/burst-pipe-emergency": {
-    title: "Burst Pipe Repair in DFW: 24/7 Emergency Plumber",
+    title: "Burst Pipe Repair in DFW | 24/7 Emergency Help",
     description:
-      "Burst pipe repair in Dallas-Fort Worth: shut off the water, then call 1-844-397-8298 for a 24/7 plumber connection. Free referral service, day or night."
+      "Burst pipe in DFW? Shut off the water first, then call 1-844-397-8298. Free referral to a local plumbing company, day or night."
   },
   "/blog/toilet-leaking-at-base-wax-ring-failure-signs-dallas": {
     title: "Leaking Toilet in DFW: When to Call a Plumber"
@@ -516,8 +516,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Need a 24 hour plumber in Dallas for a leak or backup? Call 1-844-397-8298. Free referral to a local plumbing company, nights and weekends."
   },
   "/cities/austin/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Austin, TX | 24 Hour Help",
     description:
-      "Emergency plumber in Austin, TX: 24 hour help for leaks, burst pipes and sewer backups, nights and weekends. Free referral service: call 1-844-397-8298."
+      "Emergency plumber in Austin, TX for burst pipes, leaks and sewer backups, nights and weekends. Free referral: call 1-844-397-8298."
   },
   "/cities/mansfield/emergency-drain-cleaning": {
     title: "Emergency Drain Cleaning in Mansfield, TX: 24/7 Service",
@@ -581,19 +582,22 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // city-hub titles fixed in batch 1.
   // 4,391 impr / 0% / pos 20.8 (page).
   "/cities/houston/24-hour-emergency-plumber": {
+    title: "24 Hour Plumber in Houston, TX | Emergency Help",
     description:
-      "24 hour plumber in Houston, TX for leaks, burst pipes, backed-up drains and sewer backups, nights and weekends. Free referral service: call 1-844-397-8298."
+      "24 hour plumber in Houston, TX for leaks, burst pipes and sewer backups, nights and weekends. Free referral: call 1-844-397-8298."
   },
   // 3,030 impr / 0% / pos 23.2 (page); "emergency plumber fort worth tx"
   // 679 @ 19.5, "emergency plumbing fort worth tx" 543 @ 19.5.
   "/cities/fort-worth/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in Fort Worth, TX | 24 Hour",
     description:
-      "Emergency plumber in Fort Worth, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, day or night."
+      "Emergency plumber in Fort Worth, TX for leaks, burst pipes and sewer backups, day or night. Free referral: call 1-844-397-8298."
   },
   // 2,908 impr / 0.1% / pos 25.1 (page).
   "/cities/san-antonio/24-hour-emergency-plumber": {
+    title: "Emergency Plumber in San Antonio | 24 Hour Help",
     description:
-      "Emergency plumber in San Antonio, TX: 24 hour help for leaks, burst pipes, sewer backups and water heater failures. Call 1-844-397-8298, day or night."
+      "Emergency plumber in San Antonio, TX for leaks, burst pipes and sewer backups, day or night. Free referral: call 1-844-397-8298."
   },
   // 1,942 impr / 0% / pos 29.6 (page); "emergency plumber plano tx" 484 @ 23.3.
   "/cities/plano/24-hour-emergency-plumber": {
@@ -608,15 +612,16 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // 1,817 impr / 0% / pos 33.5 (page); "burst pipe repair cost" 452 @ 30.7.
   // Meta only; live title already query-led. No price figure in snippet.
   "/cost-guides/burst-pipe-emergency-cost-guide": {
+    title: "Burst Pipe Repair Cost Guide for DFW Homes",
     description:
-      "Burst pipe repair cost in DFW depends on pipe location, access, material and after-hours timing. See what drives the range before you approve any repair."
+      "Burst pipe repair cost depends on location, access and timing. See the drivers, then call 1-844-397-8298. Free referral service."
   },
   // 1,756 impr / 0% / pos 43.9 (page). Template title had no emergency
   // or plumber query term and the meta had no phone or referral wording.
   "/cities": {
     title: "Emergency Plumber Service Areas in Texas",
     description:
-      "Browse 34 Texas service areas across Dallas-Fort Worth, Houston, Austin and San Antonio. Free referral service: call 1-844-397-8298 for a local plumber."
+      "Browse Texas service areas across DFW, Houston, Austin and San Antonio. Free referral service: call 1-844-397-8298 for a local plumber."
   },
   // Low-rank premium lane5 (16 Dec 2026): trenchless quote CTR.
   "/cost-guides/sewer-line-repair-trenchless-cost": {
