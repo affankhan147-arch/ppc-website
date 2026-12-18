@@ -3,7 +3,7 @@ import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import SlabLeakRepairCostCalculator from "@/components/SlabLeakRepairCostCalculator";
 import { getArticleImage } from "@/lib/articleImages";
@@ -174,6 +174,9 @@ export default function SlabLeakRepairCostCalculatorPage() {
             </p>
             <pre className="bg-paper text-ink-2 text-xs p-3 overflow-x-auto"><code>{embed}</code></pre>
           </section>
+
+          <LowRankDepth path="/tools/slab-leak-repair-cost-calculator" />
+          <ContextualInterlinks path="/tools/slab-leak-repair-cost-calculator" />
 
           <OfficialSources
             title={sourcesHeading(TITLE, "Official resources for")}

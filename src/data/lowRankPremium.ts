@@ -1564,6 +1564,251 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
         ]
       }
     ]
+  },
+  "/cities/carrollton": {
+    "title": "Sink drains and bathroom plumbing in Carrollton: slow fixture or main-line warning",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Most Carrollton drain calls start small: a bathroom sink drain that empties slower each week, hair and toothpaste building up around the pop-up stopper, or a kitchen sink drain that gurgles when the dishwasher runs. In the city's 1970s and 1980s tract homes around Josey Lane and Hebron Parkway, original cast-iron and galvanised branches are now old enough that scale narrows the pipe from inside, so a sink drain that once cleared with a plunger keeps coming back. That pattern — one fixture, gradually worse — is usually local to that branch, and it is the cheapest moment to deal with it."
+            }
+          ],
+          [
+            {
+              "text": "The picture changes when fixtures react together. A toilet flush that pushes water into the tub, or a washing machine cycle that backs up the lowest shower, points past the fixture to the main line, where roots and settled clay-soil laterals are common across Denton and Dallas county sides of Carrollton alike. Stop running water, skip chemical cleaners, and treat it as a main-line problem until proven otherwise."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Bathroom plumbing details that decide the fix",
+        "paragraphs": [
+          [
+            {
+              "text": "Good bathroom plumbing diagnosis separates the trap, the branch and the vent. A drain plug that no longer seals, a corroded tailpiece under the basin, or a trap arm pitched the wrong way each mimic a clog. The dishwasher drain hose is its own frequent culprit in the kitchen: a sagging hose without a high loop lets sink water back toward the dishwasher, and food debris at the disposal inlet slows the whole sink drain. Mention which fixtures are affected, whether the home is slab or pier-and-beam, and any recent remodel work when you call — it changes what the independent provider brings."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting Carrollton homeowners with independent local providers; we do not do the work ourselves, so confirm scope and price with the matched provider before authorising anything. For an overnight backup, start with "
+            },
+            {
+              "text": "24 hour plumber in Carrollton",
+              "href": "/cities/carrollton/24-hour-emergency-plumber"
+            },
+            {
+              "text": ", and before anyone starts, read how to "
+            },
+            {
+              "text": "verify a Texas plumber's license",
+              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/tools/slab-leak-repair-cost-calculator": {
+    "title": "Slab leak repair cost: detection decides the number before concrete is opened",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A slab leak repair cost estimate means little until the leak is located. In DFW slab homes, hot-water lines routed under the foundation corrode from soil chemistry, abrasion where copper touches concrete, and years of pressure cycling — and the wet spot on the floor is often feet from the actual pinhole. Proper detection comes first: acoustic listening, pressure isolation between hot and cold sides, and sometimes a plumbing camera run through an accessible drain pipe to rule out a sewer-side failure masquerading as a supply leak. Each finding points to a different repair, which is why two neighbours with the same water bill can receive very different quotes."
+            }
+          ],
+          [
+            {
+              "text": "Use this calculator as a planning range, not a promise. Whether the answer is a spot repair through a small access hole, relining the damaged run, or rerouting new pipe overhead depends on pipe material, leak location, flooring above the slab, and how much of the system is near end of life. PlumbingHands is a free referral service; confirm the written scope, method and price directly with the independent provider before any concrete is cut."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What a thorough slab leak visit looks like",
+        "paragraphs": [
+          [
+            {
+              "text": "Expect the provider to arrive with leak-detection plumbing tools, not just a jackhammer: listening equipment, pressure gauges, and a plan for checking the floor drain and nearby fixtures for secondary damage. Ask how the leak location was confirmed, whether the rest of the under-slab system was pressure-tested, and what happens if a second weak point shows up once the first is repaired. A plumbing vent diagram for the home, if you have builder plans, helps the provider understand what runs where before rerouting is proposed."
+            }
+          ],
+          [
+            {
+              "text": "Start with the "
+            },
+            {
+              "text": "slab leak repair",
+              "href": "/services/slab-leak-repair"
+            },
+            {
+              "text": " service overview for the repair routes, and if high street pressure is part of your home's story, check the "
+            },
+            {
+              "text": "water pressure regulator cost calculator",
+              "href": "/tools/water-pressure-regulator-cost-calculator"
+            },
+            {
+              "text": " too — sustained excess pressure is hard on every pipe under the slab."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/lewisville": {
+    "title": "French drains and storm drainage in Lewisville: keeping clay-soil yards dry",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Lewisville yards sit on expansive clay that swells when wet and shrinks and cracks when dry, and that cycle is exactly what yard drainage has to survive. Standing water along a fence line in Castle Hills or near Lewisville Lake, a soggy strip beside the driveway, or mulch washing onto the sidewalk after every storm usually means surface water has nowhere to go. A french drain pipe buried in a gravel trench intercepts that water below grade and carries it to a safe outlet, which is why french drain installation is such a common request in the older neighbourhoods off Main Street and Mill Street, where lots were graded before modern drainage expectations."
+            }
+          ],
+          [
+            {
+              "text": "Homeowners often ask what is a french drain, exactly: it is a perforated pipe in a stone-filled trench, wrapped to keep soil out, that collects groundwater and redirects it. It is different from a trench drain, the grated channel you see across driveways and patios that catches surface runoff, and different again from the city storm drain in the street, which your yard system may connect toward but never replaces."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Drain tile, outlets and the mistakes that flood yards twice",
+        "paragraphs": [
+          [
+            {
+              "text": "Older Lewisville homes may already have drain tile — the original clay or corrugated perimeter system — that has crushed, silted up, or lost its outlet to a later patio or fence. Adding a new french drain pipe without confirming where the water ends up simply moves the puddle. Ask where the outlet daylights, whether a pop-up emitter or curb outlet is permitted on your street, and how the trench avoids irrigation lines, gas service and the sewer lateral. A system that drains to a low corner with no exit will fail in the first long North Texas rain."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting Lewisville homeowners with independent local providers, not the crew that digs the trench. If water is coming up inside the house instead of the yard, that is a different emergency: see "
+            },
+            {
+              "text": "emergency drain cleaning in Lewisville",
+              "href": "/cities/lewisville/emergency-drain-cleaning"
+            },
+            {
+              "text": ", and if the yard cleanout itself is surcharging, read about an "
+            },
+            {
+              "text": "outdoor cleanout overflowing",
+              "href": "/problems/outdoor-cleanout-overflowing"
+            },
+            {
+              "text": " before running more water."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/cities/denton": {
+    "title": "Hydro jet drain cleaning in Denton: when pressure beats the auger",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Denton drain problems split by housing era. Around the UNT and TWU campuses and the older streets near the square, cast-iron and clay lines collect grease, scale and roots; in newer subdivisions toward Robson Ranch and Paloma Creek, PVC lines clog more from wipes, grease and construction debris. Knowing how to unclog a drain starts with that distinction: a drain auger is excellent for retrieving a localised blockage or cutting a path through roots, but it leaves the pipe walls coated, so a grease-lined kitchen line clogs again within months."
+            }
+          ],
+          [
+            {
+              "text": "That is where hydrojet drain cleaning earns its keep. A hydro jet drain cleaning setup sends high-pressure water through a specialised nozzle that scours the full pipe diameter and flushes debris to the main, rather than punching a hole through the middle of it. For recurring restaurant-style grease, heavy scale, or a line that has been augered repeatedly, jetting restores the pipe closer to its original bore — provided the pipe itself is structurally sound enough to take the pressure."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Jetting is not for every clogged drain",
+        "paragraphs": [
+          [
+            {
+              "text": "A clogged drain caused by a collapsed section, a severe belly, or offset joints will not be fixed by pressure, and jetting a fragile, heavily corroded cast-iron line can make damage worse. A camera inspection before jetting is the honest sequence: see the pipe, then choose auger, jetter or repair. Ask the provider what the camera showed, what pressure they intend to use, and whether the cleanout access suits the equipment — roof access and small interior cleanouts limit what can be done safely."
+            }
+          ],
+          [
+            {
+              "text": "PlumbingHands is a free referral service connecting Denton homeowners with independent local providers; confirm method and price with the provider directly. For a backup happening now, start with "
+            },
+            {
+              "text": "emergency drain cleaning in Denton",
+              "href": "/cities/denton/emergency-drain-cleaning"
+            },
+            {
+              "text": "; south of the lake, the same crews' territory includes "
+            },
+            {
+              "text": "emergency drain cleaning in Mansfield",
+              "href": "/cities/mansfield/emergency-drain-cleaning"
+            },
+            {
+              "text": "."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/tools/repipe-cost-calculator": {
+    "title": "Whole-house repipe cost: what the scope questions decide before any quote",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Whole-house repipe cost questions are really scope questions. A 1970s DFW ranch with two bathrooms and a slab foundation is a different project from a two-storey home with a manifold in the garage, even at the same square footage. Modern pex plumbing has made rerouting supply lines through attics and walls faster than the copper-only era, but access still rules: finished ceilings, tile showers, and a water heater in an interior closet each add labour that a square-footage calculator can only approximate."
+            }
+          ],
+          [
+            {
+              "text": "Use this calculator to plan, then insist on a walk-through quote. The independent provider should count fixtures, note the existing pipe material — galvanised, copper, or early grey polybutylene each tell a different story — and explain whether drain pipe replacement is included or whether this is supply-side only. PlumbingHands is a free referral service, not the company that does the work, so the written scope and price come from the provider you choose."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "PEX, copper and the details inside the walls",
+        "paragraphs": [
+          [
+            {
+              "text": "PEX plumbing suits most DFW repipes: flexible runs mean fewer joints hidden in walls, and it tolerates the slight movement expansive clay soil imposes on a house. Copper still has defenders for exposed runs and water-heater connections. Either way, ask about shutoff valves at every fixture, supply lines to toilets and faucets, and whether bathroom plumbing traps and stops are renewed while walls are open — small items that are cheap during a repipe and annoying later. A provider carrying proper plumbing tools for pressure testing, and able to read the home's plumbing vent diagram before opening walls, is a good sign the job is planned rather than improvised."
+            }
+          ],
+          [
+            {
+              "text": "Read the "
+            },
+            {
+              "text": "whole-house repiping",
+              "href": "/services/whole-house-repiping"
+            },
+            {
+              "text": " overview for how the work is sequenced room by room, and if your water heater is ageing alongside the pipes, run the "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " before deciding whether both projects belong in the same season."
+            }
+          ]
+        ]
+      }
+    ]
   }
 };
 
@@ -1945,6 +2190,60 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
       "question": "What should I tell PlumbingHands?",
       "answer": "Current fuel and size, where the unit sits, and whether it leaks or is simply dead. PlumbingHands is a free referral service; the independent provider confirms scope and timing."
     }
+  ],
+  "/cities/carrollton": [
+    {
+      "question": "Why does my bathroom sink drain keep slowing down?",
+      "answer": "Hair, toothpaste and scale narrow the trap and branch over time, especially in older Carrollton tract homes. If one fixture is slow and the rest drain normally, the problem is usually local to that sink drain rather than the main line."
+    },
+    {
+      "question": "When is a slow sink drain a main-line warning?",
+      "answer": "When fixtures react together — a toilet flush pushing water into the tub, or the washer backing up a shower. Stop running water and treat it as a main-line backup until a provider proves otherwise."
+    },
+    {
+      "question": "Can a dishwasher drain hose cause a kitchen sink backup?",
+      "answer": "Yes. A sagging dishwasher drain hose without a high loop, or debris at the disposal inlet, slows the whole kitchen sink drain and can push sink water back toward the dishwasher."
+    },
+    {
+      "question": "What should I tell PlumbingHands?",
+      "answer": "Which fixtures are affected, whether the home is slab or pier-and-beam, and any recent remodel work. PlumbingHands is a free referral service; the independent provider confirms scope and price."
+    }
+  ],
+  "/cities/lewisville": [
+    {
+      "question": "What is a french drain and do I need one in Lewisville?",
+      "answer": "A french drain is a perforated pipe in a gravel trench that collects groundwater and carries it to an outlet. On Lewisville clay soil, it suits yards with standing water along fence lines or beside driveways."
+    },
+    {
+      "question": "French drain pipe or trench drain — which fits my yard?",
+      "answer": "A french drain pipe works below grade for soggy soil; a trench drain is a grated channel that catches surface runoff across driveways and patios. Many yards need the first, fewer need the second."
+    },
+    {
+      "question": "Where should a french drain outlet go?",
+      "answer": "To a safe daylight point, pop-up emitter or permitted curb outlet — never a low corner with no exit. Ask the provider to confirm the outlet before french drain installation begins."
+    },
+    {
+      "question": "What should I tell PlumbingHands?",
+      "answer": "Where water stands, how long it stays after rain, and whether any drain tile already exists. PlumbingHands is a free referral service connecting you with independent local providers."
+    }
+  ],
+  "/cities/denton": [
+    {
+      "question": "Hydrojet drain cleaning or a drain auger — which do I need?",
+      "answer": "An auger retrieves localised blockages and cuts roots; hydrojet drain cleaning scours grease and scale from the full pipe wall. Recurring clogs after augering usually point to jetting, after a camera check."
+    },
+    {
+      "question": "Is hydro jet drain cleaning safe for older Denton pipes?",
+      "answer": "Only if the pipe is structurally sound. Collapsed, bellied or heavily corroded lines can be damaged by pressure, which is why a camera inspection should come before jetting."
+    },
+    {
+      "question": "How to unclog a drain safely at home?",
+      "answer": "A plunger or hand auger on a single fixture is reasonable. Skip chemical cleaners in a main-line backup — they rarely reach the blockage and make the eventual job hazardous."
+    },
+    {
+      "question": "What should I tell PlumbingHands?",
+      "answer": "Which fixtures are affected, how often the clog returns, and whether a camera has ever been run. PlumbingHands is a free referral service; the independent provider confirms method and price."
+    }
   ]
 };
 
@@ -1985,7 +2284,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Homeowners comparing options also use ",
       "anchor": "emergency plumber in Garland, TX",
       "href": "/cities/garland"
-    }
+    },
+    {"prefix": "Suspect a leak under the foundation? Price the routes first with the ", "anchor": "slab leak repair cost calculator", "href": "/tools/slab-leak-repair-cost-calculator"}
   ],
   "/services/burst-pipe-emergency": [
     {
@@ -2099,7 +2399,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Sizing a replacement in Collin County? See ",
       "anchor": "emergency plumber in McKinney, TX",
       "href": "/cities/mckinney"
-    }
+    },
+    {"prefix": "Replacing ageing pipework in the same season? Estimate it with the ", "anchor": "whole-house repipe cost calculator", "href": "/tools/repipe-cost-calculator"}
   ],
   "/guides/dfw-water-heater-lifespan": [
     {
@@ -2204,7 +2505,9 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "When timing matters more than price comparison, read about ",
       "anchor": "cost of repairing a leak under the slab",
       "href": "/tools/slab-leak-repair-cost-calculator"
-    }
+    },
+    {"prefix": "Ready to scope the project itself? See ", "anchor": "whole-house repiping", "href": "/services/whole-house-repiping"},
+    {"prefix": "Ageing pipes often mean an ageing tank too. Run the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
   ],
   "/cities/arlington": [
     {
@@ -2316,7 +2619,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "In south Arlington, start with ",
       "anchor": "emergency plumber in Arlington, TX",
       "href": "/cities/arlington"
-    }
+    },
+    {"prefix": "North of the lake, the same backup pattern starts with an ", "anchor": "emergency plumber in Denton, TX", "href": "/cities/denton"}
   ],
   "/blog/sewer-line-repair-quote-dallas-fort-worth": [
     { prefix: "A written quote is easier to judge with a planning number first. Use the ", anchor: "sewer line repair quote calculator", href: "/tools/sewer-line-repair-cost-calculator" }
@@ -2374,7 +2678,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Tract-era pipes fail at night too. See ",
       "anchor": "emergency plumber in Carrollton",
       "href": "/cities/carrollton/24-hour-emergency-plumber"
-    }
+    },
+    {"prefix": "Before any provider starts work, read how to ", "anchor": "verify a Texas plumber's license", "href": "/blog/how-to-verify-a-texas-plumbers-license"}
   ],
   "/tools/sewer-line-repair-cost-calculator": [
     {
@@ -2386,6 +2691,56 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Sewage backing up in Tarrant County tonight? See ",
       "anchor": "emergency plumber in Fort Worth",
       "href": "/cities/fort-worth"
+    }
+  ],
+  "/blog/toilet-shower-and-sink-backing-up-together-what-it-means": [
+    {
+      "prefix": "Fixtures backing up together in the northern suburbs? Start with an ",
+      "anchor": "emergency plumber in Carrollton, TX",
+      "href": "/cities/carrollton"
+    }
+  ],
+  "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": [
+    {
+      "prefix": "For a home backup north of the lake, start with an ",
+      "anchor": "emergency plumber in Lewisville, TX",
+      "href": "/cities/lewisville"
+    }
+  ],
+  "/cities/lewisville": [
+    {
+      "prefix": "Water rising inside the house is a different emergency: see ",
+      "anchor": "emergency drain cleaning in Lewisville",
+      "href": "/cities/lewisville/emergency-drain-cleaning"
+    },
+    {
+      "prefix": "Cleanout surcharging in the yard? Read about an ",
+      "anchor": "outdoor cleanout overflowing",
+      "href": "/problems/outdoor-cleanout-overflowing"
+    }
+  ],
+  "/cities/denton": [
+    {
+      "prefix": "Backup happening now? Start with ",
+      "anchor": "emergency drain cleaning in Denton",
+      "href": "/cities/denton/emergency-drain-cleaning"
+    },
+    {
+      "prefix": "South of the lake, the same problem is covered by ",
+      "anchor": "emergency drain cleaning in Mansfield",
+      "href": "/cities/mansfield/emergency-drain-cleaning"
+    }
+  ],
+  "/tools/slab-leak-repair-cost-calculator": [
+    {
+      "prefix": "Compare the repair routes in the ",
+      "anchor": "slab leak repair",
+      "href": "/services/slab-leak-repair"
+    },
+    {
+      "prefix": "High street pressure hard on under-slab pipe? Check the ",
+      "anchor": "water pressure regulator cost calculator",
+      "href": "/tools/water-pressure-regulator-cost-calculator"
     }
   ]
 };
