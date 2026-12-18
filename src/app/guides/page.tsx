@@ -26,6 +26,12 @@ const guides = [
       "Why burst pipes are common in Dallas-Fort Worth, what Winter Storm Uri showed, and the first steps to take.",
   },
   {
+    slug: "dfw-water-shutoff-freeze-checklist",
+    title: "DFW Water Shutoff & Freeze Checklist for Homeowners",
+    description:
+      "Find, test, and photograph your main water shutoff before a freeze: Dallas and Fort Worth valve patterns, fixture valves, hose bibs, attic pipes, condo and landlord steps, and a printable one-page checklist.",
+  },
+  {
     slug: "dfw-slab-leaks",
     title: "Slab Leaks in DFW – What Homeowners Need to Know",
     description:
