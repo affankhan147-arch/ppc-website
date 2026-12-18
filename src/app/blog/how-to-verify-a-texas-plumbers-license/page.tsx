@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { DirectAnswer, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, InternalLinks, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema, Byline } from "@/lib/schema";
@@ -78,6 +78,16 @@ const faqs = [
     question: "How do I get a plumbing license in Texas?",
     answer:
       "Texas plumbing licensing follows a tiered path set by the TSBPE: Apprentice, then Tradesman Plumber-Limited or Journeyman Plumber after required hours and exams, then Master Plumber. Each tier has its own experience, exam, and continuing education requirements set by the board - the TSBPE website (tsbpe.texas.gov) has the current requirements and application steps, since this site is a plumbing directory and referral service, not the licensing authority."
+  },
+  {
+    question: "What should I ask for before work starts, beyond the license check?",
+    answer:
+      "A written scope naming the work included and excluded, who pulls any required permit, how change orders are priced if hidden damage appears, and the license number on the invoice. Screenshot the search result and keep it with the invoice; if a dispute arises later, that pairing of record and paperwork is what the board or a court will ask for first."
+  },
+  {
+    question: "Does a clean license search result guarantee good work?",
+    answer:
+      "No. It confirms the person holds a current credential at a stated rank, with insurance information on file and no board discipline shown; it does not rate workmanship, communication or pricing. Use it as the entry ticket, then judge the written scope, references and how clearly the provider explains options before you authorise anything."
   }
 ];
 
@@ -282,6 +292,14 @@ export default function LicenseVerificationPage() {
             <p className="mt-1">Renewal is handled directly through the TSBPE, not through this site - plumbers renew online through the same TSBPE portal used for license search, and must meet the board&apos;s continuing education requirements before their license expires. If you&apos;re checking a plumber&apos;s status rather than renewing your own license, the fastest way is to search their name or license number and look at the expiration date shown in the results.</p>
           </div>
           <div>
+            <h3 className="font-semibold">What should I ask for before work starts, beyond the license check?</h3>
+            <p className="mt-1">A written scope naming the work included and excluded, who pulls any required permit, how change orders are priced if hidden damage appears, and the license number on the invoice. Screenshot the search result and keep it with the invoice; if a dispute arises later, that pairing of record and paperwork is what the board or a court will ask for first.</p>
+          </div>
+          <div>
+            <h3 className="font-semibold">Does a clean license search result guarantee good work?</h3>
+            <p className="mt-1">No. It confirms the person holds a current credential at a stated rank, with insurance information on file and no board discipline shown; it does not rate workmanship, communication or pricing. Use it as the entry ticket, then judge the written scope, references and how clearly the provider explains options before you authorise anything.</p>
+          </div>
+          <div>
             <h3 className="font-semibold">How do I get a plumbing license in Texas?</h3>
             <p className="mt-1">Texas plumbing licensing follows a tiered path set by the TSBPE: <strong>Apprentice</strong>, then <strong>Tradesman Plumber-Limited</strong> or <strong>Journeyman Plumber</strong> after required hours and exams, then <strong>Master Plumber</strong>. Each tier has its own experience, exam, and continuing education requirements set by the board - the TSBPE website (tsbpe.texas.gov) has the current requirements and application steps, since this site is a plumbing directory and referral service, not the licensing authority.</p>
           </div>
@@ -305,6 +323,8 @@ export default function LicenseVerificationPage() {
         intro="These official sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical Texas home policy covers, or read more on the problem before you approve work."
         links={getTopicSources(`${title} license`)}
       />
+      <LowRankDepth path="/blog/how-to-verify-a-texas-plumbers-license" />
+      <ContextualInterlinks path="/blog/how-to-verify-a-texas-plumbers-license" />
       <InternalLinks extra={[
         { label: "24-Hour Emergency Plumber", href: "/services/24-hour-emergency-plumber" },
         { label: "Emergency Plumber Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },

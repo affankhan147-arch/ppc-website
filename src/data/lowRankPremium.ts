@@ -891,6 +891,40 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             }
           ]
         ]
+      },
+      {
+        "heading": "Reading a clogged drain pattern before you price a drain pipe",
+        "paragraphs": [
+          [
+            {
+              "text": "Not every clogged drain needs a new drain pipe, and pricing replacement before separating a blockage from a break is how homeowners overpay. A single slow fixture usually points to a local branch; several fixtures backing up together, gurgling at the lowest tub, or sewage at the yard cleanout points to the main line. A plumbing camera run settles which one you have: roots at a joint, a sagging belly holding water, offset clay pipe, or a collapsed section each lead to a different repair, and only some of them justify trenchless sewer line replacement. Ask to see the sewer camera footage with distance readings from the cleanout, and keep a copy — it is your evidence when comparing quotes."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Scope questions that change the final number",
+        "paragraphs": [
+          [
+            {
+              "text": "Two quotes for the same line can differ because they include different work, not because one provider is simply cheaper. Confirm whether permits, cleanout installation, surface restoration, and disposal are included, and what happens if the crew finds a second failure beyond the first. PlumbingHands is a free referral service connecting you with independent local providers; confirm the written scope and price directly with the provider before authorising work. If sewage is coming up inside the house now, use "
+            },
+            {
+              "text": "sewer backup help in DFW",
+              "href": "/services/sewer-backup-help"
+            },
+            {
+              "text": " first and cost the permanent "
+            },
+            {
+              "text": "sewer line repair in DFW",
+              "href": "/services/sewer-line-repair"
+            },
+            {
+              "text": " once the home is safe and dry."
+            }
+          ]
+        ]
       }
     ]
   },
@@ -1564,7 +1598,257 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
         ]
       }
     ]
-  }
+  },
+  "/tools/slab-leak-repair-cost-calculator": {
+    "title": "Slab leak repair cost: detection decides the number before concrete is opened",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A slab leak repair cost estimate means little until the leak is located. In DFW slab homes, hot-water lines routed under the foundation corrode from soil chemistry, abrasion where copper touches concrete, and years of pressure cycling — and the wet spot on the floor is often feet from the actual pinhole. Proper detection comes first: acoustic listening, pressure isolation between hot and cold sides, and sometimes a plumbing camera run through an accessible drain pipe to rule out a sewer-side failure masquerading as a supply leak. Each finding points to a different repair, which is why two neighbours with the same water bill can receive very different quotes."
+            }
+          ],
+          [
+            {
+              "text": "Use this calculator as a planning range, not a promise. Whether the answer is a spot repair through a small access hole, relining the damaged run, or rerouting new pipe overhead depends on pipe material, leak location, flooring above the slab, and how much of the system is near end of life. PlumbingHands is a free referral service; confirm the written scope, method and price directly with the independent provider before any concrete is cut."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What a thorough slab leak visit looks like",
+        "paragraphs": [
+          [
+            {
+              "text": "Expect the provider to arrive with leak-detection plumbing tools, not just a jackhammer: listening equipment, pressure gauges, and a plan for checking the floor drain and nearby fixtures for secondary damage. Ask how the leak location was confirmed, whether the rest of the under-slab system was pressure-tested, and what happens if a second weak point shows up once the first is repaired. A plumbing vent diagram for the home, if you have builder plans, helps the provider understand what runs where before rerouting is proposed."
+            }
+          ],
+          [
+            {
+              "text": "Start with the "
+            },
+            {
+              "text": "slab leak repair",
+              "href": "/services/slab-leak-repair"
+            },
+            {
+              "text": " service overview for the repair routes, and if high street pressure is part of your home's story, check the "
+            },
+            {
+              "text": "water pressure regulator cost calculator",
+              "href": "/tools/water-pressure-regulator-cost-calculator"
+            },
+            {
+              "text": " too — sustained excess pressure is hard on every pipe under the slab."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/tools/repipe-cost-calculator": {
+    "title": "Whole-house repipe cost: what the scope questions decide before any quote",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "Whole-house repipe cost questions are really scope questions. A 1970s DFW ranch with two bathrooms and a slab foundation is a different project from a two-storey home with a manifold in the garage, even at the same square footage. Modern pex plumbing has made rerouting supply lines through attics and walls faster than the copper-only era, but access still rules: finished ceilings, tile showers, and a water heater in an interior closet each add labour that a square-footage calculator can only approximate."
+            }
+          ],
+          [
+            {
+              "text": "Use this calculator to plan, then insist on a walk-through quote. The independent provider should count fixtures, note the existing pipe material — galvanised, copper, or early grey polybutylene each tell a different story — and explain whether drain pipe replacement is included or whether this is supply-side only. PlumbingHands is a free referral service, not the company that does the work, so the written scope and price come from the provider you choose."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "PEX, copper and the details inside the walls",
+        "paragraphs": [
+          [
+            {
+              "text": "PEX plumbing suits most DFW repipes: flexible runs mean fewer joints hidden in walls, and it tolerates the slight movement expansive clay soil imposes on a house. Copper still has defenders for exposed runs and water-heater connections. Either way, ask about shutoff valves at every fixture, supply lines to toilets and faucets, and whether bathroom plumbing traps and stops are renewed while walls are open — small items that are cheap during a repipe and annoying later. A provider carrying proper plumbing tools for pressure testing, and able to read the home's plumbing vent diagram before opening walls, is a good sign the job is planned rather than improvised."
+            }
+          ],
+          [
+            {
+              "text": "Read the "
+            },
+            {
+              "text": "whole-house repiping",
+              "href": "/services/whole-house-repiping"
+            },
+            {
+              "text": " overview for how the work is sequenced room by room, and if your water heater is ageing alongside the pipes, run the "
+            },
+            {
+              "text": "water heater age lookup",
+              "href": "/tools/water-heater-age-lookup"
+            },
+            {
+              "text": " before deciding whether both projects belong in the same season."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/tools/water-heater-age-lookup": {
+    "title": "Reading your water heater age lookup result: manufacture date, tank size and what to do next",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A water heater age lookup tells you when the tank left the factory, not the day it was installed, and that gap matters in DFW. A 40 gallon water heater or 50 gallon water heater can sit in a warehouse or on a builder's lot for months before it goes into a new Frisco or McKinney home, so the manufacture date this tool returns is the oldest the unit can be, not an exact birthday. If the result puts your tank near the end of the usual service window, treat it as a planning signal rather than a verdict: check for rust at the base, rumbling from sediment, and any sign of a water heater leaking at the drain valve or temperature-and-pressure relief pipe before you decide anything."
+            }
+          ],
+          [
+            {
+              "text": "Age also frames the water heater replacement cost question honestly. Replacing a working tank early wastes remaining life; waiting until it leaks in an attic or garage closet risks flooring, drywall and stored belongings. Homeowners who know the age in advance can get written quotes in a calm week, compare tank and tankless options, and check whether a water heater expansion tank is present and correctly sized for a closed plumbing system. PlumbingHands is a free referral service connecting you with independent local providers; we do not install heaters ourselves, so confirm scope, warranty terms and price with the matched provider in writing."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Maintenance that still helps an older tank",
+        "paragraphs": [
+          [
+            {
+              "text": "Knowing how to drain a water heater and flush sediment once a year can quiet popping noises and reduce strain on the heating elements or burner, but it does not reset the clock on a corroded tank or a spent anode rod. On an older unit that has never been flushed, ask a provider before draining it: disturbing heavy sediment in a weak tank can start the leak you were trying to prevent. The same caution applies to a water heater expansion tank that sounds solid when tapped or drips at its valve — it may no longer absorb thermal expansion, which pushes pressure back into fixtures and supply lines."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "When age becomes an emergency",
+        "paragraphs": [
+          [
+            {
+              "text": "If the lookup says the tank is old and you also see pooling water, a hissing relief valve, or no hot water at all, stop planning and act: shut off the cold-water inlet above the tank, switch off power or gas to the unit if you can do so safely, and use "
+            },
+            {
+              "text": "water heater emergency help in DFW",
+              "href": "/services/water-heater-emergency"
+            },
+            {
+              "text": ". If the tank is dry and still heating, run the "
+            },
+            {
+              "text": "water heater repair or replace calculator",
+              "href": "/tools/water-heater-repair-or-replace-calculator"
+            },
+            {
+              "text": " with the age from this page and any repair quote you receive, so the decision rests on numbers you can see rather than pressure at the door."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/blog/how-to-verify-a-texas-plumbers-license": {
+    "title": "After the tsbpe license search: reading the result like a homeowner, not a regulator",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "A tsbpe license search takes a minute, but reading the result well takes a little longer. The texas state board of plumbing examiners license search shows the person's rank, license status, expiration date and insurance certificate information; what it cannot show is whether that person will communicate clearly, protect your floors, or price the job fairly. Treat an active record as the entry ticket, then judge the written scope: what work is included, what is excluded, who pulls any required permit, and what happens if opening a wall reveals a second problem. PlumbingHands is a free referral service connecting homeowners with independent local providers, so the license check and the contract are both between you and the provider you choose."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Rank, supervision and who actually shows up",
+        "paragraphs": [
+          [
+            {
+              "text": "Texas licensing is tiered, which is why searches for how to become a plumber and plumbing apprenticeship lead back to the same board. An apprentice works under supervision, a tradesman or journeyman works within defined limits, and a master plumber carries the broadest responsibility, including for work done under that master's license. When a company sends someone to your door, ask whose license the job runs under and whether that person will be on site or supervising. A mismatch between the name on the invoice, the name on the truck and the name in the search result is worth a direct question before work starts, not after."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Using the check under time pressure",
+        "paragraphs": [
+          [
+            {
+              "text": "Emergencies are when verification gets skipped, and when it matters most: a burst pipe at midnight is exactly the moment an unqualified operator can charge panic prices. Run the search while you wait, screenshot the result, and keep the invoice with the license number on it. If you are weighing doing part of the work yourself instead, read "
+            },
+            {
+              "text": "can homeowners legally do their own plumbing in Texas",
+              "href": "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas"
+            },
+            {
+              "text": " first, because the homeowner exemption is narrower than most people assume. For urgent help tonight, start with "
+            },
+            {
+              "text": "24 hour emergency plumber help in DFW",
+              "href": "/services/24-hour-emergency-plumber"
+            },
+            {
+              "text": " and verify the matched provider the same way."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "/tools/water-pressure-regulator-cost-calculator": {
+    "title": "Water pressure regulator cost calculator: what the line size does and does not decide",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          [
+            {
+              "text": "This water pressure regulator cost calculator starts from line size because that is what sets the valve body, fittings and labour time for a like-for-like prv replacement. It cannot see where your pressure reducing valve actually sits — at the meter, in a garage wall, or buried in a yard box — and access is often what separates a straightforward swap from a longer job. It also cannot see street pressure: homes on higher-pressure DFW water mains cycle their regulators harder, and a valve that has spent years holding back excess pressure may have already stressed supply lines, toilet fill valves and the water heater expansion tank behind it."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "Signs the regulator, not the fixtures, is the problem",
+        "paragraphs": [
+          [
+            {
+              "text": "A failing regulator usually announces itself across the whole house rather than at one tap: banging when a valve closes, a toilet that refills on its own, dripping relief discharge at the water heater, or pressure that reads normal in the morning and climbs overnight when neighbourhood demand drops. In newer pex plumbing systems the pipe itself tolerates pressure swings better than the fittings and fixture cartridges connected to it, so repeated small failures at different fixtures are a pattern worth testing with a gauge at a hose bib before replacing parts one by one. PlumbingHands is a free referral service; the independent provider who takes your job confirms pressure readings, scope and price on site."
+            }
+          ]
+        ]
+      },
+      {
+        "heading": "What to confirm before you approve the swap",
+        "paragraphs": [
+          [
+            {
+              "text": "Ask for the static pressure reading before and after, the size and type of the new valve, and whether an expansion tank check is included, because a new regulator on a closed system without working expansion control trades one problem for another. If pressure has already split a fitting or a supply line is actively leaking, shut off the main and use "
+            },
+            {
+              "text": "burst pipe emergency repair in DFW",
+              "href": "/services/burst-pipe-emergency"
+            },
+            {
+              "text": " first; for slower damage — stained ceilings, a meter that never stops — start with "
+            },
+            {
+              "text": "water leak repair in DFW",
+              "href": "/services/water-leak-repair"
+            },
+            {
+              "text": " and mention the regulator readings when you call."
+            }
+          ]
+        ]
+      }
+    ]
+  },
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -1985,7 +2269,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Homeowners comparing options also use ",
       "anchor": "emergency plumber in Garland, TX",
       "href": "/cities/garland"
-    }
+    },
+    {"prefix": "Suspect a leak under the foundation? Price the routes first with the ", "anchor": "slab leak repair cost calculator", "href": "/tools/slab-leak-repair-cost-calculator"}
   ],
   "/services/burst-pipe-emergency": [
     {
@@ -2099,7 +2384,9 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Sizing a replacement in Collin County? See ",
       "anchor": "emergency plumber in McKinney, TX",
       "href": "/cities/mckinney"
-    }
+    },
+    {"prefix": "Replacing ageing pipework in the same season? Estimate it with the ", "anchor": "whole-house repipe cost calculator", "href": "/tools/repipe-cost-calculator"},
+    {"prefix": "Considering tankless instead of another tank? See ", "anchor": "tankless water heater repair in DFW", "href": "/services/tankless-water-heater-repair"}
   ],
   "/guides/dfw-water-heater-lifespan": [
     {
@@ -2204,7 +2491,9 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "When timing matters more than price comparison, read about ",
       "anchor": "cost of repairing a leak under the slab",
       "href": "/tools/slab-leak-repair-cost-calculator"
-    }
+    },
+    {"prefix": "Ready to scope the project itself? See ", "anchor": "whole-house repiping", "href": "/services/whole-house-repiping"},
+    {"prefix": "Ageing pipes often mean an ageing tank too. Run the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
   ],
   "/cities/arlington": [
     {
@@ -2336,7 +2625,9 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Before you book in Plano, see ",
       "anchor": "emergency plumber in Plano, TX",
       "href": "/cities/plano"
-    }
+    },
+    {"prefix": "Verified and still need help tonight? Start with ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"},
+    {"prefix": "For a main-line failure, compare providers for ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}
   ],
   "/tools/water-pressure-regulator-cost-calculator": [
     {
@@ -2353,7 +2644,9 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "For Richardson homes, see ",
       "anchor": "emergency plumber in Richardson, TX",
       "href": "/cities/richardson"
-    }
+    },
+    {"prefix": "Pressure already split a fitting? Use ", "anchor": "burst pipe emergency repair in DFW", "href": "/services/burst-pipe-emergency"},
+    {"prefix": "Slow pressure damage showing as stains or a running meter? See ", "anchor": "water leak repair in DFW", "href": "/services/water-leak-repair"}
   ],
   "/cities/mckinney": [
     {
@@ -2386,6 +2679,19 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Sewage backing up in Tarrant County tonight? See ",
       "anchor": "emergency plumber in Fort Worth",
       "href": "/cities/fort-worth"
+    },
+    {"prefix": "Sewage backing up inside now? Get ", "anchor": "sewer backup help in DFW", "href": "/services/sewer-backup-help"}
+  ],
+  "/tools/slab-leak-repair-cost-calculator": [
+    {
+      "prefix": "Compare the repair routes in the ",
+      "anchor": "slab leak repair",
+      "href": "/services/slab-leak-repair"
+    },
+    {
+      "prefix": "High street pressure hard on under-slab pipe? Check the ",
+      "anchor": "water pressure regulator cost calculator",
+      "href": "/tools/water-pressure-regulator-cost-calculator"
     }
   ]
 };

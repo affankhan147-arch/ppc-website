@@ -352,9 +352,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // CTR optimization Batch A (2026-11-22, GSC 28 days to 2026-11-21) -- 2 new descriptions.
   // Descriptions only; titles unchanged. All descriptions <= 158 chars.
   "/tools/slab-leak-repair-cost-calculator": {
-    title: "Slab Leak Cost Calculator — DFW Repair Ranges",
+    title: "Slab Leak Repair Cost Calculator — Free Referral",
     description:
-      "Estimate slab leak cost in DFW: detection, relining vs reroute, before concrete is opened. Call 1-844-397-8298 - free referral service."
+      "Slab leak repair cost calculator for DFW: detection before concrete is opened, relining vs reroute. Free referral — call 1-844-397-8298."
   },
   // 17 Dec GSC 3mo: 5,832 impr / 23 clk / 0.39% CTR / pos 8.63.
   "/tools/water-pressure-regulator-cost-calculator": {
@@ -653,5 +653,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Emergency Plumber in Carrollton, TX | 24 Hour",
     description:
       "Emergency plumber in Carrollton, TX: 24 hour help for slab leaks, burst pipes and backups. Free referral: call 1-844-397-8298."
+  },
+  // 18 Dec GSC 3mo: 2,075 impr / 9 clk / 0.43% CTR / pos 24.36.
+  "/tools/repipe-cost-calculator": {
+    title: "Whole-House Repipe Cost Calculator — Free Referral",
+    description:
+      "Whole-house repipe cost calculator for DFW homes: PEX vs copper scope factors, no obligation. Free referral service — call 1-844-397-8298."
   }
 };

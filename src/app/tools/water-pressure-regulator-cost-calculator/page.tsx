@@ -3,7 +3,7 @@ import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import PressureRegulatorCostCalculator from "@/components/PressureRegulatorCostCalculator";
 import { getArticleImage } from "@/lib/articleImages";
@@ -36,6 +36,21 @@ const faqs = [
     question: "Should I repair or replace a failing pressure regulator?",
     answer:
       "A repair typically runs $75-$200, which can be worth it on an otherwise new unit. But once a repair quote gets close to half the cost of a new installed regulator for your size category, replacement is usually the better value, since you avoid paying twice for a unit that is already near the end of its service life."
+  },
+  {
+    question: "Where is my water pressure regulator located?",
+    answer:
+      "Usually on the main line where it enters the house: near the meter, in a garage or utility wall, or in a yard box on newer DFW builds. It is a bell-shaped brass valve with an adjustment bolt on top, often just before or after the main shutoff. If you cannot find one, the home may not have a regulator at all, which is itself worth knowing before fixture problems repeat."
+  },
+  {
+    question: "How long does a water pressure regulator last?",
+    answer:
+      "Service life depends on street pressure, water quality and how hard the valve cycles; many regulators serve well past a decade, while homes on high-pressure mains wear them faster. Age alone is not the test - a gauge reading at a hose bib, taken in the morning and again late at night, shows whether the valve still holds its set pressure when neighbourhood demand drops."
+  },
+  {
+    question: "Can high pressure damage my water heater expansion tank?",
+    answer:
+      "Yes. On a closed system the expansion tank absorbs the pressure rise when heated water expands; if the regulator lets excess street pressure in, or the expansion tank has lost its air charge, that pressure lands on the relief valve, supply lines and fixture cartridges instead. Ask for both to be checked together whenever a regulator is replaced, so the new valve is not protecting a system with a failed expansion tank behind it."
   }
 ];
 
@@ -145,6 +160,7 @@ export default function PressureRegulatorCostCalculatorPage() {
             <pre className="bg-paper text-ink-2 text-xs p-3 overflow-x-auto"><code>{embed}</code></pre>
           </section>
 
+          <LowRankDepth path="/tools/water-pressure-regulator-cost-calculator" />
           <ContextualInterlinks path="/tools/water-pressure-regulator-cost-calculator" />
           <OfficialSources
             title={sourcesHeading(TITLE, "Official resources for")}
