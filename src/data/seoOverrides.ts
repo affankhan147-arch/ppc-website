@@ -406,7 +406,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/houston": {
     title: "Houston TX Emergency Plumber: 24/7 Help",
     description:
-      "Houston 311 takes water leak reports 24 hours a day — but leaks inside your home are a plumber's job. Call 1-844-397-8298 for 24/7 help."
+      "Houston 311 takes street leak reports; a leaking water heater inside is a provider job. Free referral service — call 1-844-397-8298."
   },
 
   // Re-based 2026-11-27 (PR #35 merged): new sewer line repair article. "sewer line repair" 90,500/mo, KD 12%.
@@ -543,7 +543,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/frisco": {
     title: "Emergency Plumber in Frisco, TX: 24/7 Help",
     description:
-      "Emergency plumber in Frisco, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
+      "Emergency plumber in Frisco, TX for tankless failures, leaks and backups. Free referral service — call 1-844-397-8298, day or night."
   },
   "/cities/garland": {
     title: "Emergency Plumber in Garland, TX: 24/7 Help",
@@ -661,5 +661,23 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Whole-House Repipe Cost Calculator — Free Referral",
     description:
       "Whole-house repipe cost calculator for DFW homes: PEX vs copper scope factors, no obligation. Free referral service — call 1-844-397-8298."
-  }
+  },
+  // 18 Dec evening low-rank staging.
+  "/cities/irving": {
+    title: "Emergency Plumber in Irving, TX: 24/7 Help",
+    description:
+      "Emergency plumber in Irving, TX for drain backups, leaks and water heater failures. Free referral service — call 1-844-397-8298."
+  },
+  // 18 Dec evening low-rank staging.
+  "/cities/san-marcos": {
+    title: "Emergency Plumber in San Marcos, TX: 24/7 Help",
+    description:
+      "Emergency plumber in San Marcos, TX for drain backups, leaks and burst pipes. Free referral service — call 1-844-397-8298."
+  },
+  // 18 Dec evening low-rank staging.
+  "/services/emergency-drain-cleaning": {
+    title: "Emergency Drain Cleaning in DFW: 24/7 Help",
+    description:
+      "Emergency drain cleaning in DFW for clogged drains and sewer backups, hydrojet or snake. Free referral service — call 1-844-397-8298."
+  },
 };
