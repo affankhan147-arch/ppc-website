@@ -533,7 +533,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/carrollton": {
     title: "Emergency Plumber in Carrollton, TX: 24/7 Help",
     description:
-      "Slow sink drain or sewer backup in Carrollton, TX? PlumbingHands is a free referral service — call 1-844-397-8298 for a local plumber connection."
+      "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
   },
   "/cities/richardson": {
     title: "Emergency Plumber in Richardson, TX: 24/7 Help",
@@ -570,13 +570,13 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/lewisville": {
     title: "Emergency Plumber in Lewisville, TX: 24/7 Help",
     description:
-      "Emergency plumber in Lewisville, TX for burst pipes, storm drain backups and sewer clogs. Free referral service — call 1-844-397-8298."
+      "Emergency plumber in Lewisville, TX: 24/7 help for burst pipes, drain cleaning, sewer backups and overflowing toilets. Call 1-844-397-8298."
   },
   // 2,402 impr / 0.1% / pos 12.6 (page).
   "/cities/denton": {
     title: "Emergency Plumber in Denton, TX: 24/7 Help",
     description:
-      "Emergency plumber in Denton, TX for clogged drains and hydro jet drain cleaning. Free referral service — call 1-844-397-8298, day or night."
+      "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1-844-397-8298."
   },
   // CTR batch 2, premium lane A (STAGED 2026-12-16, not pushed). Next
   // top-impression pages not in batch 1 (PR #85). GSC 3 months to
