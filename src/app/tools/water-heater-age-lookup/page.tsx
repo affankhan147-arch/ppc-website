@@ -3,7 +3,7 @@ import { ToolServiceCta } from "@/components/ToolServiceCta";
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webApplicationSchema, webPageSchema } from "@/lib/schema";
-import { ContextualInterlinks, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { sources, sourcesHeading } from "@/data/externalSources";
 import WaterHeaterAgeLookup from "@/components/WaterHeaterAgeLookup";
 import { getArticleImage } from "@/lib/articleImages";
@@ -41,6 +41,21 @@ const faqs = [
     question: "My water heater is close to or past the expected lifespan - now what?",
     answer:
       "Tank units are typically expected to last 8-12 years and tankless units 15-20, per manufacturer guidance. Once you know your unit's age from this tool, our water heater repair-or-replace calculator weighs that age against a specific repair quote using the same 50% rule manufacturers recommend."
+  },
+  {
+    question: "Does the serial number show the install date or the manufacture date?",
+    answer:
+      "The manufacture date. A tank can sit in a warehouse or on a builder's lot for months before installation, so the age this tool returns is the oldest the unit can be. If you have a permit record, closing disclosure or installer sticker with an install date, that date is the better basis for warranty questions; the serial decode is the fallback when no paperwork survives."
+  },
+  {
+    question: "What if my water heater brand is not listed in the tool?",
+    answer:
+      "Most residential tanks sold in the U.S. come from the Rheem or A.O. Smith families, including brands they manufacture for others, so try the parent family first. If the first four serial digits do not decode to a plausible month and year, check the rating plate again for a printed manufacture date, and photograph the plate before calling anyone - that photo lets an independent provider identify the unit without a visit."
+  },
+  {
+    question: "Should I replace a working water heater just because of its age?",
+    answer:
+      "Not on age alone. A dry, quiet tank with no rust at the base and a working expansion tank can keep serving while you collect written quotes at a calm pace. Age plus warning signs - pooling water, rumbling sediment, rusty hot water, or a dripping relief valve - is the combination that justifies moving replacement up the list, especially for attic or upstairs installations where a leak does the most damage."
   }
 ];
 
@@ -170,6 +185,7 @@ export default function WaterHeaterAgeLookupPage() {
           />
 
           <div className="mt-10">
+            <LowRankDepth path="/tools/water-heater-age-lookup" />
             <ContextualInterlinks path="/tools/water-heater-age-lookup" />
             <InternalLinks
               extra={[
