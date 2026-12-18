@@ -1849,6 +1849,258 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
       }
     ]
   },
+  "/cities/frisco": {
+  "title": "No hot water in Frisco: when an electric tankless water heater stops keeping up",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Frisco's newer subdivisions north of Main Street and west toward the Dallas North Tollway were built with high-efficiency expectations, and many homes run an electric tankless water heater or a gas unit sized for the original household. Trouble usually shows up as a pattern, not a single cold shower: water that runs hot, then lukewarm when a second shower or the dishwasher starts, or an on demand water heater that fires, stops, and fires again. That cycling often points to scale on the heat exchanger, a flow sensor reading low, or demand that has simply outgrown the unit since a bathroom was added. An instant hot water heater can only raise incoming water so far in one pass, and North Texas winter inlet water is colder than summer inlet water, so a marginal unit fails first on January mornings."
+          }
+        ],
+        [
+          {
+            "text": "Before assuming the unit is finished, check the simple causes: a tripped breaker on one leg of an electric model, a closed gas valve after other work, a clogged inlet filter, or a recirculation pump that has stopped. Note any error code on the display and photograph it. PlumbingHands is a free referral service connecting Frisco homeowners with independent local providers; we do not repair heaters ourselves, so the provider who takes your job confirms diagnosis, scope and price in writing."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Repair, descale, or replace: what decides it",
+      "paragraphs": [
+        [
+          {
+            "text": "The honest comparison starts with age, fuel and access. A tankless gas water heater in a garage with a clear vent run is a different job from an electric unit in an interior closet that needs panel capacity checked. Searches for the best tankless water heater usually skip the sizing question that matters most in Frisco: simultaneous demand at winter inlet temperature. Tankless water heater cost likewise depends less on the box than on gas line size, venting, condensate handling and whether electrical work is needed, which is why no responsible figure exists before someone sees the installation. If the unit is leaking from the heat exchanger rather than a fitting, shut off water and power or gas to it and treat it as urgent, because even a small leak above finished flooring spreads fast."
+          }
+        ],
+        [
+          {
+            "text": "If hot water is out completely tonight, start with "
+          },
+          {
+            "text": "24 hour plumber in Frisco",
+            "href": "/cities/frisco/24-hour-emergency-plumber"
+          },
+          {
+            "text": "; if the tankless unit is leaking, see "
+          },
+          {
+            "text": "water heater emergency help in DFW",
+            "href": "/services/water-heater-emergency"
+          },
+          {
+            "text": " and check the unit's age first with the "
+          },
+          {
+            "text": "water heater age lookup",
+            "href": "/tools/water-heater-age-lookup"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/cities/irving": {
+  "title": "Drain backups in Irving: drain cleaner, a drain auger, or a main-line problem?",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Irving housing spans several eras, from older homes near downtown and along Irving Boulevard to later subdivisions toward Las Colinas and Valley Ranch, and drain behaviour follows the pipe age. In older cast-iron and early PVC systems, a slow kitchen or bathroom drain is often grease and soap narrowing the pipe wall, while a backup that appears in the lowest tub or shower when a toilet flushes points further out, toward the main line. Learning how to unclog a drain safely starts with that distinction: a single slow fixture is a local clog, but several fixtures backing up together is a sewer-side problem that no bottle will fix, and running more water only adds to what returns through the floor drain."
+          }
+        ],
+        [
+          {
+            "text": "Homeowners often ask for the best drain cleaner as if strength were the answer. In older Irving pipes, harsh chemical drain cleaner can sit against a complete blockage, generate heat, and damage weakened joints or seals, while doing nothing to roots or a collapsed section. An enzyme drain cleaner is gentler and can help with organic build-up in a slow-but-flowing drain, but it needs time and a drain that still moves water. If a plunger and a cleaned trap do not restore flow, stop adding chemicals and tell whoever comes exactly what was poured in, because that changes how safely the line can be opened."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "When a cable beats a chemical",
+      "paragraphs": [
+        [
+          {
+            "text": "A drain auger, also sold as a plumbing snake, physically breaks or retrieves the obstruction, which is why it succeeds where liquids fail on hair, wipes and compacted grease. Small hand augers suit a bathroom sink or tub; a kitchen line or main line needs a larger cable and someone who can feel the difference between a soft clog and a hard obstruction. If the cable comes back with roots, mud or scale, the clog will return until the pipe defect behind it is addressed. PlumbingHands is a free referral service connecting Irving homeowners with independent local providers; we do not clear drains ourselves, so confirm scope and price with the matched provider before work begins."
+          }
+        ],
+        [
+          {
+            "text": "Sewage coming back inside is urgent: stop running water and see "
+          },
+          {
+            "text": "emergency drain cleaning in DFW",
+            "href": "/services/emergency-drain-cleaning"
+          },
+          {
+            "text": "; for the overnight version, use "
+          },
+          {
+            "text": "24 hour emergency plumber help in DFW",
+            "href": "/services/24-hour-emergency-plumber"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/cities/houston": {
+  "title": "Water heater leaking in Houston: what the leak location tells you",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Houston humidity hides early water heater trouble. A tank in a garage or utility closet can weep at a fitting for weeks before the stain shows, because damp air slows drying and the concrete slab wicks moisture sideways. Where the water appears matters: moisture at the top usually means a supply fitting, anode port or relief valve discharge; moisture at the base with rust streaks more often means the tank itself is corroding from inside, and that kind of water heater leaking does not get better with a fitting change. Photograph the data plate and the leak point, shut off the cold-water inlet above the tank, and switch off power or gas to the unit if water is near electrical parts or the burner."
+          }
+        ],
+        [
+          {
+            "text": "Size and type shape the next decision. A 50 gallon electric water heater serving a large Houston household works hard through laundry, showers and dishwasher cycles, and sediment from hard water collects faster when the tank is never flushed. Water heater maintenance \u2014 flushing sediment, checking the anode rod, testing the relief valve \u2014 extends service life, but it cannot reverse a rusted-through tank wall. Knowing how to drain a water heater safely matters before any removal, because a full tank is heavy, the water can scald, and Houston garages often have no floor drain where the heater sits."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Replacement cost is a scope question, not a sticker",
+      "paragraphs": [
+        [
+          {
+            "text": "Water heater replacement cost depends on fuel, size, venting, code-required pan and drain work, and whether a water heater expansion tank is present and still working on a closed system. Ask for the full scope in writing: removal of the old tank, new pan, relief discharge routing, expansion control and permit handling where required. PlumbingHands is a free referral service connecting Houston homeowners with independent local providers; we do not install heaters ourselves. A leak inside the home is a provider job, while a leak at the meter or in the street is a city report \u2014 keeping that boundary clear saves a wasted trip."
+          }
+        ],
+        [
+          {
+            "text": "If water is spreading now, see "
+          },
+          {
+            "text": "24 hour plumber in Houston",
+            "href": "/cities/houston/24-hour-emergency-plumber"
+          },
+          {
+            "text": "; to date the tank before deciding, use the "
+          },
+          {
+            "text": "water heater age lookup",
+            "href": "/tools/water-heater-age-lookup"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/cities/san-marcos": {
+  "title": "Slow shower drains in San Marcos: cleaning the drain vs. reading the warning sign",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "San Marcos water is hard, and hard water leaves mineral scale inside pipes and fixtures, so a shower drain that slows gradually is often a mix of hair, soap curd and scale narrowing the opening. Knowing how to clean shower drain build-up starts at the surface: remove the shower drain cover, pull out the hair mat that collects on the crossbars, and flush with hot water. If the water then drains freely, the problem was local. A clogged shower drain that returns within weeks, gurgles when the toilet flushes, or backs up when another fixture runs is telling a different story \u2014 the restriction sits deeper, in the branch line or beyond, and surface cleaning only resets the clock."
+          }
+        ],
+        [
+          {
+            "text": "To unclog shower drain lines without damaging older pipe, avoid forcing a large cable through a small shower trap or pouring repeated chemical doses into standing water. A small hand auger or a plastic hair tool suits the trap; anything beyond that needs the right cable size and a feel for the pipe. Rental homes near the university see this pattern often, because several occupants, long hair and hard water load a single shower branch heavily. Keep a simple strainer over the drain after cleaning; it is the cheapest prevention there is."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "When one slow shower means a bigger problem",
+      "paragraphs": [
+        [
+          {
+            "text": "How to unclog shower drain back-ups that involve the toilet or tub at the same time is a main-line question, not a shower question. Stop running water, check whether the lowest fixture in the home is where water returns, and treat sewage in a tub as urgent. Limestone ground and shifting soil around San Marcos can stress buried lines, so repeated backups in the same home deserve a camera look rather than another clearing. PlumbingHands is a free referral service connecting San Marcos homeowners with independent local providers; we do not clear drains ourselves, so confirm scope and price with the matched provider in writing."
+          }
+        ],
+        [
+          {
+            "text": "For a backup tonight, see "
+          },
+          {
+            "text": "emergency drain cleaning in DFW and Texas",
+            "href": "/services/emergency-drain-cleaning"
+          },
+          {
+            "text": "; if several fixtures are involved, read "
+          },
+          {
+            "text": "main sewer line clog signs",
+            "href": "/services/main-sewer-line-clog"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/services/emergency-drain-cleaning": {
+  "title": "Hydrojet drain cleaning vs. a drain snake: choosing by what is in the pipe",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Emergency drain cleaning starts with a diagnosis, not a tool. A clogged drain caused by hair, wipes or a single foreign object usually clears with a drain snake, which breaks or retrieves the obstruction. Grease-coated kitchen lines, scale-narrowed cast iron and root-intruded sewer lines are different: a cable punches a hole through the build-up and flow returns for a while, but the coating remains and the clog rebuilds. That is where hydrojet drain cleaning earns its place, using high-pressure water to scour the full pipe wall rather than drilling through the middle of the problem."
+          }
+        ],
+        [
+          {
+            "text": "Hydro jet drain cleaning is not automatically the right answer, though. Jetting a fragile, corroded or partially collapsed drain pipe can worsen a weak section, which is why a camera inspection before jetting matters on older DFW lines. The honest sequence is: clear the immediate backup, inspect, then decide whether jetting, spot repair or replacement solves the cause. Ask what the camera showed and keep the footage or stills with your invoice. PlumbingHands is a free referral service connecting homeowners with independent local providers; we do not clear drains ourselves, so the matched provider confirms method, scope and price on site."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "What to do while you wait",
+      "paragraphs": [
+        [
+          {
+            "text": "Stop running water to the affected fixtures, and if sewage is returning through a tub or floor drain, stop flushing and running laundry entirely \u2014 every gallon added has to go somewhere. Do not pour chemical cleaner into a fully blocked line before a cable or jet arrives; it creates a hazard for the person opening the cleanout and rarely reaches the obstruction. A drain auger in untrained hands can also kink or punch through weakened pipe, so if the first gentle attempt fails, leave it. Note which fixtures back up and in what order; that pattern tells the provider where the restriction sits before any tool comes off the truck."
+          }
+        ],
+        [
+          {
+            "text": "If the camera shows roots or a failed section, compare "
+          },
+          {
+            "text": "sewer line repair in DFW",
+            "href": "/services/sewer-line-repair"
+          },
+          {
+            "text": "; for a backup tonight, use "
+          },
+          {
+            "text": "24 hour emergency plumber help in DFW",
+            "href": "/services/24-hour-emergency-plumber"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+},
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -2229,7 +2481,57 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
       "question": "What should I tell PlumbingHands?",
       "answer": "Current fuel and size, where the unit sits, and whether it leaks or is simply dead. PlumbingHands is a free referral service; the independent provider confirms scope and timing."
     }
-  ]
+  ],
+  "/cities/frisco": [
+  {
+    "question": "Why does my tankless water heater run lukewarm when two showers run?",
+    "answer": "Simultaneous demand may exceed what the unit can heat in one pass, especially with cold winter inlet water, or scale may be limiting the heat exchanger. A provider can test flow, error codes and sizing before recommending repair or replacement."
+  },
+  {
+    "question": "Does PlumbingHands repair tankless heaters in Frisco?",
+    "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers. The matched provider confirms diagnosis, scope and price in writing."
+  }
+],
+  "/cities/houston": [
+  {
+    "question": "My water heater leaks at the base. Can it be repaired?",
+    "answer": "Base leaks with rust usually mean the tank wall is corroding and replacement is the honest answer. Leaks at top fittings or the relief valve may be repairable. Shut off the inlet and photograph the data plate."
+  },
+  {
+    "question": "Does PlumbingHands install water heaters in Houston?",
+    "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers, who confirm scope, warranty and price in writing."
+  }
+],
+  "/services/emergency-drain-cleaning": [
+  {
+    "question": "Is hydrojetting better than snaking?",
+    "answer": "It depends on the cause. A snake suits hair, wipes and single obstructions; hydrojetting scours grease, scale and roots from the full pipe wall. Fragile or collapsed pipe should be camera-inspected first."
+  },
+  {
+    "question": "Does PlumbingHands perform drain cleaning?",
+    "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers, who confirm method, scope and price on site."
+  }
+],
+  "/cities/irving": [
+  {
+    "question": "Is chemical drain cleaner safe in older Irving homes?",
+    "answer": "Harsh chemicals can damage weakened joints and do nothing for roots or collapsed pipe. Enzyme products suit slow-but-flowing drains; a full backup or several fixtures backing up together needs a cable and a diagnosis."
+  },
+  {
+    "question": "Does PlumbingHands clear drains in Irving?",
+    "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers, who confirm scope and price before work begins."
+  }
+],
+  "/cities/san-marcos": [
+  {
+    "question": "Why does my shower drain clog again weeks after cleaning?",
+    "answer": "The restriction likely sits deeper than the trap, or hard-water scale keeps narrowing the branch. Repeated clogs, gurgling or backups in other fixtures deserve a camera inspection rather than another surface cleaning."
+  },
+  {
+    "question": "Does PlumbingHands clear drains in San Marcos?",
+    "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers, who confirm scope and price before work begins."
+  }
+],
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
@@ -2245,7 +2547,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "For the overnight version, see ",
       "anchor": "emergency plumber help across DFW",
       "href": "/services/24-hour-emergency-plumber"
-    }
+    },
+    {"prefix": "Neighbouring Irving backup tonight? See ", "anchor": "emergency plumber in Irving, TX", "href": "/cities/irving"}
   ],
   "/cities/dallas": [
     {
@@ -2294,7 +2597,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "South Tarrant County backup tonight? See ",
       "anchor": "emergency drain cleaning in Mansfield",
       "href": "/cities/mansfield/emergency-drain-cleaning"
-    }
+    },
+    {"prefix": "Camera shows roots or a failed section? Compare ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}
   ],
   "/services/main-sewer-line-clog": [
     {
@@ -2386,7 +2690,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "href": "/cities/mckinney"
     },
     {"prefix": "Replacing ageing pipework in the same season? Estimate it with the ", "anchor": "whole-house repipe cost calculator", "href": "/tools/repipe-cost-calculator"},
-    {"prefix": "Considering tankless instead of another tank? See ", "anchor": "tankless water heater repair in DFW", "href": "/services/tankless-water-heater-repair"}
+    {"prefix": "Considering tankless instead of another tank? See ", "anchor": "tankless water heater repair in DFW", "href": "/services/tankless-water-heater-repair"},
+    {"prefix": "Houston tank leaking at the base? See ", "anchor": "emergency plumber in Houston, TX", "href": "/cities/houston"}
   ],
   "/guides/dfw-water-heater-lifespan": [
     {
@@ -2558,7 +2863,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
     { prefix: "Old polybutylene can split without warning. If it has, see ", anchor: "burst pipe repair in Dallas-Fort Worth", href: "/services/burst-pipe-emergency" }
   ],
   "/cities/houston": [
-    { prefix: "Houston leaks do not wait for office hours. For overnight help, see ", anchor: "24 hour plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
+    { prefix: "Houston leaks do not wait for office hours. For overnight help, see ", anchor: "24 hour plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
+    {"prefix": "Date the tank before deciding with the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
   ],
   "/cities/houston/burst-pipe-emergency": [
     { prefix: "A burst line at night needs a fast local connection. Start with ", anchor: "emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" }
@@ -2627,7 +2933,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "href": "/cities/plano"
     },
     {"prefix": "Verified and still need help tonight? Start with ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"},
-    {"prefix": "For a main-line failure, compare providers for ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}
+    {"prefix": "For a main-line failure, compare providers for ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"},
+    {"prefix": "San Marcos homeowner checking before a backup? See ", "anchor": "emergency plumber in San Marcos, TX", "href": "/cities/san-marcos"}
   ],
   "/tools/water-pressure-regulator-cost-calculator": [
     {
@@ -2646,7 +2953,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "href": "/cities/richardson"
     },
     {"prefix": "Pressure already split a fitting? Use ", "anchor": "burst pipe emergency repair in DFW", "href": "/services/burst-pipe-emergency"},
-    {"prefix": "Slow pressure damage showing as stains or a running meter? See ", "anchor": "water leak repair in DFW", "href": "/services/water-leak-repair"}
+    {"prefix": "Slow pressure damage showing as stains or a running meter? See ", "anchor": "water leak repair in DFW", "href": "/services/water-leak-repair"},
+    {"prefix": "Newer Frisco home with no hot water? See ", "anchor": "emergency plumber in Frisco, TX", "href": "/cities/frisco"}
   ],
   "/cities/mckinney": [
     {
@@ -2660,7 +2968,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "prefix": "Manifold leak after hours? Start with ",
       "anchor": "24 hour plumber in Frisco",
       "href": "/cities/frisco/24-hour-emergency-plumber"
-    }
+    },
+    {"prefix": "Leaking instead of just cold? See ", "anchor": "water heater emergency help in DFW", "href": "/services/water-heater-emergency"}
   ],
   "/cities/carrollton": [
     {
@@ -2693,5 +3002,30 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "anchor": "water pressure regulator cost calculator",
       "href": "/tools/water-pressure-regulator-cost-calculator"
     }
-  ]
+  ],
+  "/cities/irving": [
+  {
+    "prefix": "Several fixtures backing up together? See ",
+    "anchor": "emergency drain cleaning in DFW",
+    "href": "/services/emergency-drain-cleaning"
+  },
+  {
+    "prefix": "Overnight backup in Irving? Use ",
+    "anchor": "24 hour emergency plumber help in DFW",
+    "href": "/services/24-hour-emergency-plumber"
+  }
+],
+  "/cities/san-marcos": [
+  {
+    "prefix": "Sewage in the tub tonight? See ",
+    "anchor": "emergency drain cleaning in DFW and Texas",
+    "href": "/services/emergency-drain-cleaning"
+  },
+  {
+    "prefix": "Repeated backups in the same home? Read ",
+    "anchor": "main sewer line clog signs",
+    "href": "/services/main-sewer-line-clog"
+  }
+],
+  "/cities/mansfield/emergency-drain-cleaning": [{"prefix": "Main-line backup beyond one city? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}]
 };
