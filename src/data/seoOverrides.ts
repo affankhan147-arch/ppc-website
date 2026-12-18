@@ -351,10 +351,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
 
   // CTR optimization Batch A (2026-11-22, GSC 28 days to 2026-11-21) -- 2 new descriptions.
   // Descriptions only; titles unchanged. All descriptions <= 158 chars.
+  // 18 Dec GSC 3mo: 3,178 impr / 10 clk / 0.31% CTR / pos 18.55;
+  // "slab leak repair cost" 1,476 impr pos 20.0 is the gap.
   "/tools/slab-leak-repair-cost-calculator": {
-    title: "Slab Leak Cost Calculator — DFW Repair Ranges",
+    title: "Slab Leak Repair Cost Calculator — Free Referral",
     description:
-      "Estimate slab leak cost in DFW: detection, relining vs reroute, before concrete is opened. Call 1-844-397-8298 - free referral service."
+      "Slab leak repair cost calculator for DFW: detection before concrete is opened, relining vs reroute. Free referral — call 1-844-397-8298."
   },
   // 17 Dec GSC 3mo: 5,832 impr / 23 clk / 0.39% CTR / pos 8.63.
   "/tools/water-pressure-regulator-cost-calculator": {
@@ -531,7 +533,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/carrollton": {
     title: "Emergency Plumber in Carrollton, TX: 24/7 Help",
     description:
-      "Emergency plumber in Carrollton, TX: 24/7 help for leaks, burst pipes, sewer backups and drain cleaning. Call 1-844-397-8298 — no form to fill in."
+      "Slow sink drain or sewer backup in Carrollton, TX? PlumbingHands is a free referral service — call 1-844-397-8298 for a local plumber connection."
   },
   "/cities/richardson": {
     title: "Emergency Plumber in Richardson, TX: 24/7 Help",
@@ -568,13 +570,13 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/lewisville": {
     title: "Emergency Plumber in Lewisville, TX: 24/7 Help",
     description:
-      "Emergency plumber in Lewisville, TX: 24/7 help for burst pipes, drain cleaning, sewer backups and overflowing toilets. Call 1-844-397-8298."
+      "Emergency plumber in Lewisville, TX for burst pipes, storm drain backups and sewer clogs. Free referral service — call 1-844-397-8298."
   },
   // 2,402 impr / 0.1% / pos 12.6 (page).
   "/cities/denton": {
     title: "Emergency Plumber in Denton, TX: 24/7 Help",
     description:
-      "Emergency plumber in Denton, TX: 24/7 help for active leaks, backed-up drains, sewer backups and water heater failures. Call 1-844-397-8298."
+      "Emergency plumber in Denton, TX for clogged drains and hydro jet drain cleaning. Free referral service — call 1-844-397-8298, day or night."
   },
   // CTR batch 2, premium lane A (STAGED 2026-12-16, not pushed). Next
   // top-impression pages not in batch 1 (PR #85). GSC 3 months to
@@ -653,5 +655,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Emergency Plumber in Carrollton, TX | 24 Hour",
     description:
       "Emergency plumber in Carrollton, TX: 24 hour help for slab leaks, burst pipes and backups. Free referral: call 1-844-397-8298."
+  },
+  // 18 Dec GSC 3mo: 2,075 impr / 9 clk / 0.43% CTR / pos 24.36.
+  "/tools/repipe-cost-calculator": {
+    title: "Whole-House Repipe Cost Calculator — Free Referral",
+    description:
+      "Whole-house repipe cost calculator for DFW homes: PEX vs copper scope factors, no obligation. Free referral service — call 1-844-397-8298."
   }
 };
