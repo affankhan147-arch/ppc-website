@@ -3,8 +3,9 @@ import { Metadata } from "next";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { getArticleImage } from "@/lib/articleImages";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema, Byline } from "@/lib/schema";
@@ -24,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   path
 });
 
-const faqs = [
+const baseFaqs = [
   {
     question: "What exactly does Texas Occupations Code Section 1301.051 say?",
     answer:
@@ -66,6 +67,8 @@ const faqs = [
       "It applies to the property owner's homestead - the home you own and occupy as your primary residence - which generally includes manufactured and mobile homes on land you own and occupy as your primary residence. Manufactured housing also has its own separate state regulations (through the Texas Department of Housing and Community Affairs) that can affect what modifications are allowed, so confirm your specific situation before starting any plumbing work, especially anything connecting to a public water or sewer system."
   }
 ];
+
+const faqs = [...(lowRankFaqs[path] || []), ...baseFaqs];
 
 export default function DiyPlumbingLegalityPage() {
   const heroImage = getArticleImage(undefined, 159);
@@ -258,6 +261,8 @@ export default function DiyPlumbingLegalityPage() {
       </div>
 
       <LocalGuidance />
+      <LowRankDepth path={path} />
+      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <OfficialSources
         title={sourcesHeading(title)}
