@@ -3,10 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, DirectAnswer, EmergencySteps, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, EmergencySteps, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { costGuides } from "@/data/costGuides";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { problemEnhancements, additionalProblemEnhancements, problemFaqEnhancements } from "@/data/pageEnhancements";
 import { problems } from "@/data/problems";
 import { services } from "@/data/services";
@@ -47,6 +48,7 @@ export default async function ProblemPage({ params }: Props) {
   const path = `/problems/${problem.slug}`;
   const enhancement = problemEnhancements[problem.slug] || additionalProblemEnhancements[problem.slug];
   const faqs = [
+    ...(lowRankFaqs[path] || []),
     ...(problemFaqEnhancements[problem.slug] || []),
     ...(enhancement?.extraFaqs || []),
     {
@@ -128,6 +130,7 @@ export default async function ProblemPage({ params }: Props) {
         intro="These official sources go deeper on the problem above. They cover how to confirm a plumber's Texas license and what a typical Texas home policy covers when water damage is sudden rather than gradual."
         links={getTopicSources(`${problem.title} ${problem.whatItMeans}`, problem.relatedServiceSlug)}
       />
+      <LowRankDepth path={path} />
       <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks

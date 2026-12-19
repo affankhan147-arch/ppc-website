@@ -2101,6 +2101,283 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
     }
   ]
 },
+  "/cities/mansfield/emergency-drain-cleaning": {
+  "title": "Drain snake, auger or hydro jet: choosing the right clearing method in Mansfield",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "A clogged drain in one Mansfield bathroom is a different problem from sewage rising in the lowest tub, and the tool that fixes the first can waste money on the second. A drain snake \u2014 the coiled cable most people picture, sometimes sold as a plumbing snake \u2014 is built to punch through a local blockage in a single fixture line: hair and soap in a shower, food and grease near a kitchen sink. A drain auger is the shorter, hand-cranked version made for toilets and tight traps. Neither one cleans the walls of a main sewer line, and neither tells you why the line blocked in the first place."
+          }
+        ],
+        [
+          {
+            "text": "That distinction is how to unclog a drain without turning a small job into a repeat visit. If only one fixture is slow and the rest of the house drains normally, the clog is almost certainly local. If flushing a toilet gurgles in the tub, or the washing machine pushes water up through a floor drain, the blockage sits in the shared main line and fixture-level tools will not reach it."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "When hydro jet drain cleaning earns its keep",
+      "paragraphs": [
+        [
+          {
+            "text": "Hydro jet drain cleaning uses high-pressure water to scour grease, scale and root hairs off the inside of the pipe instead of merely poking a hole through them. In older Mansfield homes on expansive clay soil, where shifting ground leaves bellies and offsets in buried lines, that wall-cleaning matters: a snake can open a channel through grease that closes again within weeks, while jetting resets the pipe diameter. Jetting is not right for every line, though \u2014 fragile or already-cracked pipe should be camera-inspected first, because pressure that cleans sound pipe can worsen a break. Ask the provider whether a camera check comes before or after clearing, and compare the wider route in our "
+          },
+          {
+            "text": "emergency drain cleaning in DFW",
+            "href": "/services/emergency-drain-cleaning"
+          },
+          {
+            "text": " service overview."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "What to do while you wait, and what to ask",
+      "paragraphs": [
+        [
+          {
+            "text": "Stop running water into a backed-up main line, keep people and pets out of sewage, and note which fixtures are affected and when it started \u2014 that pattern is the fastest diagnostic clue a provider gets. PlumbingHands is a free referral service connecting you with an independent local provider; we do not clear drains ourselves. When the provider arrives, ask three things: is this a fixture clog or a main-line clog, will a snake, auger or jet be used and why, and what would make the problem come back. If backups repeat across the house, read the signs of a "
+          },
+          {
+            "text": "main sewer line clog",
+            "href": "/services/main-sewer-line-clog"
+          },
+          {
+            "text": " before approving a second clearing."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/guides/dfw-emergency-plumbing-costs": {
+  "title": "Why two emergency quotes for the same DFW home can differ so much",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Homeowners comparing emergency quotes often assume the higher number is padding. Sometimes it is \u2014 but often the two quotes are not for the same scope. One provider may price diagnosis only, another diagnosis plus repair; one may include cutting and patching access, another may leave drywall repair to you. Equipment choices widen the gap further. A tankless water heater cost quote, for example, bundles the unit, gas-line and venting changes and condensate handling, while a like-for-like tank swap reuses most of what is already there. Comparing totals without comparing scope is how the cheaper quote becomes the expensive job."
+          }
+        ],
+        [
+          {
+            "text": "The same applies to water heater replacement cost generally: capacity, fuel type and location drive the number more than brand. A 50-gallon electric unit in a garage is a different job from a gas unit in an attic over a finished ceiling, where a leak during the swap is a ceiling repair as well. An electric water heater with failed elements may need parts, not replacement at all \u2014 which is why a written diagnosis before a replacement quote protects you."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Efficiency choices change the quote, not just the bill",
+      "paragraphs": [
+        [
+          {
+            "text": "A heat pump water heater, a high-efficiency tankless water heater and a standard tank sit at very different price points and suit different homes. Heat pump models need air volume and condensate drainage; tankless models need gas capacity and venting; standard tanks are simplest where space and budget are tight. Ask which constraint is driving the recommendation in your home, and whether water heater maintenance on the existing unit \u2014 flushing sediment, checking the anode and expansion tank \u2014 could safely extend its life instead. The "
+          },
+          {
+            "text": "water heater age lookup",
+            "href": "/tools/water-heater-age-lookup"
+          },
+          {
+            "text": " helps you judge whether repair money is going into a unit near the end of its service life."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Getting a quote you can actually compare",
+      "paragraphs": [
+        [
+          {
+            "text": "Ask every provider for the same four lines: call-out or diagnostic fee and whether it is credited toward repair, labor, parts or equipment, and access or restoration work. Ask what could change the total after opening a wall or pulling a unit, and get that trigger in writing. PlumbingHands is a free referral service \u2014 we connect you with an independent local provider and do not set their prices \u2014 so the itemised quote is your contract, not our estimate. If the emergency is happening now, start with "
+          },
+          {
+            "text": "24 hour emergency plumber help in DFW",
+            "href": "/services/24-hour-emergency-plumber"
+          },
+          {
+            "text": " and use the checklist above when the provider arrives."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas": {
+  "title": "Where Texas homeowner plumbing ends and permitted pro work begins",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "Texas homeowners can legally do a surprising amount of their own bathroom plumbing \u2014 replacing a faucet, a toilet, supply lines, traps and many fixture-level repairs in a home they own and live in. The line is crossed when work changes the plumbing system itself: moving drain or vent lines, adding a bathroom, replacing a sewer line, or work on gas piping and water-heater venting. Those jobs generally need a permit and inspection, and many Texas cities require them to be done by, or under, a person holding a Texas plumbing license. Rules vary by city, so the permit counter in Dallas, Fort Worth, Plano or your own city is the authority \u2014 not a video, and not this page."
+          }
+        ],
+        [
+          {
+            "text": "That is also why plumbing tools alone do not settle the question. Owning a torch, a press tool or a drain machine says nothing about whether the job needs inspection. A plumbing vent diagram will show you why vent sizing and slope matter, but a vent installed to a diagram and never inspected can still fail a home sale inspection years later, when unpermitted work surfaces and has to be opened up, corrected and documented under time pressure."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "The three risks DIY scope creep creates",
+      "paragraphs": [
+        [
+          {
+            "text": "First, safety: gas, venting and scald protection are unforgiving of small errors. Second, water damage: a slow leak inside a wall in Texas humidity does more harm than the repair you avoided paying for. Third, paperwork: insurers and buyers ask about permits, and pex plumbing or a repipe done without documentation can complicate both. None of that means every job needs a pro \u2014 it means the permit question should be asked before the wall is opened, not after. If you do hire out, "
+          },
+          {
+            "text": "verify a Texas plumber's license",
+            "href": "/blog/how-to-verify-a-texas-plumbers-license"
+          },
+          {
+            "text": " before anyone starts."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "A practical way to decide",
+      "paragraphs": [
+        [
+          {
+            "text": "Ask three questions. Does the work change pipe routes, sizes or fixtures count? Does it touch gas, venting or the sewer line? Would my city want to inspect it? A yes to any of them means call the permit office or get a provider quote first. PlumbingHands is a free referral service connecting homeowners with independent local providers; we do not perform plumbing work or issue permits. For urgent problems that cannot wait for a permit-office answer, see "
+          },
+          {
+            "text": "24 hour emergency plumber help in DFW",
+            "href": "/services/24-hour-emergency-plumber"
+          },
+          {
+            "text": " and confirm scope and licensing directly with the provider."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/problems/kitchen-sink-backing-up": {
+  "title": "Kitchen sink drain anatomy: where the clog actually sits",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "A kitchen sink drain fails in predictable places. The strainer and tailpiece catch food scraps first; the P-trap below holds grease that cools and narrows the passage; and the horizontal drain pipe running to the wall collects years of cooking fat that liquid drain cleaner rarely reaches in strength. That is why how to clean a sink drain properly starts with mechanical removal \u2014 clearing the trap and snaking the line \u2014 rather than repeated chemical pours that sit on top of a grease plug and can damage older pipe and disposal seals."
+          }
+        ],
+        [
+          {
+            "text": "The dishwasher drain hose is the clue many homeowners miss. If the sink fills when the dishwasher drains, or dirty water appears in the dishwasher after the sink backs up, the shared section of drain below the hose connection is restricted. A clogged drain plug or a stuck disposal can mimic the same symptom, so check that the disposal runs and the stopper lifts fully before assuming a deep clog."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Reading the pattern before you call",
+      "paragraphs": [
+        [
+          {
+            "text": "One slow kitchen sink with bathrooms draining normally points to a local grease clog. A kitchen sink that backs up when the washing machine runs, or gurgling in a nearby bathroom, points past the kitchen to the main line. The best drain cleaner for the first case is often patience plus a trap cleaning; for the second case no cleaner fixes a main-line blockage, and pouring more in only adds chemicals to water that may come back up. Compare the wider pattern in "
+          },
+          {
+            "text": "emergency drain cleaning in DFW",
+            "href": "/services/emergency-drain-cleaning"
+          },
+          {
+            "text": " if more than the kitchen is affected."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Keeping it from coming back",
+      "paragraphs": [
+        [
+          {
+            "text": "Scrape plates before rinsing, keep cooking grease out of the sink entirely, and run hot water after greasy washing-up so fat does not set in the trap. If backups return within weeks of a clearing, the line likely has a belly, heavy scale or root intrusion that clearing alone will not solve \u2014 ask for a camera look rather than a third clearing. PlumbingHands is a free referral service connecting you with an independent local provider; we do not clear drains ourselves. If sewage is rising elsewhere in the house, treat it as a main-line problem and read about an "
+          },
+          {
+            "text": "outdoor cleanout overflowing",
+            "href": "/problems/outdoor-cleanout-overflowing"
+          },
+          {
+            "text": " before running more water."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/problems/outdoor-cleanout-overflowing": {
+  "title": "Cleanout overflow vs yard drainage: two different water problems",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "An overflowing outdoor cleanout means the main sewer drain pipe leaving the house is blocked or surcharging \u2014 wastewater is taking the lowest exit it can find. That is a different problem from yard water that will not drain after a storm, which belongs to surface drainage: a storm drain, trench drain or french drain pipe moving rainwater away from the foundation. Confusing the two wastes money, because no amount of yard drainage work clears a blocked sewer line, and no sewer clearing fixes a yard that ponds against the slab every time it rains in DFW clay soil."
+          }
+        ],
+        [
+          {
+            "text": "The contents tell you which problem you have. Sewage smell, toilet paper or grey water at the cleanout cap means sewer. Clear rainwater pooling in the yard with fixtures draining normally inside means surface drainage. A floor drain backing up indoors at the same time as the cleanout overflows confirms the main line, not the yard."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Why cleanouts overflow in DFW homes",
+      "paragraphs": [
+        [
+          {
+            "text": "Roots seek the moisture at pipe joints, grease narrows older lines, and expansive clay movement leaves bellies where solids settle. A drain tile or french drain installation near the foundation can also mask the early signs, carrying away the first seepage until the blockage is complete. If the overflow repeats, clearing without a camera inspection is guesswork \u2014 ask whether the provider will camera the line and show you the cause, and compare routes with the "
+          },
+          {
+            "text": "sewer line repair cost calculator",
+            "href": "/tools/sewer-line-repair-cost-calculator"
+          },
+          {
+            "text": " before approving excavation."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "What to do first",
+      "paragraphs": [
+        [
+          {
+            "text": "Stop running water inside, keep children and pets away from the overflow, and do not open a pressurised cleanout cap yourself \u2014 surcharging lines can release suddenly. Note whether neighbours have the same problem, which can point to a city main issue your provider or city utility needs to know about. PlumbingHands is a free referral service connecting you with an independent local provider; we do not clear or repair sewer lines ourselves. For a backup affecting fixtures inside as well, see "
+          },
+          {
+            "text": "emergency drain cleaning in Mansfield",
+            "href": "/cities/mansfield/emergency-drain-cleaning"
+          },
+          {
+            "text": " for how main-line clearing is scoped, or the signs of a "
+          },
+          {
+            "text": "main sewer line clog",
+            "href": "/services/main-sewer-line-clog"
+          },
+          {
+            "text": "."
+          }
+        ]
+      ]
+    }
+  ]
+}
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -2532,6 +2809,76 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
     "answer": "No. PlumbingHands is a free referral service connecting you with independent local providers, who confirm scope and price before work begins."
   }
 ],
+  "/cities/mansfield/emergency-drain-cleaning": [
+  {
+    "question": "Is a drain snake enough for a Mansfield main-line backup?",
+    "answer": "Usually not. A drain snake or plumbing snake clears a local fixture clog; a main-line backup affecting several fixtures needs main-line clearing, often hydro jet drain cleaning after a camera check. PlumbingHands is a free referral service \u2014 confirm the method and scope with the independent local provider."
+  },
+  {
+    "question": "When is hydro jet drain cleaning the wrong choice?",
+    "answer": "When the pipe is cracked, collapsed or fragile. High-pressure water cleans sound pipe well but can worsen a break, so ask for a camera inspection first if the line is old or backups keep returning."
+  },
+  {
+    "question": "How do I know if my clogged drain is local or main-line?",
+    "answer": "One slow fixture with the rest of the house draining normally is local. Gurgling, sewage in the lowest tub or backups when the washer runs point to the main line \u2014 stop running water and get it scoped."
+  }
+],
+  "/guides/dfw-emergency-plumbing-costs": [
+  {
+    "question": "Why do emergency plumbing quotes differ between providers?",
+    "answer": "Scope differs: diagnosis only versus diagnosis plus repair, access and patching included or excluded, and equipment choices such as tankless versus tank. Ask for the same itemised lines from every provider. PlumbingHands is a free referral service and does not set provider prices."
+  },
+  {
+    "question": "Is a tankless water heater cost quote comparable to a tank swap?",
+    "answer": "Not directly. Tankless quotes often bundle gas-line, venting and condensate work, while a like-for-like tank replacement reuses existing connections. Compare scope line by line, not just totals."
+  },
+  {
+    "question": "Could maintenance avoid a water heater replacement cost?",
+    "answer": "Sometimes. Flushing sediment and checking the anode and expansion tank can extend a sound unit's life, but age and tank condition decide. Check the unit's age first, then ask the provider to justify repair versus replacement in writing."
+  }
+],
+  "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas": [
+  {
+    "question": "Can a Texas homeowner replace their own toilet and faucets?",
+    "answer": "Generally yes, in a home you own and live in, fixture-level bathroom plumbing like toilets, faucets, traps and supply lines is typically homeowner work. City rules vary, so confirm with your local permit office. PlumbingHands is a free referral service, not a permit authority."
+  },
+  {
+    "question": "What plumbing work usually needs a permit in Texas?",
+    "answer": "Work that changes the system: moving drain or vent lines, adding fixtures or a bathroom, sewer-line replacement, and gas or water-heater venting work. Many cities require a Texas plumbing license for that scope."
+  },
+  {
+    "question": "Do plumbing tools or a plumbing vent diagram make DIY work legal?",
+    "answer": "No. Tools and diagrams do not replace permit and inspection requirements. Unpermitted system changes can surface at home sale or insurance review and have to be corrected and documented then."
+  }
+],
+  "/problems/kitchen-sink-backing-up": [
+  {
+    "question": "Why does my kitchen sink back up when the dishwasher runs?",
+    "answer": "The dishwasher drain hose joins the sink drain, so a restriction below that connection pushes dishwasher water up into the sink. The shared drain section, often grease-narrowed, needs mechanical clearing. PlumbingHands is a free referral service \u2014 confirm scope with the local provider."
+  },
+  {
+    "question": "Is drain cleaner the best way to clean a sink drain?",
+    "answer": "Rarely for grease clogs. Cleaner sits on top of a grease plug in the trap or horizontal line and can harm older pipe and seals. Trap cleaning and snaking remove the blockage instead."
+  },
+  {
+    "question": "When is a kitchen sink backup a main-line problem?",
+    "answer": "When other fixtures gurgle or back up too, or the sink fills as the washing machine drains. That pattern points past the kitchen to the main line and needs main-line clearing, not sink-level fixes."
+  }
+],
+  "/problems/outdoor-cleanout-overflowing": [
+  {
+    "question": "What does an overflowing outdoor cleanout mean?",
+    "answer": "The main sewer drain pipe is blocked or surcharging and wastewater is exiting at the lowest point. Stop running water inside and keep people and pets away. PlumbingHands is a free referral service connecting you with an independent local provider."
+  },
+  {
+    "question": "Is a cleanout overflow the same as a yard drainage problem?",
+    "answer": "No. Sewage at the cleanout is a sewer-line blockage; clear rainwater ponding in the yard is surface drainage handled by a storm drain, trench drain or french drain pipe. The fix and the provider scope differ."
+  },
+  {
+    "question": "Should I open the cleanout cap myself?",
+    "answer": "No. A surcharging line can release suddenly when the cap is loosened. Note which fixtures are affected, check whether neighbours have the same issue, and let the provider open and scope it."
+  }
+]
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
@@ -2574,6 +2921,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "href": "/cities/garland"
     },
     {"prefix": "Suspect a leak under the foundation? Price the routes first with the ", "anchor": "slab leak repair cost calculator", "href": "/tools/slab-leak-repair-cost-calculator"}
+  ,
+    {"prefix": "Hiring the permitted scope out? First ", "anchor": "verify a Texas plumber's license", "href": "/blog/how-to-verify-a-texas-plumbers-license"}
   ],
   "/services/burst-pipe-emergency": [
     {
@@ -2639,6 +2988,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "anchor": "what a 24-hour emergency plumber visit involves",
       "href": "/services/24-hour-emergency-plumber"
     }
+  ,
+    {"prefix": "Comparing equipment routes first? Check the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
   ],
   "/cities/fort-worth": [
     {
@@ -2912,6 +3263,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "anchor": "emergency plumber in Arlington, TX",
       "href": "/cities/arlington"
     }
+  ,
+    {"prefix": "Main-line clearing scope explained: ", "anchor": "emergency drain cleaning in Mansfield", "href": "/cities/mansfield/emergency-drain-cleaning"}
   ],
   "/blog/sewer-line-repair-quote-dallas-fort-worth": [
     { prefix: "A written quote is easier to judge with a planning number first. Use the ", anchor: "sewer line repair quote calculator", href: "/tools/sewer-line-repair-cost-calculator" }
@@ -2935,6 +3288,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
     {"prefix": "Verified and still need help tonight? Start with ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"},
     {"prefix": "For a main-line failure, compare providers for ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"},
     {"prefix": "San Marcos homeowner checking before a backup? See ", "anchor": "emergency plumber in San Marcos, TX", "href": "/cities/san-marcos"}
+  ,
+    {"prefix": "Credentials checked and comparing quotes? Read the ", "anchor": "emergency plumber cost in DFW", "href": "/guides/dfw-emergency-plumbing-costs"}
   ],
   "/tools/water-pressure-regulator-cost-calculator": [
     {
@@ -3027,5 +3382,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
     "href": "/services/main-sewer-line-clog"
   }
 ],
-  "/cities/mansfield/emergency-drain-cleaning": [{"prefix": "Main-line backup beyond one city? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}]
+  "/cities/mansfield/emergency-drain-cleaning": [{"prefix": "Main-line backup beyond one city? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"},
+    {"prefix": "Backups repeating across the house? Read the signs of a ", "anchor": "main sewer line clog", "href": "/services/main-sewer-line-clog"}
+  ],
+  "/problems/kitchen-sink-backing-up": [{"prefix": "More than the kitchen backing up? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Sewage showing outside too? Read about an ", "anchor": "outdoor cleanout overflowing", "href": "/problems/outdoor-cleanout-overflowing"}]
 };
