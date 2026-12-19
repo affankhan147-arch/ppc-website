@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { ContextualInterlinks, InternalLinks } from "@/components/PageSections";
+import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
+import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth } from "@/components/PageSections";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -31,6 +32,7 @@ export default function CostGuidePage() {
             PAGE_DESCRIPTION
           ),
           articleSchema("/guides/dfw-emergency-plumbing-costs", PAGE_TITLE, PAGE_DESCRIPTION),
+          faqSchema(lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Guides", path: "/guides" },
@@ -226,6 +228,8 @@ export default function CostGuidePage() {
           </div>
 
           <div className="mt-10">
+            <LowRankDepth path="/guides/dfw-emergency-plumbing-costs" />
+            <FAQBlock faqs={lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
             <InternalLinks
               extra={[

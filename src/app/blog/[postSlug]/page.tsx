@@ -3,10 +3,11 @@ import Image from "next/image";
 import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { blogEnhancements } from "@/data/pageEnhancements";
 import { services } from "@/data/services";
 import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
@@ -52,6 +53,7 @@ export default async function BlogPostPage({ params }: Props) {
   const path = `/blog/${post.slug}`;
   const enhancement = blogEnhancements[post.slug];
   const faqs = [
+    ...(lowRankFaqs[path] || []),
     ...(enhancement?.extraFaqs || []),
     {
       question: "What is the quick decision?",
@@ -152,6 +154,7 @@ export default async function BlogPostPage({ params }: Props) {
       />
       {/* M-5 (Batch C-ML): author box -- org byline, no person invented. */}
       <AuthorBox path={path} />
+      <LowRankDepth path={path} />
       <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks

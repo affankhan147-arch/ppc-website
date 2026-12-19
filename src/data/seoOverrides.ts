@@ -680,4 +680,14 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Emergency drain cleaning in DFW for clogged drains and sewer backups, hydrojet or snake. Free referral service — call 1-844-397-8298."
   },
+  "/guides/dfw-emergency-plumbing-costs": {
+    title: "Emergency Plumber Cost in DFW: Free Referral Guide",
+    description:
+      "Emergency plumber cost in Dallas-Fort Worth explained: call-out, after-hours and quote drivers. Free referral: call 1-844-397-8298."
+  },
+  "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas": {
+    title: "Can Texas Homeowners Do Their Own Plumbing?",
+    description:
+      "Texas homeowner plumbing rules in plain terms: permits, scope limits and when to call a pro. Free referral: call 1-844-397-8298."
+  },
 };
