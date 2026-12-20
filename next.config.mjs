@@ -222,6 +222,23 @@ const nextConfig = {
       { source: '/blog/roto-rooter-vs-local-emergency-plumber-in-dallas-which-should-you-call', destination: '/cities/dallas', permanent: true },
       { source: '/blog/dallas-hard-water-and-drain-problems-what-homeowners-should-know', destination: '/blog', permanent: true },
       { source: '/blog/emergency-plumber-near-me-open-now-what-to-do-before-help-arrives', destination: '/blog', permanent: true },
+      // GSC collapse fix (2026-12-20, user-approved 17:31 PKT for 20:00 portion):
+      // old indexed URLs return 404 noindex live; these were top GSC impression
+      // pages 15-16 Dec before impressions fell 6,979 -> 273 (17-18 Dec).
+      // Exact one-hop permanent redirects to the single live owner page each;
+      // all targets verified in the live 533-URL sitemap. No blind pattern rule
+      // until the full GSC 404 list is extracted.
+      { source: '/emergency-plumber-dallas-tx', destination: '/cities/dallas/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-austin-tx', destination: '/cities/austin/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-arlington-tx', destination: '/cities/arlington/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-fort-worth-tx', destination: '/cities/fort-worth/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-plano-tx', destination: '/cities/plano/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-irving-tx', destination: '/cities/irving/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-houston-tx', destination: '/cities/houston/24-hour-emergency-plumber', permanent: true },
+      { source: '/emergency-plumber-san-antonio-tx', destination: '/cities/san-antonio/24-hour-emergency-plumber', permanent: true },
+      { source: '/plumber-mansfield-tx', destination: '/cities/mansfield', permanent: true },
+      { source: '/sewer-line-replacement-cost-calculator', destination: '/tools/sewer-line-repair-cost-calculator', permanent: true },
+      { source: '/water-pressure-regulator-installation-cost-calculator', destination: '/tools/water-pressure-regulator-cost-calculator', permanent: true },
     ];
   },
 };
