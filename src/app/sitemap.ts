@@ -579,21 +579,22 @@ const TOOL_LAST_CHANGE: Record<string, string> = {
 };
 
 const LITERAL_LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-11-25",
-  "/about": "2026-11-25",
+  "/": "2026-12-17",
+  "/about": "2026-12-02",
   "/blog": "2026-11-25",
-  "/cities": "2026-11-25",
-  "/contact": "2026-11-25",
-  "/cost-guides": "2026-11-25",
+  "/cities": "2026-12-17",
+  "/contact": "2026-12-02",
+  "/cost-guides": "2026-12-15",
   "/disclosure": "2026-11-25",
-  "/faq": "2026-11-25",
+  "/faq": "2026-12-02",
   "/partner-with-us": "2026-11-25",
-  "/partners": "2026-11-25",
-  "/privacy": "2026-11-25",
+  "/partners": "2026-12-17",
+  "/privacy": "2026-12-05",
   "/problems": "2026-11-25",
-  "/services": "2026-11-25",
-  "/terms": "2026-11-25",
-  "/tools": "2026-11-25",
+  "/services": "2026-12-16",
+  "/terms": "2026-12-02",
+  "/tools": "2026-12-07",
+  "/guides": "2026-12-18",
 };
 
 function lastModifiedFor(path: string): { lastModified?: string } {
@@ -638,7 +639,15 @@ function lastModifiedFor(path: string): { lastModified?: string } {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return getAllInventoryPages()
+  const pages = getAllInventoryPages();
+  // 21 Dec 2026 technical batch: the /guides hub returns 200 and its 12
+  // guide children are in the inventory, but the hub itself was missing
+  // from the sitemap. Add it explicitly (lastmod = last commit of
+  // src/app/guides/page.tsx, 2026-12-18).
+  if (!pages.some((page) => page.path === "/guides")) {
+    pages.push({ path: "/guides" } as (typeof pages)[number]);
+  }
+  return pages
     // Prune decision 11 Dec 2026 (tracker #60): the 46 noindexed
     // small-city commercial/same-day combos leave the sitemap.
     // See src/data/prunedCombos.ts.

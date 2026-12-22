@@ -65,6 +65,14 @@ const nextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256]
   },
+  async rewrites() {
+    return [
+      // 21 Dec 2026 technical batch: /favicon.ico returned 404 (only
+      // src/app/icon.svg existed). Serve the existing brand icon at the
+      // conventional favicon URL so browsers/crawlers get a 200.
+      { source: '/favicon.ico', destination: '/icon.svg' },
+    ];
+  },
   async headers() {
     return [
       {
