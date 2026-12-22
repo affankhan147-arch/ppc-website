@@ -247,6 +247,15 @@ const nextConfig = {
       { source: '/plumber-mansfield-tx', destination: '/cities/mansfield', permanent: true },
       { source: '/sewer-line-replacement-cost-calculator', destination: '/tools/sewer-line-repair-cost-calculator', permanent: true },
       { source: '/water-pressure-regulator-installation-cost-calculator', destination: '/tools/water-pressure-regulator-cost-calculator', permanent: true },
+      // Extra old-URL redirects (2026-12-21, user-approved): five more
+      // plausible old URLs verified 404 live 21-22 Dec (indexed status
+      // unconfirmed); one-hop permanent to nearest live owner, all
+      // targets verified 200 and in the live sitemap.
+      { source: '/emergency-plumber-texas', destination: '/services/24-hour-emergency-plumber', permanent: true },
+      { source: '/plumbing-cost-calculator', destination: '/tools', permanent: true },
+      { source: '/water-heater-cost-calculator', destination: '/tools/water-heater-repair-or-replace-calculator', permanent: true },
+      { source: '/tools/plumbing-cost-calculator', destination: '/tools', permanent: true },
+      { source: '/calculator', destination: '/tools', permanent: true },
     ];
   },
 };
