@@ -239,7 +239,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/24-hour-emergency-plumber": {
     title: "24-Hour Emergency Plumber in DFW | PlumbingHands",
     description:
-      "Burst pipe or sewer backup at night? PlumbingHands is a free referral service, not a plumbing company, connecting DFW homeowners with pros. Call 1-844-397-8298."
+      "Burst pipe or sewer backup at night in DFW? Free referral to local pros, not a plumbing company. Call 1-844-397-8298."
   },
   // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
   // commercial plumber 6.3K/KD0.
@@ -387,7 +387,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/fort-worth": {
     title: "Plumber in Fort Worth, TX - 24-Hour Referral | PlumbingHands",
     description:
-      "Fort Worth plumbing problem? PlumbingHands is a free referral service, not a plumbing company, connecting you with local plumbing pros. Call 1-844-397-8298."
+      "Fort Worth plumber help with licence checks before work. Free referral, not a plumbing company. Call 1-844-397-8298."
   },
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
@@ -563,9 +563,9 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // Dec 2026); "emergency plumbing services" 851 @ 10.8, 0 clicks (3m).
   // 22 Dec 2026 preview CTR test B1 (14-day read; preview recommends first).
   "/services": {
-    title: "24-Hour Plumber in Dallas-Fort Worth | PlumbingHands",
+    title: "Plumbing Services in Dallas-Fort Worth | PlumbingHands",
     description:
-      "Free referral service, not a plumbing company: PlumbingHands connects Dallas-Fort Worth homeowners with local plumbing pros day or night. Call 1-844-397-8298."
+      "Compare DFW plumbing services: emergency, drain, sewer and water heater help. Free referral, not a plumbing company. Call 1-844-397-8298."
   },
   // 4,077 impr / 0% / pos 12.1 (page); "emergency plumber mckinney" 874 @ 16.0.
   "/cities/mckinney": {

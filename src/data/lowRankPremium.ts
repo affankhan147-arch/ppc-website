@@ -2430,6 +2430,10 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
         ]
       ]
     }
+    ,{
+      "heading": "Branch line or main sewer? Read the pattern before you call",
+      "paragraphs": [[{"text": "Use the pattern, not guesswork. Only this bathroom affected and the sink still drains: likely a shared branch restriction past the sink tie-in. Several bathrooms, laundry or kitchen reacting together, gurgling in more than one room, or an outdoor cleanout holding water: treat it as a main drain or sewer problem until proven otherwise. Sewage in the tub is the stop line: stop flushing, stop laundry and dishwasher use, keep people and pets out of the water, and request urgent help. A blocked vent can gurgle and slow drainage, but venting alone rarely pushes wastewater up into the lowest fixture; dirty water rising means a physical restriction downstream. Tell the matched provider exactly which fixtures react, whether sewage appeared, and whether the cleanout was checked, so the visit starts at the right access point. PlumbingHands is a referral service and does not carry out the work."}]]
+    }
   ]
 },
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
@@ -2482,6 +2486,10 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
           }
         ]
       ]
+    }
+    ,{
+      "heading": "Findings table: what each picture usually means next",
+      "paragraphs": [[{"text": "Roots at joints: cutting or jetting clears today, joint repair or lining is the lasting question. Grease or scale with pipe still round: cleaning or descaling first. Standing water in one stretch: a belly or sag holding solids, re-grading may be needed. Offset joint: a ledge catching paper and wipes, spot repair territory. Cracks with shape kept: lining may fit. Flattened, collapsed or crumbling pipe: replacement routes, not another cleaning. Ask for access point used (cleanout, pulled toilet or roof vent), distance and depth of each defect, pipe material, video file, and whether the line was cleared before filming, because a camera cannot judge what standing water hides. Get scope and price in writing from the provider; PlumbingHands does not inspect or repair."}]]
     }
   ]
 }
