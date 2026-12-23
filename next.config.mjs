@@ -83,7 +83,32 @@ const nextConfig = {
       // Google web results as thin pages competing with the real cost guides.
       {
         source: '/api/:path*',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }]
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex' },
+          // Lead-form / health / widget responses: never shared-cache (EEA/privacy).
+          { key: 'Cache-Control', value: 'private, no-store' }
+        ]
+      },
+      // Workers CPU free-fix (23 Dec 2026): anonymous HTML shared-cached at
+      // Cloudflare edge 1 day, stale-while-revalidate 7 days; browsers
+      // revalidate (max-age=0). Cache Rule bypasses Cookie/RSC/prefetch.
+      {
+        source: '/((?!api/|_next/static/).*)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=86400'
+          }
+        ]
+      },
+      {
+        source: '/(sitemap.xml|robots.txt)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400'
+          }
+        ]
       },
       // Consolidation test 23 Dec 2026 (staged, reversible; NO 301, NO
       // canonical-to-hub): these 5 city subpages earned 0 clicks at
