@@ -2493,6 +2493,28 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
     }
   ]
 }
+  "/services/sink-and-shower-drain-backup": {
+    "title": "How to clean a shower drain without making a clogged shower drain worse",
+    "sections": [
+      {"heading": "Identify the shower drain cover first", "paragraphs": [[{"text": "How to clean shower drain problems starts with the drain type, not a pour-in product. A flat grid with screws is a strainer, a knob you push or twist is a pop-up stopper, and a lever on the overflow plate is a trip lever. Hair and soap scum usually mat together just below that cover, which is why a shower drain can slow down while every other fixture in the DFW home still drains normally."}]]},
+      {"heading": "How to unclog a shower drain in the right order", "paragraphs": [[{"text": "Remove the cover, keep screws out of the drain, and pull the hair mat out with gloves or a barbed plastic drain tool. Flush with hot tap water, not boiling water, then plunge with the overflow covered if water still stands. A hand auger is the next step for a clog past the trap. Skip chemical drain cleaners where you can: they pool against a hair clog, can damage thin plastic pipe, and make later auger work hazardous. If you already used one, tell the provider before work starts."}]]},
+      {"heading": "When a clogged shower drain is not a shower problem", "paragraphs": [[{"text": "Stop DIY and get help when the backup returns within days, several fixtures drain slowly together, a toilet gurgles when the shower runs, or sewage appears at the lowest drain. That pattern points past the shower branch toward the main line, and repeated plunging will not fix it. Compare the signs in our "},{"text": "main sewer line clog guide","href": "/services/main-sewer-line-clog"},{"text": " before paying for repeated drain clearing. PlumbingHands is a referral service connecting DFW homeowners with independent local providers; it does not perform the work itself."}]]}
+    ]
+  },
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": {
+    "title": "60-second triage: scalding, freezing, or fading shower water",
+    "sections": [
+      {"heading": "Match the trigger to the cause", "paragraphs": [[{"text": "Scalding when a toilet flushes or a washer fills usually means cold pressure dropped and the pressure-balance spool in the shower valve is jammed or worn. Turning cold after three to five minutes and staying cold points more toward the water heater: sediment, a broken dip tube, or a failed lower element. Alternating hot and cold every 15 to 30 seconds on a tankless unit is the classic cold-water sandwich or a scaled heat exchanger and flow sensor. Timing is the diagnostic, so note the trigger, how fast the swing happens, and whether other fixtures were running."}]]},
+      {"heading": "Scald risk comes before diagnosis", "paragraphs": [[{"text": "If the shower can swing to genuinely scalding water, stop using it for children or anyone with reduced sensation until the valve is checked. A working pressure-balancing valve should hold temperature within a small change when a toilet flushes; a wild swing means anti-scald protection is not doing its job. Homes with original pre-1990s valves may have no anti-scald protection at all. Check the water heater setting as part of the visit, and read our "},{"text": "water heater age lookup","href": "/tools/water-heater-age-lookup"},{"text": " if the tank age is unknown. PlumbingHands is a referral service, not the plumber who opens the wall."}]]}
+    ]
+  },
+  "/guides/dfw-polybutylene-pipe-replacement": {
+    "title": "Confirm polybutylene in ten minutes: PB2110, fittings, and where to look",
+    "sections": [
+      {"heading": "The markings decide, not the colour alone", "paragraphs": [[{"text": "Polybutylene supply pipe in DFW homes built roughly from 1978 to 1995 is usually gray and flexible, but colour alone proves nothing. Look for the PB2110 stamp on exposed runs at the water heater, near the main shutoff and meter entry, under sinks where stubs enter the wall, behind toilets, and in attic runs above the garage in slab homes. Copper stub-outs under a sink can hide polybutylene inside the wall, so follow the pipe to where it disappears. Photograph markings and fittings before any repipe quote."}]]},
+      {"heading": "Why fittings and attic heat matter in North Texas", "paragraphs": [[{"text": "Chlorine and chloramine in city water slowly embrittle polybutylene from the inside, while acetal plastic fittings and crimp bands fail on their own schedule. Hot attic runs age faster, and a fitting failure overhead can release water through ceilings before anyone notices. Warning signs include repeated small leak repairs, ceiling stains under attic lines, blistering or flaking pipe, and insurer or inspector flags at resale. One failed section means the rest of the system is the same age and saw the same water. Compare routes in the "},{"text": "repipe cost calculator","href": "/tools/repipe-cost-calculator"},{"text": " and verify any provider in the "},{"text": "Texas plumber license lookup guide","href": "/blog/how-to-verify-a-texas-plumbers-license"},{"text": ". PlumbingHands connects homeowners with independent local providers and does not repipe homes itself."}]]}
+    ]
+  },
 };
 
 export const lowRankFaqs: Record<string, FAQ[]> = {
@@ -3031,6 +3053,19 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
     "answer": "Yes — repeat clogging is the strongest reason to look. Cleaning restores flow; a camera explains why flow keeps failing, so you can choose between maintenance, repair or replacement with evidence instead of guessing."
   }
 ]
+  "/services/sink-and-shower-drain-backup": [
+    {"question": "How do I clean a shower drain safely?", "answer": "Identify the cover type, remove it, pull hair out mechanically with gloves or a barbed plastic tool, flush with hot tap water, then plunge with the overflow covered if needed. Avoid boiling water in plastic drains and avoid chemical cleaners where possible."},
+    {"question": "Why does my shower drain keep clogging after cleaning?", "answer": "A clog that returns within days, or slow drainage at several fixtures, usually sits deeper than the shower trap or in the main line. That pattern needs auger or camera diagnosis, not repeated surface cleaning."},
+    {"question": "Does a shower drain cover stop clogs?", "answer": "A hair catcher over the drain cover reduces how much hair enters the trap. Empty it after showers and clean below the cover monthly to keep flow normal."}
+  ],
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": [
+    {"question": "Why does shower water get scalding when a toilet flushes?", "answer": "Cold pressure drops during the flush. If the pressure-balance spool is jammed by mineral scale, hot flow is not reduced to match, so temperature spikes. That is a scald risk and a valve repair, not a water heater setting alone."},
+    {"question": "Why does the shower turn cold after a few minutes?", "answer": "A shower that starts hot then stays cold after three to five minutes often points to the water heater: sediment, a broken dip tube, or a failed lower element, rather than the shower handle."}
+  ],
+  "/guides/dfw-polybutylene-pipe-replacement": [
+    {"question": "How can I confirm polybutylene pipe in my DFW home?", "answer": "Look for gray flexible supply pipe stamped PB2110 at the water heater, main shutoff, under sinks, behind toilets, and in attic runs. Photograph the markings and fitting type before getting repipe quotes."},
+    {"question": "Must polybutylene pipe be replaced immediately?", "answer": "No law cited here requires immediate replacement, but leak, insurance, and resale risk are why many owners plan a repipe. A prior fitting failure is a stronger warning because the remaining pipe is the same age."}
+  ],
 };
 
 export const contextualInterlinks: Record<string, ContextualLink[]> = {
@@ -3537,5 +3572,14 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   "/cities/mansfield/emergency-drain-cleaning": [{"prefix": "Main-line backup beyond one city? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"},
     {"prefix": "Backups repeating across the house? Read the signs of a ", "anchor": "main sewer line clog", "href": "/services/main-sewer-line-clog"}
   ],
-  "/problems/kitchen-sink-backing-up": [{"prefix": "More than the kitchen backing up? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Sewage showing outside too? Read about an ", "anchor": "outdoor cleanout overflowing", "href": "/problems/outdoor-cleanout-overflowing"}]
+  "/problems/kitchen-sink-backing-up": [{"prefix": "More than the kitchen backing up? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Sewage showing outside too? Read about an ", "anchor": "outdoor cleanout overflowing", "href": "/problems/outdoor-cleanout-overflowing"}],
+  "/services/sink-and-shower-drain-backup": [{"prefix": "Water backing up in tub and toilet together? Read ", "anchor": "bathtub drain backing up when toilet flushes", "href": "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"}, {"prefix": "Repeated clogs across the house? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}],
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": [{"prefix": "Unknown tank age behind the swings? Use the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}, {"prefix": "Pressure too high for the valve? Check the ", "anchor": "water pressure regulator cost calculator", "href": "/tools/water-pressure-regulator-cost-calculator"}],
+  "/guides/dfw-polybutylene-pipe-replacement": [{"prefix": "Planning the repipe route? Start with the ", "anchor": "repipe cost calculator", "href": "/tools/repipe-cost-calculator"}, {"prefix": "Before hiring, use the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}],
+  "/services": [{"prefix": "Water spreading now? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before hiring anyone, read the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}],
+  "/cities/fort-worth": [{"prefix": "Freeze night coming? Use the ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Backups repeating? Price the diagnosis with ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
+  "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": [{"prefix": "Sewage rising in floor drains? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Repeat backups after clearing? Read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
+  "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": [{"prefix": "Pattern points to the main line? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Before approving digging, read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [{"prefix": "Camera shows a failed section? Compare ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}, {"prefix": "Sewage backing up tonight? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}],
+  "/guides": [{"prefix": "Start with the seasonal owner page: ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Need a pro tonight instead? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}]
 };
