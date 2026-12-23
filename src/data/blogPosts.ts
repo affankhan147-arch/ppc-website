@@ -16,7 +16,7 @@ const titles = [
   "Emergency Drain Cleaning Cost in Dallas: Price Factors",
   "Roto-Rooter vs Local Emergency Plumber in Dallas",
   "Sewer Backup in Fort Worth: What It Means and Who to Call",
-  "Bathtub Backing Up When Toilet Flushes: What Causes It",
+  "Bathtub Drain Backing Up When Toilet Flushes: What Causes It",
   "Kitchen Sink Backing Up in Dallas: Signs You Need Drain Help",
   "Same-Day Drain Cleaning in Dallas: What to Expect",
   "24-Hour Plumber in Plano: When the Problem Cannot Wait",
@@ -98,7 +98,11 @@ const slugOverrides: Record<string, string> = {
   // "near-me" phrasing, but the slug is pinned to the original URL so the
   // page does not move and no redirect is needed.
   "Emergency Plumber Open Now: Before Help Arrives":
-    "emergency-plumber-near-me-open-now-before-help-arrives"
+    "emergency-plumber-near-me-open-now-before-help-arrives",
+  // 22 Dec 2026 preview: H1/title gained "Drain"; slug pinned to the live
+  // URL so the page does not move and no redirect is needed.
+  "Bathtub Drain Backing Up When Toilet Flushes: What Causes It":
+    "bathtub-backing-up-when-toilet-flushes-what-causes-it"
 };
 
 const relatedServiceOverrides: Record<string, string> = {
@@ -135,7 +139,7 @@ const directAnswerOverrides: Record<string, string> = {
     "Choose between a national drain brand and a local emergency plumber by comparing response time, scope, fees, equipment, and who will stand behind the diagnosis.",
   "Sewer Backup in Fort Worth: What It Means and Who to Call":
     "A sewer backup in Fort Worth can involve contaminated water, main-line blockage, or city-side issues, so stop water use and ask for sewer-specific help quickly.",
-  "Bathtub Backing Up When Toilet Flushes: What Causes It":
+  "Bathtub Drain Backing Up When Toilet Flushes: What Causes It":
     "A tub that backs up when a toilet flushes often points to a shared bathroom drain or main sewer restriction, especially if gurgling or odor appears.",
   "Kitchen Sink Backing Up in Dallas: Signs You Need Drain Help":
     "A Dallas kitchen sink backup may come from grease, disposal debris, branch-line buildup, or a deeper clog; stop running water and avoid using the disposal until checked.",
@@ -552,8 +556,8 @@ blogPosts.push(austinWaterLeakAdjustmentPost);
 
 export const sewerCameraInspectionPost: BlogPost = {
   slug: "sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds",
-  // Ahrefs 14 Dec 2026: plumbing camera 46K/KD2.
-  title: "Plumbing Camera Inspection in DFW: What It Finds",
+  // 22 Dec 2026 preview: sewer camera KD8/48,000; H1 matches title/slug.
+  title: "Sewer Camera Inspection in DFW: What It Finds Before You Dig",
   directAnswer: "A plumbing camera inspection -- a sewer camera inspection -- also called a sewer scope -- is a video inspection of the lateral sewer line, the pipe that runs from your house to the municipal sewer tap, and it is the only way to see the condition of the buried line a standard home inspection does not cover. It is usually booked for repeat drain backups, buying an older home, or before approving a large sewer repair, and what it costs depends on access, line length, and whether the video, written report, and defect locating are included.",
   category: "Drain and sewer guidance",
   relatedServiceSlug: "main-sewer-line-clog"
