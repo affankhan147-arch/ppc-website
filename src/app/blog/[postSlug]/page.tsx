@@ -52,20 +52,28 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3);
   const path = `/blog/${post.slug}`;
   const enhancement = blogEnhancements[post.slug];
-  const faqs = [
-    ...(lowRankFaqs[path] || []),
-    ...(enhancement?.extraFaqs || []),
-    {
-      question: "What is the quick decision?",
-      answer: post.directAnswer
-    },
-    {
-      question: "When should I call instead of waiting?",
-      answer: "Call when water damage, wastewater, essential fixture loss, or repeated backup symptoms are present."
-    },
-    ...emergencyFaqs,
-    ...universalFaqs
-  ].slice(0, 8);
+  // 22 Dec 2026 preview: bathtub FAQs replace the generic layer; sewer
+  // camera keeps its existing specific FAQs plus the 4 new cluster FAQs.
+  // Every other post keeps the previous construction and 8-FAQ cap.
+  const faqs =
+    path === "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"
+      ? [...(lowRankFaqs[path] || [])]
+      : path === "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"
+        ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])]
+        : [
+            ...(lowRankFaqs[path] || []),
+            ...(enhancement?.extraFaqs || []),
+            {
+              question: "What is the quick decision?",
+              answer: post.directAnswer
+            },
+            {
+              question: "When should I call instead of waiting?",
+              answer: "Call when water damage, wastewater, essential fixture loss, or repeated backup symptoms are present."
+            },
+            ...emergencyFaqs,
+            ...universalFaqs
+          ].slice(0, 8);
 
   return (
     <main className="page-shell">

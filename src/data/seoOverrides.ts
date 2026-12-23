@@ -18,9 +18,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Official TSBPE license lookup plus how to read license type, expiration and red flags. Free referral: call 1-844-397-8298."
   },
   // 531 impr / 0.6% / pos 7.4
+  // 22 Dec 2026 preview winner upgrade: drain-fly cluster, restaurant intent first.
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": {
+    title: "Restaurant Drain Backup & Drain Flies: What DFW Owners Do First",
     description:
-      "A kitchen drain or grease trap backing up is a health-code emergency. What to do in the first 15 minutes, who to call, and the DFW grease trap rules."
+      "Restaurant drain backup in DFW? Stop the spread, check grease, drain flies and floor drains, and get matched for commercial emergency help."
   },
   // 466 impr / 1.1% / pos 9.6 - queries are brand + "serial number".
   "/tools/water-heater-age-lookup": {
@@ -45,9 +47,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
       "Sewage coming up from the cleanout pipe in your yard usually means a main sewer line blockage. Stop using water inside, keep people away, and call for help."
   },
   // 159 impr / 0.6% / pos 12.0
+  // 22 Dec 2026 preview winner upgrade: tub-led cluster, shower secondary.
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": {
+    title: "Bathtub Drain Backing Up When Toilet Flushes: What Causes It",
     description:
-      "If flushing the toilet pushes water up into the tub, the shared drain or the main sewer line is partly blocked. The usual causes and when it's an emergency."
+      "Tub water rising when the toilet flushes usually means a shared bathtub drain or main line blockage. See causes, safe checks and when to call."
   },
   // 101 impr / 0% / pos 8.9
   // Batch #1 (2026-12-07): title aligned to the H1 ("Toilet Overflow
@@ -231,10 +235,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // Ahrefs 14 Dec 2026 (KD<10, vol>=5k): emergency plumber 124K/KD9,
   // emergency plumbing 77K/KD6, emergency plumbing services 51K/KD0,
   // 24 hour plumber 23K/KD0. KD0-20 add: 24 7 plumber 19K/KD19.
+  // 22 Dec 2026 preview CTR test B3 (14-day read).
   "/services/24-hour-emergency-plumber": {
-    title: "Emergency Plumbing in DFW — 24/7 Referral Help",
+    title: "24-Hour Emergency Plumber in DFW | PlumbingHands",
     description:
-      "Emergency plumbing in Dallas-Fort Worth: burst pipes, backups and leaks. Call 1-844-397-8298 for a free referral to a local plumbing company."
+      "Burst pipe or sewer backup at night? PlumbingHands is a free referral service, not a plumbing company, connecting DFW homeowners with pros. Call 1-844-397-8298."
   },
   // commercial plumbing 15K/KD0, commercial plumbing services 14K/KD0,
   // commercial plumber 6.3K/KD0.
@@ -280,12 +285,12 @@ export const seoOverrides: Record<string, SeoOverride> = {
     description:
       "Plumbing leak detection in Dallas-Fort Worth: Plumbing Hands connects you with a local provider to find hidden leaks and stop the damage. Call 1-844-397-8298."
   },
-  // plumbing camera 46K/KD2; bathroom plumbing 6.7K/KD3; pex plumbing
-  // 7.5K/KD6; plumbing installation 9.9K/KD2; plumbing vent diagram 5.2K/KD0.
+  // 22 Dec 2026 preview winner upgrade: sewer camera KD8/48,000 main term.
+  // "plumbing camera" is owned by the slab calculator page; not targeted here.
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
-    title: "Plumbing Camera Inspection in DFW: What It Finds",
+    title: "Sewer Camera Inspection in DFW: What It Finds Before You Dig",
     description:
-      "Plumbing camera inspection in Dallas-Fort Worth: what a sewer camera finds, when it is worth booking, and what drives the cost. Call 1-844-397-8298."
+      "Sewer camera inspection in Dallas-Fort Worth: what it finds in a clogged drain, when trenchless repair fits, and what drives cost. Call 1-844-397-8298."
   },
   "/blog/bathroom-plumber-dallas-fort-worth": {
     title: "Bathroom Plumbing in DFW: Toilet, Sink & Shower Help",
@@ -378,10 +383,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
   },
   // Batch #4 (2026-12-07, A-PH-2): title now leads with the exact query
   // "emergency plumber fort worth" (390/mo, KD 7%). Description kept.
+  // 22 Dec 2026 preview CTR test B2 (14-day read).
   "/cities/fort-worth": {
-    title: "Emergency Plumber Fort Worth: 24/7 Help",
+    title: "Plumber in Fort Worth, TX - 24-Hour Referral | PlumbingHands",
     description:
-      "Emergency plumber in Fort Worth, TX: 24/7 help for leaks, sewer backups and water heater failures. Free referral: call 1-844-397-8298."
+      "Fort Worth plumbing problem? PlumbingHands is a free referral service, not a plumbing company, connecting you with local plumbing pros. Call 1-844-397-8298."
   },
   "/cities/plano": {
     title: "Emergency Plumber in Plano, TX: 24/7 Help",
@@ -555,10 +561,11 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // or licence claim. Titles <= 60 chars, descriptions <= 158 chars.
   // /services: "24 hour plumber dallas" pos ~6, 351 impr, 0% CTR (known,
   // Dec 2026); "emergency plumbing services" 851 @ 10.8, 0 clicks (3m).
+  // 22 Dec 2026 preview CTR test B1 (14-day read; preview recommends first).
   "/services": {
-    title: "Emergency Plumbing Services in DFW: 24 Hour Plumber",
+    title: "24-Hour Plumber in Dallas-Fort Worth | PlumbingHands",
     description:
-      "Emergency plumbing services in Dallas-Fort Worth, day or night. Plumbing Hands is a free referral service connecting you with a local plumber: 1-844-397-8298."
+      "Free referral service, not a plumbing company: PlumbingHands connects Dallas-Fort Worth homeowners with local plumbing pros day or night. Call 1-844-397-8298."
   },
   // 4,077 impr / 0% / pos 12.1 (page); "emergency plumber mckinney" 874 @ 16.0.
   "/cities/mckinney": {

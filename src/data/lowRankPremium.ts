@@ -2377,6 +2377,113 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
       ]
     }
   ]
+},
+  // 22 Dec 2026 preview winner upgrades (bathtub + sewer camera).
+  "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": {
+  "title": "Tub drain or shower drain: which one is really blocked?",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "In a lot of DFW homes the tub and shower sit back to back or share a bathroom group with the toilet, so the first question is which drain is actually holding water. A tub drain that gurgles, burps air, or lets dirty water rise when the toilet flushes is usually not blocked at the tub itself — the flush is pushing water and air against a restriction further down the shared line, and the tub is simply the lowest opening for it to show up in. Hair and soap build-up right under the bathtub drain stopper behaves differently: the tub drains slowly on its own, every time, but a toilet flush does not change anything. The shower drain tells the same story from the other side. If the shower pools around your ankles but the tub and toilet behave, the blockage is likely local to the shower branch. If shower, tub and toilet all react together — gurgling, slow drainage, a sewer smell in the bathroom — think shared line or main sewer first, especially in older Dallas and Fort Worth neighbourhoods where tree roots find ageing clay or cast-iron lines. That pattern is the one to treat as urgent, because each flush adds water the line cannot move. PlumbingHands can match you with a provider for a "
+          },
+          {
+            "text": "sink and shower drain backup",
+            "href": "/services/sink-and-shower-drain-backup"
+          },
+          {
+            "text": ", and if more than one fixture is backing up, "
+          },
+          {
+            "text": "emergency drain cleaning",
+            "href": "/services/emergency-drain-cleaning"
+          },
+          {
+            "text": " is the service to request rather than waiting it out."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "How to unclog a shower drain — and when to stop and call",
+      "paragraphs": [
+        [
+          {
+            "text": "If the shower is the only slow fixture, start at the surface: lift the shower drain cover, pull out the hair and soap mat underneath with gloves on, and flush with hot water. A cup plunger over the drain, with the overflow covered, can shift a shallow clog. Stop there if the water still will not move, if plunging makes the tub gurgle, or if dirty water appears anywhere else — those signs say the restriction is deeper than the shower branch, and forcing it can push wastewater into the tub. Chemical unclogging products are a poor bet once water is standing: they can splash back, sit in the trap, and still leave the shared-line blockage untouched. When the tub is the fixture backing up, start from the "
+          },
+          {
+            "text": "bathtub drain backing up",
+            "href": "/problems/bathtub-drain-backing-up"
+          },
+          {
+            "text": " checks instead, and if a "
+          },
+          {
+            "text": "main sewer line clog",
+            "href": "/services/main-sewer-line-clog"
+          },
+          {
+            "text": " is suspected, say so when you call 1-844-397-8298 so the matched provider arrives expecting a line problem, not a single-fixture one."
+          }
+        ]
+      ]
+    }
+  ]
+},
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
+  "title": "What a sewer camera finds in a clogged drain — and what it cannot",
+  "sections": [
+    {
+      "heading": null,
+      "paragraphs": [
+        [
+          {
+            "text": "A sewer camera earns its keep when the same clogged drain keeps coming back. Snaking a line open tells you water is moving again; it does not tell you why it stopped. Run through a cleanout, the camera shows the inside of the drain pipe as it actually is: grease coating the walls of a kitchen line, roots feathering in at a joint, a cracked or offset section, scale narrowing an old cast-iron pipe, or a belly where the line sags and holds water. In DFW that picture matters because the causes stack up differently by neighbourhood — roots in older, tree-lined streets, shifting clay soils moving joints, and long runs under slabs where nobody wants to guess. The camera also has honest limits. It cannot see through standing water, it cannot judge pipe hidden behind a blockage it cannot pass, and a clear run today does not promise the line will stay clear if roots were only trimmed back. That is why the recording and a written report matter as much as the visit itself: ask the matched provider, before booking, whether video, defect locations and depths are included, so the next decision rests on evidence rather than a verbal summary. If roots are part of the picture, the "
+          },
+          {
+            "text": "DFW sewer root intrusion",
+            "href": "/guides/dfw-sewer-root-intrusion"
+          },
+          {
+            "text": " guide explains how they get in and why they return."
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "When the camera points to trenchless sewer line replacement",
+      "paragraphs": [
+        [
+          {
+            "text": "Sometimes the footage settles the argument in one pass. A collapsed section, repeated root entry at several joints, or a pipe wall that has lost its shape can make another cleaning a short-term rental rather than a repair — and that is when trenchless sewer line replacement enters the conversation, because it can renew the line with far less digging across a yard, driveway or slab edge. The camera findings decide whether that route is even suitable: the existing pipe’s condition, the line’s path and access points all have to support it, which is exactly what the inspection is for. Homeowners working out how to unclog a drain for the third time in a year should read that pattern plainly — repeated clogging is the line asking for diagnosis, not another temporary clearing. Before approving any replacement, compare the "
+          },
+          {
+            "text": "trenchless sewer line repair cost guide",
+            "href": "/cost-guides/sewer-line-repair-trenchless-cost"
+          },
+          {
+            "text": ", run the numbers through the "
+          },
+          {
+            "text": "sewer line repair cost calculator",
+            "href": "/tools/sewer-line-repair-cost-calculator"
+          },
+          {
+            "text": ", and confirm what "
+          },
+          {
+            "text": "sewer line repair",
+            "href": "/services/sewer-line-repair"
+          },
+          {
+            "text": " options the matched provider can actually offer at your address. PlumbingHands connects you with providers and does not carry out the inspection or repair itself, so get the scope, the video and the price in writing from the provider you choose."
+          }
+        ]
+      ]
+    }
+  ]
 }
 };
 
@@ -2877,6 +2984,43 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
   {
     "question": "Should I open the cleanout cap myself?",
     "answer": "No. A surcharging line can release suddenly when the cap is loosened. Note which fixtures are affected, check whether neighbours have the same issue, and let the provider open and scope it."
+  }
+],
+  // 22 Dec 2026 preview winner FAQs (bathtub + sewer camera).
+  "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": [
+  {
+    "question": "Why does my tub drain back up when the toilet flushes?",
+    "answer": "The tub, toilet and often the shower share a drain line. If that shared line or the main sewer is partly blocked, a flush pushes water and air back toward the lowest opening — usually the tub. Gurgling, sewer smell or several slow fixtures confirm it is a line problem, not just the tub."
+  },
+  {
+    "question": "Is a slow shower drain the same problem as a tub backing up?",
+    "answer": "Not always. A shower that pools on its own is often hair and soap under the shower drain cover. A tub that rises when the toilet flushes points deeper, to the shared line. If both happen together, treat it as one shared blockage."
+  },
+  {
+    "question": "How do I unclog a shower drain safely at home?",
+    "answer": "Lift the shower drain cover, remove the hair mat with gloves, flush with hot water, and try a cup plunger with the overflow covered. If the tub gurgles while you plunge or dirty water appears, stop — the clog is deeper than the shower branch."
+  },
+  {
+    "question": "When is a bathtub drain backup an emergency?",
+    "answer": "When wastewater is rising, more than one fixture is affected, the only toilet in the home cannot be used, or water is spreading where it can damage flooring. Stop using the affected bathroom and request help rather than flushing again to test it."
+  }
+],
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [
+  {
+    "question": "Should I book a sewer camera inspection before or after unclogging a drain?",
+    "answer": "If the drain is fully backed up, clearing it first may be the only way to get the camera through. If it drains but keeps clogging, camera first is usually smarter — you see the cause before paying to clear the same blockage again."
+  },
+  {
+    "question": "What does a sewer camera show inside a drain pipe?",
+    "answer": "Grease build-up, root entry at joints, cracks, offsets, scale, bellies holding water, and where each defect sits along the line. It cannot see through standing water or past a blockage it cannot pass, which is why the video and written report should be part of the booking."
+  },
+  {
+    "question": "When does a camera inspection lead to trenchless sewer line replacement?",
+    "answer": "When the footage shows damage cleaning cannot fix — a collapsed section, roots entering at several joints, or a pipe that has lost its shape — and the line’s condition and access suit a trenchless method. The inspection findings, not a sales pitch, should make that call."
+  },
+  {
+    "question": "My drain keeps clogging after cleaning. Is a camera worth it?",
+    "answer": "Yes — repeat clogging is the strongest reason to look. Cleaning restores flow; a camera explains why flow keeps failing, so you can choose between maintenance, repair or replacement with evidence instead of guessing."
   }
 ]
 };

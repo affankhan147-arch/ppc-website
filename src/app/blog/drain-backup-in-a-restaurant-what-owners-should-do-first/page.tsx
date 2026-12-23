@@ -13,7 +13,7 @@ import { AlertTriangle, Clock, ShieldAlert, FileWarning } from "lucide-react";
 const path = "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first";
 const title = "Drain Backup in a Restaurant: What Owners Should Do First";
 const description = truncateForMeta(
-  "A restaurant drain or grease trap backup is a health-code emergency, not just maintenance. What to do in the first 15 minutes, and DFW grease trap rules."
+  "Restaurant drain backup in DFW? Stop the spread, check grease, drain flies and floor drains, and get matched for commercial emergency help."
 );
 
 const faqs = [
@@ -44,13 +44,29 @@ const faqs = [
   {
     question: "Who provides emergency commercial plumbing for a restaurant kitchen backup?",
     answer: "Plumbing Hands connects Dallas-Fort Worth restaurants with commercial emergency plumbing providers for kitchen drain and grease-trap-adjacent line backups - the plumbing side of the problem (diagnosing whether it's a line blockage, a trap installation issue, or a main sewer problem, and clearing it), not the grease trap pumping itself, which is a licensed liquid waste hauler's job. Have your affected fixtures, how long the backup has been happening, and your last known grease trap cleaning date ready when you request service."
+  },
+  {
+    question: "How do I get rid of drain flies in a restaurant kitchen?",
+    answer: "Clean the breeding film, not just the air. Scrub the floor-drain grate and reachable pipe wall, flush with hot water, remove food debris, then use an enzyme drain cleaner as labelled for maintenance. If flies return quickly or drains run slow, the build-up is deeper in the line and needs a provider to clear it."
+  },
+  {
+    question: "Are drain gnats and drain flies the same thing?",
+    answer: "In most kitchens, yes — staff use \u201cdrain gnats\u201d for the same small flies that breed in drain film. The name matters less than the source: if they gather over one drain, that drain is holding organic build-up."
+  },
+  {
+    question: "What do drain fly larvae in a floor drain mean?",
+    answer: "Larvae mean the film inside the drain has been there long enough to breed in, so a quick rinse will not finish the job. Clean the grate and pipe wall properly, and if several drains are affected, have the line and grease trap checked rather than treating each drain separately."
+  },
+  {
+    question: "Can I pour drain cleaner into a restaurant drain that is already backing up?",
+    answer: "Avoid it. In standing water it can create a splash and fume risk for staff and may never reach the grease blockage causing the backup. Stop using the affected fixtures and request help instead; chemical treatment is maintenance for a draining line, not a fix for a backed-up one."
   }
 ];
 
 // Search-result title matches the top GSC query ("emergency commercial plumbing for restaurant
 // kitchen backups", pos ~9). H1 stays `title`.
 export const metadata: Metadata = buildMetadata({
-  title: "Restaurant Drain Backup: What Owners Should Do First",
+  title: "Restaurant Drain Backup & Drain Flies: What DFW Owners Do First",
   description,
   path
 });
@@ -189,6 +205,17 @@ export default function DrainBackupRestaurantPage() {
         </div>
         <p className="mt-3">
           When it is unclear which side of the trap the problem is on, that is itself useful information to give a provider when you request emergency service - it helps them bring the right equipment (a camera inspection can usually confirm the cause) instead of guessing on-site.
+        </p>
+      </section>
+
+      <section className="content-section">
+        <h2 className="text-2xl font-bold text-ink">Drain flies around floor drains: the warning sign owners miss</h2>
+        <p className="mt-3">
+          A drain fly problem in a commercial kitchen is rarely just a pest problem. Those small, moth-like flies — plenty of staff call them drain gnats — breed in the slimy film that builds up inside floor drains, mop sinks and the pipe walls just below a grate. In a Dallas–Fort Worth restaurant running fryers through a long lunch and dinner service, that film is fed by grease, food fines and standing water that never quite dries out between close and open. If you are seeing drain flies hovering over one floor drain, look closer before you reach for a spray: lift the grate if it comes up safely, shine a light in, and check for drain fly larvae, the tiny worm-like stage living in that film. Larvae mean the drain has been holding organic build-up for a while, not just since yesterday. A single drain with flies usually points to local build-up in that branch. Flies at several drains, slow drainage across the kitchen, or a sour sewer smell near the grease trap points the other way — the line itself may be narrowing, and the flies are simply the first thing you noticed. That distinction matters, because surface cleaning fixes the first case and only hides the second.
+        </p>
+        <h3 className="mt-6 text-xl font-bold text-ink">How to get rid of drain flies without masking a bigger blockage</h3>
+        <p className="mt-3">
+          Start with the film, not the flies. Scrub the grate and the first stretch of pipe you can safely reach, flush the drain with hot water, and clear any food debris sitting in the basket or trap. An enzyme drain cleaner can then help break down the remaining organic layer in a slow, greasy kitchen drain, used exactly as its label directs and never mixed with other chemicals. Treat a harsh chemical drain cleaner differently: in a commercial line that is already backing up, it can sit in standing water, create a splash and fume risk for staff, and still leave the grease mass untouched further down the pipe. If flies return within days, drainage stays slow, or water rises in a floor drain when the dish pit empties, stop treating it as housekeeping. That pattern needs the line itself checked — PlumbingHands can match you with a provider for <Link href="/services/emergency-drain-cleaning" className="text-accent underline">emergency drain cleaning</Link>, and for a kitchen that cannot trade through a backup, <Link href="/services/commercial-emergency-plumbing" className="text-accent underline">commercial emergency plumbing</Link> is the faster route to request. Before you approve any work, it also helps to see how <Link href="/cost-guides/drain-cleaning-cost-dfw" className="text-accent underline">drain cleaning cost in DFW</Link> is usually built up, so the quote you are given makes sense line by line.
         </p>
       </section>
 
