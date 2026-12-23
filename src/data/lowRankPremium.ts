@@ -2492,7 +2492,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
       "paragraphs": [[{"text": "Roots at joints: cutting or jetting clears today, joint repair or lining is the lasting question. Grease or scale with pipe still round: cleaning or descaling first. Standing water in one stretch: a belly or sag holding solids, re-grading may be needed. Offset joint: a ledge catching paper and wipes, spot repair territory. Cracks with shape kept: lining may fit. Flattened, collapsed or crumbling pipe: replacement routes, not another cleaning. Ask for access point used (cleanout, pulled toilet or roof vent), distance and depth of each defect, pipe material, video file, and whether the line was cleared before filming, because a camera cannot judge what standing water hides. Get scope and price in writing from the provider; PlumbingHands does not inspect or repair."}]]
     }
   ]
-}
+},
   "/services/sink-and-shower-drain-backup": {
     "title": "How to clean a shower drain without making a clogged shower drain worse",
     "sections": [
@@ -3052,7 +3052,7 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
     "question": "My drain keeps clogging after cleaning. Is a camera worth it?",
     "answer": "Yes — repeat clogging is the strongest reason to look. Cleaning restores flow; a camera explains why flow keeps failing, so you can choose between maintenance, repair or replacement with evidence instead of guessing."
   }
-]
+],
   "/services/sink-and-shower-drain-backup": [
     {"question": "How do I clean a shower drain safely?", "answer": "Identify the cover type, remove it, pull hair out mechanically with gloves or a barbed plastic tool, flush with hot tap water, then plunge with the overflow covered if needed. Avoid boiling water in plastic drains and avoid chemical cleaners where possible."},
     {"question": "Why does my shower drain keep clogging after cleaning?", "answer": "A clog that returns within days, or slow drainage at several fixtures, usually sits deeper than the shower trap or in the main line. That pattern needs auger or camera diagnosis, not repeated surface cleaning."},
