@@ -22,7 +22,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": {
     title: "Restaurant Drain Backup & Drain Flies: What DFW Owners Do First",
     description:
-      "Restaurant drain backup in DFW? Stop the spread, check grease, drain flies and floor drains, and get matched for commercial emergency help."
+      "Restaurant drain backup in DFW? Stop the spread, check grease and drain flies. Free referral, not a plumbing company. Call 1-844-397-8298."
   },
   // 466 impr / 1.1% / pos 9.6 - queries are brand + "serial number".
   "/tools/water-heater-age-lookup": {
@@ -38,7 +38,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // 262 impr / 0.4% / pos 7.8
   "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": {
     description:
-      "Sudden bursts of hot or cold water usually mean a worn shower mixing valve, not a failing water heater. How to tell which, and when scalding is a safety risk."
+      "Shower suddenly scalding or freezing? Timing tells valve from water heater. Free referral, not a plumbing company. Call 1-844-397-8298."
   },
   // 170 impr / 0.6% / pos 6.3
   "/problems/outdoor-cleanout-overflowing": {
@@ -51,7 +51,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": {
     title: "Bathtub Drain Backing Up When Toilet Flushes: What Causes It",
     description:
-      "Tub water rising when the toilet flushes usually means a shared bathtub drain or main line blockage. See causes, safe checks and when to call."
+      "Tub rising when the toilet flushes means a shared drain or main line blockage. Safe checks first. Free referral: call 1-844-397-8298."
   },
   // 101 impr / 0% / pos 8.9
   // Batch #1 (2026-12-07): title aligned to the H1 ("Toilet Overflow
@@ -101,7 +101,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/guides/dfw-polybutylene-pipe-replacement": {
     title: "Polybutylene Pipe Replacement in DFW: Signs, Risks and Cost",
     description:
-      "Gray plastic pipe stamped PB2110? How to spot polybutylene in a Dallas-Fort Worth home, why insurers flag it, and what replacing it usually involves."
+      "Gray pipe stamped PB2110? Spot polybutylene in a DFW home, insurer flags and repipe routes. Free referral: call 1-844-397-8298."
   },
   // 45 impr / 0% / pos 9.5
   "/blog/dfw-water-conservation-rebate-programs-by-city": {
@@ -268,7 +268,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/services/sink-and-shower-drain-backup": {
     title: "How to Clean Shower Drain & Sink Drain Backup Help in DFW",
     description:
-      "How to clean shower drain buildup, and when a sink drain and shower backing up together means a deeper clog. Plumbing Hands connects you with a DFW provider."
+      "How to clean a shower drain, and when sink plus shower backup means a deeper clog. Free referral in DFW: call 1-844-397-8298."
   },
   "/services/tankless-water-heater-repair": {
     title: "Tankless Hot Water Heater Repair in DFW",
@@ -290,7 +290,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
     title: "Sewer Camera Inspection in DFW: What It Finds Before You Dig",
     description:
-      "Sewer camera inspection in Dallas-Fort Worth: what it finds in a clogged drain, when trenchless repair fits, and what drives cost. Call 1-844-397-8298."
+      "Sewer camera inspection in DFW: findings, trenchless fit and cost drivers. Free referral, not a plumbing company. Call 1-844-397-8298."
   },
   "/blog/bathroom-plumber-dallas-fort-worth": {
     title: "Bathroom Plumbing in DFW: Toilet, Sink & Shower Help",
@@ -696,5 +696,10 @@ export const seoOverrides: Record<string, SeoOverride> = {
     title: "Can Texas Homeowners Do Their Own Plumbing?",
     description:
       "Texas homeowner plumbing rules in plain terms: permits, scope limits and when to call a pro. Free referral: call 1-844-397-8298."
+  },
+  "/guides/dfw-water-shutoff-freeze-checklist": {
+    title: "DFW Water Shutoff & Freeze Checklist for Homeowners",
+    description:
+      "Find, test and photograph your main shutoff before a DFW freeze. Hose bibs, attic pipes, burst steps. Free referral: call 1-844-397-8298."
   },
 };

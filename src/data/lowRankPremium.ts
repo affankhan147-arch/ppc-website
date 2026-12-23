@@ -3178,18 +3178,6 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   ,
     {"prefix": "Comparing equipment routes first? Check the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
   ],
-  "/cities/fort-worth": [
-    {
-      "prefix": "For the wider DFW picture, see ",
-      "anchor": "DFW-wide 24-hour emergency plumber service",
-      "href": "/services/24-hour-emergency-plumber"
-    },
-    {
-      "prefix": "Before approving a sewer repair quote, run the ",
-      "anchor": "sewer line repair cost calculator",
-      "href": "/tools/sewer-line-repair-cost-calculator"
-    }
-  ],
   "/services/water-heater-not-heating": [
     {
       "prefix": "If this cannot wait, start with ",
@@ -3301,13 +3289,6 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
       "href": "/blog/sewer-line-repair-quote-dallas-fort-worth"
     }
   ],
-  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [
-    {
-      "prefix": "For the wider DFW picture, see ",
-      "anchor": "trenchless lining quote factors after a camera inspection",
-      "href": "/blog/sewer-line-repair-quote-dallas-fort-worth"
-    }
-  ],
   "/services/water-leak-repair": [
     {
       "prefix": "If this cannot wait, start with ",
@@ -3397,9 +3378,6 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   "/cities/dallas/burst-pipe-emergency": [
     { prefix: "The same first steps apply across the metroplex. See ", anchor: "emergency burst pipe repair in DFW", href: "/services/burst-pipe-emergency" }
   ],
-  "/guides/dfw-polybutylene-pipe-replacement": [
-    { prefix: "Old polybutylene can split without warning. If it has, see ", anchor: "burst pipe repair in Dallas-Fort Worth", href: "/services/burst-pipe-emergency" }
-  ],
   "/cities/houston": [
     { prefix: "Houston leaks do not wait for office hours. For overnight help, see ", anchor: "24 hour plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
     {"prefix": "Date the tank before deciding with the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}
@@ -3421,9 +3399,6 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   ],
   "/cities/dallas/24-hour-emergency-plumber": [
     { prefix: "On the Fort Worth side of the metroplex, use ", anchor: "Fort Worth emergency plumber", href: "/cities/fort-worth/24-hour-emergency-plumber" }
-  ],
-  "/services": [
-    { prefix: "Overnight problems need the overnight route, not a daytime form. See ", anchor: "24 hour emergency plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" }
   ],
   "/cities/san-antonio": [
     { prefix: "San Antonio leaks do not wait for office hours. For overnight help, see ", anchor: "emergency plumber in San Antonio", href: "/cities/san-antonio/24-hour-emergency-plumber" }
@@ -3575,11 +3550,12 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   "/problems/kitchen-sink-backing-up": [{"prefix": "More than the kitchen backing up? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Sewage showing outside too? Read about an ", "anchor": "outdoor cleanout overflowing", "href": "/problems/outdoor-cleanout-overflowing"}],
   "/services/sink-and-shower-drain-backup": [{"prefix": "Water backing up in tub and toilet together? Read ", "anchor": "bathtub drain backing up when toilet flushes", "href": "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"}, {"prefix": "Repeated clogs across the house? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}],
   "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": [{"prefix": "Unknown tank age behind the swings? Use the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}, {"prefix": "Pressure too high for the valve? Check the ", "anchor": "water pressure regulator cost calculator", "href": "/tools/water-pressure-regulator-cost-calculator"}],
-  "/guides/dfw-polybutylene-pipe-replacement": [{"prefix": "Planning the repipe route? Start with the ", "anchor": "repipe cost calculator", "href": "/tools/repipe-cost-calculator"}, {"prefix": "Before hiring, use the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}],
+  "/guides/dfw-polybutylene-pipe-replacement": [{"prefix": "Planning the repipe route? Start with the ", "anchor": "repipe cost calculator", "href": "/tools/repipe-cost-calculator"}, {"prefix": "Before hiring, use the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}, {"prefix": "Old polybutylene can split without warning. If it has, see ", "anchor": "burst pipe repair in Dallas-Fort Worth", "href": "/services/burst-pipe-emergency"}],
   "/services": [{"prefix": "Water spreading now? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before hiring anyone, read the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}],
-  "/cities/fort-worth": [{"prefix": "Freeze night coming? Use the ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Backups repeating? Price the diagnosis with ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
+  "/cities/fort-worth": [{"prefix": "Freeze night coming? Use the ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Backups repeating? Price the diagnosis with ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}, {"prefix": "For the wider DFW picture, see ", "anchor": "DFW-wide 24-hour emergency plumber service", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before approving a sewer repair quote, run the ", "anchor": "sewer line repair cost calculator", "href": "/tools/sewer-line-repair-cost-calculator"}],
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": [{"prefix": "Sewage rising in floor drains? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Repeat backups after clearing? Read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": [{"prefix": "Pattern points to the main line? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Before approving digging, read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
-  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [{"prefix": "Camera shows a failed section? Compare ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}, {"prefix": "Sewage backing up tonight? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}],
-  "/guides": [{"prefix": "Start with the seasonal owner page: ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Need a pro tonight instead? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}]
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [{"prefix": "Camera shows a failed section? Compare ", "anchor": "sewer line repair in DFW", "href": "/services/sewer-line-repair"}, {"prefix": "Sewage backing up tonight? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "For the wider DFW picture, see ", "anchor": "trenchless lining quote factors after a camera inspection", "href": "/blog/sewer-line-repair-quote-dallas-fort-worth"}],
+  "/guides": [{"prefix": "Start with the seasonal owner page: ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Need a pro tonight instead? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}],
+  "/guides/dfw-water-shutoff-freeze-checklist": [{"prefix": "Pipe already split? See ", "anchor": "burst pipe emergency help in DFW", "href": "/services/burst-pipe-emergency"}, {"prefix": "Water spreading tonight? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}]
 };
