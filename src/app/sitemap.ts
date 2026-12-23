@@ -4,6 +4,7 @@ import { siteConfig } from "@/data/site";
 import { joinUrl } from "@/lib/format";
 import { contentPublished } from "@/data/contentDates";
 import { isPrunedComboPath } from "@/data/prunedCombos";
+import { isConsolidationNoindexPath } from "@/data/consolidationNoindex";
 
 // Batch A (27 Nov 2026, PH-T-L1): <lastmod> is each page's real last
 // significant content change, derived from git history -- never the build
@@ -652,6 +653,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // small-city commercial/same-day combos leave the sitemap.
     // See src/data/prunedCombos.ts.
     .filter((page) => !isPrunedComboPath(page.path))
+    // Consolidation test 23 Dec 2026 (staged, reversible): the 5
+    // noindex,follow city subpages leave the sitemap; their city hubs
+    // and the generic service owners stay. See
+    // src/data/consolidationNoindex.ts. Remove this filter line (and
+    // the import) to roll back the sitemap half of the test.
+    .filter((page) => !isConsolidationNoindexPath(page.path))
     .map((page) => ({
       // PH-T-M2: the homepage canonical is the no-slash form
       // (https://plumbinghands.com), so the sitemap loc must match it exactly.

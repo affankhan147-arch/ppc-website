@@ -84,6 +84,35 @@ const nextConfig = {
       {
         source: '/api/:path*',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex' }]
+      },
+      // Consolidation test 23 Dec 2026 (staged, reversible; NO 301, NO
+      // canonical-to-hub): these 5 city subpages earned 0 clicks at
+      // position 28.7-37.2 in GSC 3mo to 15 Dec while their city hubs
+      // rank far stronger. noindex,follow lets the hub + generic
+      // service owner absorb the queries; pages stay live for direct
+      // visitors, phone CTA unchanged. Keep this list in sync with
+      // src/data/consolidationNoindex.ts (sitemap exclusion). Rollback
+      // = delete this block + the sitemap filter. Judge at Day 14 on
+      // owner clicks/impressions, never average position alone.
+      {
+        source: '/cities/arlington/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mckinney/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/frisco/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/carrollton/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/denton/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
       }
     ];
   },
