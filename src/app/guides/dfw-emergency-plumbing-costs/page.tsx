@@ -52,6 +52,7 @@ export default function CostGuidePage() {
 
           <div className="mb-8 rounded-card border border-rule bg-paper-2 p-5 text-ink-2">
             <p className="text-sm font-bold text-accent">Short answer</p>
+            <p className="mt-2 leading-7"><strong>Referral disclosure:</strong> PlumbingHands is a free referral service, not a plumbing company, and does not set provider prices. Call 1-844-397-8298 to be connected with an independent local provider; confirm licence and price in writing with that provider.</p>
             <p className="mt-2 leading-7">
               Emergency plumbing costs in Dallas-Fort Worth usually start with a call-out (dispatch or diagnostic) fee of
               about $50-$250, then labor at roughly $75-$175 an hour, and after-hours rates run 1.5x to 3x that
@@ -212,7 +213,7 @@ export default function CostGuidePage() {
           </section>
 
           <section className="content-section">
-            <h2 className="text-2xl font-bold text-ink mb-3">Section 5: Frequently Asked Questions</h2>
+            <h2 className="text-2xl font-bold text-ink mb-3">Section 5: Cost questions homeowners ask first</h2>
             <h3 className="text-lg font-bold text-ink mb-2">How much does an emergency plumber cost per hour in DFW?</h3>
             <p className="text-ink-2 mb-4">
               Standard labor runs roughly $75-$175 an hour in Dallas-Fort Worth, and after-hours work on nights, weekends and holidays runs 1.5x to 3x that. On top of labor there is usually a call-out (dispatch or diagnostic) fee of about $50-$250, which is often credited toward the repair if you hire the provider.

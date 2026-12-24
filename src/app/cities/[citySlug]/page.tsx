@@ -14,7 +14,7 @@ import { cityHubEnhancementsDay4, cityHubValuePropsDay4 } from "@/data/cityHubEn
 import { citySearchAnswers } from "@/data/citySearchAnswers";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
+import { getArticleImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
@@ -179,7 +179,7 @@ export default async function CityPage({ params }: Props) {
         <div className="photo-frame mt-6 h-64 w-full sm:h-80">
           <Image
             src={getArticleImage(undefined, 178 + cities.findIndex((item) => item.slug === city.slug))}
-            alt={getPhotoAlt(getArticleImage(undefined, 178 + cities.findIndex((item) => item.slug === city.slug)))}
+            alt={`Plumbing repair work in a ${city.name}, Texas home`}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"

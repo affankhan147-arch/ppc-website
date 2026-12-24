@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { FAQBlock, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { services } from "@/data/services";
@@ -74,7 +74,7 @@ const hubFaqs = [
 
 export default function ServicesHubPage() {
   const path = "/services";
-  const faqs = [...hubFaqs, ...emergencyFaqs.slice(0, 2), ...universalFaqs.slice(0, 2)];
+  const faqs = [...hubFaqs, ...emergencyFaqs.slice(0, 1)]; // SERP11: cap 8, was 11
   const categorySlugs = Array.from(new Set(services.map((service) => service.categorySlug)));
 
   return (
@@ -105,7 +105,7 @@ export default function ServicesHubPage() {
         <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
           <div className="min-w-0">
             <h1 className="display-title font-bold text-ink">
-              Plumbing Services in Dallas-Fort Worth: 24/7 Emergency Help
+              Plumbing Services in Dallas-Fort Worth
             </h1>
             <p className="mt-4 text-lg font-semibold leading-8 text-ink-2">
               Plumbing Hands is a free referral service for Dallas-Fort Worth -- we do
@@ -175,6 +175,22 @@ export default function ServicesHubPage() {
         );
       })}
 
+      <section className="content-section">
+        <h2 className="text-2xl font-bold text-ink">Which service do you need?</h2>
+        <div className="mt-4 overflow-x-auto rounded-card border border-rule bg-paper">
+          <table className="w-full min-w-[36rem] text-left text-sm text-ink-2">
+            <thead><tr className="border-b border-rule text-ink"><th className="p-3">Situation</th><th className="p-3">Start with</th><th className="p-3">First step</th></tr></thead>
+            <tbody>
+              <tr className="border-b border-rule"><td className="p-3">Water spreading, burst pipe, sewage rising</td><td className="p-3"><Link className="font-bold text-accent underline" href="/services/24-hour-emergency-plumber">24-hour emergency plumber in DFW</Link></td><td className="p-3">Shut off the closest valve, then call 1-844-397-8298</td></tr>
+              <tr className="border-b border-rule"><td className="p-3">One slow or blocked drain</td><td className="p-3"><Link className="font-bold text-accent underline" href="/services/emergency-drain-cleaning">Emergency drain cleaning in DFW</Link></td><td className="p-3">Stop using that fixture; note what else drains slowly</td></tr>
+              <tr><td className="p-3">Several fixtures backing up together</td><td className="p-3"><Link className="font-bold text-accent underline" href="/services/main-sewer-line-clog">Main sewer line clog help</Link></td><td className="p-3">Stop flushing and running water house-wide</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 leading-7 text-ink-2">PlumbingHands is a free referral service, not a plumbing company. Confirm the provider&apos;s Texas licence, scope, price in writing, and arrival directly with the matched provider.</p>
+      </section>
+
+      <ContextualInterlinks path={path} />
       <OfficialSources
         title="Official resources for choosing an emergency plumbing service"
         intro="Whichever service you need, check the plumber's Texas license first and know what a typical home policy covers after sudden water damage."

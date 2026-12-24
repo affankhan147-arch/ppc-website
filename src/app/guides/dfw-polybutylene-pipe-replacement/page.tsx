@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { InternalLinks } from "@/components/PageSections";
+import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
+import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth } from "@/components/PageSections";
+import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 
 export const metadata = buildMetadata({
@@ -22,6 +23,7 @@ export default function PolybutylenePipeGuidePage() {
             "Polybutylene Pipe in DFW – Identification, Insurance, Replacement",
             "A research-backed guide to polybutylene (PB) pipe: how to identify it, why DFW homes are at added risk, insurance implications, and real replacement costs."
           ),
+          faqSchema(lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Guides", path: "/guides" },
@@ -40,6 +42,7 @@ export default function PolybutylenePipeGuidePage() {
           <Byline path="/guides/dfw-polybutylene-pipe-replacement" />
           <AuthorBox path="/guides/dfw-polybutylene-pipe-replacement" />
 
+          <p className="mt-4 rounded-card border border-rule bg-paper p-4 text-sm leading-6 text-ink-2"><strong>Referral disclosure:</strong> PlumbingHands is a free referral service, not a plumbing company. It does not repipe homes or set prices. Callers on 1-844-397-8298 are connected with independent local providers; confirm the Texas licence, scope, and price in writing with the provider.</p>
           <p className="lead mt-6">Polybutylene pipe replacement comes up often in older DFW homes. This guide explains what polybutylene pipe is, how to identify it, how insurers tend to treat it, and the replacement options and costs worth comparing.</p>
 
           <div className="mt-6">
@@ -162,6 +165,22 @@ export default function PolybutylenePipeGuidePage() {
             </p>
           </section>
 
+          <section className="content-section">
+            <h2 className="text-2xl font-bold text-ink mb-3">Where to look for PB2110 markings</h2>
+            <div className="overflow-x-auto rounded-card border border-rule bg-paper">
+              <table className="w-full min-w-[32rem] text-left text-sm text-ink-2">
+                <thead><tr className="border-b border-rule text-ink"><th className="p-3">Spot</th><th className="p-3">What to photograph</th></tr></thead>
+                <tbody>
+                  <tr className="border-b border-rule"><td className="p-3">Water heater and main shutoff</td><td className="p-3">PB2110 stamp, fitting type, any flaking or blistering</td></tr>
+                  <tr className="border-b border-rule"><td className="p-3">Under sinks and behind toilets</td><td className="p-3">Whether copper stub-outs hide gray pipe inside the wall</td></tr>
+                  <tr><td className="p-3">Attic runs above the garage</td><td className="p-3">Heat-aged sections, ceiling stains below the line</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <LowRankDepth path="/guides/dfw-polybutylene-pipe-replacement" />
+          <FAQBlock faqs={lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []} />
+          <ContextualInterlinks path="/guides/dfw-polybutylene-pipe-replacement" />
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing emergency?</strong> PlumbingHands is a free referral service — call <a href="tel:+18443978298" className="font-bold text-accent underline">1-844-397-8298</a> to be connected with a local plumbing provider, day or night.</p>
           </div>

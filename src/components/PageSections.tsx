@@ -192,6 +192,26 @@ export function InternalLinks({ extra = [] }: { extra?: { label: string; href: s
 
 // Low-rank premium (16 Dec 2026): in-body depth prose + contextual sentence
 // links for owning/source pages. Rendered inside page body, never footer/card.
+// SERP11 visual fix: depth data ships single paragraphs up to ~1,200 words.
+// Split at sentence boundaries into <=~75-word paragraphs, preserving links.
+function splitDepthParagraph(paragraph: { text: string; href?: string }[]) {
+  const chunks: { text: string; href?: string }[][] = [];
+  let current: { text: string; href?: string }[] = [];
+  let words = 0;
+  for (const segment of paragraph) {
+    const parts = segment.href ? [segment.text] : segment.text.split(/(?<=[.!?])\s+/);
+    for (const part of parts) {
+      if (!part) continue;
+      const count = part.split(/\s+/).filter(Boolean).length;
+      if (words > 0 && words + count > 75) { chunks.push(current); current = []; words = 0; }
+      current.push(segment.href ? { text: part, href: segment.href } : { text: (current.length ? " " : "") + part });
+      words += count;
+    }
+  }
+  if (current.length) chunks.push(current);
+  return chunks.length ? chunks : [paragraph];
+}
+
 export function LowRankDepth({ path }: { path: string }) {
   const depth = lowRankDepth[path];
   if (!depth) return null;
@@ -201,8 +221,8 @@ export function LowRankDepth({ path }: { path: string }) {
       {depth.sections.map((section, si) => (
         <div key={si}>
           {section.heading ? <h3 className="mt-6 text-xl font-bold text-ink">{section.heading}</h3> : null}
-          {section.paragraphs.map((paragraph, pi) => (
-            <p key={pi} className="mt-3 leading-7 text-ink-2">
+          {section.paragraphs.flatMap((paragraph) => splitDepthParagraph(paragraph)).map((paragraph, pi) => (
+            <p key={pi} className="mt-3 max-w-prose leading-7 text-ink-2">
               {paragraph.map((segment, gi) =>
                 segment.href ? (
                   <Link key={gi} className="font-bold text-accent underline" href={segment.href}>{segment.text}</Link>

@@ -80,7 +80,7 @@ export default function DrainBackupRestaurantPage() {
           { name: "Guides", path: "/blog" },
           { name: title, path }
         ]),
-        faqSchema(faqs)
+        faqSchema(faqs.slice(0, 8))
       ]} />
       <JsonLd data={articleSchema(path, title, description)} />
       <Breadcrumbs items={[
@@ -233,7 +233,7 @@ export default function DrainBackupRestaurantPage() {
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Frequently Asked Questions</h2>
         <div className="mt-4 space-y-6">
-          {faqs.map((faq) => (
+          {faqs.slice(0, 8).map((faq) => (
             <div key={faq.question}>
               <h3 className="font-semibold">{faq.question}</h3>
               <p className="mt-1">{faq.answer}</p>
