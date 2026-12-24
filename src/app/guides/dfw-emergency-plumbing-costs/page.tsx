@@ -3,6 +3,8 @@ import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -60,7 +62,17 @@ export default function CostGuidePage() {
               section can run $125 to $2,500+ depending on access. Ask whether the call-out fee is credited toward
               the repair before you approve anything.
             </p>
+            <p className="mt-2 leading-7">
+              <strong>How to read these figures:</strong> every range on this page is a planning
+              benchmark, not a PlumbingHands quote and not a promise from any provider.
+              PlumbingHands does not set prices. Section 2 names the sources behind its table;
+              figures repeated in the short answer and FAQs are not individually sourced on this
+              page, so treat them as questions to test against a written, itemised quote —
+              dispatch, diagnostic, labour, parts and after-hours multiplier as separate lines —
+              before you approve anything.
+            </p>
           </div>
+          <TopicHubStrip path="/guides/dfw-emergency-plumbing-costs" />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-emergency-plumbing-costs-top" />
@@ -233,6 +245,8 @@ export default function CostGuidePage() {
             <LowRankDepth path="/guides/dfw-emergency-plumbing-costs" />
             <FAQBlock faqs={lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
+            <TopicHubLinks path="/guides/dfw-emergency-plumbing-costs" />
+            <PostedMaterialReviews articlePath="/guides/dfw-emergency-plumbing-costs" />
             <InternalLinks
               extra={[
                 { label: "Water Heater Lifespan & Maintenance in DFW", href: "/guides/dfw-water-heater-lifespan" },

@@ -2,6 +2,8 @@ import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 
@@ -44,6 +46,7 @@ export default function PolybutylenePipeGuidePage() {
 
           <p className="mt-4 rounded-card border border-rule bg-paper p-4 text-sm leading-6 text-ink-2"><strong>Referral disclosure:</strong> PlumbingHands is a free referral service, not a plumbing company. It does not repipe homes or set prices. Callers on 1-844-397-8298 are connected with independent local providers; confirm the Texas licence, scope, and price in writing with the provider.</p>
           <p className="lead mt-6">Polybutylene pipe replacement comes up often in older DFW homes. This guide explains what polybutylene pipe is, how to identify it, how insurers tend to treat it, and the replacement options and costs worth comparing.</p>
+          <TopicHubStrip path="/guides/dfw-polybutylene-pipe-replacement" />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-polybutylene-pipe-replacement-top" />
@@ -73,13 +76,17 @@ export default function PolybutylenePipeGuidePage() {
               At the time, polybutylene was seen as a major improvement over copper. It was cheaper, faster to install, more flexible, and resistant to freezing, making it especially attractive to homebuilders during the housing boom of the 1980s and early 1990s. It is estimated that PB pipe was installed in millions of homes across the United States - including a significant number in the Dallas-Fort Worth metroplex.
             </p>
             <p className="text-ink-2 mb-4">
-              The primary failure mechanism of polybutylene pipe is two-fold. First, the municipal water supply - which contains chlorine and chloramine - oxidizes the polymer from the inside over time. This creates micro-fractures that eventually lead to sudden, catastrophic bursts, often with little or no warning. Second, the fittings used to connect PB pipe sections have also been a source of failure. Pre-late-1980s plastic insert fittings failed at a much higher rate than the copper crimp fittings that became more common afterward.
+              The primary failure mechanism of polybutylene pipe is two-fold. First, the municipal water supply - which contains chlorine and chloramine - oxidizes the polymer from the inside over time. This creates micro-fractures that eventually lead to sudden, catastrophic bursts, often with little or no warning. </p>
+            <p className="text-ink-2 mb-4">
+              Second, the fittings used to connect PB pipe sections have also been a source of failure. Pre-late-1980s plastic insert fittings failed at a much higher rate than the copper crimp fittings that became more common afterward.
             </p>
             <p className="text-ink-2 mb-4">
               The legal history of polybutylene is well-documented. A class-action lawsuit, <em>Cox v. Shell</em>, was filed on behalf of homeowners with PB pipe, eventually settling in 1995 for approximately $1 billion. Production of polybutylene pipe ceased in the same year.
             </p>
             <p className="text-ink-2">
-              For homeowners in DFW, the risk is compounded by two local factors: the region&apos;s hard water (7-12 grains per gallon in many cities) and expansive clay soil, which can stress underground plumbing lines. These conditions accelerate the degradation process, making PB pipe failures more common in DFW than in areas with softer water and more stable soil. There is often no legal requirement to disclose the presence of polybutylene pipe when selling a home, which means many buyers may not be aware of the potential liability until a leak occurs.
+              For homeowners in DFW, the risk is compounded by two local factors: the region&apos;s hard water (7-12 grains per gallon in many cities) and expansive clay soil, which can stress underground plumbing lines. These conditions accelerate the degradation process, making PB pipe failures more common in DFW than in areas with softer water and more stable soil. </p>
+            <p className="text-ink-2">
+              There is often no legal requirement to disclose the presence of polybutylene pipe when selling a home, which means many buyers may not be aware of the potential liability until a leak occurs.
             </p>
           </section>
 
@@ -109,7 +116,9 @@ export default function PolybutylenePipeGuidePage() {
               Polybutylene pipe is not just a maintenance issue - it is a serious insurance consideration. Many carriers are reluctant to provide or renew coverage for homes with known PB piping, and those that do often charge significantly higher premiums.
             </p>
             <p className="text-ink-2 mb-4">
-              The reason is straightforward: polybutylene has a well-documented, statistically significant history of premature failure. Insurers classify the resulting damage as a &ldquo;gradual&rdquo; issue stemming from material degradation, rather than a sudden and accidental event. As a result, standard homeowners policies often exclude water damage caused by PB pipe failures. This framework - sudden vs. gradual - is the same one established by the <a href="https://www.tdi.texas.gov/blog/does-insurance-cover-water-damage-caused-by-burst-pipes.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">Texas Department of Insurance&apos;s general guidance on water damage claims</a>, and it applies directly to polybutylene failures.
+              The reason is straightforward: polybutylene has a well-documented, statistically significant history of premature failure. Insurers classify the resulting damage as a &ldquo;gradual&rdquo; issue stemming from material degradation, rather than a sudden and accidental event. As a result, standard homeowners policies often exclude water damage caused by PB pipe failures. </p>
+            <p className="text-ink-2 mb-4">
+              This framework - sudden vs. gradual - is the same one established by the <a href="https://www.tdi.texas.gov/blog/does-insurance-cover-water-damage-caused-by-burst-pipes.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">Texas Department of Insurance&apos;s general guidance on water damage claims</a>, and it applies directly to polybutylene failures.
             </p>
             <p className="text-ink-2 mb-4">
               A Texas-based public adjuster firm describes this distinction plainly: a poly-B failure that happens suddenly counts as a covered water-damage event, while the pipe replacement itself is treated as routine maintenance and stays the homeowner&apos;s responsibility. Carriers sometimes push back by arguing the failure was gradual rather than sudden, and Texas policies commonly exclude any seepage that has been ongoing for 14 days or more.
@@ -131,6 +140,14 @@ export default function PolybutylenePipeGuidePage() {
             <h2 className="text-2xl font-bold text-ink mb-3">Section 4: Polybutylene Pipe Replacement Options and Costs in DFW</h2>
             <p className="text-ink-2 mb-4">
               If PB pipe is identified, replacement is the most common and reliable solution. The approach can vary depending on the home&apos;s layout, the extent of the piping, and budget.
+            </p>
+            <p className="text-ink-2 mb-4">
+              <strong>How to read the costs below:</strong> the repipe ranges in this section are
+              planning benchmarks, not a PlumbingHands quote and not a promise from any provider,
+              and no source is named for them on this page. PlumbingHands is a referral service
+              and does not repipe homes or set prices, so test every range against a written,
+              itemised quote from the matched provider — labour, materials, permits and any
+              restoration work as separate lines — before approving replacement.
             </p>
             <p className="text-ink-2 mb-4">
               <strong>Full re-pipe</strong> - This is the standard recommendation. A full re-pipe replaces all of the home&apos;s PB supply lines with modern PEX piping, ensuring that the entire system is safe and up to code. Costs for a full re-pipe in the DFW area typically range from <strong>$4,000 to $15,000</strong>, depending on:
@@ -182,6 +199,8 @@ export default function PolybutylenePipeGuidePage() {
           <LowRankDepth path="/guides/dfw-polybutylene-pipe-replacement" />
           <FAQBlock faqs={lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []} />
           <ContextualInterlinks path="/guides/dfw-polybutylene-pipe-replacement" />
+          <TopicHubLinks path="/guides/dfw-polybutylene-pipe-replacement" />
+          <PostedMaterialReviews articlePath="/guides/dfw-polybutylene-pipe-replacement" />
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing emergency?</strong> PlumbingHands is a free referral service — call <a href="tel:+18443978298" className="font-bold text-accent underline">1-844-397-8298</a> to be connected with a local plumbing provider, day or night.</p>
           </div>

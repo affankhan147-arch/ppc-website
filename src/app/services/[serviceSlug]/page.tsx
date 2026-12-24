@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources, PathTable, SplitParagraphs , EarlyReferralDisclosure } from "@/components/PageSections";
 import { cities, priorityCityServiceCombos } from "@/data/cities";
@@ -101,7 +101,7 @@ export default async function ServicePage({ params }: Props) {
   const answeredFaqQuestions = new Set(
     svcFaqEnh.map((faq) => faq.question.toLowerCase().trim().replace(/\s+/g, " "))
   );
-  const faqs = [
+  const faqsAssembled = [
     ...(lowRankFaqs[path] || []),
     ...(enhancement?.extraFaqs || []),
     ...svcFaqEnh,
@@ -113,7 +113,25 @@ export default async function ServicePage({ params }: Props) {
       })),
     ...emergencyFaqs,
     ...universalFaqs
-  ].slice(0, 8);
+  ];
+  // 24 Dec topical staging: the two hub-owner service pages carried
+  // near-duplicate FAQs (24h: two arrival-time questions; sink/shower: two
+  // faqSeed questions answered with the stock shortAnswer, duplicating the
+  // specific cleaning FAQ) plus a trailing "---" artifact in one answer.
+  // Prune to 6 distinct topical FAQs on those two pages only; every other
+  // service page keeps the previous 8-FAQ construction unchanged.
+  const hubOwnerDuplicateFaqs = new Set([
+    "how fast can an emergency plumber get to my home in dfw?",
+    "how to clean shower drain buildup safely?",
+    "how to unclog shower drain traps without chemicals?"
+  ]);
+  const faqs =
+    path === "/services/24-hour-emergency-plumber" || path === "/services/sink-and-shower-drain-backup"
+      ? faqsAssembled
+          .filter((faq) => !hubOwnerDuplicateFaqs.has(faq.question.toLowerCase().trim()))
+          .slice(0, 6)
+          .map((faq) => ({ ...faq, answer: faq.answer.replace(/\s*---\s*$/, "") }))
+      : faqsAssembled.slice(0, 8);
   const relatedProblems = problems.filter((problem) => problem.relatedServiceSlug === service.slug).slice(0, 3);
   const relatedCostGuide = costGuides.find((guide) => guide.relatedServiceSlug === service.slug);
   const relatedBlogPosts = getLiveBlogPosts().filter((post) => post.relatedServiceSlug === service.slug).slice(0, 3);
@@ -156,6 +174,7 @@ export default async function ServicePage({ params }: Props) {
         <article>
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
           <EarlyReferralDisclosure />
+          <TopicHubStrip path={path} />
           <SplitParagraphs className="lead mt-4 max-w-prose text-ink-2" text={service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."} />
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
