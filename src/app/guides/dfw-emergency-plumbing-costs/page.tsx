@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth } from "@/components/PageSections";
+import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -229,6 +229,7 @@ export default function CostGuidePage() {
           </div>
 
           <div className="mt-10">
+            <PathTable path="/guides/dfw-emergency-plumbing-costs" />
             <LowRankDepth path="/guides/dfw-emergency-plumbing-costs" />
             <FAQBlock faqs={lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />

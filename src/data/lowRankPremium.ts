@@ -2975,6 +2975,18 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
   {
     "question": "Could maintenance avoid a water heater replacement cost?",
     "answer": "Sometimes. Flushing sediment and checking the anode and expansion tank can extend a sound unit's life, but age and tank condition decide. Check the unit's age first, then ask the provider to justify repair versus replacement in writing."
+  },
+  {
+    "question": "What should an emergency plumbing quote itemise?",
+    "answer": "Diagnosis, parts, labour, access and patching, after-hours terms, warranty, and the provider licence number, each as its own line. PlumbingHands is a free referral service and does not set provider prices, so compare the same lines from every provider before approving work."
+  },
+  {
+    "question": "Is the call-out fee included in the repair price?",
+    "answer": "It depends on the provider: some credit the diagnostic fee toward the repair, others charge it separately. Ask before dispatch, and get the answer with the written scope so the total you approve is the total you expect."
+  },
+  {
+    "question": "Does patching drywall or flooring come with the plumbing price?",
+    "answer": "Usually not. The plumbing scope stops the leak and repairs the pipe; drywall, flooring and cabinet restoration is normally a separate contractor and a separate line. Confirm who patches what before work starts, not after."
   }
 ],
   "/blog/can-homeowners-legally-do-their-own-plumbing-in-texas": [
@@ -3036,6 +3048,14 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
   {
     "question": "When is a bathtub drain backup an emergency?",
     "answer": "When wastewater is rising, more than one fixture is affected, the only toilet in the home cannot be used, or water is spreading where it can damage flooring. Stop using the affected bathroom and request help rather than flushing again to test it."
+  },
+  {
+    "question": "Can I keep using the toilet if only the tub backs up?",
+    "answer": "No. The tub rising on a flush means the shared line is already restricted, and each extra flush pushes more wastewater toward the tub. Stop using that bathroom until the line level is diagnosed."
+  },
+  {
+    "question": "Does a septic system change what a tub backup means?",
+    "answer": "It can. On septic, several fixtures reacting together can point to a full tank or a blocked outlet as well as a house line blockage. Tell the provider the home is on septic and when the tank was last pumped, so the diagnosis starts at the right level."
   }
 ],
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": [

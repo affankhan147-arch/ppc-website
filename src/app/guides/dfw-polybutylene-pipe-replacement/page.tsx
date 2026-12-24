@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
-import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth } from "@/components/PageSections";
+import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
 
@@ -178,6 +178,7 @@ export default function PolybutylenePipeGuidePage() {
               </table>
             </div>
           </section>
+          <PathTable path="/guides/dfw-polybutylene-pipe-replacement" />
           <LowRankDepth path="/guides/dfw-polybutylene-pipe-replacement" />
           <FAQBlock faqs={lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []} />
           <ContextualInterlinks path="/guides/dfw-polybutylene-pipe-replacement" />

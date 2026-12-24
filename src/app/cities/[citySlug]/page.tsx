@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable , SplitParagraphs } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
 import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
@@ -199,7 +199,7 @@ export default async function CityPage({ params }: Props) {
       {searchAnswers ? (
         <section className="content-section">
           <h2 className="text-2xl font-bold text-ink">{searchAnswers.title}</h2>
-          <p className="mt-3 leading-7 text-ink-2">{searchAnswers.intro}</p>
+          <SplitParagraphs text={searchAnswers.intro} />
           <div className="mt-6 space-y-6">
             {searchAnswers.items.map((item) => (
               <div key={item.question}>
