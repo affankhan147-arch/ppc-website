@@ -10,7 +10,7 @@ import {
   articleSchema,
   faqSchema,
 } from "@/lib/schema";
-import { ContextualInterlinks, InternalLinks } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, PathTable } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -484,16 +484,20 @@ export default function ShutoffFreezeChecklistPage() {
             </ul>
           </section>
 
+          <PathTable path={path} />
+
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">
               Frequently asked questions
             </h2>
-            {faqs.map((faq) => (
-              <div key={faq.question} className="mb-5">
-                <h3 className="text-lg font-bold text-ink">{faq.question}</h3>
-                <p className="text-ink-2 mt-2">{faq.answer}</p>
-              </div>
-            ))}
+            <div className="grid gap-3">
+              {faqs.map((faq) => (
+                <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
+                  <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
+                  <p className="mt-2 leading-7 text-ink-2">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
           </section>
 
           <section className="content-section">

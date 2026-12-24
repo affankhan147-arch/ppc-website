@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { DirectAnswer, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { DirectAnswer, EarlyReferralDisclosure, InternalLinks, OfficialSources, PathTable } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd, articleSchema, breadcrumbSchema, webPageSchema, faqSchema, Byline } from "@/lib/schema";
@@ -89,6 +89,7 @@ export default function DrainBackupRestaurantPage() {
       ]} />
       <h1 className="display-title mt-6 text-4xl font-bold leading-tight text-ink">{title}</h1>
       <Byline path={path} />
+      <EarlyReferralDisclosure />
 
       <DirectAnswer>
         <p>
@@ -230,14 +231,16 @@ export default function DrainBackupRestaurantPage() {
         </p>
       </section>
 
+      <PathTable path={path} />
+
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Frequently Asked Questions</h2>
-        <div className="mt-4 space-y-6">
+        <div className="mt-4 grid gap-3">
           {faqs.slice(0, 8).map((faq) => (
-            <div key={faq.question}>
-              <h3 className="font-semibold">{faq.question}</h3>
-              <p className="mt-1">{faq.answer}</p>
-            </div>
+            <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
+              <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
+              <p className="mt-2 leading-7 text-ink-2">{faq.answer}</p>
+            </details>
           ))}
         </div>
       </section>

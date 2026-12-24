@@ -3067,7 +3067,11 @@ export const lowRankFaqs: Record<string, FAQ[]> = {
   ],
   "/guides/dfw-polybutylene-pipe-replacement": [
     {"question": "How can I confirm polybutylene pipe in my DFW home?", "answer": "Look for gray flexible supply pipe stamped PB2110 at the water heater, main shutoff, under sinks, behind toilets, and in attic runs. Photograph the markings and fitting type before getting repipe quotes."},
-    {"question": "Must polybutylene pipe be replaced immediately?", "answer": "No law cited here requires immediate replacement, but leak, insurance, and resale risk are why many owners plan a repipe. A prior fitting failure is a stronger warning because the remaining pipe is the same age."}
+    {"question": "Must polybutylene pipe be replaced immediately?", "answer": "No law cited here requires immediate replacement, but leak, insurance, and resale risk are why many owners plan a repipe. A prior fitting failure is a stronger warning because the remaining pipe is the same age."},
+    {"question": "How do I tell polybutylene from PEX or PVC?", "answer": "Polybutylene supply pipe is usually gray and flexible with a PB2110 stamp; PEX is commonly red, blue, or white with PEX markings, and PVC is rigid white drain or supply pipe with printed size and schedule. The stamp decides, not colour alone, so photograph any markings before a quote."},
+    {"question": "Will insurance cover a polybutylene leak in Texas?", "answer": "Coverage depends on the policy wording, the cause, and whether damage was sudden or gradual; some insurers also ask about polybutylene at renewal or resale. Ask your insurer in writing what is covered and keep photos of markings, fittings, and any prior repairs with the answer."},
+    {"question": "Can I replace only the failed section?", "answer": "A spot repair can stop one leak, but the remaining pipe and fittings are the same age and saw the same water and attic heat. Compare a spot repair against a full repipe route in writing, including how walls and ceilings are opened and restored."},
+    {"question": "What should a repipe quote itemise?", "answer": "Ask for the pipe material, fixture count, access and patching scope, water heater and shutoff work, permit responsibility, warranty terms, and the provider licence number, each as a separate line. Confirm the total in writing before work starts; PlumbingHands is a referral service and does not repipe homes itself."}
   ],
 };
 

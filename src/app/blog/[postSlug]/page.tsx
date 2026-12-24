@@ -3,7 +3,7 @@ import Image from "next/image";
 import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, DirectAnswer, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -93,6 +93,7 @@ export default async function BlogPostPage({ params }: Props) {
         <h1 className="display-title mt-3 text-4xl font-bold leading-tight text-ink">{post.title}</h1>
         <Byline path={path} />
         <p className="lead mt-6 text-ink-2">{post.directAnswer}</p>
+        <EarlyReferralDisclosure />
         {/* Batch #1 (2026-12-07, D-01): this post is the de-optimised loser for
             "emergency water heater repair" -- the service page is the winner.
             High contextual link to the winner, money keyword as anchor. */}
@@ -156,6 +157,7 @@ export default async function BlogPostPage({ params }: Props) {
         </section>
       ) : null}
       <LowRankDepth path={path} />
+      <PathTable path={path} />
       <ContextualInterlinks path={path} />
       <OfficialSources
         title={sourcesHeading(post.title)}

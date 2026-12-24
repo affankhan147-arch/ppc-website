@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, DirectAnswer, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
 import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
@@ -172,6 +172,7 @@ export default async function CityPage({ params }: Props) {
               </>
             ) : null}
           </p>
+          <EarlyReferralDisclosure />
           <div className="mt-6">
             <CallButton location={`city-${city.slug}-top`} pagePath={path} pageType="city" city={city.name} service="Emergency plumbing" />
           </div>
@@ -307,6 +308,7 @@ export default async function CityPage({ params }: Props) {
         links={getCitySources(city.slug, city.name)}
       />
       <LowRankDepth path={path} />
+      <PathTable path={path} />
       <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
