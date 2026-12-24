@@ -357,6 +357,26 @@ const pathTables: Record<string, { title: string; head: string[]; rows: string[]
       ["Backup only after laundry runs", "Shared line capacity / partial blockage", "Note timing for the provider"],
     ],
   },
+  "/guides/dfw-polybutylene-pipe-replacement": {
+    title: "Spot repair or full repipe? Compare the scope",
+    head: ["Route", "Covers", "Ask in writing"],
+    rows: [
+      ["Spot repair", "One failed section or fitting", "What condition is the remaining pipe in?"],
+      ["Partial repipe", "One run, floor, or attic section", "Which fixtures and fittings stay original?"],
+      ["Full repipe", "Supply system end to end", "Material, fixture count, patching, permit, warranty"],
+      ["Wait and monitor", "No leak yet, markings confirmed", "Insurance and resale position in writing"],
+    ],
+  },
+  "/guides/dfw-emergency-plumbing-costs": {
+    title: "Quote lines to compare before you approve",
+    head: ["Line", "Confirm", "Red flag"],
+    rows: [
+      ["Call-out / diagnosis", "Credited toward repair or separate?", "Total given before diagnosis"],
+      ["Repair scope", "Parts, labour, access and patching itemised", "One lump sum with no scope"],
+      ["After-hours terms", "What changes at night or weekends?", "Arrival promised before dispatch is confirmed"],
+      ["Warranty and licence", "Provider licence number and warranty in writing", "Licence or warranty refused in writing"],
+    ],
+  },
   "/guides/dfw-water-shutoff-freeze-checklist": {
     title: "Which shutoff, and when?",
     head: ["Valve", "Use it when", "Before a freeze"],

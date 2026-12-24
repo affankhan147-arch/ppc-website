@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources, SplitParagraphs } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { services } from "@/data/services";
@@ -161,7 +161,7 @@ export default function ServicesHubPage() {
                   <h3 className="font-bold text-ink">
                     <Link href={`/services/${service.slug}`}>{titleCase(service.name)}</Link>
                   </h3>
-                  <p className="mt-2 text-sm font-semibold leading-6 text-ink-2">{service.shortAnswer}</p>
+                  <SplitParagraphs className="mt-2 text-sm font-semibold leading-6 text-ink-2" text={service.shortAnswer} />
                   <Link
                     href={`/services/${service.slug}`}
                     className="mt-4 inline-flex items-center gap-2 text-base font-bold text-accent"

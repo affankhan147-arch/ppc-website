@@ -258,7 +258,10 @@ export default function ShutoffFreezeChecklistPage() {
               the leak fastest and keeps the rest of the house usable. Find
               and test the angle stops under every sink, the valve behind
               each toilet, the washing-machine valves, and the cold-water
-              inlet valve on the water heater. Label each one, photograph it,
+              inlet valve on the water heater.
+            </p>
+            <p className="text-ink-2 mb-4">
+              Label each one, photograph it,
               and clear whatever is stored in front of it; a shutoff behind
               three paint cans and a toolbox is not reachable at 2 a.m. with
               water on the floor. If a fixture valve is corroded or will not
@@ -338,6 +341,8 @@ export default function ShutoffFreezeChecklistPage() {
               four questions and get the answers in writing: Is there a unit
               shutoff, or only a building riser shutoff? Who maintains the
               common plumbing and who maintains the pipes inside the unit?
+            </p>
+            <p className="text-ink-2 mb-4">
               Where does the master insurance policy end and the unit policy
               begin for water damage? And who answers after hours when a
               pipe breaks at night? Owners in older Uptown, Oak Lawn, and
@@ -358,7 +363,10 @@ export default function ShutoffFreezeChecklistPage() {
               mitigate damage, then call. List what to report immediately: a
               running toilet, water under a sink, a ceiling stain, a warm
               spot on the floor, or a water meter that keeps moving with
-              every fixture off. That last sign matters in DFW clay soil,
+              every fixture off.
+            </p>
+            <p className="text-ink-2 mb-4">
+              That last sign matters in DFW clay soil,
               where a slow under-slab leak can run for weeks; our{" "}
               <Link
                 href="/guides/dfw-slab-leaks"
@@ -442,7 +450,10 @@ export default function ShutoffFreezeChecklistPage() {
               fixture off, a water bill that climbs with no change in use,
               or a damp area with no visible source are the classic DFW
               under-slab signs, and expansive clay soil moving through wet
-              and dry cycles is part of why they are common here. Do not
+              and dry cycles is part of why they are common here.
+            </p>
+            <p className="text-ink-2 mb-4">
+              Do not
               ignore them and do not guess at a repair: shut the water off
               if the leak is active, then get a diagnosis from an
               independent provider. The{" "}
