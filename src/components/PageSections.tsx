@@ -31,7 +31,7 @@ export function OfficialSources({ title, intro, links }: { title: string; intro?
   return (
     <section className="content-section">
       <h2 className="text-2xl font-bold text-ink">{title}</h2>
-      {intro ? <p className="mt-3 leading-7 text-ink-2">{intro}</p> : null}
+      {intro ? <SplitParagraphs className="mt-3 leading-7 text-ink-2" text={intro} /> : null}
       <ul className="mt-4 grid gap-3 md:grid-cols-2">
         {links.map((link) => (
           <li key={link.href} className="rounded-card border border-rule bg-paper p-4">
@@ -100,7 +100,7 @@ export function InfoListSection({
   return (
     <section className="content-section">
       <h2 className="text-2xl font-bold text-ink">{title}</h2>
-      {intro ? <p className="mt-3 leading-7 text-ink-2">{intro}</p> : null}
+      {intro ? <SplitParagraphs className="mt-3 leading-7 text-ink-2" text={intro} /> : null}
       <ul className="mt-4 grid gap-3 md:grid-cols-2">
         {items.map((item) => (
           <li key={item} className="rounded-card border border-rule bg-paper p-4 font-semibold leading-6 text-ink-2">
@@ -159,7 +159,7 @@ export function FAQBlock({ faqs, title = "Frequently asked questions" }: { faqs:
         {faqs.map((faq) => (
           <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
             <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
-            <p className="mt-2 leading-7 text-ink-2">{faq.answer}</p>
+            <SplitParagraphs className="mt-2 leading-7 text-ink-2" text={faq.answer} />
           </details>
         ))}
       </div>

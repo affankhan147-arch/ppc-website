@@ -153,8 +153,8 @@ export default async function ServicePage({ params }: Props) {
       <div className="mt-6">
         <article>
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
-          <SplitParagraphs className="lead mt-4 max-w-prose text-ink-2" text={service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."} />
           <EarlyReferralDisclosure />
+          <SplitParagraphs className="lead mt-4 max-w-prose text-ink-2" text={service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."} />
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
           ) : null}

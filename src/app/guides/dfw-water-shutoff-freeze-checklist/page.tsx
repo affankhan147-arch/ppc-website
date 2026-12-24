@@ -10,7 +10,7 @@ import {
   articleSchema,
   faqSchema,
 } from "@/lib/schema";
-import { ContextualInterlinks, InternalLinks, PathTable } from "@/components/PageSections";
+import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
 
@@ -183,29 +183,10 @@ export default function ShutoffFreezeChecklistPage() {
             <h2 className="text-2xl font-bold text-ink mb-3">
               1. Find your shutoff: Dallas and Fort Worth patterns
             </h2>
-            <p className="text-ink-2 mb-4">
-              Dallas Water Utilities tells homeowners to learn where the
-              private cut-off valve is and how to operate it before freezing
-              weather. In Dallas, that valve is frequently near an outside
-              faucet and close to the house. If the home has an in-ground
-              irrigation system, the private shutoff may instead sit near the
-              irrigation valves, often near the property line. Older Dallas
-              homes may have the valve buried in the ground, marked by a
-              quarter-inch piece of iron bent at ninety degrees, like an
-              upside-down L; turning that handle perpendicular to the pipe
-              stops the flow to the home.
-            </p>
-            <p className="text-ink-2 mb-4">
-              In Fort Worth, city guidance points to the gate valve on the
-              resident&apos;s side of the meter box, and reminds homeowners to
-              keep the meter-box lid in place so the meter itself does not
-              freeze. Many DFW homes of either pattern also have an indoor
-              main valve in a garage, utility closet, or near the water
-              heater. Walk all three patterns (front of house, meter box,
-              indoor utility space) until one valve proves itself by stopping
-              the water at a faucet. A valve you have only looked at is not a
-              shutoff you can count on.
-            </p>
+            <p className="text-ink-2 mb-4">Dallas Water Utilities tells homeowners to learn where the private cut-off valve is and how to operate it before freezing weather. In Dallas, that valve is frequently near an outside faucet and close to the house. If the home has an in-ground irrigation system, the private shutoff may instead sit near the irrigation valves, often near the property line.</p>
+        <p className="text-ink-2 mb-4">Older Dallas homes may have the valve buried in the ground, marked by a quarter-inch piece of iron bent at ninety degrees, like an upside-down L; turning that handle perpendicular to the pipe stops the flow to the home.</p>
+            <p className="text-ink-2 mb-4">In Fort Worth, city guidance points to the gate valve on the resident&apos;s side of the meter box, and reminds homeowners to keep the meter-box lid in place so the meter itself does not freeze. Many DFW homes of either pattern also have an indoor main valve in a garage, utility closet, or near the water heater.</p>
+        <p className="text-ink-2 mb-4">Walk all three patterns (front of house, meter box, indoor utility space) until one valve proves itself by stopping the water at a faucet. A valve you have only looked at is not a shutoff you can count on.</p>
             <p className="text-ink-2 mb-4">
               If water is actively leaking and you cannot find or operate the
               private valve, Dallas residents can call 311 for emergency help
@@ -505,7 +486,7 @@ export default function ShutoffFreezeChecklistPage() {
               {faqs.map((faq) => (
                 <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
                   <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
-                  <p className="mt-2 leading-7 text-ink-2">{faq.answer}</p>
+                  <SplitParagraphs className="mt-2 leading-7 text-ink-2" text={faq.answer} />
                 </details>
               ))}
             </div>

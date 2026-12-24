@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import { DirectAnswer, EarlyReferralDisclosure, InternalLinks, OfficialSources, PathTable } from "@/components/PageSections";
+import { DirectAnswer, EarlyReferralDisclosure, InternalLinks, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd, articleSchema, breadcrumbSchema, webPageSchema, faqSchema, Byline } from "@/lib/schema";
@@ -213,8 +213,9 @@ export default function DrainBackupRestaurantPage() {
 
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Drain flies around floor drains: the warning sign owners miss</h2>
-        <p className="mt-3">
-          A drain fly problem in a commercial kitchen is rarely just a pest problem. Those small, moth-like flies — plenty of staff call them drain gnats — breed in the slimy film that builds up inside floor drains, mop sinks and the pipe walls just below a grate. In a Dallas–Fort Worth restaurant running fryers through a long lunch and dinner service, that film is fed by grease, food fines and standing water that never quite dries out between close and open. If you are seeing drain flies hovering over one floor drain, look closer before you reach for a spray: lift the grate if it comes up safely, shine a light in, and check for drain fly larvae, the tiny worm-like stage living in that film. </p>
+        <p className="mt-3">A drain fly problem in a commercial kitchen is rarely just a pest problem. Those small, moth-like flies — plenty of staff call them drain gnats — breed in the slimy film that builds up inside floor drains, mop sinks and the pipe walls just below a grate.</p>
+        <p className="mt-3">In a Dallas–Fort Worth restaurant running fryers through a long lunch and dinner service, that film is fed by grease, food fines and standing water that never quite dries out between close and open.</p>
+        <p className="mt-3">If you are seeing drain flies hovering over one floor drain, look closer before you reach for a spray: lift the grate if it comes up safely, shine a light in, and check for drain fly larvae, the tiny worm-like stage living in that film.</p>
         <p className="mt-3">
           Larvae mean the drain has been holding organic build-up for a while, not just since yesterday. A single drain with flies usually points to local build-up in that branch. Flies at several drains, slow drainage across the kitchen, or a sour sewer smell near the grease trap points the other way — the line itself may be narrowing, and the flies are simply the first thing you noticed. That distinction matters, because surface cleaning fixes the first case and only hides the second.
         </p>
@@ -227,9 +228,8 @@ export default function DrainBackupRestaurantPage() {
         <h3 className="mt-6 text-xl font-bold text-ink">Tape test, biofilm scrub and the schedule inspectors expect</h3>
         <p className="mt-3">
           Confirm the breeding drain before treating anything: dry the rim, stretch clear tape sticky-side down across part of the opening overnight, and check for stuck adults in the morning. Repeat across floor drains, mop sink, dish area and grease trap access points, because one untreated drain reseeds the rest. </p>
-        <p className="mt-3">
-          Then remove the biofilm mechanically: lift the grate, scoop debris, stiff-brush the sump and pipe walls you can safely reach, flush hot, and only then use an enzyme product as labelled. Bleach and sprays flow over the film and leave larvae alive. Keep a simple log owners can show an inspector: daily grate debris cleared, weekly brush and enzyme treatment, grease trap pumped on its required schedule, and a line check when drainage slows across several drains. Flies plus backup together are not housekeeping; they are a line and sanitation problem. PlumbingHands is a referral service and does not carry out the work.
-        </p>
+        <p className="mt-3">Then remove the biofilm mechanically: lift the grate, scoop debris, stiff-brush the sump and pipe walls you can safely reach, flush hot, and only then use an enzyme product as labelled. Bleach and sprays flow over the film and leave larvae alive.</p>
+        <p className="mt-3">Keep a simple log owners can show an inspector: daily grate debris cleared, weekly brush and enzyme treatment, grease trap pumped on its required schedule, and a line check when drainage slows across several drains. Flies plus backup together are not housekeeping; they are a line and sanitation problem. PlumbingHands is a referral service and does not carry out the work.</p>
       </section>
 
       <section className="content-section">
@@ -247,7 +247,7 @@ export default function DrainBackupRestaurantPage() {
           {faqs.slice(0, 8).map((faq) => (
             <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
               <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
-              <p className="mt-2 leading-7 text-ink-2">{faq.answer}</p>
+              <SplitParagraphs className="mt-2 leading-7 text-ink-2" text={faq.answer} />
             </details>
           ))}
         </div>
