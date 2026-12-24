@@ -10,7 +10,7 @@ import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { blogEnhancements } from "@/data/pageEnhancements";
 import { services } from "@/data/services";
-import { getArticleImage, getPhotoAlt } from "@/lib/articleImages";
+import { getArticleImage } from "@/lib/articleImages";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { AuthorBox, Byline, JsonLd, articleSchema, breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 
@@ -59,7 +59,7 @@ export default async function BlogPostPage({ params }: Props) {
     path === "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"
       ? [...(lowRankFaqs[path] || [])]
       : path === "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"
-        ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])]
+        ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])].slice(0, 8)
         : [
             ...(lowRankFaqs[path] || []),
             ...(enhancement?.extraFaqs || []),
@@ -109,7 +109,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
             src={heroImage}
-            alt={getPhotoAlt(heroImage) || post.title}
+            alt={post.title}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"
@@ -155,6 +155,8 @@ export default async function BlogPostPage({ params }: Props) {
           </ul>
         </section>
       ) : null}
+      <LowRankDepth path={path} />
+      <ContextualInterlinks path={path} />
       <OfficialSources
         title={sourcesHeading(post.title)}
         intro="These official and manufacturer sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical home policy covers, or read more on the specific problem before you approve work."
@@ -162,8 +164,6 @@ export default async function BlogPostPage({ params }: Props) {
       />
       {/* M-5 (Batch C-ML): author box -- org byline, no person invented. */}
       <AuthorBox path={path} />
-      <LowRankDepth path={path} />
-      <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks
         extra={[

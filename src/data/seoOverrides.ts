@@ -20,7 +20,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // 531 impr / 0.6% / pos 7.4
   // 22 Dec 2026 preview winner upgrade: drain-fly cluster, restaurant intent first.
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": {
-    title: "Restaurant Drain Backup & Drain Flies: What DFW Owners Do First",
+    title: "Restaurant Drain Backup & Drain Flies: DFW Owners First",
     description:
       "Restaurant drain backup in DFW? Stop the spread, check grease and drain flies. Free referral, not a plumbing company. Call 1-844-397-8298."
   },

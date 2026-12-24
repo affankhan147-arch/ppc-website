@@ -2382,6 +2382,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": {
   "title": "Tub drain or shower drain: which one is really blocked?",
   "sections": [
+      {"heading": "Septic tank or city main surcharge: the two causes outside the house", "paragraphs": [[{"text": "Two causes sit outside the bathroom entirely. On a septic system, a full tank, a clogged effluent filter, or a saturated drain field after heavy rain can push water back toward the lowest fixture, and the tub is often where it shows first; pumping records and the tank level decide that question, not a drain snake. On city sewer, a surcharged municipal main during a storm can do the same to a whole street at once, which is why neighbours backing up at the same time points away from your own line. Either way, stop flushing, keep wastewater contained, and say septic or street-wide on the call to 1-844-397-8298 so the matched provider brings the right equipment. PlumbingHands is a referral service and does not carry out the work."}]]},
     {
       "heading": null,
       "paragraphs": [
@@ -2439,6 +2440,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
   "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
   "title": "What a sewer camera finds in a clogged drain — and what it cannot",
   "sections": [
+      {"heading": "Sonde locating and clay-pipe joints: pin the spot before anyone digs", "paragraphs": [[{"text": "Ask whether the camera head carries a sonde (locator transmitter) and whether the provider will mark the line path and depth on the surface, not just show video. That mark is what turns footage into a dig plan: depth decides trench versus trenchless, and the spot decides whether the repair sits under a slab, a driveway, or open yard. In older DFW clay pipe, roots enter at joints between short pipe sections, so roots at one joint is a local question while roots at joint after joint usually means the line itself is at end of life. Get the video file, the marked location, and the depth in writing from the provider; PlumbingHands connects you with independent providers and does not carry out the inspection itself."}]]},
     {
       "heading": null,
       "paragraphs": [
@@ -2504,6 +2506,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
   "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": {
     "title": "60-second triage: scalding, freezing, or fading shower water",
     "sections": [
+      {"heading": "Anti-scald protection: ASSE 1016 valves and the 120-degree check", "paragraphs": [[{"text": "Pressure-balancing and thermostatic shower valves built to ASSE 1016 are designed to limit temperature swings when pressure changes elsewhere in the house; a valve that no longer does that has lost its anti-scald protection, whatever the water heater setting says. As a household check, many plumbing codes and manufacturers treat about 120 degrees Fahrenheit at the fixture as the upper target for shower water, so a shower that runs well above that, or swings toward it without warning, needs the valve and the heater setting checked together. Confirm the exact requirement for your city and valve model with the matched provider; PlumbingHands is a referral service, not the plumber who opens the wall."}]]},
       {"heading": "Match the trigger to the cause", "paragraphs": [[{"text": "Scalding when a toilet flushes or a washer fills usually means cold pressure dropped and the pressure-balance spool in the shower valve is jammed or worn. Turning cold after three to five minutes and staying cold points more toward the water heater: sediment, a broken dip tube, or a failed lower element. Alternating hot and cold every 15 to 30 seconds on a tankless unit is the classic cold-water sandwich or a scaled heat exchanger and flow sensor. Timing is the diagnostic, so note the trigger, how fast the swing happens, and whether other fixtures were running."}]]},
       {"heading": "Scald risk comes before diagnosis", "paragraphs": [[{"text": "If the shower can swing to genuinely scalding water, stop using it for children or anyone with reduced sensation until the valve is checked. A working pressure-balancing valve should hold temperature within a small change when a toilet flushes; a wild swing means anti-scald protection is not doing its job. Homes with original pre-1990s valves may have no anti-scald protection at all. Check the water heater setting as part of the visit, and read our "},{"text": "water heater age lookup","href": "/tools/water-heater-age-lookup"},{"text": " if the tank age is unknown. PlumbingHands is a referral service, not the plumber who opens the wall."}]]}
     ]
