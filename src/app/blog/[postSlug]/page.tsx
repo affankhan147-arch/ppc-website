@@ -8,7 +8,6 @@ import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
-import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { blogEnhancements } from "@/data/pageEnhancements";
 import { services } from "@/data/services";
@@ -85,16 +84,14 @@ export default async function BlogPostPage({ params }: Props) {
             ...(lowRankFaqs[path] || []),
             ...(enhancement?.extraFaqs || []),
             {
-              question: "What is the quick decision?",
-              answer: post.directAnswer
-            },
-            {
               question: "When should I call instead of waiting?",
               answer: "Call when water damage, wastewater, essential fixture loss, or repeated backup symptoms are present."
-            },
-            ...emergencyFaqs,
-            ...universalFaqs
-          ].slice(0, 8);
+            }
+            // Lagging-4: the "quick decision" FAQ repeated post.directAnswer
+            // (already the lead) and the emergency/universal generic tails
+            // diluted topical purity; both pruned, accordion capped at 6,
+            // schema = visible. Template-wide for blog posts.
+          ].slice(0, 6);
 
   return (
     <main className="page-shell">
@@ -132,7 +129,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
             src={heroImage}
-            alt={post.title}
+            alt={`${post.title} — Dallas-Fort Worth plumbing referral guide`}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"

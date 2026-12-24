@@ -14,7 +14,7 @@ import { getArticleImage } from "@/lib/articleImages";
 // Title/H1 lead with the phrases people actually search: cost, rates, call-out fee.
 const PAGE_TITLE = "Emergency Plumber Cost in DFW (2026): Rates & Call-Out Fees";
 const PAGE_DESCRIPTION =
-  "What an emergency plumber costs in Dallas-Fort Worth: call-out fees, after-hours rates (1.5x-3x), and price ranges for drains, burst pipes and water heaters.";
+  "What drives an emergency plumber quote in Dallas-Fort Worth: call-out fees, after-hours timing, access, parts and what to get in writing before work starts.";
 
 export const metadata = buildMetadata({
   title: PAGE_TITLE,
@@ -22,6 +22,13 @@ export const metadata = buildMetadata({
   description: truncateForMeta(PAGE_DESCRIPTION),
   path: "/guides/dfw-emergency-plumbing-costs"
 });
+
+// Lagging-4: FAQ answers carrying unsourced dollar figures are pruned at
+// render (their source data, src/data/lowRankPremium.ts, is outside this
+// staged set) and the accordion is capped at 6; schema = visible.
+const costFaqs = (lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || [])
+  .filter((faq) => !faq.answer.includes("$"))
+  .slice(0, 6);
 
 export default function CostGuidePage() {
   return (
@@ -34,7 +41,7 @@ export default function CostGuidePage() {
             PAGE_DESCRIPTION
           ),
           articleSchema("/guides/dfw-emergency-plumbing-costs", PAGE_TITLE, PAGE_DESCRIPTION),
-          faqSchema(lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []),
+          faqSchema(costFaqs),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Guides", path: "/guides" },
@@ -56,20 +63,19 @@ export default function CostGuidePage() {
             <p className="text-sm font-bold text-accent">Short answer</p>
             <p className="mt-2 leading-7"><strong>Referral disclosure:</strong> PlumbingHands is a free referral service, not a plumbing company, and does not set provider prices. Call 1-844-397-8298 to be connected with an independent local provider; confirm licence and price in writing with that provider.</p>
             <p className="mt-2 leading-7">
-              Emergency plumbing costs in Dallas-Fort Worth usually start with a call-out (dispatch or diagnostic) fee of
-              about $50-$250, then labor at roughly $75-$175 an hour, and after-hours rates run 1.5x to 3x that
-              on nights, weekends and holidays. A simple drain clog often lands around $100-$300; a burst pipe
-              section can run $125 to $2,500+ depending on access. Ask whether the call-out fee is credited toward
-              the repair before you approve anything.
+              An emergency plumbing quote in Dallas-Fort Worth is built from separate lines: a call-out
+              (dispatch or diagnostic) fee, labour, parts, access work and any after-hours premium for
+              nights, weekends and holidays. No figure in this short answer is a quote. Ask whether the
+              call-out fee is credited toward the repair, and get every line in writing before you
+              approve anything. Section 2 names the sources behind its benchmark table.
             </p>
             <p className="mt-2 leading-7">
-              <strong>How to read these figures:</strong> every range on this page is a planning
-              benchmark, not a PlumbingHands quote and not a promise from any provider.
-              PlumbingHands does not set prices. Section 2 names the sources behind its table;
-              figures repeated in the short answer and FAQs are not individually sourced on this
-              page, so treat them as questions to test against a written, itemised quote —
-              dispatch, diagnostic, labour, parts and after-hours multiplier as separate lines —
-              before you approve anything.
+              <strong>How to read these figures:</strong> the only ranges left on this page are in the
+              Section 2 table, compiled from the sources named there; individual rows are not
+              separately cited, so treat each range as a planning benchmark, not a PlumbingHands
+              quote and not a promise from any provider. PlumbingHands does not set prices. Test
+              every range against a written, itemised quote — dispatch, diagnostic, labour, parts
+              and after-hours premium as separate lines — before you approve anything.
             </p>
           </div>
           <TopicHubStrip path="/guides/dfw-emergency-plumbing-costs" />
@@ -102,9 +108,9 @@ export default function CostGuidePage() {
               The three main components are:
             </p>
             <ul className="list-disc list-inside text-ink-2 space-y-2 mb-4">
-              <li><strong>Dispatch fee</strong> – a flat charge (typically $50–$95 in the DFW area) for the provider to come to your property. This fee often covers the travel time and is sometimes applied to the final repair cost if you hire the provider.</li>
+              <li><strong>Dispatch fee</strong> – a flat charge for the provider to come to your property; ask the amount before booking. This fee often covers the travel time and is sometimes applied to the final repair cost if you hire the provider.</li>
               <li><strong>Diagnostic fee</strong> – a charge for the plumber to assess the problem. This may be a separate line item or bundled with the dispatch fee. The key question to ask is: “Is the diagnostic fee applied to the repair cost if I move forward?”</li>
-              <li><strong>Labor and parts</strong> – the actual repair work. Labor rates in the DFW area range widely, from about $75 to $175 per hour for standard work, with emergency after‑hours rates typically running 1.5× to 3× that amount. Parts are usually priced at a standard markup, and the total depends on the materials needed.</li>
+              <li><strong>Labor and parts</strong> – the actual repair work. Labour rates in the DFW area range widely by provider and job, and emergency after-hours work usually carries a premium over standard rates; ask for both rates in writing. Parts are usually priced at a standard markup, and the total depends on the materials needed.</li>
             </ul>
             <p className="text-ink-2">
               A common pitfall: “free estimates” can sometimes be a red flag – they may be used to attract customers but then result in higher final bills once diagnosis reveals hidden issues. A modest, transparent service call fee (which is credited toward the work if you hire the provider) is often a sign of more honest pricing.
@@ -159,17 +165,17 @@ export default function CostGuidePage() {
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Burst pipe repair (single section)</td>
                     <td className="px-4 py-3">$125–$2,500+</td>
-                    <td className="px-4 py-3">Scope‑dependent; broader re‑piping is a separate, larger cost category ($4,000+).</td>
+                    <td className="px-4 py-3">Scope‑dependent; broader re‑piping is a separate, larger cost category.</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater repair</td>
                     <td className="px-4 py-3">$150–$700</td>
-                    <td className="px-4 py-3">Tarrant County average major repair: ~$550.</td>
+                    <td className="px-4 py-3">Major repairs sit toward the top of the range; get the diagnosis in writing.</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater replacement (tank)</td>
                     <td className="px-4 py-3">$1,000–$2,500</td>
-                    <td className="px-4 py-3">Dallas average ~$1,487.</td>
+                    <td className="px-4 py-3">Tank size, venting and code updates move the quote.</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater replacement (tankless)</td>
@@ -184,7 +190,7 @@ export default function CostGuidePage() {
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Slab leak repair</td>
                     <td className="px-4 py-3">$1,500–$15,000</td>
-                    <td className="px-4 py-3">Typical full‑service range $3,700–$9,000; method (reroute vs. tunnel vs. excavation) is the main driver.</td>
+                    <td className="px-4 py-3">Method (reroute vs. tunnel vs. excavation) is the main driver.</td>
                   </tr>
                 </tbody>
               </table>
@@ -204,8 +210,8 @@ export default function CostGuidePage() {
               Not all emergency plumbing jobs are priced the same – even for the same problem. Several factors can push a repair from the lower end of the range to the higher end:
             </p>
             <ul className="list-disc list-inside text-ink-2 space-y-2 mb-4">
-              <li><strong>After‑hours timing.</strong> Nights, weekends, and holidays almost always carry a premium. The standard multiplier is 1.5× to 3× the normal rate, which can add $100–$500 or more to a job depending on the base cost.</li>
-              <li><strong>Access difficulty.</strong> If a pipe is buried under a slab, behind a finished wall, or in a tight crawlspace, the labor required to reach it increases significantly. One clear example: hydro‑jetting a main sewer line costs considerably more if the home does not have an accessible outdoor cleanout – the extra access work can add $425–$850 to the total, according to some DFW‑specific sources.</li>
+              <li><strong>After‑hours timing.</strong> Nights, weekends, and holidays almost always carry a premium. Ask what after-hours premium applies and how it is calculated, because it can change the total materially depending on the base cost.</li>
+              <li><strong>Access difficulty.</strong> If a pipe is buried under a slab, behind a finished wall, or in a tight crawlspace, the labor required to reach it increases significantly. One clear example: hydro‑jetting a main sewer line costs considerably more if the home does not have an accessible outdoor cleanout – the extra access work can add materially to the total, so ask for that line separately.</li>
               <li><strong>Parts vs. labor.</strong> In most repairs, the largest cost is labor, not parts. For a water heater replacement, labor typically accounts for 30–50% of the total cost. Parts are marked up at a standard industry rate, but the real cost driver is the time a licensed plumber spends diagnosing and performing the repair.</li>
               <li><strong>Restoration work is separate.</strong> The plumber stops the leak and repairs the pipe. The cost to replace drywall, flooring, or cabinets is almost always a separate charge from a restoration contractor, not part of the plumbing estimate. This is a common point of confusion that leads to unexpectedly high final bills – and it’s one of the most important things to clarify before authorizing work.</li>
             </ul>
@@ -220,7 +226,7 @@ export default function CostGuidePage() {
               <li><strong>Ask for an itemized breakdown.</strong> A reliable provider should be able to separate dispatch, diagnostic, labor, and parts into their own line items. A single bundled number is harder to compare and easier to adjust later.</li>
               <li><strong>Ask what could change after diagnosis.</strong> No plumber can give an exact final price before they see the problem. But a good provider will tell you clearly: “We can diagnose for $X, and the repair typically falls between $Y and $Z – we’ll confirm the exact scope once we open the wall/slab/cleanout.”</li>
               <li><strong>Get it in writing.</strong> A dated, written diagnosis from a licensed plumber is not just useful for your own records – it is the single most important piece of evidence if you need to file an insurance claim later. This is the same principle we covered in the homeowners insurance guide: document the cause and timeline before any repair work begins.</li>
-              <li><strong>Be cautious with “free estimates.”</strong> As noted in Section 1, a free estimate is not always a sign of good value. It can sometimes be a lead‑generation tactic that leads to inflated pricing once the technician is on‑site. A modest, transparent service fee ($50–$95, applied toward the repair if you hire them) is often a signal of a provider who is upfront about their pricing from the start.</li>
+              <li><strong>Be cautious with “free estimates.”</strong> As noted in Section 1, a free estimate is not always a sign of good value. It can sometimes be a lead‑generation tactic that leads to inflated pricing once the technician is on‑site. A modest, transparent service fee, applied toward the repair if you hire them, is often a signal of a provider who is upfront about their pricing from the start.</li>
             </ul>
           </section>
 
@@ -228,11 +234,16 @@ export default function CostGuidePage() {
             <h2 className="text-2xl font-bold text-ink mb-3">Section 5: Cost questions homeowners ask first</h2>
             <h3 className="text-lg font-bold text-ink mb-2">How much does an emergency plumber cost per hour in DFW?</h3>
             <p className="text-ink-2 mb-4">
-              Standard labor runs roughly $75-$175 an hour in Dallas-Fort Worth, and after-hours work on nights, weekends and holidays runs 1.5x to 3x that. On top of labor there is usually a call-out (dispatch or diagnostic) fee of about $50-$250, which is often credited toward the repair if you hire the provider.
+              There is no single hourly rate PlumbingHands can promise: labour, the call-out
+              (dispatch or diagnostic) fee and any after-hours premium are set by the independent
+              provider. Ask for each as a separate written line, and whether the call-out fee is
+              credited toward the repair if you hire that provider.
             </p>
             <h3 className="text-lg font-bold text-ink mb-2">How much does emergency plumbing cost in total?</h3>
             <p className="text-ink-2 mb-4">
-              It depends on the job. A simple drain clog often lands around $100-$300; a burst pipe section can run $125 to $2,500+ depending on access; a water heater repair runs $150-$700. Ask for an itemized quote -- dispatch, diagnostic, labor and parts as separate line items -- before you approve any work.
+              It depends on the job, access, parts and timing, which is why the Section 2 table is
+              a sourced benchmark range and not a quote. Ask for an itemized quote -- dispatch,
+              diagnostic, labor and parts as separate line items -- before you approve any work.
             </p>
           </section>
 
@@ -243,7 +254,7 @@ export default function CostGuidePage() {
           <div className="mt-10">
             <PathTable path="/guides/dfw-emergency-plumbing-costs" />
             <LowRankDepth path="/guides/dfw-emergency-plumbing-costs" />
-            <FAQBlock faqs={lowRankFaqs["/guides/dfw-emergency-plumbing-costs"] || []} />
+            <FAQBlock faqs={costFaqs} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
             <TopicHubLinks path="/guides/dfw-emergency-plumbing-costs" />
             <PostedMaterialReviews articlePath="/guides/dfw-emergency-plumbing-costs" />

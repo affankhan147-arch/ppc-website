@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "Where is the main water shutoff valve in a Dallas-Fort Worth home?",
     answer:
-      "Dallas Water Utilities says the private shut-off valve is frequently near an outside faucet and close to the house. Homes with in-ground irrigation may have it near the irrigation valves, often near the property line, and older homes may have a buried valve with a small L-shaped iron handle. In Fort Worth, the resident-side gate valve in the meter box is also a shutoff point. Garage, utility closet, and water-heater locations are common indoor patterns, so check those too and test whichever valve you find.",
+      "Dallas Water Utilities says the private shut-off valve is frequently near an outside faucet and close to the house. Homes with in-ground irrigation may have it near the irrigation valves, often near the property line, and older homes may have a buried valve with a small L-shaped iron handle. In Fort Worth, the resident-side gate valve in the meter box is also a shutoff point. \n\nGarage, utility closet, and water-heater locations are common indoor patterns, so check those too and test whichever valve you find.",
   },
   {
     question: "How do I test my water shutoff valve before a freeze?",
@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "What should I do first if a pipe bursts?",
     answer:
-      "Shut off the water at the closest valve first, then at the main shutoff if needed. Keep people away from wet electrics, open a low faucet to relieve pressure, photograph the damage before cleanup, and then call for help. Never thaw a frozen pipe with an open flame or torch. If you need a provider, confirm the business name, the responsible master plumber's Texas license, the price in writing, and the arrival plan directly with that provider.",
+      "Shut off the water at the closest valve first, then at the main shutoff if needed. Keep people away from wet electrics, open a low faucet to relieve pressure, photograph the damage before cleanup, and then call for help. \n\nNever thaw a frozen pipe with an open flame or torch. If you need a provider, confirm the business name, the responsible master plumber's Texas license, the price in writing, and the arrival plan directly with that provider.",
   },
   {
     question: "Is PlumbingHands a plumbing company?",
@@ -418,7 +418,7 @@ export default function ShutoffFreezeChecklistPage() {
                 plumber&apos;s Texas license number, and get the price in
                 writing before work starts. Our walkthrough of{" "}
                 <Link
-                  href="/blog/how-to-verify-a-texas-plumbers-license"
+                  href="/guides/how-to-verify-a-texas-plumber-license"
                   className="text-accent underline"
                 >
                   how to verify a Texas plumber&apos;s license

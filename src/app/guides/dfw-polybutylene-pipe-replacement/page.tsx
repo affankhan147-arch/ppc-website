@@ -15,6 +15,13 @@ export const metadata = buildMetadata({
   path: "/guides/dfw-polybutylene-pipe-replacement"
 });
 
+// Lagging-4: FAQ answers carrying unsourced dollar figures are pruned at
+// render (their source data, src/data/lowRankPremium.ts, is outside this
+// staged set) and the accordion is capped at 6; schema = visible.
+const polyFaqs = (lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || [])
+  .filter((faq) => !faq.answer.includes("$"))
+  .slice(0, 6);
+
 export default function PolybutylenePipeGuidePage() {
   return (
     <>
@@ -25,7 +32,7 @@ export default function PolybutylenePipeGuidePage() {
             "Polybutylene Pipe in DFW – Identification, Insurance, Replacement",
             "A research-backed guide to polybutylene (PB) pipe: how to identify it, why DFW homes are at added risk, insurance implications, and real replacement costs."
           ),
-          faqSchema(lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []),
+          faqSchema(polyFaqs),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Guides", path: "/guides" },
@@ -142,15 +149,14 @@ export default function PolybutylenePipeGuidePage() {
               If PB pipe is identified, replacement is the most common and reliable solution. The approach can vary depending on the home&apos;s layout, the extent of the piping, and budget.
             </p>
             <p className="text-ink-2 mb-4">
-              <strong>How to read the costs below:</strong> the repipe ranges in this section are
-              planning benchmarks, not a PlumbingHands quote and not a promise from any provider,
-              and no source is named for them on this page. PlumbingHands is a referral service
-              and does not repipe homes or set prices, so test every range against a written,
-              itemised quote from the matched provider — labour, materials, permits and any
-              restoration work as separate lines — before approving replacement.
+              <strong>How to read the costs below:</strong> this page no longer carries repipe
+              price ranges, because no source was named for them here and PlumbingHands does not
+              repipe homes or set prices. What decides a quote is listed below; test it against a
+              written, itemised quote from the matched provider — labour, materials, permits and
+              any restoration work as separate lines — before approving replacement.
             </p>
             <p className="text-ink-2 mb-4">
-              <strong>Full re-pipe</strong> - This is the standard recommendation. A full re-pipe replaces all of the home&apos;s PB supply lines with modern PEX piping, ensuring that the entire system is safe and up to code. Costs for a full re-pipe in the DFW area typically range from <strong>$4,000 to $15,000</strong>, depending on:
+              <strong>Full re-pipe</strong> - This is the standard recommendation. A full re-pipe replaces all of the home&apos;s PB supply lines with modern PEX piping, ensuring that the entire system is safe and up to code. What a full re-pipe quote depends on:
             </p>
             <ul className="list-disc list-inside text-ink-2 space-y-2 mb-4">
               <li>The size of the home</li>
@@ -159,7 +165,8 @@ export default function PolybutylenePipeGuidePage() {
               <li>The need for drywall or flooring repairs</li>
             </ul>
             <p className="text-ink-2 mb-4">
-              For smaller homes where the scope is limited to replacing PB pipe only, costs tend to fall in the <strong>$4,000-$8,000</strong> range. For larger homes or those requiring significant access work, costs can reach <strong>$12,000-$15,000</strong>. Our{" "}
+              Smaller homes with PB-only scope sit at the simpler end; larger homes or significant
+              access work sit at the complex end. Our{" "}
               <a href="/tools/repipe-cost-calculator" className="text-accent underline">whole-house repipe cost calculator</a>{" "}
               lets you plug in your home&apos;s actual square footage and compare a PEX vs. copper estimate directly.
             </p>
@@ -174,7 +181,7 @@ export default function PolybutylenePipeGuidePage() {
             </ol>
             <p className="text-ink-2 mb-4">Additional real-world details to confirm before signing:</p>
             <ul className="list-disc list-inside text-ink-2 space-y-2 mb-4">
-              <li><strong>Permit fees</strong> can range from $50 to $800 depending on the city - Fort Worth, for example, explicitly requires permits for repipe work.</li>
+              <li><strong>Permit fees</strong> vary by city and are set by the city, not the provider - Fort Worth, for example, explicitly requires permits for repipe work, so ask for the permit line and who pulls it.</li>
               <li><strong>Drywall repair is commonly excluded</strong> from the base quote. Confirm in writing whether opening walls, repairing drywall, or repainting is included or will be billed separately.</li>
             </ul>
             <p className="text-ink-2">
@@ -197,7 +204,7 @@ export default function PolybutylenePipeGuidePage() {
           </section>
           <PathTable path="/guides/dfw-polybutylene-pipe-replacement" />
           <LowRankDepth path="/guides/dfw-polybutylene-pipe-replacement" />
-          <FAQBlock faqs={lowRankFaqs["/guides/dfw-polybutylene-pipe-replacement"] || []} />
+          <FAQBlock faqs={polyFaqs} />
           <ContextualInterlinks path="/guides/dfw-polybutylene-pipe-replacement" />
           <TopicHubLinks path="/guides/dfw-polybutylene-pipe-replacement" />
           <PostedMaterialReviews articlePath="/guides/dfw-polybutylene-pipe-replacement" />
