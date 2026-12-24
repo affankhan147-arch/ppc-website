@@ -186,7 +186,7 @@ export default async function ServicePage({ params }: Props) {
         <div className="photo-frame relative mt-6 h-64 w-full overflow-hidden sm:h-80">
           <Image
             src={getArticleImage(service.slug, services.findIndex((item) => item.slug === service.slug))}
-            alt={`${displayName} in Dallas-Fort Worth - provider responding to an active service call`}
+            alt={`${displayName} referral in Dallas-Fort Worth — confirm the independent provider licence, scope and written price`}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"

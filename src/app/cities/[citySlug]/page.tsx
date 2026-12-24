@@ -9,7 +9,7 @@ import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, Enhancemen
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
 import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
 import { getCitySources } from "@/data/externalSources";
-import { emergencyFaqs, universalFaqs } from "@/data/faqs";
+import { emergencyFaqs } from "@/data/faqs";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { cityPageEnhancements } from "@/data/pageEnhancements";
 import { cityHubEnhancementsDay4, cityHubValuePropsDay4 } from "@/data/cityHubEnhancementsDay4";
@@ -142,7 +142,10 @@ export default async function CityPage({ params }: Props) {
   // (they stay on /faq) and render local-only; otherwise keep the current
   // assembly so untouched city pages still show 8 FAQs. (This template has
   // 3 local template questions, so >= 4 local means >= 1 extraFaq.)
-  const faqs = [...(lowRankFaqs[path] || []), ...(localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs, ...universalFaqs])].slice(0, 8);
+  // Lagging-4: FAQ accordion capped at 6; the universal generic tail is
+  // pruned and at most 2 emergency FAQs fill a thin local set. Schema and
+  // visible FAQs read this same array. Template-wide for city pages.
+  const faqs = [...(lowRankFaqs[path] || []), ...(localFaqs.length >= 4 ? localFaqs : [...localFaqs, ...emergencyFaqs.slice(0, 2)])].slice(0, 6);
 
   return (
     <main className="page-shell">
@@ -185,7 +188,7 @@ export default async function CityPage({ params }: Props) {
         <div className="photo-frame mt-6 h-64 w-full sm:h-80">
           <Image
             src={getArticleImage(undefined, 178 + cities.findIndex((item) => item.slug === city.slug))}
-            alt={`Plumbing repair work in a ${city.name}, Texas home`}
+            alt={`Emergency plumbing referral for a ${city.name}, Texas home: confirm the provider licence, scope and written price`}
             fill
             sizes="(min-width: 1024px) 56rem, 100vw"
             className="object-cover"

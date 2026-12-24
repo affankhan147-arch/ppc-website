@@ -7,7 +7,6 @@ import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources, SplitParagraphs } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
-import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { services } from "@/data/services";
 import { getArticleImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
@@ -76,7 +75,14 @@ const hubFaqs = [
 
 export default function ServicesHubPage() {
   const path = "/services";
-  const faqs = [...hubFaqs, ...emergencyFaqs.slice(0, 1)]; // SERP11: cap 8, was 11
+  // Lagging-4: the two 24/7 arrival FAQs belong to the 24-hour owner page
+  // (cannibalisation), and the generic emergency tail is pruned; this hub
+  // keeps 5 category-choice FAQs in one accordion, schema = visible.
+  const faqs = hubFaqs.filter(
+    (faq) =>
+      faq.question !== "Are emergency plumbing services really available 24/7?" &&
+      faq.question !== "How fast can a 24-hour plumber respond in DFW?"
+  );
   const categorySlugs = Array.from(new Set(services.map((service) => service.categorySlug)));
 
   return (
@@ -143,7 +149,7 @@ export default function ServicesHubPage() {
       <div className="photo-frame relative mt-2 h-64 w-full overflow-hidden sm:h-80">
         <Image
           src={getArticleImage(undefined, 148)}
-          alt="24/7 emergency plumbing technician responding to a service call in Dallas-Fort Worth"
+          alt="Comparing Dallas-Fort Worth plumbing service categories before requesting a free referral"
           fill
           sizes="(min-width: 1024px) 56rem, 100vw"
           className="object-cover"
@@ -165,12 +171,11 @@ export default function ServicesHubPage() {
                     <Link href={`/services/${service.slug}`}>{titleCase(service.name)}</Link>
                   </h3>
                   <SplitParagraphs className="mt-2 text-sm font-semibold leading-6 text-ink-2" text={service.shortAnswer} />
-                  <Link
-                    href={`/services/${service.slug}`}
-                    className="mt-4 inline-flex items-center gap-2 text-base font-bold text-accent"
-                  >
+                  {/* Owner-dilution cap: the card title above is the one link
+                      to this service; no second same-href link per card. */}
+                  <span className="mt-4 inline-flex items-center gap-2 text-base font-bold text-accent">
                     View details
-                  </Link>
+                  </span>
                 </article>
               ))}
             </div>
@@ -205,7 +210,6 @@ export default function ServicesHubPage() {
       <PostedMaterialReviews articlePath={path} />
       <InternalLinks
         extra={[
-          { label: "emergency plumber and 24 hour plumber help", href: "/services/24-hour-emergency-plumber" },
           { label: "same day plumber", href: "/services/same-day-plumber-connection" },
           { label: "commercial plumbing services", href: "/services/commercial-emergency-plumbing" },
           { label: "gutter services", href: "/services/gutter-services" },

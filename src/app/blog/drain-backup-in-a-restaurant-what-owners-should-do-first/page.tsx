@@ -25,15 +25,15 @@ const faqs = [
   },
   {
     question: "How often does a grease trap need to be cleaned in Dallas-Fort Worth?",
-    answer: "Dallas requires grease traps to be fully emptied and cleaned by a licensed hauler at least every 90 days, or sooner if grease and solids reach 25% of the trap's capacity - whichever comes first. Fort Worth follows a similar interval and also requires permits, inspections, and a minimum trap size (roughly 500 to 750 gallons depending on the establishment) at installation. Arlington sizes grease traps based on fixture count rather than a flat minimum. Check with your specific city's water utilities or pretreatment program for the exact current rule, since intervals and paperwork requirements can vary by city and change over time."
+    answer: "Dallas requires grease traps to be fully emptied and cleaned by a licensed hauler at least every 90 days, or sooner if grease and solids reach 25% of the trap's capacity - whichever comes first. \n\nFort Worth follows a similar interval and also requires permits, inspections, and a minimum trap size (roughly 500 to 750 gallons depending on the establishment) at installation. Arlington sizes grease traps based on fixture count rather than a flat minimum. \n\nCheck with your specific city's water utilities or pretreatment program for the exact current rule, since intervals and paperwork requirements can vary by city and change over time."
   },
   {
     question: "What happens if a restaurant's grease trap backup reaches the sewer system?",
-    answer: "Grease that escapes a trap and hardens inside city sewer lines is a leading cause of sanitary sewer overflows (SSOs), and DFW-area cities can issue fines - sometimes into the thousands of dollars - to the business responsible, on top of the cost of cleanup and any repair to your own plumbing. Maintenance records are also typically required to be kept on file (five years in both Dallas and Fort Worth), so a poorly documented trap can turn a single backup into a compliance problem during your next inspection."
+    answer: "Grease that escapes a trap and hardens inside city sewer lines is a leading cause of sanitary sewer overflows (SSOs), and DFW-area cities can issue fines - sometimes into the thousands of dollars - to the business responsible, on top of the cost of cleanup and any repair to your own plumbing. \n\nMaintenance records are also typically required to be kept on file (five years in both Dallas and Fort Worth), so a poorly documented trap can turn a single backup into a compliance problem during your next inspection."
   },
   {
     question: "Is a kitchen drain backup a plumber problem or a grease trap service problem?",
-    answer: "It can be either, and the fix is different. A grease trap that is simply full needs pumping by a licensed liquid waste hauler, not a plumber. A backup caused by a cracked or misaligned trap, a blocked line between the kitchen and the trap, or a restriction further downstream in your main line is a plumbing problem. If pumping the trap does not resolve a slow or backed-up drain, or if the backup keeps recurring shortly after a routine cleaning, that points toward a line or grade issue that a plumber needs to diagnose, not a grease volume issue."
+    answer: "It can be either, and the fix is different. A grease trap that is simply full needs pumping by a licensed liquid waste hauler, not a plumber. A backup caused by a cracked or misaligned trap, a blocked line between the kitchen and the trap, or a restriction further downstream in your main line is a plumbing problem. \n\nIf pumping the trap does not resolve a slow or backed-up drain, or if the backup keeps recurring shortly after a routine cleaning, that points toward a line or grade issue that a plumber needs to diagnose, not a grease volume issue."
   },
   {
     question: "Do enzyme or chemical drain treatments work instead of pumping a grease trap?",
@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     question: "Who provides emergency commercial plumbing for a restaurant kitchen backup?",
-    answer: "Plumbing Hands connects Dallas-Fort Worth restaurants with commercial emergency plumbing providers for kitchen drain and grease-trap-adjacent line backups - the plumbing side of the problem (diagnosing whether it's a line blockage, a trap installation issue, or a main sewer problem, and clearing it), not the grease trap pumping itself, which is a licensed liquid waste hauler's job. Have your affected fixtures, how long the backup has been happening, and your last known grease trap cleaning date ready when you request service."
+    answer: "Plumbing Hands connects Dallas-Fort Worth restaurants with commercial emergency plumbing providers for kitchen drain and grease-trap-adjacent line backups - the plumbing side of the problem (diagnosing whether it's a line blockage, a trap installation issue, or a main sewer problem, and clearing it), not the grease trap pumping itself, which is a licensed liquid waste hauler's job. Have your affected fixtures ready when you request service."
   },
   {
     question: "How do I get rid of drain flies in a restaurant kitchen?",
@@ -65,6 +65,19 @@ const faqs = [
   }
 ];
 
+// Lagging-4: accordion capped at 6 distinct topical FAQs. The generic
+// insurance and who-provides questions (referral line already early on the
+// page) and the drain-gnats near-duplicate of the drain-flies FAQ are
+// pruned; schema and visible FAQs read this same array.
+const visibleFaqs = faqs
+  .filter(
+    (faq) =>
+      faq.question !== "Will my business insurance cover a restaurant drain backup?" &&
+      faq.question !== "Who provides emergency commercial plumbing for a restaurant kitchen backup?" &&
+      faq.question !== "Are drain gnats and drain flies the same thing?"
+  )
+  .slice(0, 6);
+
 // Search-result title matches the top GSC query ("emergency commercial plumbing for restaurant
 // kitchen backups", pos ~9). H1 stays `title`.
 export const metadata: Metadata = buildMetadata({
@@ -82,7 +95,7 @@ export default function DrainBackupRestaurantPage() {
           { name: "Guides", path: "/blog" },
           { name: title, path }
         ]),
-        faqSchema(faqs.slice(0, 8))
+        faqSchema(visibleFaqs)
       ]} />
       <JsonLd data={articleSchema(path, title, description)} />
       <Breadcrumbs items={[
@@ -253,7 +266,7 @@ export default function DrainBackupRestaurantPage() {
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Frequently Asked Questions</h2>
         <div className="mt-4 grid gap-3">
-          {faqs.slice(0, 8).map((faq) => (
+          {visibleFaqs.map((faq) => (
             <details key={faq.question} className="rounded-card border border-rule bg-paper p-4">
               <summary className="cursor-pointer font-bold text-ink">{faq.question}</summary>
               <SplitParagraphs className="mt-2 leading-7 text-ink-2" text={faq.answer} />
