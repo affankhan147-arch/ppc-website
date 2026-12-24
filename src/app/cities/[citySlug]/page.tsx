@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable , SplitParagraphs } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
@@ -162,7 +162,9 @@ export default async function CityPage({ params }: Props) {
           <p className="mt-3 text-sm text-muted">Last reviewed {reviewLabel(cityPagesReviewed)}</p>
           <p className="lead mt-4 text-ink-2">
             Need an emergency plumber in {city.name}, TX? This page routes emergency plumbing calls: active leaks, pipe breaks, drain and
-            sewer backups, overflowing toilets, and water heater failures, in {city.name} and nearby {city.countyHint} areas to available providers.{" "}
+            sewer backups, overflowing toilets, and water heater failures, in {city.name} and nearby {city.countyHint} areas to available providers.
+          </p>
+          <p className="lead mt-4 text-ink-2">
             {cityValueProp(city)}
             {has24HourPage ? (
               <>
@@ -175,6 +177,7 @@ export default async function CityPage({ params }: Props) {
             ) : null}
           </p>
           <EarlyReferralDisclosure />
+          <TopicHubStrip path={path} />
           <div className="mt-6">
             <CallButton location={`city-${city.slug}-top`} pagePath={path} pageType="city" city={city.name} service="Emergency plumbing" />
           </div>
@@ -206,7 +209,7 @@ export default async function CityPage({ params }: Props) {
             {searchAnswers.items.map((item) => (
               <div key={item.question}>
                 <h3 className="text-lg font-bold text-ink">{item.question}</h3>
-                <p className="mt-2 leading-7 text-ink-2">{item.answer}</p>
+                <SplitParagraphs className="mt-2 leading-7 text-ink-2" text={item.answer} />
                 {item.link ? (
                   <p className="mt-2">
                     <Link className="font-bold text-accent underline" href={item.link.href}>

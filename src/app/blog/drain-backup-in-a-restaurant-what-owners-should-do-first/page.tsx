@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { DirectAnswer, EarlyReferralDisclosure, InternalLinks, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
@@ -98,6 +98,7 @@ export default function DrainBackupRestaurantPage() {
           A restaurant drain backup should be treated as urgent given health code, food safety, and service disruption risk. In the first few minutes: stop using any affected fixture (sink, floor drain, dishwasher, or toilet), keep staff and customers away from the area, document what you see with photos, and request a commercial emergency plumbing connection with details about which lines are affected and whether the backup involves the grease trap or a main line.
         </p>
       </DirectAnswer>
+      <TopicHubStrip path={path} />
 
       <section className="content-section">
         <div className="overflow-hidden border border-rule">
@@ -219,13 +220,17 @@ export default function DrainBackupRestaurantPage() {
         <p className="mt-3">In a Dallas–Fort Worth restaurant running fryers through a long lunch and dinner service, that film is fed by grease, food fines and standing water that never quite dries out between close and open.</p>
         <p className="mt-3">If you are seeing drain flies hovering over one floor drain, look closer before you reach for a spray: lift the grate if it comes up safely, shine a light in, and check for drain fly larvae, the tiny worm-like stage living in that film.</p>
         <p className="mt-3">
-          Larvae mean the drain has been holding organic build-up for a while, not just since yesterday. A single drain with flies usually points to local build-up in that branch. Flies at several drains, slow drainage across the kitchen, or a sour sewer smell near the grease trap points the other way — the line itself may be narrowing, and the flies are simply the first thing you noticed. That distinction matters, because surface cleaning fixes the first case and only hides the second.
+          Larvae mean the drain has been holding organic build-up for a while, not just since yesterday. A single drain with flies usually points to local build-up in that branch. Flies at several drains, slow drainage across the kitchen, or a sour sewer smell near the grease trap points the other way — the line itself may be narrowing, and the flies are simply the first thing you noticed. </p>
+        <p className="mt-3">
+          That distinction matters, because surface cleaning fixes the first case and only hides the second.
         </p>
         <h3 className="mt-6 text-xl font-bold text-ink">How to get rid of drain flies without masking a bigger blockage</h3>
         <p className="mt-3">
           Start with the film, not the flies. Scrub the grate and the first stretch of pipe you can safely reach, flush the drain with hot water, and clear any food debris sitting in the basket or trap. An enzyme drain cleaner can then help break down the remaining organic layer in a slow, greasy kitchen drain, used exactly as its label directs and never mixed with other chemicals. </p>
         <p className="mt-3">
-          Treat a harsh chemical drain cleaner differently: in a commercial line that is already backing up, it can sit in standing water, create a splash and fume risk for staff, and still leave the grease mass untouched further down the pipe. If flies return within days, drainage stays slow, or water rises in a floor drain when the dish pit empties, stop treating it as housekeeping. That pattern needs the line itself checked — PlumbingHands can match you with a provider for <Link href="/services/emergency-drain-cleaning" className="text-accent underline">emergency drain cleaning</Link>, and for a kitchen that cannot trade through a backup, <Link href="/services/commercial-emergency-plumbing" className="text-accent underline">commercial emergency plumbing</Link> is the faster route to request. Before you approve any work, it also helps to see how <Link href="/cost-guides/drain-cleaning-cost-dfw" className="text-accent underline">drain cleaning cost in DFW</Link> is usually built up, so the quote you are given makes sense line by line.
+          Treat a harsh chemical drain cleaner differently: in a commercial line that is already backing up, it can sit in standing water, create a splash and fume risk for staff, and still leave the grease mass untouched further down the pipe. If flies return within days, drainage stays slow, or water rises in a floor drain when the dish pit empties, stop treating it as housekeeping. </p>
+        <p className="mt-3">
+          That pattern needs the line itself checked — PlumbingHands can match you with a provider for <Link href="/services/emergency-drain-cleaning" className="text-accent underline">emergency drain cleaning</Link>, and for a kitchen that cannot trade through a backup, <Link href="/services/commercial-emergency-plumbing" className="text-accent underline">commercial emergency plumbing</Link> is the faster route to request. Before you approve any work, it also helps to see how <Link href="/cost-guides/drain-cleaning-cost-dfw" className="text-accent underline">drain cleaning cost in DFW</Link> is usually built up, so the quote you are given makes sense line by line.
         </p>
         <h3 className="mt-6 text-xl font-bold text-ink">Tape test, biofilm scrub and the schedule inspectors expect</h3>
         <p className="mt-3">
@@ -237,7 +242,9 @@ export default function DrainBackupRestaurantPage() {
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">Plumber, Grease Hauler, or Restoration Company First?</h2>
         <p className="mt-2">
-          For a straightforward full trap, call your licensed grease hauler. For anything involving a suspected line blockage, damaged trap, or backup that a routine pumping did not fix, that is a plumbing call. If wastewater has already spread onto flooring, into walls, or under equipment, the plumbing side generally needs to be controlled first - stopping the source and clearing the line - before a water-restoration company can safely dry the space and check for hidden moisture. See our guide on <Link href="/blog/plumber-or-water-restoration-company-first" className="text-accent underline">who to call first after a leak or backup</Link> for more on that sequencing.
+          For a straightforward full trap, call your licensed grease hauler. For anything involving a suspected line blockage, damaged trap, or backup that a routine pumping did not fix, that is a plumbing call. </p>
+        <p className="mt-2">
+          If wastewater has already spread onto flooring, into walls, or under equipment, the plumbing side generally needs to be controlled first - stopping the source and clearing the line - before a water-restoration company can safely dry the space and check for hidden moisture. See our guide on <Link href="/blog/plumber-or-water-restoration-company-first" className="text-accent underline">who to call first after a leak or backup</Link> for more on that sequencing.
         </p>
       </section>
 

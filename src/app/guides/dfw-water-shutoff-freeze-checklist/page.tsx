@@ -10,7 +10,7 @@ import {
   articleSchema,
   faqSchema,
 } from "@/lib/schema";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
@@ -128,6 +128,7 @@ export default function ShutoffFreezeChecklistPage() {
             because in Dallas-Fort Worth the damage from a burst pipe is set
             by how fast the water stops, not by how fast anyone arrives.
           </p>
+          <TopicHubStrip path={path} />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-shutoff-freeze-checklist-top" />
@@ -176,6 +177,8 @@ export default function ShutoffFreezeChecklistPage() {
                 DFW freeze history data
               </Link>{" "}
               shows how often the metroplex actually drops below freezing.
+            </p>
+            <p className="text-ink-2 mb-4">
               This page is the practical companion: the shutoff and freeze
               routine itself, drawn from Dallas and Fort Worth city guidance.
             </p>
@@ -209,7 +212,9 @@ export default function ShutoffFreezeChecklistPage() {
               stop. Turn it back on and check the valve stem and the pipe
               around it for weeping. Note stiffness, corrosion, or a handle
               that spins without closing: each one means the valve may fail
-              you in the only minute it matters. Do not force a seized valve
+              you in the only minute it matters. </p>
+            <p className="text-ink-2 mb-4">
+              Do not force a seized valve
               with a cheater bar, because snapping a corroded stem turns a
               planned replacement into an open pipe. Book an independent
               licensed plumber to service or replace a doubtful valve before

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources, SplitParagraphs } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
@@ -116,6 +116,7 @@ export default function ServicesHubPage() {
               plumbing services from a burst pipe in a Plano attic to a
               sewer backup in Fort Worth, day or night.
             </p>
+            <TopicHubStrip path={path} />
             <ul className="mt-5 grid gap-3 text-lg font-bold text-ink sm:grid-cols-2">
               {hubBullets.map((item) => (
                 <li key={item} className="flex gap-2 rounded-card border border-rule bg-paper p-3">

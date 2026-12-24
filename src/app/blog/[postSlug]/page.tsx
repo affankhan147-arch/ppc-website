@@ -3,9 +3,9 @@ import Image from "next/image";
 import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import TopicHubLinks from "@/components/TopicHubLinks";
+import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
-import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable } from "@/components/PageSections";
+import { ContextualInterlinks, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -56,12 +56,31 @@ export default async function BlogPostPage({ params }: Props) {
   const enhancement = blogEnhancements[post.slug];
   // 22 Dec 2026 preview: bathtub FAQs replace the generic layer; sewer
   // camera keeps its existing specific FAQs plus the 4 new cluster FAQs.
-  // Every other post keeps the previous construction and 8-FAQ cap.
+  // 24 Dec topical staging: the scalding-shower post (freeze hub spoke) also
+  // drops the generic emergency/universal tail and the "quick decision" FAQ
+  // (it repeated the lead and Quick-answer box word for word), keeping only
+  // topical FAQs. Every other post keeps the previous construction.
   const faqs =
     path === "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"
       ? [...(lowRankFaqs[path] || [])]
       : path === "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"
         ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])].slice(0, 8)
+        : path === "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means"
+          ? [
+              ...(lowRankFaqs[path] || []),
+              {
+                question: "What does anti-scald protection mean on a shower valve?",
+                answer: "Pressure-balancing and thermostatic shower valves built to ASSE 1016 are designed to limit temperature swings when pressure changes elsewhere in the house. A valve that no longer does that has lost its anti-scald protection, whatever the water heater setting says; many codes and manufacturers treat about 120 degrees Fahrenheit at the fixture as the upper target, so confirm the exact requirement for your city and valve model with the matched provider."
+              },
+              {
+                question: "Can the shower valve be repaired, or does it need replacing?",
+                answer: "Ask whether your specific valve model is repairable with a cartridge replacement or requires a full valve replacement, and describe whether the swings are triggered by another fixture being used. If children or elderly household members use this shower, mention that so the urgency is properly understood. PlumbingHands is a referral service and does not replace valves itself."
+              },
+              {
+                question: "When should I stop using the shower?",
+                answer: "Avoid using the shower until the valve is checked if scalding swings have happened more than once, especially with children, elderly residents, or anyone with reduced mobility or sensation in the household."
+              }
+            ]
         : [
             ...(lowRankFaqs[path] || []),
             ...(enhancement?.extraFaqs || []),
@@ -94,8 +113,9 @@ export default async function BlogPostPage({ params }: Props) {
       <article className="mt-6 max-w-4xl">
         <h1 className="display-title mt-3 text-4xl font-bold leading-tight text-ink">{post.title}</h1>
         <Byline path={path} />
-        <p className="lead mt-6 text-ink-2">{post.directAnswer}</p>
+        <SplitParagraphs className="lead mt-6 text-ink-2" text={post.directAnswer} />
         <EarlyReferralDisclosure />
+        <TopicHubStrip path={path} />
         {/* Batch #1 (2026-12-07, D-01): this post is the de-optimised loser for
             "emergency water heater repair" -- the service page is the winner.
             High contextual link to the winner, money keyword as anchor. */}
@@ -123,7 +143,11 @@ export default async function BlogPostPage({ params }: Props) {
       </article>
       <div className="mt-8 answer-grid">
         <div>
-          <DirectAnswer>{post.directAnswer}</DirectAnswer>
+          {/* SERP12 R2: the lead above already carries post.directAnswer word
+              for word, so the former Quick-answer box repeated it verbatim
+              (A4 topical-purity / V prose-wall blocker on bathtub, sewer and
+              scalding). The answer now appears once, early; this section
+              moves straight to the decision step. */}
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink">How to decide what happens next</h2>
             <p className="mt-3 leading-7 text-ink-2">
