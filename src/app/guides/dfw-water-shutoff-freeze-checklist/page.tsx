@@ -10,6 +10,8 @@ import {
   articleSchema,
   faqSchema,
 } from "@/lib/schema";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
@@ -566,6 +568,8 @@ export default function ShutoffFreezeChecklistPage() {
           </div>
 
           <ContextualInterlinks path={path} />
+          <TopicHubLinks path={path} />
+          <PostedMaterialReviews articlePath={path} />
           <div className="mt-10">
             <InternalLinks
               extra={[

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources, SplitParagraphs } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
 import { emergencyFaqs, universalFaqs } from "@/data/faqs";
@@ -191,6 +193,7 @@ export default function ServicesHubPage() {
       </section>
 
       <ContextualInterlinks path={path} />
+      <TopicHubLinks path={path} />
       <OfficialSources
         title="Official resources for choosing an emergency plumbing service"
         intro="Whichever service you need, check the plumber's Texas license first and know what a typical home policy covers after sudden water damage."
@@ -198,6 +201,7 @@ export default function ServicesHubPage() {
       />
 
       <FAQBlock faqs={faqs} />
+      <PostedMaterialReviews articlePath={path} />
       <InternalLinks
         extra={[
           { label: "emergency plumber and 24 hour plumber help", href: "/services/24-hour-emergency-plumber" },

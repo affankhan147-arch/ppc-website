@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable , SplitParagraphs } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
 import { cityPagesReviewed, reviewLabel } from "@/data/contentReviewed";
@@ -310,7 +312,9 @@ export default async function CityPage({ params }: Props) {
       <LowRankDepth path={path} />
       <PathTable path={path} />
       <ContextualInterlinks path={path} />
+      <TopicHubLinks path={path} />
       <FAQBlock faqs={faqs} />
+      <PostedMaterialReviews articlePath={path} />
       <InternalLinks
         extra={[
           ...(enhancement?.extraLinks || []),

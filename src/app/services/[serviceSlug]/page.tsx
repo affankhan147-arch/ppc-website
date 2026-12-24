@@ -3,6 +3,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources, PathTable, SplitParagraphs , EarlyReferralDisclosure } from "@/components/PageSections";
 import { cities, priorityCityServiceCombos } from "@/data/cities";
 import { costGuides } from "@/data/costGuides";
@@ -239,7 +241,9 @@ export default async function ServicePage({ params }: Props) {
       <LowRankDepth path={path} />
       <PathTable path={path} />
       <ContextualInterlinks path={path} />
+      <TopicHubLinks path={path} />
       <FAQBlock faqs={faqs} />
+      <PostedMaterialReviews articlePath={path} />
       <InternalLinks
         extra={[
           ...cityHubLinks,

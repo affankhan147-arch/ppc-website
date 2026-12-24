@@ -3,6 +3,8 @@ import Image from "next/image";
 import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
@@ -159,6 +161,7 @@ export default async function BlogPostPage({ params }: Props) {
       <LowRankDepth path={path} />
       <PathTable path={path} />
       <ContextualInterlinks path={path} />
+      <TopicHubLinks path={path} />
       <OfficialSources
         title={sourcesHeading(post.title)}
         intro="These official and manufacturer sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical home policy covers, or read more on the specific problem before you approve work."
@@ -167,6 +170,7 @@ export default async function BlogPostPage({ params }: Props) {
       {/* M-5 (Batch C-ML): author box -- org byline, no person invented. */}
       <AuthorBox path={path} />
       <FAQBlock faqs={faqs} />
+      <PostedMaterialReviews articlePath={path} />
       <InternalLinks
         extra={[
           { label: "Emergency plumbing guide hub", href: "/blog" },
