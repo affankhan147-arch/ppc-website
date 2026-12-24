@@ -2,6 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
+import TopicHubLinks from "@/components/TopicHubLinks";
+import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { DirectAnswer, EarlyReferralDisclosure, InternalLinks, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { getTopicSources, sourcesHeading } from "@/data/externalSources";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -268,6 +270,8 @@ export default function DrainBackupRestaurantPage() {
         intro="These official sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical Texas home policy covers, or read more on the problem before you approve work."
         links={getTopicSources(`${title} sewer drain`)}
       />
+      <TopicHubLinks path={path} />
+      <PostedMaterialReviews articlePath={path} />
       <InternalLinks extra={[
         { label: "Commercial Emergency Plumbing", href: "/services/commercial-emergency-plumbing" },
         { label: "Same-Day Emergency Drain Service", href: "/services/emergency-drain-cleaning" },
