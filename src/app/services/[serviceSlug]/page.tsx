@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
-import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources } from "@/components/PageSections";
+import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { cities, priorityCityServiceCombos } from "@/data/cities";
 import { costGuides } from "@/data/costGuides";
 import { getServiceSources } from "@/data/externalSources";
@@ -153,9 +153,7 @@ export default async function ServicePage({ params }: Props) {
       <div className="mt-6">
         <article>
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
-          <p className="lead mt-4 text-ink-2">
-            {service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."}
-          </p>
+          <SplitParagraphs className="lead mt-4 max-w-prose text-ink-2" text={service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."} />
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>
           ) : null}
@@ -204,7 +202,7 @@ export default async function ServicePage({ params }: Props) {
       />
       <section className="content-section">
         <h2 className="text-2xl font-bold text-ink">{service.slug === "tankless-water-heater-repair" ? "Tankless water heater repair cost in DFW" : "Cost factors to confirm before work starts"}</h2>
-        <p className="mt-3 leading-7 text-ink-2">{service.costDiscussion}</p>
+        <SplitParagraphs text={service.costDiscussion} />
       </section>
       <CostFactors factors={service.costFactors} />
       <LocalGuidance />
@@ -238,6 +236,7 @@ export default async function ServicePage({ params }: Props) {
         </section>
       ) : null}
       <LowRankDepth path={path} />
+      <PathTable path={path} />
       <ContextualInterlinks path={path} />
       <FAQBlock faqs={faqs} />
       <InternalLinks

@@ -253,3 +253,140 @@ export function ContextualInterlinks({ path }: { path: string }) {
     </section>
   );
 }
+
+// SERP11 round 2: plain-text paragraphs (service seoIntro/costDiscussion and
+// similar data fields) ship as single blocks up to ~584 words. Split at
+// sentence boundaries into <=~75-word paragraphs, same rule as LowRankDepth.
+export function SplitParagraphs({ text, className = "mt-3 max-w-prose leading-7 text-ink-2" }: { text: string; className?: string }) {
+  const chunks: string[] = [];
+  let current = "";
+  let words = 0;
+  for (const sentence of text.split(/(?<=[.!?])\s+/)) {
+    if (!sentence) continue;
+    const count = sentence.split(/\s+/).filter(Boolean).length;
+    if (words > 0 && words + count > 75) { chunks.push(current); current = ""; words = 0; }
+    current = current ? current + " " + sentence : sentence;
+    words += count;
+  }
+  if (current) chunks.push(current);
+  return <>{chunks.map((chunk, i) => <p key={i} className={className}>{chunk}</p>)}</>;
+}
+
+// Early referral disclosure: trust statement inside the first screen, not
+// buried at word 700-1,900. Referral only; no licence/review/price claim.
+export function EarlyReferralDisclosure() {
+  return (
+    <p className="mt-4 max-w-prose rounded-card border border-rule bg-paper p-4 text-sm leading-6 text-ink-2">
+      <strong className="text-ink">How PlumbingHands works:</strong> this is a free referral service, not a plumbing
+      company. We connect you with independent local providers; confirm the provider&apos;s Texas licence, written
+      price, and arrival window directly before work starts. Call {siteConfig.phoneDisplay}.
+    </p>
+  );
+}
+
+// Decision tables keyed by path: scannable comparison instead of prose walls.
+// Facts only; no invented prices, licences, reviews, or arrival times.
+const pathTables: Record<string, { title: string; head: string[]; rows: string[][] }> = {
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": {
+    title: "Camera findings: what each one usually means next",
+    head: ["Finding", "What it points to", "Ask before digging"],
+    rows: [
+      ["Roots at a joint", "Joint gap or offset letting roots in", "Which joint, what depth, spot repair or full line?"],
+      ["Standing water / belly", "Low section holding water and solids", "How long is the belly and does it explain the backups?"],
+      ["Offset or cracked pipe", "Soil movement, age, or clay joint failure", "Can it be lined, or is excavation the only route?"],
+      ["Clean, round pipe", "Blockage was soft (grease, wipes, scale)", "Is clearing plus prevention enough for now?"],
+    ],
+  },
+  "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": {
+    title: "Branch line or main line? Read the pattern",
+    head: ["Pattern", "Likely level", "First move"],
+    rows: [
+      ["Only the tub drains slowly", "Tub branch / trap", "Clear the tub drain and overflow path first"],
+      ["Tub gurgles when toilet flushes", "Shared branch vent or partial blockage", "Check other fixtures on the same branch"],
+      ["Tub, toilet and sink react together", "Shared line or main sewer", "Stop adding water; main-line diagnosis first"],
+      ["Sewage smell at several drains", "Main line or vent problem", "Treat as urgent; do not keep flushing"],
+    ],
+  },
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": {
+    title: "Scalding swing: which part is failing?",
+    head: ["Symptom", "Common cause", "Check"],
+    rows: [
+      ["Scalding when a toilet flushes", "Pressure-balance or thermostatic cartridge worn", "Valve type and cartridge age"],
+      ["Sudden cold, then recovery", "Water heater capacity or dip tube issue", "Heater age and recovery behaviour"],
+      ["Only one shower swings", "That shower valve, not the heater", "Compare a second shower before replacing parts"],
+      ["Every fixture swings", "Heater, mixing valve, or pressure problem", "Whole-home pressure and heater outlet setting"],
+    ],
+  },
+  "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": {
+    title: "Grease trap, branch line, or main sewer?",
+    head: ["Sign", "Points to", "Owner action"],
+    rows: [
+      ["Slow kitchen drains, drain flies", "Grease build-up / trap due for cleaning", "Check last cleaning date and trap level"],
+      ["One fixture backs up only", "Branch line blockage", "Stop that fixture; clear the branch"],
+      ["Floor drains rise together", "Main line or sewer side", "Close affected area; urgent provider call"],
+      ["Backup after heavy rain", "Surcharged municipal main possible", "Document timing; ask provider to confirm level"],
+    ],
+  },
+  "/cities/fort-worth": {
+    title: "Fort Worth home type: what to check first",
+    head: ["Home type", "Watch first", "Tell the provider"],
+    rows: [
+      ["Historic pier-and-beam", "Under-floor supply and drain runs, freeze exposure", "Access point and any prior repipe"],
+      ["Older slab construction", "Under-slab leaks, clay sewer joints, tree roots", "Meter movement and backup history"],
+      ["Newer slab build", "Water heater, pressure, fixture valves", "Build year and heater age"],
+      ["Any home, sewage backup", "Main line level before fixture level", "Which fixtures react together"],
+    ],
+  },
+  "/services/24-hour-emergency-plumber": {
+    title: "Call now or wait until morning?",
+    head: ["Situation", "Timing", "While you wait"],
+    rows: [
+      ["Active leak you cannot stop", "Now", "Shut off main water; move valuables"],
+      ["Sewage backing into the home", "Now", "Stop flushing and running water"],
+      ["No water to the whole home", "Now", "Check meter and main shutoff position"],
+      ["Single slow drain, no backup", "Usually morning", "Avoid chemicals; note which fixture"],
+    ],
+  },
+  "/services/sink-and-shower-drain-backup": {
+    title: "Sink and shower together: where is the blockage?",
+    head: ["Pattern", "Likely level", "First move"],
+    rows: [
+      ["One sink slow only", "Trap or branch", "Clean trap and pop-up assembly"],
+      ["Sink and shower back up together", "Shared branch line", "Stop both; branch clearing, not plunging one"],
+      ["Toilet also gurgles or rises", "Main sewer line", "Stop water use; main-line diagnosis"],
+      ["Backup only after laundry runs", "Shared line capacity / partial blockage", "Note timing for the provider"],
+    ],
+  },
+  "/guides/dfw-water-shutoff-freeze-checklist": {
+    title: "Which shutoff, and when?",
+    head: ["Valve", "Use it when", "Before a freeze"],
+    rows: [
+      ["Main house shutoff", "Burst pipe or whole-home leak", "Find, test, photograph its location"],
+      ["Fixture shutoff", "One sink, toilet, or heater leak", "Turn each gently; note stiff valves"],
+      ["Water heater shutoff", "Heater leak or burst nearby", "Know gas/electric shutoff too"],
+      ["Hose bib / sprinkler isolation", "Exterior freeze protection", "Drain and insulate exposed runs"],
+    ],
+  },
+};
+
+export function PathTable({ path }: { path: string }) {
+  const table = pathTables[path];
+  if (!table) return null;
+  return (
+    <section className="content-section">
+      <h2 className="text-2xl font-bold text-ink">{table.title}</h2>
+      <div className="mt-4 overflow-x-auto">
+        <table className="w-full min-w-[36rem] border-collapse text-left text-sm leading-6 text-ink-2">
+          <thead>
+            <tr>{table.head.map((h) => <th key={h} className="border border-rule bg-paper p-3 font-bold text-ink">{h}</th>)}</tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row) => (
+              <tr key={row[0]}>{row.map((cell, i) => <td key={i} className="border border-rule p-3">{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
