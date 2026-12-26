@@ -80,6 +80,12 @@ const guides = [
       "A sourced data report on Dallas-Fort Worth water hardness by city, winter freeze frequency, and population.",
   },
   {
+    slug: "how-to-verify-a-texas-plumber-license",
+    title: "How to Verify a Texas Plumber License (TSBPE Lookup)",
+    description:
+      "Check a Texas plumber's licence claim by claim: TSBPE lookup fields, licence types, insurance, and the questions to ask before work begins. PlumbingHands is a referral service; homeowners verify the provider directly.",
+  },
+  {
     slug: "dfw-housing-age-by-city",
     title: "DFW Housing Age by City: What It Means for Your Pipes",
     description:

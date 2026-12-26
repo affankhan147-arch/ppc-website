@@ -598,7 +598,25 @@ const LITERAL_LAST_MODIFIED: Record<string, string> = {
   "/guides": "2026-12-18",
 };
 
+// 18-26 Dec 2026 upgrades (PH-4): real last-change dates, checked first.
+const RECENT_LAST_CHANGE: Record<string, string> = {
+  "/services": "2026-12-25",
+  "/cities/fort-worth": "2026-12-25",
+  "/services/24-hour-emergency-plumber": "2026-12-25",
+  "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": "2026-12-25",
+  "/services/sink-and-shower-drain-backup": "2026-12-25",
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": "2026-12-25",
+  "/guides/dfw-water-shutoff-freeze-checklist": "2026-12-26",
+  "/guides/dfw-polybutylene-pipe-replacement": "2026-12-25",
+  "/guides/dfw-emergency-plumbing-costs": "2026-12-25",
+  "/guides/how-to-verify-a-texas-plumber-license": "2026-12-26",
+  "/blog/slab-leak-detection-dallas-fort-worth": "2026-12-26",
+  "/guides": "2026-12-26",
+};
+
 function lastModifiedFor(path: string): { lastModified?: string } {
+  const recent = RECENT_LAST_CHANGE[path];
+  if (recent) return { lastModified: recent };
   if (path.startsWith("/services/")) {
     const d = SERVICE_LAST_CHANGE[path.slice("/services/".length)];
     return d ? { lastModified: d } : {};
@@ -648,6 +666,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (!pages.some((page) => page.path === "/guides")) {
     pages.push({ path: "/guides" } as (typeof pages)[number]);
   }
+  // Licence guide (2026-12-26, PH-2): live owner page missing from
+  // inventory; add explicitly. Blog version 308s to it and is filtered
+  // out below so only the guide is listed.
+  if (!pages.some((page) => page.path === "/guides/how-to-verify-a-texas-plumber-license")) {
+    pages.push({ path: "/guides/how-to-verify-a-texas-plumber-license" } as (typeof pages)[number]);
+  }
   return pages
     // Prune decision 11 Dec 2026 (tracker #60): the 46 noindexed
     // small-city commercial/same-day combos leave the sitemap.
@@ -659,6 +683,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // src/data/consolidationNoindex.ts. Remove this filter line (and
     // the import) to roll back the sitemap half of the test.
     .filter((page) => !isConsolidationNoindexPath(page.path))
+    .filter((page) => page.path !== "/blog/how-to-verify-a-texas-plumbers-license")
     .map((page) => ({
       // PH-T-M2: the homepage canonical is the no-slash form
       // (https://plumbinghands.com), so the sitemap loc must match it exactly.

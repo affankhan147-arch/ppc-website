@@ -396,18 +396,17 @@ export default function HomePage() {
           links={[sources.tsbpeLookup, sources.tdiBurstPipes, sources.dallasWater, sources.fortWorthWater]}
         />
 
-        {/* M-16 (Batch C-ML, 2026-12-02): the partner-vetting criteria published
-            on /partner-with-us, surfaced here for homeowners. Every sentence
-            below is copied from that page -- nothing added, nothing invented. */}
+        {/* M-16 (Batch C-ML, 2026-12-02): referral-truth wording (Day 4-6 audit, 27 Dec 2026): homeowner verifies
+            provider licence/insurance directly; no vetting claim. */}
         <section className="content-section">
-          <h2 className="display-title text-4xl font-bold text-ink">Checked Before Any Provider Takes Your Call.</h2>
-          <p className="mt-4 text-lg leading-8 text-ink-2">Every provider we route calls to must hold a current Texas plumbing license, verified on the TSBPE license search, and carry the insurance their business normally carries. We check the license and confirm service areas and hours before any calls are routed.</p>
+          <h2 className="display-title text-4xl font-bold text-ink">Confirm The Provider Before Work Begins.</h2>
+          <p className="mt-4 text-lg leading-8 text-ink-2">PlumbingHands connects you with independent local providers. Confirm the provider's Texas licence, insurance, scope, written price and arrival directly before work begins. A referral connection is not a licence check.</p>
           <div className="mt-7 grid gap-4 md:grid-cols-3">
-            {["Texas license checked on the TSBPE search", "Insurance confirmed before routing", "Service area and hours confirmed"].map((item) => (
+            {["Check the Texas licence on the TSBPE search", "Confirm insurance and scope in writing", "Confirm written price and arrival"].map((item) => (
               <div key={item} className="premium-card flex items-center gap-4 p-6"><CheckCircle2 className="h-8 w-8 flex-none text-accent" aria-hidden="true" /><h3 className="text-xl font-black text-ink">{item}</h3></div>
             ))}
           </div>
-          <p className="mt-6 text-lg leading-8 text-ink-2">Partners must also give real business details, owner-approved service areas, verified credential claims, clear availability rules, and capacity for urgent work. <Link href="/about" className="font-bold text-accent underline">How vetting works</Link></p>
+          <p className="mt-6 text-lg leading-8 text-ink-2">Ask for real business details, the responsible master plumber's name and licence number, service area, availability and capacity for urgent work, and verify each claim before you agree to work. <Link href="/about" className="font-bold text-accent underline">How vetting works</Link></p>
         </section>
 
         <FAQBlock faqs={faqs} title="Emergency plumber questions DFW homeowners ask" />
