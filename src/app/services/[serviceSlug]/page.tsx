@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, CostFactors, DirectAnswer, EmergencySteps, EnhancementSections, FAQBlock, LowRankDepth, InfoListSection, InternalLinks, LocalGuidance, OfficialSources, PathTable, SplitParagraphs , EarlyReferralDisclosure } from "@/components/PageSections";
 import { cities, priorityCityServiceCombos } from "@/data/cities";
@@ -175,6 +176,7 @@ export default async function ServicePage({ params }: Props) {
           <h1 className="display-title font-bold text-ink">{pageHeading}</h1>
           <EarlyReferralDisclosure />
           <TopicHubStrip path={path} />
+          <InBodyVisual path={path} />
           <SplitParagraphs className="lead mt-4 max-w-prose text-ink-2" text={service.seoIntro?.replaceAll("{phone}", siteConfig.phoneDisplay) ?? "Clear guidance for urgent homeowner questions and service requests across Dallas-Fort Worth. Availability, credentials, pricing, and arrival details should be confirmed directly with the provider."} />
           {lastReviewed ? (
             <p className="mt-3 text-sm text-muted">Last reviewed {formatReviewDate(lastReviewed)}</p>

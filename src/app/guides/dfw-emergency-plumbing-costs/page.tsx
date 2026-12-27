@@ -4,6 +4,7 @@ import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
@@ -57,7 +58,8 @@ export default function CostGuidePage() {
             <span className="text-call">What Homeowners Can Actually Expect to Pay</span>
           </h1>
           <Byline path="/guides/dfw-emergency-plumbing-costs" />
-          <AuthorBox path="/guides/dfw-emergency-plumbing-costs" />
+                    <section className="content-section"><h2 className="text-2xl font-bold text-ink mb-3">How to compare two emergency quotes fairly</h2><p className="text-ink-2 mb-4">Compare the same scope, not the headline number. Each written quote should separate the diagnostic fee, access work, parts, labour, after-hours multiplier and warranty, and state what happens if opening the wall or slab reveals a larger failure. A lower first number that excludes access or restoration is not a lower total. Keep photographs of the damage and the finished repair with the invoice, because insurers and future buyers both ask for that record. PlumbingHands is a free referral service and does not set provider prices.</p></section>
+<AuthorBox path="/guides/dfw-emergency-plumbing-costs" />
 
           <div className="mb-8 rounded-card border border-rule bg-paper-2 p-5 text-ink-2">
             <p className="text-sm font-bold text-accent">Short answer</p>
@@ -79,6 +81,7 @@ export default function CostGuidePage() {
             </p>
           </div>
           <TopicHubStrip path="/guides/dfw-emergency-plumbing-costs" />
+          <InBodyVisual path="/guides/dfw-emergency-plumbing-costs" />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-emergency-plumbing-costs-top" />
@@ -120,7 +123,7 @@ export default function CostGuidePage() {
           <section className="content-section">
             <h2 className="text-2xl font-bold text-ink mb-3">Section 2: Cost Ranges for Common Services</h2>
             <p className="text-ink-2 mb-4">
-              The following ranges are based on multiple national and regional sources, including <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a>, <a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a>, and local DFW plumbing provider listings. Actual costs vary by provider, time of day, and access difficulty – these are realistic benchmarks, not guaranteed quotes.
+              The following ranges are based on multiple national and regional sources, including <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a>, <a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a>, and local DFW plumbing provider listings. Actual costs vary by provider, time of day, and access difficulty – these are realistic benchmarks, not guaranteed quotes. Each row below names its benchmark source; check the linked source for its current range and methodology before relying on a figure, and confirm the written total with the provider.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm text-left text-ink-2">
@@ -129,6 +132,7 @@ export default function CostGuidePage() {
                     <th scope="col" className="px-4 py-3">Service</th>
                     <th scope="col" className="px-4 py-3">Realistic DFW Range</th>
                     <th scope="col" className="px-4 py-3">Notes</th>
+                    <th scope="col" className="px-4 py-3">Benchmark source</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-rule">
@@ -136,61 +140,73 @@ export default function CostGuidePage() {
                     <td className="px-4 py-3 font-medium text-ink">Dispatch / diagnostic fee</td>
                     <td className="px-4 py-3">$50–$250</td>
                     <td className="px-4 py-3">Often credited toward repair if hired.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Emergency after‑hours multiplier</td>
                     <td className="px-4 py-3">1.5×–3× standard rate</td>
                     <td className="px-4 py-3">Nights, weekends, and holidays.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Drain cleaning (simple clog)</td>
                     <td className="px-4 py-3">$100–$300</td>
                     <td className="px-4 py-3">Basic snaking, single fixture.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Main sewer line cleaning (snake)</td>
                     <td className="px-4 py-3">$200–$500</td>
                     <td className="px-4 py-3">Non‑hydro‑jet clearing.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Hydro‑jetting</td>
                     <td className="px-4 py-3">$350–$1,500+</td>
                     <td className="px-4 py-3">Branch drain lower end; full main line higher; homes without an outdoor cleanout often cost significantly more.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Sewer camera inspection</td>
                     <td className="px-4 py-3">$125–$350</td>
                     <td className="px-4 py-3">Higher for unusually long or hard‑to‑access lines.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Burst pipe repair (single section)</td>
                     <td className="px-4 py-3">$125–$2,500+</td>
                     <td className="px-4 py-3">Scope‑dependent; broader re‑piping is a separate, larger cost category.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater repair</td>
                     <td className="px-4 py-3">$150–$700</td>
                     <td className="px-4 py-3">Major repairs sit toward the top of the range; get the diagnosis in writing.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater replacement (tank)</td>
                     <td className="px-4 py-3">$1,000–$2,500</td>
                     <td className="px-4 py-3">Tank size, venting and code updates move the quote.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Water heater replacement (tankless)</td>
                     <td className="px-4 py-3">$2,500–$6,500</td>
                     <td className="px-4 py-3">Higher upfront, longer lifespan.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Slab leak detection</td>
                     <td className="px-4 py-3">$150–$400</td>
                     <td className="px-4 py-3">Non‑invasive (acoustic, thermal, tracer gas).</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-ink">Slab leak repair</td>
                     <td className="px-4 py-3">$1,500–$15,000</td>
                     <td className="px-4 py-3">Method (reroute vs. tunnel vs. excavation) is the main driver.</td>
+                    <td className="px-4 py-3"><a href="https://www.angi.com/articles/emergency-plumber-cost.htm" target="_blank" rel="noopener noreferrer" className="text-accent underline">Angi</a> / <a href="https://www.homeadvisor.com/cost/plumbing/" target="_blank" rel="noopener noreferrer" className="text-accent underline">HomeAdvisor</a></td>
                   </tr>
                 </tbody>
               </table>
