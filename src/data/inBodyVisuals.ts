@@ -8,4 +8,9 @@ export const inBodyVisuals: Record<string, { title: string; steps: string[] }> =
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": { title: "One symptom, shared line", steps: ["Flush test", "Check other fixtures", "Vent vs main line", "Camera if repeating"] },
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": { title: "Restaurant backup first hour", steps: ["Stop water use", "Protect food areas", "Check grease trap", "Call provider"] },
   "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": { title: "Scald swing causes", steps: ["Note trigger fixture", "Check heater setting", "Valve cartridge", "Stop use if repeated"] },
+  "/guides/dfw-water-shutoff-freeze-checklist": { title: "Freeze night in four moves", steps: ["Find + test shutoff", "Disconnect hoses", "Drip + open cabinets", "Photograph valves"] },
+  "/guides/dfw-polybutylene-pipe-replacement": { title: "Polybutylene decision path", steps: ["Confirm pipe markings", "Check fittings + leaks", "Scope repipe vs repair", "Written warranty"] },
+  "/guides/dfw-emergency-plumbing-costs": { title: "Read a quote in four parts", steps: ["Diagnostic fee", "Scope + access", "Parts + labour", "Written total"] },
+  "/cities/fort-worth": { title: "Fort Worth owner path", steps: ["Emergency owner", "Drain owner", "Water heater owner", "Confirm licence"] },
+  "/services/24-hour-emergency-plumber": { title: "Emergency first 15 minutes", steps: ["Shut water off", "Contain + photograph", "Call referral line", "Confirm arrival + price"] },
 };

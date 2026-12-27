@@ -11,6 +11,7 @@ import {
   faqSchema,
 } from "@/lib/schema";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
@@ -129,6 +130,7 @@ export default function ShutoffFreezeChecklistPage() {
             by how fast the water stops, not by how fast anyone arrives.
           </p>
           <TopicHubStrip path={path} />
+          <InBodyVisual path={path} />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-shutoff-freeze-checklist-top" />

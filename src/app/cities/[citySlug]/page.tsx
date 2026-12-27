@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable , SplitParagraphs } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
@@ -181,6 +182,7 @@ export default async function CityPage({ params }: Props) {
           </p>
           <EarlyReferralDisclosure />
           <TopicHubStrip path={path} />
+          <InBodyVisual path={path} />
           <div className="mt-6">
             <CallButton location={`city-${city.slug}-top`} pagePath={path} pageType="city" city={city.name} service="Emergency plumbing" />
           </div>

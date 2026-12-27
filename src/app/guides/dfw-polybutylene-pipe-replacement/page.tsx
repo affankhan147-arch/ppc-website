@@ -3,6 +3,7 @@ import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
@@ -49,11 +50,13 @@ export default function PolybutylenePipeGuidePage() {
             <span className="text-call">Identification, Insurance, and Replacement</span>
           </h1>
           <Byline path="/guides/dfw-polybutylene-pipe-replacement" />
-          <AuthorBox path="/guides/dfw-polybutylene-pipe-replacement" />
+                    <section className="content-section"><h2 className="text-2xl font-bold text-ink mb-3">Repair, partial repipe, or full repipe: how the decision is made</h2><p className="text-ink-2 mb-4">One fitting leak on an otherwise dry system is a repair conversation. Repeated pinhole leaks, brittle pipe at multiple fixtures, or a history of water damage is a repipe conversation, because each new leak risks flooring, cabinets and mould remediation that dwarf the plumbing scope. Ask the provider to show you the pipe markings, photograph every leak point, and separate the written scope into pipe, fittings, drywall access and restoration so you can compare quotes line by line. PlumbingHands is a free referral service, not a plumbing company: confirm the provider licence, written scope and warranty directly before work starts.</p></section>
+<AuthorBox path="/guides/dfw-polybutylene-pipe-replacement" />
 
           <p className="mt-4 rounded-card border border-rule bg-paper p-4 text-sm leading-6 text-ink-2"><strong>Referral disclosure:</strong> PlumbingHands is a free referral service, not a plumbing company. It does not repipe homes or set prices. Callers on 1-844-397-8298 are connected with independent local providers; confirm the Texas licence, scope, and price in writing with the provider.</p>
           <p className="lead mt-6">Polybutylene pipe replacement comes up often in older DFW homes. This guide explains what polybutylene pipe is, how to identify it, how insurers tend to treat it, and the replacement options and costs worth comparing.</p>
           <TopicHubStrip path="/guides/dfw-polybutylene-pipe-replacement" />
+          <InBodyVisual path="/guides/dfw-polybutylene-pipe-replacement" />
 
           <div className="mt-6">
             <CallButton location="guide-dfw-polybutylene-pipe-replacement-top" />
