@@ -124,6 +124,7 @@ export const contentPublished: Record<string, string> = {
   "/guides/dfw-slab-leaks": "2026-08-01",
   "/guides/dfw-water-heater-lifespan": "2026-08-15",
   "/guides/dfw-water-shutoff-freeze-checklist": "2026-12-18",
+  "/guides/how-to-verify-a-texas-plumber-license": "2026-12-25",
   "/guides/texas-insurance-plumbing-claims": "2026-07-30",
   "/problems/bathtub-drain-backing-up": "2026-07-12",
   "/problems/burst-pipe-first-steps": "2026-07-12",

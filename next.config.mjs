@@ -310,6 +310,10 @@ const nextConfig = {
       { source: '/water-heater-cost-calculator', destination: '/tools/water-heater-repair-or-replace-calculator', permanent: true },
       { source: '/tools/plumbing-cost-calculator', destination: '/tools', permanent: true },
       { source: '/calculator', destination: '/tools', permanent: true },
+      // Licence de-cannibalisation (2026-12-26): guide is single owner;
+      // permanent:true = 308 one-hop, preserves blog equity (11 clicks /
+      // 2,187 impressions 28d, 26 Dec GSC). Do not 404/delete.
+      { source: '/blog/how-to-verify-a-texas-plumbers-license', destination: '/guides/how-to-verify-a-texas-plumber-license', permanent: true },
     ];
   },
 };
