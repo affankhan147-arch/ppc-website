@@ -13,6 +13,7 @@ import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
+import InBodyVisual from "@/components/InBodyVisual";
 
 // Lagging-4 cannibalisation decision (staged, NO PUSH): this guide is the
 // single owner for "verify a Texas plumber licence" intent. The existing
@@ -100,6 +101,7 @@ export default function VerifyTexasPlumberLicensePage() {
             </span>
           </h1>
           <Byline path={path} />
+          <InBodyVisual path={path} />
 
           <aside
             role="note"

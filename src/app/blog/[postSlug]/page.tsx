@@ -4,6 +4,7 @@ import { permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
+import InBodyVisual from "@/components/InBodyVisual";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
@@ -63,7 +64,7 @@ export default async function BlogPostPage({ params }: Props) {
     path === "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"
       ? [...(lowRankFaqs[path] || [])]
       : path === "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"
-        ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])].slice(0, 8)
+        ? [...(lowRankFaqs[path] || []), ...(enhancement?.extraFaqs || [])].slice(0, 6)
         : path === "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means"
           ? [
               ...(lowRankFaqs[path] || []),
@@ -113,6 +114,7 @@ export default async function BlogPostPage({ params }: Props) {
         <SplitParagraphs className="lead mt-6 text-ink-2" text={post.directAnswer} />
         <EarlyReferralDisclosure />
         <TopicHubStrip path={path} />
+        <InBodyVisual path={path} />
         {/* Batch #1 (2026-12-07, D-01): this post is the de-optimised loser for
             "emergency water heater repair" -- the service page is the winner.
             High contextual link to the winner, money keyword as anchor. */}

@@ -5,7 +5,7 @@
 // 69,000/mo KD 0 supports the sink-and-shower hub; bathroom plumbing 6,700/mo
 // KD 3 supports /services. No qualifying KD<10 + volume>5,000 owner term was
 // found in that file for fort-worth, 24-hour, restaurant, scalding, freeze,
-// polybutylene or costs (drain flies 60,000/mo is KD 18; pex plumbing
+// polybutylene, costs or licence (drain flies 60,000/mo is KD 18; pex plumbing
 // 7,500/mo KD 6 is a repipe material, not the polybutylene owner term), so
 // no keyword point is claimed for those pages. Volumes are never invented.
 // Koray topical-authority hub wiring, within the scheduled 50-day plan only.
@@ -46,6 +46,7 @@ export const topicHubs: TopicHub[] = [
     hub: { href: "/guides/dfw-water-shutoff-freeze-checklist", anchor: "DFW water shutoff and freeze checklist", note: "Find, test and photograph your shutoff before a freeze.", scope: "Owns the shutoff and freeze routine for DFW homes.", boundary: "the shutoff and freeze routine, not polybutylene identification or repipe planning", boundaryHref: "/guides/dfw-polybutylene-pipe-replacement", boundaryAnchor: "polybutylene pipe replacement in DFW" },
     spokes: [
       { href: "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means", anchor: "shower water suddenly scalding or freezing", note: "Pressure-balance and water-heater causes, and scald risk.", scope: "Owns shower temperature swings and valve causes only.", boundary: "shower temperature swings and valve causes only, not the freeze shutoff routine", boundaryHref: "/guides/dfw-water-shutoff-freeze-checklist", boundaryAnchor: "DFW water shutoff and freeze checklist" },
+      { href: "/guides/how-to-verify-a-texas-plumber-license", anchor: "how to verify a Texas plumber license", note: "TSBPE lookup fields and stop signs before work starts.", scope: "Owns verifying the independent provider; PlumbingHands needs no licence as a referral service.", boundary: "verifying the provider licence only, not freeze shutoff steps", boundaryHref: "/guides/dfw-water-shutoff-freeze-checklist", boundaryAnchor: "DFW water shutoff and freeze checklist" },
       { href: "/guides/dfw-polybutylene-pipe-replacement", anchor: "polybutylene pipe replacement in DFW", note: "How to identify polybutylene and plan a repipe.", scope: "Owns PB2110 identification, insurance and repipe planning.", boundary: "PB2110 identification, insurance and repipe planning, not the freeze shutoff routine", boundaryHref: "/guides/dfw-water-shutoff-freeze-checklist", boundaryAnchor: "DFW water shutoff and freeze checklist" },
     ],
   },
