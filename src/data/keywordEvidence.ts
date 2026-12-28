@@ -1,4 +1,5 @@
-// Keyword evidence — staged 28 Dec 2026, NO PUSH. PH
+// Keyword evidence — staged 28 Dec 2026, NO PUSH. PH v3 wiring.
+// (3) user XLSX v3 Semrush 28 Dec 2026: 200 rows, remapped proposed slugs -> existing owners (no new pages), 198 usable (Delta brand + punctuation duplicate dropped), core/outer partition per Koray: bathtub 49 core, sewer 29 core/21 equipment-outer, scalding 7 shower-core/42 heater-outer, licence 29 core/21 career-outer. Longtail coverage 12/12 owners; strict bar unchanged 5/12 (v3 max 720/mo).
 // Sources: (1) open sources 27 Dec, (2) user-provided plumbinghands-1009-longtail-keywords-v2.pdf (Ahrefs via PrideSEO, US, checked 27 Dec 2026, 1009 rows verified parsed, 0 dupes).
 // Two bars kept separate: STRICT KD<10 + vol>5000; LONGTAIL (PDF criteria) KD 0-10 + vol>=10, 3+ words. 'near me' terms (102/1009) excluded per standing rule. Conflicts kept.
 export type KeywordEvidence={ownerPath:string;retarget:string;evidenced:{keyword:string;volume:number;kd:number|null;source:string}[];verdict:string;missing:string[]};
@@ -34,12 +35,22 @@ export const keywordEvidence:KeywordEvidence[]=[
   {keyword:"how to unclog a drain",volume:5400,kd:8,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
   {keyword:"clogged drain",volume:110000,kd:34,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
   {keyword:"plumber cost to replace bathtub",volume:450,kd:0,source:"user PDF plumbinghands-1009-longtail-keywords-v2.pdf (Ahrefs via PrideSEO US 27 Dec 2026)"},
- ],verdict:"PASS strict open retarget; PDF bathtub terms are cost-intent only 450/KD0 - exact bathtub-backing term missing",missing:[]},
+   {keyword:"how to clean the drain of a bathtub",volume:720,kd:6,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"bathtub won't drain",volume:590,kd:8,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"how to clean a bathtub drain",volume:320,kd:6,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"how to clear bathtub drain",volume:320,kd:9,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"toilet bubbles when bathtub drains",volume:210,kd:10,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+],verdict:"PASS strict open retarget; PASS longtail exact v3 (49 core rows, 7,350 vol sum, top how to clean the drain of a bathtub 720/KD6); 1 punctuation duplicate dropped",missing:[]},
  {ownerPath:"/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds",retarget:"sewer camera inspection",evidenced:[
   {keyword:"sewer camera inspection",volume:6600,kd:null,source:"https://www.plumberseo.net/seo-strategy-for-plumbers-plumbing-contractors/most-commonly-searched-plumbing-keywords/"},
   {keyword:"sewer line repair",volume:3100,kd:0,source:"user PDF plumbinghands-1009-longtail-keywords-v2.pdf (Ahrefs via PrideSEO US 27 Dec 2026)"},
   {keyword:"sewer line repair cost",volume:1700,kd:0,source:"user PDF plumbinghands-1009-longtail-keywords-v2.pdf (Ahrefs via PrideSEO US 27 Dec 2026)"},
- ],verdict:"FAIL strict exact (PDF has no camera term); PASS longtail adjacent sewer line repair 3.1K/KD0 - intent differs, do not claim exact",missing:["sewer camera inspection KD"]},
+   {keyword:"sewer camera inspection carrollton",volume:260,kd:4,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"sewer camera inspection price",volume:140,kd:5,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"sewer camera inspection fort worth tx",volume:90,kd:4,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"is sewer camera inspection worth it",volume:70,kd:2,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"sewer camera inspection dallas",volume:70,kd:10,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+],verdict:"FAIL strict exact vol; PASS longtail exact v3 (29 core homeowner rows, 2,560 vol sum; 21 equipment/rental rows outer only, never pages)",missing:[]},
  {ownerPath:"/services/sink-and-shower-drain-backup",retarget:"shower drain cleaning (do NOT share bathtub retarget)",evidenced:[
   {keyword:"shower drain cleaning",volume:5400,kd:33,source:"https://www.causalfunnel.com/blog/top-100-plumbing-keywords-to-boost-your-business/"},
   {keyword:"drain cleaning",volume:201000,kd:27,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
@@ -51,7 +62,11 @@ export const keywordEvidence:KeywordEvidence[]=[
   {keyword:"water heater repair",volume:201000,kd:36,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
   {keyword:"no hot water",volume:2900,kd:19,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
   {keyword:"water heater repair",volume:53000,kd:2,source:"user PDF plumbinghands-1009-longtail-keywords-v2.pdf (Ahrefs via PrideSEO US 27 Dec 2026)"},
- ],verdict:"FAIL exact (no scalding term in PDF/open); adjacent water heater repair 53K/KD2 PDF vs KD36 open - conflict, intent mismatch",missing:["scalding shower / water heater too hot vol+KD"]},
+   {keyword:"shower only has hot water",volume:210,kd:10,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"hot shower temperature",volume:170,kd:7,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"shower temperature regulator",volume:90,kd:9,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"water in shower too hot",volume:40,kd:6,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+],verdict:"FAIL strict; PASS longtail exact v3 shower-specific (7 core rows, 650 vol sum; 42 water-heater-temperature rows outer to water-heater hub, 1 brand row dropped)",missing:[]},
  {ownerPath:"/guides/dfw-water-shutoff-freeze-checklist",retarget:"frozen pipes",evidenced:[
   {keyword:"frozen pipes",volume:8100,kd:41,source:"https://bytezeroinc.com/seo-for-plumbers + https://juviox.com/insights/plumbing-seo-keywords/ (Semrush KD)"},
   {keyword:"how to unfreeze pipes",volume:4400,kd:34,source:"https://juviox.com/insights/plumbing-seo-keywords/"},
@@ -77,5 +92,10 @@ export const keywordEvidence:KeywordEvidence[]=[
  {ownerPath:"/guides/how-to-verify-a-texas-plumber-license",retarget:"licensed plumber",evidenced:[
   {keyword:"licensed plumber",volume:9900,kd:null,source:"https://querytally.com/markets/plumbing/"},
   {keyword:"licensed plumbers",volume:8100,kd:21,source:"https://seojuice.com/keyword-research/business-services/Team-Building/US/"},
- ],verdict:"FAIL both bars: PDF has zero licence/license terms; open KD21 stands",missing:["texas plumber license verification vol+KD"]},
+   {keyword:"plumber license lookup",volume:140,kd:7,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"plumber license verification",volume:90,kd:8,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"texas plumber license verification",volume:70,kd:0,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"how to check plumber license",volume:70,kd:3,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+  {keyword:"texas plumber license verification search",volume:30,kd:8,source:"user XLSX PlumbingHands_Longtail_Keywords_v3_FINAL_Semrush_2026-12-28.xlsx (Semrush Keyword Magic Tool US 28 Dec 2026, remapped to existing owner, proposed slug NOT created)"},
+],verdict:"FAIL strict; PASS longtail exact v3 (texas plumber license verification 70/KD0; 29 core rows 2,870 vol sum; 21 career rows outer only)",missing:[]},
 ];

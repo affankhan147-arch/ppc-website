@@ -1,0 +1,29 @@
+// V3 owner depth — Koray core partition only. Outer rows (equipment, career,
+// water-heater temperature) are supporting queries, never new pages.
+export type V3Depth={heading:string;paragraphs:string[];bullets:string[]};
+export const v3OwnerDepth:Record<string,V3Depth>={
+"/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it":{
+ heading:"Bathtub won't drain, or drains slowly: isolate before you clear",
+ paragraphs:[
+  "How to clean a bathtub drain depends on where the blockage sits. Hair and soap at the stopper or overflow linkage cause a single slow tub; a bathtub that will not drain while the toilet bubbles or gurgles points past the tub branch to a shared vent or main-line restriction. Test in order: run only the tub, then flush the toilet, then run a nearby sink. One fixture slow means local cleaning first; several fixtures reacting together means stop adding water and treat it as a shared-drain problem, not a stronger chemical problem.",
+  "In older DFW slab homes, a gurgling tub after flushing can also be the first visible sign of a bellied or root-affected sewer line, especially where clay soil movement has stressed the pipe. Photograph the water level, note any sewage odor, and record which fixtures react. That record helps an independent provider decide between drain cleaning and camera diagnosis. PlumbingHands is a free referral service, not a plumbing company."],
+ bullets:["Tub only slow: remove hair at the stopper, plunge with the overflow sealed, retest.","Toilet bubbles when the bathtub drains: shared vent or main line — do not keep flushing.","Sewage odor or water coming up through the drain: stop use and request urgent provider help.","Recurring slow drain after cleaning: ask for camera evidence before approving repair work."]},
+"/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds":{
+ heading:"Is sewer camera inspection worth it before a repair quote?",
+ paragraphs:[
+  "Sewer camera inspection price only makes sense against the decision it prevents: digging or lining the wrong section. A camera run from a cleanout should show distance, pipe material, standing water, roots, offsets and breaks, with the location marked at the surface. In Dallas-Fort Worth clay soil, a belly holding water tells a different story from a single root intrusion at a joint, and the repair scope should change accordingly. Ask for the video file and a written finding tied to distance, not a verbal summary alone.",
+  "Homeowner intent is diagnosis, not equipment: rental, truck, crawler and locator terms belong to contractors and do not need separate pages here. Before a home purchase, after repeated backups, or when two quotes disagree, camera evidence is the neutral record. PlumbingHands connects homeowners with independent local providers and does not perform the inspection."],
+ bullets:["Ask: cleanout access, total distance run, video copy, surface marking, written findings.","Standing water across a long run suggests a belly; roots at one joint suggest local intrusion.","No cleanout or a blocked line may need cleaning first before the camera can pass.","Compare quotes only when both cite the same distance and defect."]},
+"/blog/shower-water-suddenly-scalding-or-freezing-what-it-means":{
+ heading:"Water in the shower too hot: valve, regulator or heater?",
+ paragraphs:[
+  "A shower that only has hot water, or swings scalding when another fixture runs, usually points to the shower valve rather than the water heater alone. Pressure-balance and thermostatic cartridges react to pressure changes; a failed cartridge, blocked cold inlet screen or incorrect limit stop can leave hot shower temperature uncontrolled. Test other fixtures: if every tap is too hot, check the heater setting and mixing protection; if only this shower misbehaves, the valve and its stops move to the front of the queue.",
+  "Scald risk is the reason not to simply turn the heater down and forget it: storage temperature, delivery temperature and fixture limit stops do different jobs, and children and older adults burn faster. Note the valve brand if visible, whether the swing follows toilet flushes, and whether it started after plumbing work. PlumbingHands is a referral service; an independent provider confirms the cartridge and settings in person."],
+ bullets:["Only this shower: cartridge, cold inlet screen, limit stop.","Every fixture too hot: heater setting and mixing valve first.","Swing on toilet flush: pressure-balance response failing.","Never test scalding water on skin; use a thermometer under the stream."]},
+"/guides/how-to-verify-a-texas-plumber-license":{
+ heading:"Plumber license lookup: match the person, company and number",
+ paragraphs:[
+  "Texas plumber license verification is a matching exercise, not a logo check. The name on the quote, the Responsible Master Plumber for the company, and the licence number on the truck or invoice should agree in the TSBPE public search. Search by number digits, then confirm status, expiry, insurance on file and any disciplinary history for that exact record. A generic contractor licence, a business registration or a marketplace badge is not a Texas plumbing licence.",
+  "Career terms — how to get a licence, classes, cost and requirements — answer a different reader and stay outside this homeowner guide. Before work starts, save a screenshot of the lookup with the date, and ask who will actually attend: the licence holder, a journeyman, or an apprentice under supervision. PlumbingHands needs no licence as a free referral service; the independent provider you hire is the party to verify."],
+ bullets:["Quote name = Responsible Master Plumber = TSBPE record name.","Status current, expiry after the job date, insurance on file.","Disciplinary actions read in full, not just counted.","Mismatch on any field: pause and ask in writing before signing."]},
+};
