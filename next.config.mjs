@@ -152,6 +152,11 @@ const nextConfig = {
       {
         source: '/cities/san-marcos/24-hour-emergency-plumber',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      // Perfection v2 28 Dec: Austin 24h 0/5,748/38.1, sync consolidationNoindex.ts (9 paths).
+      {
+        source: '/cities/austin/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
       }
     ];
   },

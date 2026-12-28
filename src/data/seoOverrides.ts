@@ -216,7 +216,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/tools/sewer-line-repair-cost-calculator": {
     title: "Sewer Line Repair Cost Calculator — Free Estimate",
     description:
-      "Sewer line repair cost by length and method: trenchless lining vs dig. Free referral: call 1-844-397-8298 for a local provider quote."
+      "Sewer repair quote in minutes: enter length, compare trenchless lining vs dig cost. Free referral, call 1-844-397-8298."
   },
   // SEO-AUDIT 2026-11-06: title was 62 chars.
   "/tools/water-service-line-cost-calculator": {
@@ -534,7 +534,7 @@ export const seoOverrides: Record<string, SeoOverride> = {
   "/cities/mansfield/emergency-drain-cleaning": {
     title: "Emergency Drain Cleaning in Mansfield, TX | 24/7",
     description:
-      "Emergency drain cleaning in Mansfield, TX for sewage backups and main-line clogs. Free referral: call 1-844-397-8298, day or night."
+      "Sewage backing up in Mansfield? Emergency drain cleaning referral, main-line clogs cleared. Call 1-844-397-8298 now."
   },
   "/cities/carrollton": {
     title: "Emergency Plumber in Carrollton, TX: 24/7 Help",

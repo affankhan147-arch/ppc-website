@@ -57,6 +57,9 @@ export const CONSOLIDATION_NOINDEX_PATHS: readonly string[] = [
   // 0 clicks / 34 imp / pos 32.97 -> hub /cities/san-marcos (588 imp,
   // pos 27.19); generic owner as above.
   "/cities/san-marcos/24-hour-emergency-plumber",
+  // Perfection v2 28 Dec: 0 clicks / 5,748 imp / pos 38.1 (28d GSC),
+  // largest zero-click waste; generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/austin/24-hour-emergency-plumber",
 ];
 
 const CONSOLIDATION_NOINDEX_SET = new Set(CONSOLIDATION_NOINDEX_PATHS);
