@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
+import LongtailWinners from "@/components/LongtailWinners";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, DirectAnswer, EarlyReferralDisclosure, EnhancementSections, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable , SplitParagraphs } from "@/components/PageSections";
 import { cities, getNearbyCities, getPriorityServiceSlugsForCity } from "@/data/cities";
@@ -320,6 +321,7 @@ export default async function CityPage({ params }: Props) {
       <LowRankDepth path={path} />
       <PathTable path={path} />
       <ContextualInterlinks path={path} />
+      <LongtailWinners path={path} />
       <TopicHubLinks path={path} />
       <FAQBlock faqs={faqs} />
       <PostedMaterialReviews articlePath={path} />

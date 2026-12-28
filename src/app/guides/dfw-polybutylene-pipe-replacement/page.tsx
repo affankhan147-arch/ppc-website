@@ -4,6 +4,7 @@ import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, 
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
+import LongtailWinners from "@/components/LongtailWinners";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
@@ -209,6 +210,7 @@ export default function PolybutylenePipeGuidePage() {
           <LowRankDepth path="/guides/dfw-polybutylene-pipe-replacement" />
           <FAQBlock faqs={polyFaqs} />
           <ContextualInterlinks path="/guides/dfw-polybutylene-pipe-replacement" />
+          <LongtailWinners path="/guides/dfw-polybutylene-pipe-replacement" />
           <TopicHubLinks path="/guides/dfw-polybutylene-pipe-replacement" />
           <PostedMaterialReviews articlePath="/guides/dfw-polybutylene-pipe-replacement" />
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">

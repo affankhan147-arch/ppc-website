@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CallButton } from "@/components/CallButton";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
+import LongtailWinners from "@/components/LongtailWinners";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, FAQBlock, InternalLinks, OfficialSources, SplitParagraphs } from "@/components/PageSections";
 import { sources } from "@/data/externalSources";
@@ -202,6 +203,7 @@ export default function ServicesHubPage() {
       </section>
 
       <ContextualInterlinks path={path} />
+      <LongtailWinners path={path} />
       <TopicHubLinks path={path} />
       <OfficialSources
         title="Official resources for choosing an emergency plumbing service"
