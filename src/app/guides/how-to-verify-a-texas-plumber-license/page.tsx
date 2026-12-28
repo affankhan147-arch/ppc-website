@@ -14,6 +14,7 @@ import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import InBodyVisual from "@/components/InBodyVisual";
+import V3OwnerDepth from "@/components/V3OwnerDepth";
 
 // Lagging-4 cannibalisation decision (staged, NO PUSH): this guide is the
 // single owner for "verify a Texas plumber licence" intent. The existing
@@ -561,6 +562,7 @@ export default function VerifyTexasPlumberLicensePage() {
           </div>
 
           <ContextualInterlinks path={path} />
+          <V3OwnerDepth path={path} />
           <TopicHubLinks path={path} />
           <PostedMaterialReviews articlePath={path} />
           <div className="mt-10">
