@@ -13,4 +13,6 @@ export const inBodyVisuals: Record<string, { title: string; steps: string[] }> =
   "/guides/dfw-emergency-plumbing-costs": { title: "Read a quote in four parts", steps: ["Diagnostic fee", "Scope + access", "Parts + labour", "Written total"] },
   "/cities/fort-worth": { title: "Fort Worth owner path", steps: ["Emergency owner", "Drain owner", "Water heater owner", "Confirm licence"] },
   "/services/24-hour-emergency-plumber": { title: "Emergency first 15 minutes", steps: ["Shut water off", "Contain + photograph", "Call referral line", "Confirm arrival + price"] },
+  "/tools/sewer-line-repair-cost-calculator": { title: "Quote inputs that move price", steps: ["Pipe length + depth", "Lining vs dig", "Access + permits", "Written total"] },
+  "/cities/mansfield/emergency-drain-cleaning": { title: "Mansfield backup triage", steps: ["Stop water use", "Check cleanout", "Main line vs fixture", "Call referral line"] },
 };
