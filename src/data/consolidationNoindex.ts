@@ -47,6 +47,16 @@ export const CONSOLIDATION_NOINDEX_PATHS: readonly string[] = [
   // (2 clicks, 2,421 imp, pos 12.72); generic owner
   // /services/emergency-drain-cleaning.
   "/cities/denton/emergency-drain-cleaning",
+  // GSC 13th batch 2, 28 Dec 2026 (28d to 26 Dec, fresh Excel):
+  // 0 clicks / 1,129 imp / pos 49.1 -> hub /cities/plano (645 imp,
+  // pos 15.56); generic owner /services/24-hour-emergency-plumber.
+  "/cities/plano/24-hour-emergency-plumber",
+  // 0 clicks / 167 imp / pos 28.03 -> hub /cities/allen (234 imp,
+  // pos 16.83); generic owner as above.
+  "/cities/allen/24-hour-emergency-plumber",
+  // 0 clicks / 34 imp / pos 32.97 -> hub /cities/san-marcos (588 imp,
+  // pos 27.19); generic owner as above.
+  "/cities/san-marcos/24-hour-emergency-plumber",
 ];
 
 const CONSOLIDATION_NOINDEX_SET = new Set(CONSOLIDATION_NOINDEX_PATHS);

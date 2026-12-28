@@ -562,10 +562,13 @@ export const seoOverrides: Record<string, SeoOverride> = {
   // /services: "24 hour plumber dallas" pos ~6, 351 impr, 0% CTR (known,
   // Dec 2026); "emergency plumbing services" 851 @ 10.8, 0 clicks (3m).
   // 22 Dec 2026 preview CTR test B1 (14-day read; preview recommends first).
+  // GSC 13th 28 Dec 2026 single-variable CTR test: /services 0 clicks /
+  // 1,878 imp / pos 7.47 (28d to 26 Dec). DESCRIPTION ONLY changed;
+  // title unchanged. Read 14 days, judge clicks/CTR at pos 4-15.
   "/services": {
     title: "Plumbing Services in Dallas-Fort Worth | PlumbingHands",
     description:
-      "Compare DFW plumbing services: emergency, drain, sewer and water heater help. Free referral, not a plumbing company. Call 1-844-397-8298."
+      "Emergency plumbing services in DFW: compare drain, sewer, water heater and 24-hour help, then call 1-844-397-8298. Free referral, not a plumbing company."
   },
   // 4,077 impr / 0% / pos 12.1 (page); "emergency plumber mckinney" 874 @ 16.0.
   "/cities/mckinney": {
