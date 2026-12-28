@@ -138,6 +138,20 @@ const nextConfig = {
       {
         source: '/cities/denton/emergency-drain-cleaning',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      // GSC 13th batch 2, 28 Dec 2026: keep in sync with
+      // src/data/consolidationNoindex.ts (now 8 paths).
+      {
+        source: '/cities/plano/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/allen/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-marcos/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
       }
     ];
   },
