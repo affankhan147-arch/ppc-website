@@ -57,3 +57,24 @@ export function hubForPath(path: string): TopicHub | undefined {
     (hub) => hub.hub.href === path || hub.spokes.some((spoke) => spoke.href === path),
   );
 }
+
+// Koray partition audit 28 Dec 2026: core = owner intent; border = adjacent
+// hub, link with boundary anchor only; outer = supporting query, never a page.
+// Missing hubs (1009 file): water-heater, slab-leak, toilet, leak-detection
+// have no owner in topicHubs yet — do NOT create pages ahead of 50-day plan;
+// their terms stay outer/supporting on /services until plan sequence opens them.
+export const clusterPartition: Record<string, { hub: string; zone: "core" | "border" | "outer"; anchor: string }> = {
+  "/services/24-hour-emergency-plumber": { hub: "emergency-plumbing-dfw", zone: "core", anchor: "24-hour emergency plumber in DFW" },
+  "/services": { hub: "emergency-plumbing-dfw", zone: "border", anchor: "DFW plumbing services compared" },
+  "/cities/fort-worth": { hub: "emergency-plumbing-dfw", zone: "border", anchor: "emergency plumber in Fort Worth, TX" },
+  "/guides/dfw-emergency-plumbing-costs": { hub: "emergency-plumbing-dfw", zone: "border", anchor: "DFW emergency plumbing costs guide" },
+  "/services/sink-and-shower-drain-backup": { hub: "drain-and-sewer-backups", zone: "core", anchor: "sink and shower drain backup help" },
+  "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": { hub: "drain-and-sewer-backups", zone: "border", anchor: "restaurant drain backup: what owners do first" },
+  "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": { hub: "drain-and-sewer-backups", zone: "border", anchor: "how to clean a bathtub drain" },
+  "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds": { hub: "drain-and-sewer-backups", zone: "border", anchor: "sewer camera inspection in Dallas-Fort Worth" },
+  "/guides/dfw-water-shutoff-freeze-checklist": { hub: "freeze-and-water-safety", zone: "core", anchor: "DFW water shutoff and freeze checklist" },
+  "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": { hub: "freeze-and-water-safety", zone: "border", anchor: "shower water suddenly scalding or freezing" },
+  "/guides/dfw-polybutylene-pipe-replacement": { hub: "freeze-and-water-safety", zone: "border", anchor: "polybutylene pipe replacement in DFW" },
+  // Licence is trust/verification, NOT freeze: border link only, own cluster when plan opens it.
+  "/guides/how-to-verify-a-texas-plumber-license": { hub: "freeze-and-water-safety", zone: "outer", anchor: "how to verify a Texas plumber license" },
+};
