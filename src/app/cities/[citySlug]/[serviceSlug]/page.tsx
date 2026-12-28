@@ -19,6 +19,7 @@ import { comboDescription } from "@/lib/comboMeta";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
+import InBodyVisual from "@/components/InBodyVisual";
 
 type Props = {
   params: Promise<{ citySlug: string; serviceSlug: string }>;
@@ -185,6 +186,7 @@ export default async function CityServicePage({ params }: Props) {
           connection for the split section before it soaks the room.
         </p>
       ) : null}
+      <InBodyVisual path={path} />
       <EmergencySteps steps={service.steps} />
       <InfoListSection
         title={`${city.name} service-area guidance`}

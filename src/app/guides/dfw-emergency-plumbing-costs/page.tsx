@@ -5,6 +5,7 @@ import { JsonLd, breadcrumbSchema, faqSchema, webPageSchema, Byline, AuthorBox, 
 import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable } from "@/components/PageSections";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
+import LongtailWinners from "@/components/LongtailWinners";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
@@ -272,6 +273,7 @@ export default function CostGuidePage() {
             <LowRankDepth path="/guides/dfw-emergency-plumbing-costs" />
             <FAQBlock faqs={costFaqs} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
+            <LongtailWinners path="/guides/dfw-emergency-plumbing-costs" />
             <TopicHubLinks path="/guides/dfw-emergency-plumbing-costs" />
             <PostedMaterialReviews articlePath="/guides/dfw-emergency-plumbing-costs" />
             <InternalLinks

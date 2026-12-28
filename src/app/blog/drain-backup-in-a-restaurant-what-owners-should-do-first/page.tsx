@@ -11,6 +11,8 @@ import { JsonLd, articleSchema, breadcrumbSchema, webPageSchema, faqSchema, Byli
 import { CallButton } from "@/components/CallButton";
 import { siteConfig } from "@/data/site";
 import { AlertTriangle, Clock, ShieldAlert, FileWarning } from "lucide-react";
+import LongtailWinners from "@/components/LongtailWinners";
+import InBodyVisual from "@/components/InBodyVisual";
 
 const path = "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first";
 const title = "Drain Backup in a Restaurant: What Owners Should Do First";
@@ -290,7 +292,9 @@ export default function DrainBackupRestaurantPage() {
         intro="These official sources back up the guidance above. Use them to check a plumber's Texas license, see what a typical Texas home policy covers, or read more on the problem before you approve work."
         links={getTopicSources(`${title} sewer drain`)}
       />
-      <TopicHubLinks path={path} />
+      <InBodyVisual path={path} />
+          <LongtailWinners path={path} />
+          <TopicHubLinks path={path} />
       <PostedMaterialReviews articlePath={path} />
       <InternalLinks extra={[
         { label: "Commercial Emergency Plumbing", href: "/services/commercial-emergency-plumbing" },

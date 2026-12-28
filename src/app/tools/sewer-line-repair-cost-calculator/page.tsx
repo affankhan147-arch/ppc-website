@@ -9,6 +9,7 @@ import SewerRepairCostCalculator from "@/components/SewerRepairCostCalculator";
 import { getArticleImage } from "@/lib/articleImages";
 import { siteConfig } from "@/data/site";
 import { CallButton } from "@/components/CallButton";
+import InBodyVisual from "@/components/InBodyVisual";
 
 const PATH = "/tools/sewer-line-repair-cost-calculator";
 // Batch #1 (2026-12-07, B10/F2): "sewer line repair quote" 429 impressions at
@@ -134,6 +135,7 @@ export default function SewerRepairCostCalculatorPage() {
             />
           </div>
 
+          <InBodyVisual path={PATH} />
           <SewerRepairCostCalculator />
           <ToolServiceCta
             links={[

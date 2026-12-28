@@ -12,6 +12,7 @@ import {
 } from "@/lib/schema";
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
+import LongtailWinners from "@/components/LongtailWinners";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, InternalLinks, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
@@ -575,6 +576,7 @@ export default function ShutoffFreezeChecklistPage() {
           </div>
 
           <ContextualInterlinks path={path} />
+          <LongtailWinners path={path} />
           <TopicHubLinks path={path} />
           <PostedMaterialReviews articlePath={path} />
           <div className="mt-10">
