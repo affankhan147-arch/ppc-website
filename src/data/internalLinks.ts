@@ -42,6 +42,7 @@
 // the #1 entry, absorbing a sitewide link from 345 pages while sitting at
 // position 29.1 with 1 click. The DFW 24-hour service page takes its place
 // at #1, so the head query's link equity flows to the service page.
+// 2026-12-29 anchor cleanup: noindexed city-combo links removed (batch1+2), equity to owners/winners.
 // 2026-12-13 (Gate G1 priority): money service pages were missing from the
 // surfaced top 8 -- tankless, sewer-line-repair and slab-leak-repair were
 // not in the pool at all (only their calculators were), and the water-heater
@@ -63,12 +64,8 @@ export const internalLinkGroups = [
   { label: "Emergency plumber in Carrollton", href: "/cities/carrollton" },
   { label: "Emergency plumber in Garland", href: "/cities/garland" },
   { label: "Emergency plumber in Frisco", href: "/cities/frisco" },
-  { label: "24-hour emergency plumber in Fort Worth", href: "/cities/fort-worth/24-hour-emergency-plumber" },
   { label: "Emergency plumber in Arlington", href: "/cities/arlington" },
   { label: "Drain cleaning cost guide", href: "/cost-guides/drain-cleaning-cost-dfw" },
-  { label: "24-hour emergency plumber in Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },
-  { label: "24-hour emergency plumber in Plano", href: "/cities/plano/24-hour-emergency-plumber" },
-  { label: "24-hour emergency plumber in McKinney", href: "/cities/mckinney/24-hour-emergency-plumber" },
   { label: "Emergency plumber in Irving", href: "/cities/irving" },
   { label: "Emergency drain cleaning", href: "/services/emergency-drain-cleaning" },
   { label: "Main sewer line clog", href: "/services/main-sewer-line-clog" },
@@ -83,6 +80,8 @@ export const internalLinkGroups = [
   { label: "Slab leak repair cost calculator", href: "/tools/slab-leak-repair-cost-calculator" },
   { label: "Emergency drain cleaning in Mansfield", href: "/cities/mansfield/emergency-drain-cleaning" },
   { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
-  { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-  { label: "How to verify a Texas plumber's license", href: "/guides/how-to-verify-a-texas-plumber-license" }
+  { label: "How to verify a Texas plumber's license", href: "/guides/how-to-verify-a-texas-plumber-license" },
+  { label: "Emergency drain cleaning in Carrollton", href: "/cities/carrollton/emergency-drain-cleaning" },
+  { label: "24-hour emergency plumber in Flower Mound", href: "/cities/flower-mound/24-hour-emergency-plumber" },
+  { label: "24-hour emergency plumber in DeSoto", href: "/cities/desoto/24-hour-emergency-plumber" }
 ];

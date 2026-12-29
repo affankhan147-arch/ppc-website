@@ -186,6 +186,231 @@ const nextConfig = {
       {
         source: '/cities/bedford/emergency-drain-cleaning',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      // Emergency batch2 29 Dec 2026 (+56, total 72): sync consolidationNoindex.ts.
+      {
+        source: '/cities/dallas/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/fort-worth/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/arlington/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/plano/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/irving/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/irving/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/garland/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/garland/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/frisco/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mckinney/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/denton/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/lewisville/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/richardson/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/richardson/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grand-prairie/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grand-prairie/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mesquite/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mesquite/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grapevine/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grapevine/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/euless/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/euless/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/hurst/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/hurst/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/keller/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/keller/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/southlake/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/southlake/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/flower-mound/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/the-colony/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/the-colony/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/allen/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rockwall/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rockwall/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/houston/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-marcos/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rowlett/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rowlett/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mansfield/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/cedar-hill/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/desoto/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/duncanville/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/duncanville/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/wylie/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/wylie/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/dallas/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/fort-worth/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/arlington/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/plano/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/irving/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/garland/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/frisco/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mckinney/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/denton/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/austin/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-marcos/same-day-plumber-connection',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
       }
     ];
   },
