@@ -81,6 +81,64 @@ export const CONSOLIDATION_NOINDEX_PATHS: readonly string[] = [
   // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/82/24.76 -> owner /services/emergency-drain-cleaning;
   // generic owner /services/24-hour-emergency-plumber kept.
   "/cities/bedford/emergency-drain-cleaning",
+  // Emergency batch2 29 Dec 2026: +56 zero-click city combos (157 imp total, GSC 28d to 27 Dec),
+  // keep 7 winners pos<=20. Total 72. Reversible.
+  "/cities/dallas/emergency-drain-cleaning", // 0/1/1.0
+  "/cities/fort-worth/emergency-drain-cleaning", // 0/2/22.0
+  "/cities/arlington/emergency-drain-cleaning", // 0/2/25.0
+  "/cities/plano/emergency-drain-cleaning", // absent GSC pages
+  "/cities/irving/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/irving/emergency-drain-cleaning", // absent GSC pages
+  "/cities/garland/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/garland/emergency-drain-cleaning", // absent GSC pages
+  "/cities/frisco/emergency-drain-cleaning", // 0/2/15.5
+  "/cities/mckinney/emergency-drain-cleaning", // absent GSC pages
+  "/cities/denton/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/lewisville/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/richardson/24-hour-emergency-plumber", // 0/1/6.0
+  "/cities/richardson/emergency-drain-cleaning", // absent GSC pages
+  "/cities/grand-prairie/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/grand-prairie/emergency-drain-cleaning", // absent GSC pages
+  "/cities/mesquite/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/mesquite/emergency-drain-cleaning", // absent GSC pages
+  "/cities/grapevine/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/grapevine/emergency-drain-cleaning", // 0/1/7.0
+  "/cities/euless/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/euless/emergency-drain-cleaning", // absent GSC pages
+  "/cities/hurst/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/hurst/emergency-drain-cleaning", // 0/1/10.0
+  "/cities/keller/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/keller/emergency-drain-cleaning", // absent GSC pages
+  "/cities/southlake/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/southlake/emergency-drain-cleaning", // absent GSC pages
+  "/cities/flower-mound/emergency-drain-cleaning", // absent GSC pages
+  "/cities/the-colony/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/the-colony/emergency-drain-cleaning", // 0/2/5.0
+  "/cities/allen/emergency-drain-cleaning", // 0/1/8.0
+  "/cities/rockwall/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/rockwall/emergency-drain-cleaning", // 0/1/2.0
+  "/cities/houston/emergency-drain-cleaning", // absent GSC pages
+  "/cities/san-marcos/emergency-drain-cleaning", // 0/9/23.67
+  "/cities/rowlett/24-hour-emergency-plumber", // 0/4/34.5
+  "/cities/rowlett/emergency-drain-cleaning", // 0/1/5.0
+  "/cities/mansfield/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/cedar-hill/emergency-drain-cleaning", // absent GSC pages
+  "/cities/desoto/emergency-drain-cleaning", // 0/2/4.0
+  "/cities/duncanville/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/duncanville/emergency-drain-cleaning", // absent GSC pages
+  "/cities/wylie/24-hour-emergency-plumber", // absent GSC pages
+  "/cities/wylie/emergency-drain-cleaning", // absent GSC pages
+  "/cities/dallas/same-day-plumber-connection", // absent GSC pages
+  "/cities/fort-worth/same-day-plumber-connection", // 0/1/9.0
+  "/cities/arlington/same-day-plumber-connection", // absent GSC pages
+  "/cities/plano/same-day-plumber-connection", // absent GSC pages
+  "/cities/irving/same-day-plumber-connection", // absent GSC pages
+  "/cities/garland/same-day-plumber-connection", // 0/17/10.65
+  "/cities/frisco/same-day-plumber-connection", // absent GSC pages
+  "/cities/mckinney/same-day-plumber-connection", // absent GSC pages
+  "/cities/denton/same-day-plumber-connection", // 0/108/33.2
+  "/cities/austin/same-day-plumber-connection", // 0/1/6.0
+  "/cities/san-marcos/same-day-plumber-connection", // absent GSC pages
 ];
 
 const CONSOLIDATION_NOINDEX_SET = new Set(CONSOLIDATION_NOINDEX_PATHS);
