@@ -157,6 +157,35 @@ const nextConfig = {
       {
         source: '/cities/austin/24-hour-emergency-plumber',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      // Emergency consolidation batch 29 Dec 2026 (+7, total 16): sync consolidationNoindex.ts.
+      {
+        source: '/cities/houston/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/fort-worth/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/dallas/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-antonio/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/cedar-hill/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/bedford/24-hour-emergency-plumber',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/bedford/emergency-drain-cleaning',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
       }
     ];
   },
