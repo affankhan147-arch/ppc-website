@@ -47,6 +47,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="en">
       <head>
+    <link rel="preload" as="image" href="/images/brand/plumbing-hands-mark.svg" fetchPriority="high" />
+        <link rel="preload" as="image" href="/images/photography/service-van.webp" />
     <ConsentModeDefaults />
         {/* PH-T-L4: the AdSense script is no longer hardcoded here. It is
             loaded at runtime by <AdSenseScript />, which skips injection on

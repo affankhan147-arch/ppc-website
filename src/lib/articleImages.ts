@@ -95,6 +95,13 @@ const cardPhotoIds: number[] = [
   8486968, 8486970, 8486971, 8486972, 8486937, 8486978, 14953886,
 ];
 
+// Spare pool segment accessor (280-284, 286-291 spare per segment note above;
+// 285 is the freeze checklist). Homepage image fix 29 Dec 2026 remaps the
+// worst mismatched cards onto verified spare/local photos only.
+export function getPoolImage(index: number) {
+  return uniquePhotos[index];
+}
+
 export function getGridImage(index: number) {
   if (index < cardPhotoIds.length) {
     const id = cardPhotoIds[index];

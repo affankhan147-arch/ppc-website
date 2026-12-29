@@ -18,11 +18,36 @@ import { emergencyFaqs, universalFaqs } from "@/data/faqs";
 import { problems } from "@/data/problems";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { getGridImage, getPhotoAlt } from "@/lib/articleImages";
+import { getGridImage, getPhotoAlt, getPoolImage } from "@/lib/articleImages";
 import { titleCase } from "@/lib/format";
 import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, faqSchema, webPageSchema } from "@/lib/schema";
 
+
+// Homepage image fix 29 Dec 2026: verified-by-eye remaps. Pool spare segment
+// (282 wrench work, 283 wrench, 286/287 tools, 288 bathtub check, 290 toilet
+// cleaning, 291 toilet tank) + unused local photography (drain camera, sewer
+// inspection, toilet repair, water-heater inspection, provider crew). No
+// repeats: each override used once, none assigned to another page. Cards not
+// listed keep their unique pool photo; remaining mismatches are a pool gap
+// (see staging board), not filled with repeats or invented images.
+const serviceImageOverrides: Record<string, string> = {
+  "hydro-jetting": "/images/photography/drain-cleaning.webp",
+  "sewer-line-repair": "/images/photography/sewer-inspection.webp",
+  "tankless-water-heater-repair": "/images/photography/water-heater-inspection.webp",
+  "toilet-leak-repair": "/images/photography/toilet-repair.webp",
+  "whole-house-repiping": getPoolImage(286),
+  "gutter-services": "/images/photography/provider-crew.webp",
+};
+const costImageOverrides: Record<string, string> = {
+  "drain-cleaning-cost-dfw": getPoolImage(287),
+  "sewer-line-clog-cost-guide": getPoolImage(283),
+};
+const problemImageOverrides: Record<string, string> = {
+  "water-backing-up-in-shower-and-toilet": getPoolImage(291),
+  "sewer-smell-in-bathroom": getPoolImage(290),
+  "bathtub-drain-backing-up": getPoolImage(288),
+};
 
 const processImages: string[] = [
   "/images/process/process-step1-call-for-help.jpg",
@@ -187,7 +212,7 @@ export default function HomePage() {
                 and the grid disagreed. There is no documented "featured"
                 criterion, so all are carded. */}
             {services.map((service, index) => {
-              const image = getGridImage(index);
+              const image = serviceImageOverrides[service.slug] ?? getGridImage(index);
               return (
               <article key={service.slug} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
@@ -196,7 +221,7 @@ export default function HomePage() {
                     alt={`${titleCase(service.name)} in Dallas-Fort Worth`}
                     fill
                     sizes="(min-width: 768px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="p-5">
@@ -296,7 +321,7 @@ export default function HomePage() {
                     alt={["Homeowner calling PlumbingHands for a free plumbing referral","Local plumbing provider travelling to a Texas home","Plumber discussing the repair scope with a homeowner"][index] ?? getPhotoAlt(processImages[0])}
                     fill
                     sizes="(min-width: 640px) 192px, 144px"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="flex items-baseline gap-4">
@@ -334,11 +359,11 @@ export default function HomePage() {
                 <div className="relative h-48 w-full overflow-hidden">
                   {/* Offset 161 -> pool 272-279 (spare segment): old +22 repeated service-card photos 133-137. */}
                   <Image
-                    src={getGridImage(index + 161)}
+                    src={costImageOverrides[guide.slug] ?? getGridImage(index + 161)}
                     alt={guide.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="p-6">
@@ -360,11 +385,11 @@ export default function HomePage() {
               <Link key={problem.slug} href={`/problems/${problem.slug}`} className="premium-card overflow-hidden">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src={getGridImage(index + 30)}
+                    src={problemImageOverrides[problem.slug] ?? getGridImage(index + 30)}
                     alt={problem.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="p-6">
