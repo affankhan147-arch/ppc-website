@@ -132,7 +132,7 @@ export default function GasLineGuidePage() {
           <div className="mt-10">
             <InternalLinks
               extra={[
-                { label: "How to Verify a Texas Plumber's License", href: "/blog/how-to-verify-a-texas-plumbers-license" },
+                { label: "How to Verify a Texas Plumber's License", href: "/guides/how-to-verify-a-texas-plumber-license" },
                 { label: "Emergency Plumbing Services", href: "/services" },
                 { label: "Free DFW Data Badges (Embeddable)", href: "/tools/dfw-data-badges" }
               ]}

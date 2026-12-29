@@ -430,7 +430,7 @@ export const citySearchAnswers: Record<string, CitySearchAnswerSet> = {
         question: "How do I pick the best emergency plumber in Irving at night?",
         answer:
           "Ask three things before anyone drives out: the after-hours dispatch fee, whether the plumber is licensed by the Texas State Board of Plumbing Examiners, and how soon they can arrive. You can check a Texas plumbing license yourself in about a minute. A company that won't state its dispatch fee on the phone is a red flag.",
-        link: { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
+        link: { label: "How to verify a Texas plumber's license", href: "/guides/how-to-verify-a-texas-plumber-license" }
       }
     ]
   },

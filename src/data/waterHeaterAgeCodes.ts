@@ -65,6 +65,6 @@ export const manualLookupBrands = [
   { brand: "Bradford White", url: "https://www.bradfordwhite.com/resources/how-old-is-my-water-heater" },
   { brand: "Rinnai (tankless)", url: "https://www.rinnai.us/support" },
   { brand: "Navien (tankless)", url: "https://www.navieninc.com/support" },
-  { brand: "Noritz (tankless)", url: "https://www.noritz.com/support" },
-  { brand: "Bosch (tankless)", url: "https://www.bosch-thermotechnology.com/us/en/homeowner/support/" }
+  { brand: "Noritz (tankless)", url: "https://www.noritz.com/contact-us" },
+  { brand: "Bosch (tankless)", url: "https://www.bosch-homecomfort.com/us/en/residential/home/" }
 ];

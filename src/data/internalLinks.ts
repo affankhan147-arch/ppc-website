@@ -84,5 +84,5 @@ export const internalLinkGroups = [
   { label: "Emergency drain cleaning in Mansfield", href: "/cities/mansfield/emergency-drain-cleaning" },
   { label: "Burst pipe emergency", href: "/services/burst-pipe-emergency" },
   { label: "24-hour emergency plumber in Houston", href: "/cities/houston/24-hour-emergency-plumber" },
-  { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
+  { label: "How to verify a Texas plumber's license", href: "/guides/how-to-verify-a-texas-plumber-license" }
 ];

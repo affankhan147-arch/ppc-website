@@ -271,7 +271,7 @@ export default function DiyPlumbingLegalityPage() {
       />
       <InternalLinks
         extra={[
-          { label: "How to Verify a Texas Plumber's License", href: "/blog/how-to-verify-a-texas-plumbers-license" },
+          { label: "How to Verify a Texas Plumber's License", href: "/guides/how-to-verify-a-texas-plumber-license" },
           { label: "DFW Emergency Water Shutoff Guide", href: "/assets/dfw-water-shutoff-guide" },
           { label: "24-Hour Emergency Plumber", href: "/services/24-hour-emergency-plumber" },
           { label: "Emergency Plumber Dallas", href: "/cities/dallas/24-hour-emergency-plumber" },

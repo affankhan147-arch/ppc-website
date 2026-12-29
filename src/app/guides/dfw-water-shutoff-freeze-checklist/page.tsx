@@ -223,7 +223,7 @@ export default function ShutoffFreezeChecklistPage() {
               licensed plumber to service or replace a doubtful valve before
               winter instead. Our guide on what to do when a{" "}
               <Link
-                href="/blog/water-shutoff-valve-will-not-close"
+                href="/problems/water-shutoff-valve-will-not-close"
                 className="text-accent underline"
               >
                 water shutoff valve will not close
@@ -465,7 +465,7 @@ export default function ShutoffFreezeChecklistPage() {
             <p className="text-ink-2 mb-4">
               Print this page or the{" "}
               <a
-                href="/assets/dfw-water-shutoff-guide.html"
+                href="/assets/dfw-water-shutoff-guide"
                 className="text-accent underline"
               >
                 one-page DFW water shutoff guide

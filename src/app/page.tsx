@@ -274,7 +274,7 @@ export default function HomePage() {
         <section className="content-section">
           <div className="text-center">
             <h2 className="display-title mx-auto max-w-4xl text-4xl font-bold leading-tight text-ink">Professional Plumbing Help Starts With One Clear Call.</h2>
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-ink-2">From the first safety step to choosing the right service, Plumbing Hands connects you with 24 hour plumbers and same day plumber service near you, so emergency plumbing help is never far away across Dallas-Fort Worth.</p>
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-ink-2">From the first safety step to choosing the right service, PlumbingHands is a free referral service: we connect you with independent local plumbing providers offering 24 hour and same day service across Dallas-Fort Worth. We do not perform plumbing work ourselves.</p>
           </div>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {["Emergency-ready guidance", "Service organized by problem", "Coverage across Dallas-Fort Worth"].map((item) => (

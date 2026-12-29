@@ -30,7 +30,7 @@ export const sources = {
   },
   tdiBurstPipes: {
     label: "Texas Department of Insurance: burst pipes and water damage",
-    href: "https://www.tdi.texas.gov/blog/does-insurance-cover-water-damage-caused-by-burst-pipes.html",
+    href: "https://tdi.texas.gov/blog/water-damage.html",
     note: "When a burst or leaking pipe is usually covered, and the steps to take before filing a claim."
   },
   nwsFreeze: {

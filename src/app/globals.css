@@ -58,7 +58,7 @@
   --tracking-display: -0.02em;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; } /* sticky header must not clip breadcrumbs/anchors */
 
 .display-title {
   font-family: var(--font-display);
