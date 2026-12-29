@@ -469,7 +469,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": ". For the statewide service picture, see "
@@ -544,7 +544,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": " and ask for the scope in writing."
@@ -622,7 +622,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": "."
@@ -714,7 +714,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": "."
@@ -799,7 +799,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": "."
@@ -979,7 +979,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
             },
             {
               "text": "how to verify a Texas plumber's license",
-              "href": "/blog/how-to-verify-a-texas-plumbers-license"
+              "href": "/guides/how-to-verify-a-texas-plumber-license"
             },
             {
               "text": "."
@@ -2236,7 +2236,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
           },
           {
             "text": "verify a Texas plumber's license",
-            "href": "/blog/how-to-verify-a-texas-plumbers-license"
+            "href": "/guides/how-to-verify-a-texas-plumber-license"
           },
           {
             "text": " before anyone starts."
@@ -2515,7 +2515,7 @@ export const lowRankDepth: Record<string, LowRankDepth> = {
     "title": "Confirm polybutylene in ten minutes: PB2110, fittings, and where to look",
     "sections": [
       {"heading": "The markings decide, not the colour alone", "paragraphs": [[{"text": "Polybutylene supply pipe in DFW homes built roughly from 1978 to 1995 is usually gray and flexible, but colour alone proves nothing. Look for the PB2110 stamp on exposed runs at the water heater, near the main shutoff and meter entry, under sinks where stubs enter the wall, behind toilets, and in attic runs above the garage in slab homes. Copper stub-outs under a sink can hide polybutylene inside the wall, so follow the pipe to where it disappears. Photograph markings and fittings before any repipe quote."}]]},
-      {"heading": "Why fittings and attic heat matter in North Texas", "paragraphs": [[{"text": "Chlorine and chloramine in city water slowly embrittle polybutylene from the inside, while acetal plastic fittings and crimp bands fail on their own schedule. Hot attic runs age faster, and a fitting failure overhead can release water through ceilings before anyone notices. Warning signs include repeated small leak repairs, ceiling stains under attic lines, blistering or flaking pipe, and insurer or inspector flags at resale. One failed section means the rest of the system is the same age and saw the same water. Compare routes in the "},{"text": "repipe cost calculator","href": "/tools/repipe-cost-calculator"},{"text": " and verify any provider in the "},{"text": "Texas plumber license lookup guide","href": "/blog/how-to-verify-a-texas-plumbers-license"},{"text": ". PlumbingHands connects homeowners with independent local providers and does not repipe homes itself."}]]}
+      {"heading": "Why fittings and attic heat matter in North Texas", "paragraphs": [[{"text": "Chlorine and chloramine in city water slowly embrittle polybutylene from the inside, while acetal plastic fittings and crimp bands fail on their own schedule. Hot attic runs age faster, and a fitting failure overhead can release water through ceilings before anyone notices. Warning signs include repeated small leak repairs, ceiling stains under attic lines, blistering or flaking pipe, and insurer or inspector flags at resale. One failed section means the rest of the system is the same age and saw the same water. Compare routes in the "},{"text": "repipe cost calculator","href": "/tools/repipe-cost-calculator"},{"text": " and verify any provider in the "},{"text": "Texas plumber license lookup guide","href": "/guides/how-to-verify-a-texas-plumber-license"},{"text": ". PlumbingHands connects homeowners with independent local providers and does not repipe homes itself."}]]}
     ]
   },
 };
@@ -3136,7 +3136,7 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
     },
     {"prefix": "Suspect a leak under the foundation? Price the routes first with the ", "anchor": "slab leak repair cost calculator", "href": "/tools/slab-leak-repair-cost-calculator"}
   ,
-    {"prefix": "Hiring the permitted scope out? First ", "anchor": "verify a Texas plumber's license", "href": "/blog/how-to-verify-a-texas-plumbers-license"}
+    {"prefix": "Hiring the permitted scope out? First ", "anchor": "verify a Texas plumber's license", "href": "/guides/how-to-verify-a-texas-plumber-license"}
   ],
   "/services/burst-pipe-emergency": [
     {
@@ -3577,8 +3577,8 @@ export const contextualInterlinks: Record<string, ContextualLink[]> = {
   "/problems/kitchen-sink-backing-up": [{"prefix": "More than the kitchen backing up? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Sewage showing outside too? Read about an ", "anchor": "outdoor cleanout overflowing", "href": "/problems/outdoor-cleanout-overflowing"}],
   "/services/sink-and-shower-drain-backup": [{"prefix": "Water backing up in tub and toilet together? Read ", "anchor": "bathtub drain backing up when toilet flushes", "href": "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it"}, {"prefix": "Repeated clogs across the house? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}],
   "/blog/shower-water-suddenly-scalding-or-freezing-what-it-means": [{"prefix": "Unknown tank age behind the swings? Use the ", "anchor": "water heater age lookup", "href": "/tools/water-heater-age-lookup"}, {"prefix": "Pressure too high for the valve? Check the ", "anchor": "water pressure regulator cost calculator", "href": "/tools/water-pressure-regulator-cost-calculator"}],
-  "/guides/dfw-polybutylene-pipe-replacement": [{"prefix": "Planning the repipe route? Start with the ", "anchor": "repipe cost calculator", "href": "/tools/repipe-cost-calculator"}, {"prefix": "Before hiring, use the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}, {"prefix": "Old polybutylene can split without warning. If it has, see ", "anchor": "burst pipe repair in Dallas-Fort Worth", "href": "/services/burst-pipe-emergency"}],
-  "/services": [{"prefix": "Water spreading now? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before hiring anyone, read the ", "anchor": "Texas plumber license lookup guide", "href": "/blog/how-to-verify-a-texas-plumbers-license"}],
+  "/guides/dfw-polybutylene-pipe-replacement": [{"prefix": "Planning the repipe route? Start with the ", "anchor": "repipe cost calculator", "href": "/tools/repipe-cost-calculator"}, {"prefix": "Before hiring, use the ", "anchor": "Texas plumber license lookup guide", "href": "/guides/how-to-verify-a-texas-plumber-license"}, {"prefix": "Old polybutylene can split without warning. If it has, see ", "anchor": "burst pipe repair in Dallas-Fort Worth", "href": "/services/burst-pipe-emergency"}],
+  "/services": [{"prefix": "Water spreading now? Use the ", "anchor": "24 hour emergency plumber in DFW", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before hiring anyone, read the ", "anchor": "Texas plumber license lookup guide", "href": "/guides/how-to-verify-a-texas-plumber-license"}],
   "/cities/fort-worth": [{"prefix": "Freeze night coming? Use the ", "anchor": "DFW water shutoff and freeze checklist", "href": "/guides/dfw-water-shutoff-freeze-checklist"}, {"prefix": "Backups repeating? Price the diagnosis with ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}, {"prefix": "For the wider DFW picture, see ", "anchor": "DFW-wide 24-hour emergency plumber service", "href": "/services/24-hour-emergency-plumber"}, {"prefix": "Before approving a sewer repair quote, run the ", "anchor": "sewer line repair cost calculator", "href": "/tools/sewer-line-repair-cost-calculator"}],
   "/blog/drain-backup-in-a-restaurant-what-owners-should-do-first": [{"prefix": "Sewage rising in floor drains? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Repeat backups after clearing? Read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],
   "/blog/bathtub-backing-up-when-toilet-flushes-what-causes-it": [{"prefix": "Pattern points to the main line? See ", "anchor": "emergency drain cleaning in DFW", "href": "/services/emergency-drain-cleaning"}, {"prefix": "Before approving digging, read ", "anchor": "sewer camera inspection cost in Dallas-Fort Worth", "href": "/blog/sewer-camera-inspection-cost-dallas-fort-worth-what-it-finds"}],

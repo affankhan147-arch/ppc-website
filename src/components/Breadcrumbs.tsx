@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Breadcrumbs({ items }: { items: { label: string; href: string }[] }) {
   return (
-    <nav className="text-sm font-semibold text-muted" aria-label="Breadcrumb">
+    <nav className="relative z-0 scroll-mt-24 pt-4 text-sm font-semibold text-muted" aria-label="Breadcrumb">
       <ol className="flex flex-wrap gap-2">
         <li><Link href="/" className="hover:text-ink">Home</Link></li>
         {items.map((item) => (

@@ -87,7 +87,7 @@ export const widgetFacts: WidgetFact[] = [
     label: "Verify a TX Plumber License",
     value: "Free via TSBPE - online search or (512) 936-5200",
     sourceNote: "Texas State Board of Plumbing Examiners (TSBPE) public license search tool.",
-    linkPath: "/blog/how-to-verify-a-texas-plumbers-license",
+    linkPath: "/guides/how-to-verify-a-texas-plumber-license",
     category: "safety-trust"
   },
   {

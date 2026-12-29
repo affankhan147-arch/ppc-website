@@ -180,7 +180,7 @@ export default function PressureRegulatorCostCalculatorPage() {
                 // PH-A (2026-12-12): complete the license-blog links from the
                 // three converting tools (sewer calculator + age lookup already
                 // link it); this was the missing one.
-                { label: "How to verify a Texas plumber's license", href: "/blog/how-to-verify-a-texas-plumbers-license" }
+                { label: "How to verify a Texas plumber's license", href: "/guides/how-to-verify-a-texas-plumber-license" }
               ]}
             />
           </div>
