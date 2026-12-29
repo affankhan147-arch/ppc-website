@@ -60,6 +60,27 @@ export const CONSOLIDATION_NOINDEX_PATHS: readonly string[] = [
   // Perfection v2 28 Dec: 0 clicks / 5,748 imp / pos 38.1 (28d GSC),
   // largest zero-click waste; generic owner /services/24-hour-emergency-plumber kept.
   "/cities/austin/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/1,065/28.92 -> hub /cities/houston 0/1,052/13.02;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/houston/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/970/27.29 -> hub /cities/fort-worth 0/2,927/15.64 (registry spoke);
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/fort-worth/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/836/34.90 -> hub /cities/dallas 0/1,384/24.02;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/dallas/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/763/22.75 -> generic owner; city hub absent GSC pages;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/san-antonio/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/86/34.62 -> generic owner; city hub absent GSC pages;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/cedar-hill/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/79/34.76 -> generic owner; city hub absent GSC pages;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/bedford/24-hour-emergency-plumber",
+  // Emergency batch 29 Dec 2026 GSC 28d to 27 Dec: 0/82/24.76 -> owner /services/emergency-drain-cleaning;
+  // generic owner /services/24-hour-emergency-plumber kept.
+  "/cities/bedford/emergency-drain-cleaning",
 ];
 
 const CONSOLIDATION_NOINDEX_SET = new Set(CONSOLIDATION_NOINDEX_PATHS);
