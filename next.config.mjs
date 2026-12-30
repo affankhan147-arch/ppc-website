@@ -411,7 +411,236 @@ const nextConfig = {
       {
         source: '/cities/san-marcos/same-day-plumber-connection',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
-      }
+      },
+      // Drain+water-heater consolidation 30 Dec 2026 (+57, total 129): sync consolidationNoindex.ts.
+      {
+        source: '/cities/dallas/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/plano/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/denton/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mesquite/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grapevine/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/euless/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/bedford/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/hurst/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/southlake/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/flower-mound/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/the-colony/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/allen/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rockwall/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rowlett/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mansfield/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/cedar-hill/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/desoto/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/wylie/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/austin/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-marcos/water-heater-emergency',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/dallas/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/fort-worth/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/arlington/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/plano/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/irving/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/garland/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/frisco/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mckinney/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/denton/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/lewisville/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/carrollton/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/richardson/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grand-prairie/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mesquite/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/grapevine/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/euless/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/bedford/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/hurst/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/keller/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/southlake/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/flower-mound/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/the-colony/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/allen/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rockwall/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/rowlett/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/mansfield/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/cedar-hill/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/duncanville/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/wylie/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/houston/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/austin/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-antonio/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/san-marcos/sink-and-shower-drain-backup',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/dallas/tankless-water-heater-repair',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/fort-worth/tankless-water-heater-repair',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/arlington/tankless-water-heater-repair',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
+      {
+        source: '/cities/plano/tankless-water-heater-repair',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }]
+      },
     ];
   },
   async redirects() {

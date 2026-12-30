@@ -139,6 +139,64 @@ export const CONSOLIDATION_NOINDEX_PATHS: readonly string[] = [
   "/cities/denton/same-day-plumber-connection", // 0/108/33.2
   "/cities/austin/same-day-plumber-connection", // 0/1/6.0
   "/cities/san-marcos/same-day-plumber-connection", // absent GSC pages
+  // Drain+water-heater consolidation 30 Dec 2026: +57 zero-click combos, keep 15 winners pos<=20. Total 129. Reversible.
+  "/cities/dallas/water-heater-emergency", // 0/13/21.15
+  "/cities/plano/water-heater-emergency", // 0/12/20.08
+  "/cities/denton/water-heater-emergency", // absent GSC pages
+  "/cities/mesquite/water-heater-emergency", // absent GSC pages
+  "/cities/grapevine/water-heater-emergency", // absent GSC pages
+  "/cities/euless/water-heater-emergency", // absent GSC pages
+  "/cities/bedford/water-heater-emergency", // absent GSC pages
+  "/cities/hurst/water-heater-emergency", // absent GSC pages
+  "/cities/southlake/water-heater-emergency", // absent GSC pages
+  "/cities/flower-mound/water-heater-emergency", // absent GSC pages
+  "/cities/the-colony/water-heater-emergency", // absent GSC pages
+  "/cities/allen/water-heater-emergency", // absent GSC pages
+  "/cities/rockwall/water-heater-emergency", // absent GSC pages
+  "/cities/rowlett/water-heater-emergency", // absent GSC pages
+  "/cities/mansfield/water-heater-emergency", // absent GSC pages
+  "/cities/cedar-hill/water-heater-emergency", // absent GSC pages
+  "/cities/desoto/water-heater-emergency", // absent GSC pages
+  "/cities/wylie/water-heater-emergency", // absent GSC pages
+  "/cities/austin/water-heater-emergency", // 0/33/33.67
+  "/cities/san-marcos/water-heater-emergency", // 0/25/29.64
+  "/cities/dallas/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/fort-worth/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/arlington/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/plano/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/irving/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/garland/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/frisco/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/mckinney/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/denton/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/lewisville/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/carrollton/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/richardson/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/grand-prairie/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/mesquite/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/grapevine/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/euless/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/bedford/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/hurst/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/keller/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/southlake/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/flower-mound/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/the-colony/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/allen/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/rockwall/sink-and-shower-drain-backup", // 0/2/29.00
+  "/cities/rowlett/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/mansfield/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/cedar-hill/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/duncanville/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/wylie/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/houston/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/austin/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/san-antonio/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/san-marcos/sink-and-shower-drain-backup", // absent GSC pages
+  "/cities/dallas/tankless-water-heater-repair", // absent GSC pages
+  "/cities/fort-worth/tankless-water-heater-repair", // 0/53/25.53
+  "/cities/arlington/tankless-water-heater-repair", // absent GSC pages
+  "/cities/plano/tankless-water-heater-repair", // absent GSC pages
 ];
 
 const CONSOLIDATION_NOINDEX_SET = new Set(CONSOLIDATION_NOINDEX_PATHS);

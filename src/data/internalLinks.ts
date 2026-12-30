@@ -68,6 +68,7 @@ export const internalLinkGroups = [
   { label: "Drain cleaning cost guide", href: "/cost-guides/drain-cleaning-cost-dfw" },
   { label: "Emergency plumber in Irving", href: "/cities/irving" },
   { label: "Emergency drain cleaning", href: "/services/emergency-drain-cleaning" },
+  { label: "Sink and shower drain backup", href: "/services/sink-and-shower-drain-backup" },
   { label: "Main sewer line clog", href: "/services/main-sewer-line-clog" },
   { label: "Emergency plumbing cost guide", href: "/guides/dfw-emergency-plumbing-costs" },
   { label: "Water shutoff valve will not close", href: "/problems/water-shutoff-valve-will-not-close" },
