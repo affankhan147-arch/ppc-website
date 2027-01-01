@@ -7,6 +7,7 @@ import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
 import V3OwnerDepth from "@/components/V3OwnerDepth";
 import LongtailWinners from "@/components/LongtailWinners";
+import CombinedKeywords from "@/components/CombinedKeywords";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { ContextualInterlinks, EarlyReferralDisclosure, FAQBlock, InfoListSection, InternalLinks, LocalGuidance, LowRankDepth, OfficialSources, PathTable, SplitParagraphs } from "@/components/PageSections";
 import { blogPosts, getLiveBlogPosts, retiredBlogSlugs } from "@/data/blogPosts";
@@ -185,6 +186,7 @@ export default async function BlogPostPage({ params }: Props) {
       ) : null}
       <V3OwnerDepth path={path} />
       <LongtailWinners path={path} />
+      <CombinedKeywords path={path} />
       <LowRankDepth path={path} />
       <PathTable path={path} />
       <ContextualInterlinks path={path} />
