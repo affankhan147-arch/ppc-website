@@ -4,6 +4,7 @@ import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSche
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
 import { getArticleImage } from "@/lib/articleImages";
+import CombinedKeywords, { CombinedAnchor } from "@/components/CombinedKeywords";
 
 export const metadata = buildMetadata({
   title: "Texas Homeowners Insurance & Plumbing Claims",
@@ -131,6 +132,9 @@ export default function InsuranceGuidePage() {
               Many homeowners believe that simply having insurance means all plumbing‑related damage is covered. In reality, standard policies explicitly exclude damage caused by poor maintenance, including corroded pipes, aging water heaters, and neglected fixtures. It comes back to the sudden-versus-gradual rule in Section 1: insurers expect homeowners to keep their plumbing in reasonable condition, and damage from deferred maintenance is not insurable.
             </p>
           </section>
+
+          <CombinedKeywords path="/guides/texas-insurance-plumbing-claims" />
+          <CombinedAnchor from="/guides/texas-insurance-plumbing-claims" />
 
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing emergency?</strong> PlumbingHands is a free referral service — call <a href="tel:+18443978298" className="font-bold text-accent underline">1-844-397-8298</a> to be connected with a local plumbing provider, day or night.</p>

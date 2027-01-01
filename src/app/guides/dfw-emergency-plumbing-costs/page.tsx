@@ -6,6 +6,7 @@ import { ContextualInterlinks, FAQBlock, InternalLinks, LowRankDepth, PathTable 
 import TopicHubLinks, { TopicHubStrip } from "@/components/TopicHubLinks";
 import InBodyVisual from "@/components/InBodyVisual";
 import LongtailWinners from "@/components/LongtailWinners";
+import { CombinedAnchor } from "@/components/CombinedKeywords";
 import PostedMaterialReviews from "@/components/PostedMaterialReviews";
 import { lowRankFaqs } from "@/data/lowRankPremium";
 import { CallButton } from "@/components/CallButton";
@@ -274,6 +275,7 @@ export default function CostGuidePage() {
             <FAQBlock faqs={costFaqs} />
             <ContextualInterlinks path="/guides/dfw-emergency-plumbing-costs" />
             <LongtailWinners path="/guides/dfw-emergency-plumbing-costs" />
+            <CombinedAnchor from="/guides/dfw-emergency-plumbing-costs" />
             <TopicHubLinks path="/guides/dfw-emergency-plumbing-costs" />
             <PostedMaterialReviews articlePath="/guides/dfw-emergency-plumbing-costs" />
             <InternalLinks

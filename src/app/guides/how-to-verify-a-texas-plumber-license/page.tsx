@@ -16,6 +16,7 @@ import { CallButton } from "@/components/CallButton";
 import InBodyVisual from "@/components/InBodyVisual";
 import V3OwnerDepth from "@/components/V3OwnerDepth";
 import LongtailWinners from "@/components/LongtailWinners";
+import CombinedKeywords from "@/components/CombinedKeywords";
 
 // Lagging-4 cannibalisation decision (staged, NO PUSH): this guide is the
 // single owner for "verify a Texas plumber licence" intent. The existing
@@ -565,6 +566,7 @@ export default function VerifyTexasPlumberLicensePage() {
           <ContextualInterlinks path={path} />
           <V3OwnerDepth path={path} />
       <LongtailWinners path={path} />
+          <CombinedKeywords path={path} />
           <TopicHubLinks path={path} />
           <PostedMaterialReviews articlePath={path} />
           <div className="mt-10">
