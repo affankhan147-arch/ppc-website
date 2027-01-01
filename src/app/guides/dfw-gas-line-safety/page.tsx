@@ -3,6 +3,7 @@ import { buildMetadata, truncateForMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbSchema, webPageSchema, Byline, AuthorBox, articleSchema } from "@/lib/schema";
 import { InternalLinks } from "@/components/PageSections";
 import { CallButton } from "@/components/CallButton";
+import { CombinedAnchor } from "@/components/CombinedKeywords";
 
 export const metadata = buildMetadata({
   title: "Gas Line Safety in DFW: What to Know",
@@ -124,6 +125,8 @@ export default function GasLineGuidePage() {
               These questions help separate a safe, code‑compliant installation from one that may create long‑term safety or performance issues.
             </p>
           </section>
+
+          <CombinedAnchor from="/guides/dfw-gas-line-safety" />
 
           <div className="mt-12 pt-6 border-t border-rule text-muted text-sm">
             <p><strong>Have a plumbing or gas emergency?</strong> PlumbingHands is a free referral service — call <a href="tel:+18443978298" className="font-bold text-accent underline">1-844-397-8298</a> to be connected with a local plumbing provider, day or night.</p>
